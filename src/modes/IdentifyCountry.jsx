@@ -37,7 +37,7 @@ export default function IdentifyCountry() {
   }, [difficulty])
 
   const { question, selected, answered, score, handleAnswer, handleHardResult } =
-    useQuizMode(() => makeQ(poolRef.current), 'identify')
+    useQuizMode(() => makeQ(poolRef.current), 'identify', !loading)
 
   if (loading) {
     return (

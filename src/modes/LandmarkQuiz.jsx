@@ -45,7 +45,8 @@ export default function LandmarkQuiz() {
   const { question, selected, answered, score, handleAnswer, handleHardResult } =
     useQuizMode(
       () => makeQ(countryPoolRef.current, landmarkPoolRef.current),
-      'landmark'
+      'landmark',
+      !loading
     )
 
   if (loading) {

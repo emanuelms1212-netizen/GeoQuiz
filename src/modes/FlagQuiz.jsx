@@ -36,7 +36,7 @@ export default function FlagQuiz() {
   }, [difficulty])
 
   const { question, selected, answered, score, handleAnswer, handleHardResult } =
-    useQuizMode(() => makeQ(poolRef.current), 'flag')
+    useQuizMode(() => makeQ(poolRef.current), 'flag', !loading)
 
   if (loading) {
     return (

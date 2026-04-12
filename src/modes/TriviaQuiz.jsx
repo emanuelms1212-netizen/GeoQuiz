@@ -40,7 +40,7 @@ export default function TriviaQuiz() {
   }, [difficulty])
 
   const { question, selected, answered, score, handleAnswer, handleHardResult } =
-    useQuizMode(() => makeQ(poolRef.current), 'trivia')
+    useQuizMode(() => makeQ(poolRef.current), 'trivia', !loading)
 
   if (loading) {
     return (

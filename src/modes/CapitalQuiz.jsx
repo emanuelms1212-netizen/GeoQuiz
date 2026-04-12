@@ -36,7 +36,7 @@ export default function CapitalQuiz() {
   }, [difficulty])
 
   const { question, selected, answered, score, handleAnswer, handleHardResult } =
-    useQuizMode(() => makeQ(poolRef.current), 'capital')
+    useQuizMode(() => makeQ(poolRef.current), 'capital', !loading)
 
   if (loading) {
     return (

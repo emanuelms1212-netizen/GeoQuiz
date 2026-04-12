@@ -1,18 +1,29 @@
-import { useState, useRef } from 'react'
+import { useState, useRef, useEffect } from 'react'
 
 /**
  * Shared quiz state.
  * makeQuestion() must return { answer, options?, aliases?, ...rest }
  * modeKey is used for localStorage persistence.
+ * ready — pass !loading so the first real question is generated once data arrives.
  */
-export function useQuizMode(makeQuestion, modeKey) {
+export function useQuizMode(makeQuestion, modeKey, ready = true) {
   const makeRef = useRef(makeQuestion)
   makeRef.current = makeQuestion
 
-  const [question, setQuestion] = useState(() => makeQuestion())
+  const [question, setQuestion] = useState({ answer: '', options: [], aliases: [] })
   const [selected, setSelected]   = useState(null)
   const [answered, setAnswered]   = useState(false)
   const [score, setScore]         = useState({ correct: 0, total: 0 })
+
+  // Generate first question as soon as the data pool is ready
+  useEffect(() => {
+    if (ready) {
+      setQuestion(makeRef.current())
+      setSelected(null)
+      setAnswered(false)
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready])
 
   function persist(isCorrect) {
     try {
