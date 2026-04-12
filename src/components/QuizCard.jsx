@@ -65,7 +65,7 @@ export default function QuizCard({
       ) : (
         <>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {question.options.map((opt) => {
+            {(question.options || []).map((opt) => {
               let cls = 'min-h-[52px] px-4 py-3 rounded-xl text-left font-medium text-sm transition-all border-2 touch-manipulation '
               if (!answered) {
                 cls += 'border-slate-700 bg-slate-800 hover:border-cyan-500 active:bg-slate-700 cursor-pointer text-slate-200'

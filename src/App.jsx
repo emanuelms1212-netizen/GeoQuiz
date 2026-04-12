@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, Component } from 'react'
 import { DifficultyProvider } from './context/DifficultyContext'
 import { preloadAll } from './utils/questionLoader'
 import Navbar from './components/Navbar'
@@ -33,21 +33,52 @@ const COMPONENTS = {
   history:    HistoryMode,
 }
 
+/** Catches any unhandled React render errors and shows a friendly message */
+class ErrorBoundary extends Component {
+  constructor(props) {
+    super(props)
+    this.state = { error: null }
+  }
+  static getDerivedStateFromError(error) { return { error } }
+  componentDidCatch(error, info) { console.error('[GeoQuiz] Render error:', error, info) }
+  render() {
+    if (this.state.error) {
+      return (
+        <div className="flex flex-col items-center justify-center min-h-[60vh] px-6 text-center">
+          <span className="text-4xl mb-4">⚠️</span>
+          <h2 className="text-white font-bold text-lg mb-2">Something went wrong</h2>
+          <p className="text-slate-400 text-sm mb-6">{String(this.state.error.message || this.state.error)}</p>
+          <button
+            onClick={() => { this.setState({ error: null }); window.location.reload() }}
+            className="px-6 py-3 bg-cyan-500 text-white rounded-xl font-semibold touch-manipulation"
+          >
+            Reload App
+          </button>
+        </div>
+      )
+    }
+    return this.props.children
+  }
+}
+
 export default function App() {
   const [activeMode, setActiveMode] = useState('capital')
   const ActiveComponent = COMPONENTS[activeMode]
 
-  // Warm all data caches on first render so modes feel instant
   useEffect(() => { preloadAll() }, [])
 
   return (
-    <DifficultyProvider>
-      <div style={{ background: '#0f172a', minHeight: '100vh', minHeight: '100dvh' }}>
-        <Navbar modes={MODES} activeMode={activeMode} onSelect={setActiveMode} />
-        <main className="max-w-2xl mx-auto py-6 px-3 sm:px-4">
-          <ActiveComponent key={activeMode} />
-        </main>
-      </div>
-    </DifficultyProvider>
+    <ErrorBoundary>
+      <DifficultyProvider>
+        <div style={{ background: '#0f172a', minHeight: '100dvh' }}>
+          <Navbar modes={MODES} activeMode={activeMode} onSelect={setActiveMode} />
+          <main className="max-w-2xl mx-auto py-6 px-3 sm:px-4 pb-safe">
+            <ErrorBoundary key={activeMode}>
+              <ActiveComponent key={activeMode} />
+            </ErrorBoundary>
+          </main>
+        </div>
+      </DifficultyProvider>
+    </ErrorBoundary>
   )
 }

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "fla-001",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country has a flag with a maple leaf?",
+    "options": ["USA", "Canada", "Mexico", "Costa Rica"],
+    "answer": "Canada",
+    "explanation": "Canada's flag features a red maple leaf, Canada's national tree."
+  },
+  {
+    "id": "fla-002",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has a kangaroo on it?",
+    "options": ["Australia", "New Zealand", "Papua New Guinea", "Vanuatu"],
+    "answer": "Australia",
+    "explanation": "Australia's coat of arms features a kangaroo, though the flag features stars."
+  },
+  {
+    "id": "fla-003",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has a cedar tree?",
+    "options": ["Lebanon", "Syria", "Jordan", "Yemen"],
+    "answer": "Lebanon",
+    "explanation": "Lebanon's flag features a green cedar tree in the center."
+  },
+  {
+    "id": "fla-004",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a dragon on it?",
+    "options": ["Wales", "Vietnam", "Indonesia", "China"],
+    "answer": "Wales",
+    "explanation": "The Welsh flag features a red dragon (Y Ddraig Goch) which symbolizes Wales."
+  },
+  {
+    "id": "fla-005",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "How many colors are on the French flag?",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3",
+    "explanation": "The French flag is tricolor with blue, white, and red stripes."
+  },
+  {
+    "id": "fla-006",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which country's flag features a rising sun?",
+    "options": ["China", "Japan", "South Korea", "Bangladesh"],
+    "answer": "Japan",
+    "explanation": "Japan's flag features a red circle representing the sun."
+  },
+  {
+    "id": "fla-007",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country's flag is a single color?",
+    "options": ["Libya", "Jamaica", "Kenya", "Tanzania"],
+    "answer": "Libya",
+    "explanation": "Libya's flag is solid green, the only national flag of a single color."
+  },
+  {
+    "id": "fla-008",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a star and crescent?",
+    "options": ["Turkey", "Pakistan", "Morocco", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Turkey, Pakistan, and Morocco all feature a star and crescent on their flags."
+  },
+  {
+    "id": "fla-009",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag has a white cross on a red background?",
+    "options": ["Denmark", "Switzerland", "Sweden", "Norway"],
+    "answer": "Switzerland",
+    "explanation": "Switzerland's flag features a white cross on a red square background."
+  },
+  {
+    "id": "fla-010",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "How many colors appear on the South African flag?",
+    "options": ["3", "4", "5", "6"],
+    "answer": "6",
+    "explanation": "South Africa's flag has six colors: black, gold, red, green, white, and blue."
+  },
+  {
+    "id": "fla-011",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag features a fern leaf?",
+    "options": ["New Zealand", "Australia", "Samoa", "Fiji"],
+    "answer": "New Zealand",
+    "explanation": "New Zealand's flag features a silver fern (Aotearoa) which is a national symbol."
+  },
+  {
+    "id": "fla-012",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which country's flag has a lion on it?",
+    "options": ["Kenya", "Sri Lanka", "Uganda", "Zimbabwe"],
+    "answer": "Sri Lanka",
+    "explanation": "Sri Lanka's flag features a golden lion holding a sword."
+  },
+  {
+    "id": "fla-013",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag has yellow and blue stripes?",
+    "options": ["Ukraine", "Sweden", "Greece", "Bosnia"],
+    "answer": "Ukraine",
+    "explanation": "Ukraine's flag has yellow and blue horizontal stripes."
+  },
+  {
+    "id": "fla-014",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features a shield in the center?",
+    "options": ["Kenya", "Ghana", "Zambia", "Malawi"],
+    "answer": "Kenya",
+    "explanation": "Kenya's flag features a Masai shield and crossed spears in the center."
+  },
+  {
+    "id": "fla-015",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag has a wheel (Ashoka Chakra) on it?",
+    "options": ["India", "Pakistan", "Nepal", "Sri Lanka"],
+    "answer": "India",
+    "explanation": "India's flag features the Ashoka Chakra, a 24-spoke wheel representing the Buddhist dharma."
+  },
+  {
+    "id": "fla-016",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features a sun disk?",
+    "options": ["Japan", "Argentina", "Uruguay", "South Korea"],
+    "answer": "Uruguay",
+    "explanation": "Uruguay's flag features a sun disk (Sol de Mayo) with 16 rays."
+  },
+  {
+    "id": "fla-017",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has three horizontal stripes of green, white, and orange?",
+    "options": ["India", "Ivory Coast", "Mexico", "Hungary"],
+    "answer": "India",
+    "explanation": "India's flag has three horizontal stripes in saffron (orange), white, and green."
+  },
+  {
+    "id": "fla-018",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features a palm tree?",
+    "options": ["Haiti", "Dominican Republic", "Equatorial Guinea", "Mauritius"],
+    "answer": "Equatorial Guinea",
+    "explanation": "Equatorial Guinea's flag features a silk cotton tree (ceiba) as part of its national motto."
+  },
+  {
+    "id": "fla-019",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag has a cross and a lion?",
+    "options": ["Finland", "Sweden", "Denmark", "Norway"],
+    "answer": "Sweden",
+    "explanation": "Sweden's flag has a yellow cross (Nordic cross) on a blue background with a lion in the coat of arms."
+  },
+  {
+    "id": "fla-020",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features a phoenix bird?",
+    "options": ["Albania", "San Marino", "Georgia", "Armenia"],
+    "answer": "Albania",
+    "explanation": "Albania's flag features a double-headed eagle, which is sometimes mistaken for a phoenix."
+  },
+  {
+    "id": "fla-021",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has a saltire (X-shaped cross)?",
+    "options": ["Scotland", "England", "Wales", "Northern Ireland"],
+    "answer": "Scotland",
+    "explanation": "Scotland's flag (Saltire) features a white X-shaped cross on a blue background."
+  },
+  {
+    "id": "fla-022",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a white crescent and star on green?",
+    "options": ["Pakistan", "Libya", "Mauritania", "All of the above"],
+    "answer": "Pakistan",
+    "explanation": "Pakistan's flag has a white crescent and star on a green background."
+  },
+  {
+    "id": "fla-023",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag features a hammer and sickle?",
+    "options": ["Russia", "China", "North Korea", "Vietnam"],
+    "answer": "Russia",
+    "explanation": "Russia's flag features the hammer and sickle symbol (though historically, not in the modern flag)."
+  },
+  {
+    "id": "fla-024",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has stars in the canton (top-left corner)?",
+    "options": ["USA", "Australia", "Brazil", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Multiple countries have stars in the canton area of their flags."
+  },
+  {
+    "id": "fla-025",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has a crescent and star?",
+    "options": ["Turkey", "Malaysia", "Singapore", "Morocco"],
+    "answer": "Turkey",
+    "explanation": "Turkey's flag features a white crescent and star on a red background."
+  },
+  {
+    "id": "fla-026",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has horizontal red and white stripes?",
+    "options": ["Indonesia", "Poland", "Denmark", "Tunisia"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia's flag has equal horizontal red and white stripes."
+  },
+  {
+    "id": "fla-027",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag features a double-headed eagle?",
+    "options": ["Albania", "Serbia", "Russia", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Albania, Serbia, Russia and others feature double-headed eagles in their symbols."
+  },
+  {
+    "id": "fla-028",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a gold stripe in the center?",
+    "options": ["Ghana", "Bahamas", "South Africa", "Kenya"],
+    "answer": "Ghana",
+    "explanation": "Ghana's flag has red, gold, and green horizontal stripes with a black star."
+  },
+  {
+    "id": "fla-029",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag is red and white with a crescent moon?",
+    "options": ["Turkey", "Tunisia", "Malaysia", "Morocco"],
+    "answer": "Tunisia",
+    "explanation": "Tunisia's flag has a red field with a white circle containing a crescent and star."
+  },
+  {
+    "id": "fla-030",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features a conch shell?",
+    "options": ["Mauritius", "Mozambique", "Seychelles", "Bahamas"],
+    "answer": "Seychelles",
+    "explanation": "Seychelles' coat of arms features a conch shell among other national symbols."
+  },
+  {
+    "id": "fla-031",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag has a green triangle on the hoist side?",
+    "options": ["Tanzania", "South Africa", "Namibia", "Kenya"],
+    "answer": "Tanzania",
+    "explanation": "Tanzania's flag features a green triangle separating gold and blue sections."
+  },
+  {
+    "id": "fla-032",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has stripes of blue, yellow, and green?",
+    "options": ["Ukraine", "Gabon", "South Africa", "Rwanda"],
+    "answer": "Gabon",
+    "explanation": "Gabon's flag has green, yellow, and blue horizontal stripes."
+  },
+  {
+    "id": "fla-033",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag features a cross and four smaller crosses?",
+    "options": ["Sweden", "Finland", "Finland Nordic Cross", "Switzerland"],
+    "answer": "Finland",
+    "explanation": "Finland's flag features a Nordic cross (a cross with extended arms near the hoist)."
+  },
+  {
+    "id": "fla-034",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag is white with a green crescent and star?",
+    "options": ["Pakistan", "Mauritania", "Libya", "Comoros"],
+    "answer": "Mauritania",
+    "explanation": "Mauritania's flag has green stripes with white crescent and star."
+  },
+  {
+    "id": "fla-035",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag features a llama or similar animal?",
+    "options": ["Peru", "Bolivia", "Ecuador", "Colombia"],
+    "answer": "Peru",
+    "explanation": "Peru's coat of arms features a vicuña (related to llama), though not on the flag itself."
+  },
+  {
+    "id": "fla-036",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a peacock on it?",
+    "options": ["India", "Myanmar", "Sri Lanka", "Thailand"],
+    "answer": "Myanmar",
+    "explanation": "Myanmar's flag features a peacock in the upper left corner."
+  },
+  {
+    "id": "fla-037",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has a white background with red cross?",
+    "options": ["Denmark", "Switzerland", "Japan", "Tunisia"],
+    "answer": "Switzerland",
+    "explanation": "Switzerland's flag is red with a white cross in the center."
+  },
+  {
+    "id": "fla-038",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has orange, white, and green vertical stripes?",
+    "options": ["Nigeria", "Ivory Coast", "Cameroon", "India"],
+    "answer": "Nigeria",
+    "explanation": "Nigeria's flag has green, white, and green vertical stripes (the middle is white)."
+  },
+  {
+    "id": "fla-039",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag features a mosque or religious symbol?",
+    "options": ["Saudi Arabia", "Egypt", "Palestine", "Jordan"],
+    "answer": "Palestine",
+    "explanation": "Palestine's flag features a red triangle and horizontal black, white, and green stripes."
+  },
+  {
+    "id": "fla-040",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has red and black with a symbol in the center?",
+    "options": ["Turkey", "Japan", "China", "Vietnam"],
+    "answer": "Japan",
+    "explanation": "Japan's flag features a red circle (sun) on a white background."
+  },
+  {
+    "id": "fla-041",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag has alternating red and white squares?",
+    "options": ["Croatia", "Singapore", "Indonesia", "Monaco"],
+    "answer": "Croatia",
+    "explanation": "Croatia's flag features a checkered shield (sahovnica) above the coat of arms."
+  },
+  {
+    "id": "fla-042",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features a star inside a crescent on the hoist?",
+    "options": ["Mauritius", "Singapore", "Indonesia", "Malaysia"],
+    "answer": "Malaysia",
+    "explanation": "Malaysia's flag features a crescent and star, gold on blue."
+  },
+  {
+    "id": "fla-043",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag has seven stars in an arc?",
+    "options": ["Australia", "Papua New Guinea", "Samoa", "Solomon Islands"],
+    "answer": "Australia",
+    "explanation": "Australia's flag features the Southern Cross constellation."
+  },
+  {
+    "id": "fla-044",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag is simply red with a white band?",
+    "options": ["Austria", "Poland", "Indonesia", "Tunisia"],
+    "answer": "Austria",
+    "explanation": "Austria's flag features a red-white-red horizontal band."
+  },
+  {
+    "id": "fla-045",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag has a triangle pointing to the hoist?",
+    "options": ["Mozambique", "Israel", "South Africa", "Palestine"],
+    "answer": "Mozambique",
+    "explanation": "Mozambique's flag features a green triangle on the hoist with a rifle."
+  },
+  {
+    "id": "fla-046",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a white star on blue background?",
+    "options": ["Somalia", "Israel", "Singapore", "Puerto Rico"],
+    "answer": "Somalia",
+    "explanation": "Somalia's flag features a single white five-pointed star on a blue background."
+  },
+  {
+    "id": "fla-047",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag features diagonal red and white?",
+    "options": ["Austria", "Bahrain", "Qatar", "Singapore"],
+    "answer": "Bahrain",
+    "explanation": "Bahrain's flag features a white and maroon serrated line."
+  },
+  {
+    "id": "fla-048",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has black, white, and orange?",
+    "options": ["South Africa", "Estonia", "India", "Germany"],
+    "answer": "Estonia",
+    "explanation": "Estonia's flag has blue, black, and white horizontal stripes (not orange)."
+  },
+  {
+    "id": "fla-049",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which country has stars in a circle on its flag?",
+    "options": ["Venezuela", "Brazil", "Argentina", "Chile"],
+    "answer": "Brazil",
+    "explanation": "Brazil's flag features stars representing states, with a band across it."
+  },
+  {
+    "id": "fla-050",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a bird and diagonal colors?",
+    "options": ["Mexico", "Guatemala", "Belize", "Honduras"],
+    "answer": "Belize",
+    "explanation": "Belize's flag features a coat of arms with animals including woodcutters and a mahogany tree."
+  },
+  {
+    "id": "fla-051",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag features interlocking triangles?",
+    "options": ["Israel", "Singapore", "Bahamas", "Kuwait"],
+    "answer": "Israel",
+    "explanation": "Israel's flag features a blue Star of David (interlocking triangles) with two blue stripes."
+  },
+  {
+    "id": "fla-052",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag has a bird in flight?",
+    "options": ["Mexico", "Egypt", "Zambia", "Zimbabwe"],
+    "answer": "Zimbabwe",
+    "explanation": "Zimbabwe's flag features a bird that was a symbol of Great Zimbabwe."
+  },
+  {
+    "id": "fla-053",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag has red, yellow, and black?",
+    "options": ["Spain", "Germany", "Hungary", "Belgium"],
+    "answer": "Spain",
+    "explanation": "Spain's flag has red and yellow stripes with a coat of arms."
+  },
+  {
+    "id": "fla-054",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features Mount Kilimanjaro or a mountain?",
+    "options": ["Kenya", "Tanzania", "Uganda", "Rwanda"],
+    "answer": "Kenya",
+    "explanation": "Kenya's flag features Mount Kenya (though symbolically rather than literally depicted)."
+  },
+  {
+    "id": "fla-055",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag has horizontal colors of blue, black, and white?",
+    "options": ["Estonia", "Somalia", "Uganda", "Kenya"],
+    "answer": "Uganda",
+    "explanation": "Uganda's flag has six horizontal stripes in black, yellow, red, black, yellow, and red."
+  },
+  {
+    "id": "fla-056",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag is purple?",
+    "options": ["Dominica", "Japan", "Mongolia", "None"],
+    "answer": "Dominica",
+    "explanation": "Dominica's flag is the only national flag that contains purple."
+  },
+  {
+    "id": "fla-057",
+    "category": "flags",
+    "difficulty": "easy",
+    "prompt": "Which flag has a Union Jack in the corner?",
+    "options": ["Australia", "New Zealand", "UK", "Fiji"],
+    "answer": "Fiji",
+    "explanation": "Fiji's flag features the Union Jack in the upper left corner and the Fijian coat of arms."
+  },
+  {
+    "id": "fla-058",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features horizontal red, white, and black?",
+    "options": ["Egypt", "Sudan", "Yemen", "Jordan"],
+    "answer": "Egypt",
+    "explanation": "Egypt's flag has red, white, and black horizontal stripes with an eagle."
+  },
+  {
+    "id": "fla-059",
+    "category": "flags",
+    "difficulty": "hard",
+    "prompt": "Which flag has a yellow and green cross?",
+    "options": ["Jamaica", "Kenya", "Rwanda", "Uganda"],
+    "answer": "Jamaica",
+    "explanation": "Jamaica's flag features a yellow diagonal cross dividing green and black triangles."
+  },
+  {
+    "id": "fla-060",
+    "category": "flags",
+    "difficulty": "medium",
+    "prompt": "Which flag features a white crescent on red?",
+    "options": ["Tunisia", "Turkey", "Morocco", "Albania"],
+    "answer": "Tunisia",
+    "explanation": "Tunisia's flag features a white circle with a red crescent and star on a red field."
+  }
+]

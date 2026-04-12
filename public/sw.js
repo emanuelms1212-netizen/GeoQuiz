@@ -1,33 +1,40 @@
 /**
- * GeoQuiz Service Worker — v2
+ * GeoQuiz Service Worker — v3
  *
- * Strategy:
- *   - Static app shell  → cache-first (install time)
- *   - Local data files  → cache-first, populate on first fetch
- *   - CDN map fallback  → network-first, cache on success
- *   - Everything else   → network-first, stale-while-revalidate
+ * Caching strategy:
+ *   App shell & local data  → cache-first (install-time precache)
+ *   Vite hashed assets      → cache-first, populate on miss
+ *   CDN map (TopoJSON)      → network-first, cache on success
+ *   Wikipedia API + images  → cache-first, populate on miss (for landmark photos)
+ *   Everything else         → network with cache fallback
  */
 
-const CACHE = 'geoquiz-v2'
+const CACHE = 'geoquiz-v3'
 
 const PRECACHE = [
   '/',
   '/index.html',
   '/manifest.json',
   '/data/countries.json',
-  '/data/trivia/easy.json',
-  '/data/trivia/medium.json',
-  '/data/trivia/hard.json',
+  '/data/landmarks.json',
+  '/data/trivia/geography.json',
+  '/data/trivia/history.json',
+  '/data/trivia/culture.json',
+  '/data/trivia/flags.json',
+  '/data/trivia/science.json',
+  '/data/trivia/modern.json',
+  '/data/trivia/capitals.json',
 ]
 
-// The CDN URL the app falls back to for the map
 const MAP_CDN = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json'
 
 // ─── Install ──────────────────────────────────────────────────────────────────
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE)
-      .then(cache => Promise.allSettled(PRECACHE.map(url => cache.add(url))))
+      .then(cache => Promise.allSettled(PRECACHE.map(url =>
+        cache.add(url).catch(e => console.warn('[SW] Precache miss:', url, e))
+      )))
       .then(() => self.skipWaiting())
   )
 })
@@ -37,7 +44,10 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(
-        keys.filter(k => k !== CACHE).map(k => caches.delete(k))
+        keys.filter(k => k !== CACHE).map(k => {
+          console.log('[SW] Deleting old cache:', k)
+          return caches.delete(k)
+        })
       ))
       .then(() => self.clients.claim())
   )
@@ -52,49 +62,28 @@ self.addEventListener('fetch', event => {
   const isLocal     = url.origin === self.location.origin
   const isCdnMap    = request.url === MAP_CDN
   const isDataFile  = isLocal && url.pathname.startsWith('/data/')
+  const isAsset     = isLocal && url.pathname.startsWith('/assets/')
   const isAppShell  = isLocal && (url.pathname === '/' || url.pathname.endsWith('.html'))
+  // Wikipedia REST API (landmark thumbnail metadata)
+  const isWikiApi   = url.hostname === 'en.wikipedia.org' && url.pathname.startsWith('/api/')
+  // Wikimedia image CDN (actual landmark photos)
+  const isWikiImg   = url.hostname === 'upload.wikimedia.org'
 
-  // App shell — cache first, fallback to index.html for SPA routing
+  // App shell — cache-first, SPA fallback
   if (isAppShell) {
     event.respondWith(
       caches.match(request)
-        .then(cached => cached || fetch(request))
+        .then(cached => cached || fetch(request).then(res => {
+          if (res.ok) caches.open(CACHE).then(c => c.put(request, res.clone()))
+          return res
+        }))
         .catch(() => caches.match('/index.html'))
     )
     return
   }
 
-  // Local data files — cache first, populate on miss
-  if (isDataFile) {
-    event.respondWith(
-      caches.match(request).then(cached => {
-        if (cached) return cached
-        return fetch(request).then(res => {
-          if (res.ok) {
-            caches.open(CACHE).then(c => c.put(request, res.clone()))
-          }
-          return res
-        })
-      })
-    )
-    return
-  }
-
-  // CDN map fallback — network first, cache on success so next load is offline
-  if (isCdnMap) {
-    event.respondWith(
-      fetch(request).then(res => {
-        if (res.ok) {
-          caches.open(CACHE).then(c => c.put(request, res.clone()))
-        }
-        return res
-      }).catch(() => caches.match(request))
-    )
-    return
-  }
-
-  // JS/CSS bundles (Vite hashed assets) — cache first
-  if (isLocal && (url.pathname.includes('/assets/'))) {
+  // Local data files & hashed assets — cache-first, populate on miss
+  if (isDataFile || isAsset) {
     event.respondWith(
       caches.match(request).then(cached => {
         if (cached) return cached
@@ -102,6 +91,31 @@ self.addEventListener('fetch', event => {
           if (res.ok) caches.open(CACHE).then(c => c.put(request, res.clone()))
           return res
         })
+      })
+    )
+    return
+  }
+
+  // CDN map — network-first so it stays fresh; cache for offline fallback
+  if (isCdnMap) {
+    event.respondWith(
+      fetch(request).then(res => {
+        if (res.ok) caches.open(CACHE).then(c => c.put(request, res.clone()))
+        return res
+      }).catch(() => caches.match(request))
+    )
+    return
+  }
+
+  // Wikipedia API & images — cache-first, populate on miss (enables offline landmarks)
+  if (isWikiApi || isWikiImg) {
+    event.respondWith(
+      caches.match(request).then(cached => {
+        if (cached) return cached
+        return fetch(request).then(res => {
+          if (res.ok) caches.open(CACHE).then(c => c.put(request, res.clone()))
+          return res
+        }).catch(() => cached || new Response('', { status: 503 }))
       })
     )
     return

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "cul-001",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "What is the oldest existing Olympic Games tradition?",
+    "options": ["Wrestling", "Running", "Discus throw", "Javelin throw"],
+    "answer": "Running",
+    "explanation": "Running races (stadion) were the oldest Olympic events dating back to 776 BC."
+  },
+  {
+    "id": "cul-002",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for sushi?",
+    "options": ["Thailand", "Japan", "South Korea", "Vietnam"],
+    "answer": "Japan",
+    "explanation": "Sushi is a traditional Japanese dish featuring rice and raw or cooked seafood."
+  },
+  {
+    "id": "cul-003",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "What sport originated in Scotland?",
+    "options": ["Tennis", "Golf", "Curling", "Badminton"],
+    "answer": "Golf",
+    "explanation": "Golf was invented in Scotland during the 15th century."
+  },
+  {
+    "id": "cul-004",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Which Spanish festival features running with bulls?",
+    "options": ["La Tomatina", "San Fermín", "Las Fallas", "Feria de Abril"],
+    "answer": "San Fermín",
+    "explanation": "The San Fermín festival in Pamplona features the famous running of the bulls."
+  },
+  {
+    "id": "cul-005",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "What is the traditional Irish musical instrument?",
+    "options": ["Bagpipe", "Harp", "Tin whistle", "Fiddle"],
+    "answer": "Harp",
+    "explanation": "The harp is the national symbol of Ireland and featured on its coat of arms."
+  },
+  {
+    "id": "cul-006",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Which country invented pasta?",
+    "options": ["Italy", "China", "Greece", "Middle East"],
+    "answer": "China",
+    "explanation": "While popularized in Italy, pasta noodles originated in ancient China."
+  },
+  {
+    "id": "cul-007",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "What is the traditional dress of Scotland?",
+    "options": ["Kimono", "Kilt", "Dirndl", "Sarong"],
+    "answer": "Kilt",
+    "explanation": "The kilt is a traditional skirt-like garment worn by men in Scotland."
+  },
+  {
+    "id": "cul-008",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "Which Indian festival is known as the festival of lights?",
+    "options": ["Holi", "Diwali", "Navratri", "Pongal"],
+    "answer": "Diwali",
+    "explanation": "Diwali is celebrated with lights, fireworks, and candles to symbolize the victory of good over evil."
+  },
+  {
+    "id": "cul-009",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Where did the tradition of bullfighting originate?",
+    "options": ["Portugal", "Spain", "France", "Mexico"],
+    "answer": "Spain",
+    "explanation": "Bullfighting is a traditional Spanish cultural spectacle with ancient roots."
+  },
+  {
+    "id": "cul-010",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Chinese martial art form?",
+    "options": ["Karate", "Taekwondo", "Kung Fu", "Judo"],
+    "answer": "Kung Fu",
+    "explanation": "Kung Fu is a traditional Chinese martial art developed over centuries."
+  },
+  {
+    "id": "cul-011",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Which South American country is famous for tango dancing?",
+    "options": ["Brazil", "Argentina", "Chile", "Uruguay"],
+    "answer": "Argentina",
+    "explanation": "Tango originated in Buenos Aires, Argentina, in the late 19th century."
+  },
+  {
+    "id": "cul-012",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional dress of Japan?",
+    "options": ["Hanbok", "Kimono", "Áo dài", "Dhoti"],
+    "answer": "Kimono",
+    "explanation": "The kimono is a traditional Japanese garment with a distinctive T-shaped cut."
+  },
+  {
+    "id": "cul-013",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for flamenco dancing?",
+    "options": ["Portugal", "Italy", "Spain", "Greece"],
+    "answer": "Spain",
+    "explanation": "Flamenco is a passionate Spanish dance form originating from Andalusia."
+  },
+  {
+    "id": "cul-014",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Brazilian martial art?",
+    "options": ["Muay Thai", "Capoeira", "Karate", "Taekwondo"],
+    "answer": "Capoeira",
+    "explanation": "Capoeira is an Afro-Brazilian martial art disguised as dance, created by enslaved Africans."
+  },
+  {
+    "id": "cul-015",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did football (soccer) originate in its modern form?",
+    "options": ["Brazil", "France", "England", "Germany"],
+    "answer": "England",
+    "explanation": "Modern association football rules were standardized in England in the mid-1800s."
+  },
+  {
+    "id": "cul-016",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Vietnamese dress called?",
+    "options": ["Áo dài", "Hanbok", "Áo ghi", "Sampot"],
+    "answer": "Áo dài",
+    "explanation": "The áo dài is a traditional Vietnamese tunic-style dress worn by men and women."
+  },
+  {
+    "id": "cul-017",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country created origami?",
+    "options": ["China", "Japan", "Korea", "Thailand"],
+    "answer": "Japan",
+    "explanation": "Origami, the art of paper folding, developed in Japan."
+  },
+  {
+    "id": "cul-018",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is Oktoberfest primarily celebrating?",
+    "options": ["Harvest season", "Beer and Bavarian culture", "Halloween", "Christmas"],
+    "answer": "Beer and Bavarian culture",
+    "explanation": "Oktoberfest is a famous German festival celebrating beer, food, and Bavarian culture."
+  },
+  {
+    "id": "cul-019",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Which African country is known for the djembe drum?",
+    "options": ["Nigeria", "Ghana", "Mali", "Senegal"],
+    "answer": "Mali",
+    "explanation": "The djembe drum originates from West Africa, particularly Mali and surrounding regions."
+  },
+  {
+    "id": "cul-020",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What type of cuisine is hummus from?",
+    "options": ["Turkish", "Lebanese", "Palestinian", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Hummus is a traditional Middle Eastern dish enjoyed across multiple cultures in the region."
+  },
+  {
+    "id": "cul-021",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is associated with chocolate and cuckoo clocks?",
+    "options": ["Belgium", "Switzerland", "Austria", "Germany"],
+    "answer": "Switzerland",
+    "explanation": "Switzerland is famous for its chocolate and Alpine tradition of cuckoo clocks."
+  },
+  {
+    "id": "cul-022",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Thai martial art?",
+    "options": ["Kickboxing", "Muay Thai", "Karate", "Taekwondo"],
+    "answer": "Muay Thai",
+    "explanation": "Muay Thai is known as the 'art of eight limbs' and is Thailand's national sport."
+  },
+  {
+    "id": "cul-023",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the modern circus originate?",
+    "options": ["France", "Italy", "England", "Germany"],
+    "answer": "England",
+    "explanation": "The modern circus was invented in 1768 by Philip Astley in London."
+  },
+  {
+    "id": "cul-024",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Korean martial art?",
+    "options": ["Karate", "Judo", "Taekwondo", "Kung Fu"],
+    "answer": "Taekwondo",
+    "explanation": "Taekwondo is a traditional Korean martial art meaning 'the way of the foot and hand.'"
+  },
+  {
+    "id": "cul-025",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which sport was invented in Canada?",
+    "options": ["American football", "Basketball", "Ice hockey", "Volleyball"],
+    "answer": "Ice hockey",
+    "explanation": "Ice hockey was invented in Canada in the 19th century."
+  },
+  {
+    "id": "cul-026",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Moroccan dress called?",
+    "options": ["Burka", "Djellaba", "Niqab", "Shayla"],
+    "answer": "Djellaba",
+    "explanation": "The djellaba is a loose-fitting robe-like garment traditional to Morocco and other North African countries."
+  },
+  {
+    "id": "cul-027",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of masquerade balls originate?",
+    "options": ["Paris", "Vienna", "Venice", "Berlin"],
+    "answer": "Venice",
+    "explanation": "Masquerade balls originated in Venice during the 18th century as carnival celebrations."
+  },
+  {
+    "id": "cul-028",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Greek dance called Zorba?",
+    "options": ["Syrtaki", "Samba", "Waltz", "Tango"],
+    "answer": "Syrtaki",
+    "explanation": "The syrtaki is a Greek dance popularized by the film 'Zorba the Greek.'"
+  },
+  {
+    "id": "cul-029",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country invented the hamburger?",
+    "options": ["Germany", "United States", "France", "Austria"],
+    "answer": "Germany",
+    "explanation": "The hamburger gets its name from Hamburg, Germany, though it was popularized in America."
+  },
+  {
+    "id": "cul-030",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Jamaican music genre?",
+    "options": ["Reggae", "Salsa", "Merengue", "Bachata"],
+    "answer": "Reggae",
+    "explanation": "Reggae is a Jamaican music genre popularized by artists like Bob Marley."
+  },
+  {
+    "id": "cul-031",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Which African country is the birthplace of blues music?",
+    "options": ["Nigeria", "Ghana", "South Africa", "United States"],
+    "answer": "United States",
+    "explanation": "Blues originated in the American South, created by African Americans."
+  },
+  {
+    "id": "cul-032",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Brazilian dance called?",
+    "options": ["Tango", "Samba", "Salsa", "Merengue"],
+    "answer": "Samba",
+    "explanation": "Samba is a Brazilian dance and music style that is central to Carnival celebrations."
+  },
+  {
+    "id": "cul-033",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Where did ballet originate?",
+    "options": ["France", "Russia", "Italy", "Germany"],
+    "answer": "Italy",
+    "explanation": "Ballet originated in the Italian Renaissance courts and was later developed in France and Russia."
+  },
+  {
+    "id": "cul-034",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Jewish festival celebrating the exodus from Egypt?",
+    "options": ["Hanukkah", "Yom Kippur", "Passover", "Sukkot"],
+    "answer": "Passover",
+    "explanation": "Passover commemorates the liberation of the Israelites from slavery in Egypt."
+  },
+  {
+    "id": "cul-035",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Which European country is famous for producing the most wine?",
+    "options": ["Germany", "Spain", "France", "Italy"],
+    "answer": "France",
+    "explanation": "France is the world's leading wine producer and consumer."
+  },
+  {
+    "id": "cul-036",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Basque sport called Jai Alai?",
+    "options": ["Bocce", "Curling", "Pelota", "Boules"],
+    "answer": "Pelota",
+    "explanation": "Jai Alai (pelota) is a fast-paced court game originating from the Basque region."
+  },
+  {
+    "id": "cul-037",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for its Christmas markets?",
+    "options": ["Austria", "Germany", "France", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Multiple Central European countries are famous for their traditional Christmas markets."
+  },
+  {
+    "id": "cul-038",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Egyptian musical instrument?",
+    "options": ["Oud", "Ney", "Darbuka", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "All three are traditional instruments in Egyptian and broader Middle Eastern music."
+  },
+  {
+    "id": "cul-039",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of afternoon tea originate?",
+    "options": ["England", "France", "Germany", "Ireland"],
+    "answer": "England",
+    "explanation": "Afternoon tea was established as a tradition in 19th century England."
+  },
+  {
+    "id": "cul-040",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Indian bread called naan?",
+    "options": ["Flatbread", "Pita", "Puri", "Roti"],
+    "answer": "Flatbread",
+    "explanation": "Naan is a traditional Indian flatbread baked in a tandoor oven."
+  },
+  {
+    "id": "cul-041",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country celebrates Cinco de Mayo?",
+    "options": ["Spain", "Mexico", "United States", "Colombia"],
+    "answer": "Mexico",
+    "explanation": "Cinco de Mayo celebrates Mexico's victory at the Battle of Puebla in 1862."
+  },
+  {
+    "id": "cul-042",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Scottish dance called the Highland Fling?",
+    "options": ["Reel", "Strathspey", "Highland Fling", "Ceilidh"],
+    "answer": "Highland Fling",
+    "explanation": "The Highland Fling is a traditional Scottish solo dance performed in the kilt."
+  },
+  {
+    "id": "cul-043",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Which Asian country is famous for its tea ceremony?",
+    "options": ["China", "Japan", "Korea", "Vietnam"],
+    "answer": "Japan",
+    "explanation": "The Japanese tea ceremony (chanoyu) is a ritualized preparation and consumption of tea."
+  },
+  {
+    "id": "cul-044",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Spanish hot chocolate drink called?",
+    "options": ["Horchata", "Champurrado", "Chocolate Caliente", "Atole"],
+    "answer": "Chocolate Caliente",
+    "explanation": "Chocolate Caliente is a traditional Spanish hot chocolate drink, often thick and rich."
+  },
+  {
+    "id": "cul-045",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for producing the most coffee?",
+    "options": ["Colombia", "Ethiopia", "Brazil", "Vietnam"],
+    "answer": "Brazil",
+    "explanation": "Brazil is the world's largest coffee producer, accounting for about one-third of global production."
+  },
+  {
+    "id": "cul-046",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Pakistani dish biryani?",
+    "options": ["Curry", "Rice pilaf", "Meat stew", "Bread"],
+    "answer": "Rice pilaf",
+    "explanation": "Biryani is a rice dish cooked with meat or vegetables and spices in the South Asian region."
+  },
+  {
+    "id": "cul-047",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of fortune cookies originate?",
+    "options": ["China", "Japan", "United States", "Hawaii"],
+    "answer": "United States",
+    "explanation": "Fortune cookies were invented in California by Japanese immigrants in the early 1900s."
+  },
+  {
+    "id": "cul-048",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Jewish bread called challah?",
+    "options": ["Matzo", "Bagel", "Challah", "Pita"],
+    "answer": "Challah",
+    "explanation": "Challah is a braided Jewish bread traditionally eaten on the Sabbath."
+  },
+  {
+    "id": "cul-049",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country celebrates Bastille Day?",
+    "options": ["Spain", "France", "Germany", "Italy"],
+    "answer": "France",
+    "explanation": "Bastille Day (July 14) celebrates the storming of the Bastille during the French Revolution."
+  },
+  {
+    "id": "cul-050",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Greek cheese made from sheep's milk?",
+    "options": ["Feta", "Halloumi", "Kaseri", "Manouri"],
+    "answer": "Feta",
+    "explanation": "Feta is a crumbly cheese from Greece, typically made from sheep's milk."
+  },
+  {
+    "id": "cul-051",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Which country originated the tradition of Thanksgiving?",
+    "options": ["Canada", "United States", "England", "Germany"],
+    "answer": "United States",
+    "explanation": "American Thanksgiving originated from colonial harvest celebrations in the early 17th century."
+  },
+  {
+    "id": "cul-052",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Peruvian potato dish called?",
+    "options": ["Ceviche", "Papa a la Huancaína", "Causa", "Ajo de Gallina"],
+    "answer": "Papa a la Huancaína",
+    "explanation": "Papa a la Huancaína is a traditional Peruvian potato dish with a creamy cheese sauce."
+  },
+  {
+    "id": "cul-053",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for whisky production?",
+    "options": ["Ireland", "Scotland", "USA", "Canada"],
+    "answer": "Scotland",
+    "explanation": "Scotland is world-famous for producing Scotch whisky."
+  },
+  {
+    "id": "cul-054",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Korean kimchi made from?",
+    "options": ["Radish", "Cabbage", "Turnip", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Kimchi can be made from various vegetables, though cabbage is most traditional."
+  },
+  {
+    "id": "cul-055",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of the troubadours originate?",
+    "options": ["France", "Italy", "Spain", "Germany"],
+    "answer": "France",
+    "explanation": "Troubadours were medieval poets and musicians from southern France (Occitania)."
+  },
+  {
+    "id": "cul-056",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Italian pasta dish carbonara?",
+    "options": ["Tomato-based", "Cream-based", "Oil-based", "Meat-based"],
+    "answer": "Cream-based",
+    "explanation": "Carbonara is made with eggs, cheese, and pancetta, creating a creamy sauce."
+  },
+  {
+    "id": "cul-057",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country celebrates St. Patrick's Day?",
+    "options": ["England", "Scotland", "Ireland", "Wales"],
+    "answer": "Ireland",
+    "explanation": "St. Patrick's Day celebrates Ireland's patron saint and is celebrated on March 17."
+  },
+  {
+    "id": "cul-058",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Filipino dish adobo?",
+    "options": ["Stew", "Soup", "Salad", "Rice dish"],
+    "answer": "Stew",
+    "explanation": "Adobo is a Filipino stew with meat, vinegar, and spices."
+  },
+  {
+    "id": "cul-059",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of kabuki theater originate?",
+    "options": ["China", "Japan", "Korea", "Thailand"],
+    "answer": "Japan",
+    "explanation": "Kabuki is a traditional form of Japanese theater that developed in the early 17th century."
+  },
+  {
+    "id": "cul-060",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Belgian chocolate famous for?",
+    "options": ["Bitterness", "Quality cocoa", "Sweetness", "Size"],
+    "answer": "Quality cocoa",
+    "explanation": "Belgian chocolate is known for high-quality cocoa and craftsmanship."
+  },
+  {
+    "id": "cul-061",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for producing the most tea?",
+    "options": ["Japan", "China", "India", "Kenya"],
+    "answer": "China",
+    "explanation": "China is the world's largest tea producer."
+  },
+  {
+    "id": "cul-062",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Spanish seafood dish called paella?",
+    "options": ["Stew", "Rice dish", "Soup", "Pasta"],
+    "answer": "Rice dish",
+    "explanation": "Paella is a Spanish rice dish with seafood or meat and vegetables."
+  },
+  {
+    "id": "cul-063",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of the symphony orchestra originate?",
+    "options": ["Austria", "Germany", "Italy", "France"],
+    "answer": "Italy",
+    "explanation": "The symphony orchestra evolved from Italian opera orchestras in the 17th century."
+  },
+  {
+    "id": "cul-064",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Thai curry that's red in color?",
+    "options": ["Green curry", "Red curry", "Yellow curry", "White curry"],
+    "answer": "Red curry",
+    "explanation": "Red curry is made with red chilies and is a popular Thai curry variety."
+  },
+  {
+    "id": "cul-065",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country celebrates Lunar New Year most prominently?",
+    "options": ["Japan", "China", "South Korea", "Vietnam"],
+    "answer": "China",
+    "explanation": "China celebrates Lunar New Year as a major traditional festival."
+  },
+  {
+    "id": "cul-066",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Middle Eastern bread called pita?",
+    "options": ["Flatbread", "Risen bread", "Wafers", "Crisps"],
+    "answer": "Flatbread",
+    "explanation": "Pita is a round flatbread common throughout the Middle East."
+  },
+  {
+    "id": "cul-067",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of opera originate?",
+    "options": ["France", "Germany", "Italy", "Austria"],
+    "answer": "Italy",
+    "explanation": "Opera originated in Florence, Italy during the Renaissance."
+  },
+  {
+    "id": "cul-068",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Moroccan tagine?",
+    "options": ["Spice blend", "Cooking pot", "Bread", "Drink"],
+    "answer": "Cooking pot",
+    "explanation": "A tagine is a traditional Moroccan cooking pot used for slow-cooking stews."
+  },
+  {
+    "id": "cul-069",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for the largest variety of cheese?",
+    "options": ["Italy", "Germany", "France", "Netherlands"],
+    "answer": "France",
+    "explanation": "France has hundreds of cheese varieties and is known as the cheese capital of the world."
+  },
+  {
+    "id": "cul-070",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Japanese rice wine called?",
+    "options": ["Beer", "Sake", "Whisky", "Shochu"],
+    "answer": "Sake",
+    "explanation": "Sake is a traditional Japanese rice wine with alcohol content similar to wine."
+  },
+  {
+    "id": "cul-071",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of Chinese calligraphy originate?",
+    "options": ["Japan", "Korea", "China", "Thailand"],
+    "answer": "China",
+    "explanation": "Chinese calligraphy is an ancient art form originating from early Chinese writing systems."
+  },
+  {
+    "id": "cul-072",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Indian spice blend called garam masala?",
+    "options": ["Single spice", "Spice mixture", "Herb", "Oil"],
+    "answer": "Spice mixture",
+    "explanation": "Garam masala is a blend of warm spices commonly used in Indian cooking."
+  },
+  {
+    "id": "cul-073",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country celebrates Carnival most famously?",
+    "options": ["Spain", "Mexico", "Brazil", "Italy"],
+    "answer": "Brazil",
+    "explanation": "Brazil's Carnival is the world's largest and most famous carnival celebration."
+  },
+  {
+    "id": "cul-074",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Greek yogurt called feta?",
+    "options": ["Cheese", "Yogurt", "Dessert", "Sauce"],
+    "answer": "Cheese",
+    "explanation": "Feta is a traditional Greek cheese, not yogurt, made from sheep's milk."
+  },
+  {
+    "id": "cul-075",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of ballet dancing originate?",
+    "options": ["France", "Russia", "Italy", "Austria"],
+    "answer": "Italy",
+    "explanation": "Ballet originated in Renaissance Italy and was developed further in France and Russia."
+  },
+  {
+    "id": "cul-076",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Spanish cured ham called?",
+    "options": ["Prosciutto", "Pancetta", "Jamón", "Guanciale"],
+    "answer": "Jamón",
+    "explanation": "Jamón is Spanish cured ham, particularly renowned from the Iberian black pig."
+  },
+  {
+    "id": "cul-077",
+    "category": "culture",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for its traditional sauna culture?",
+    "options": ["Sweden", "Norway", "Finland", "Iceland"],
+    "answer": "Finland",
+    "explanation": "Finland has a strong sauna culture with over 3 million saunas in the country."
+  },
+  {
+    "id": "cul-078",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Greek dessert baklava?",
+    "options": ["Bread", "Pastry with honey", "Cake", "Ice cream"],
+    "answer": "Pastry with honey",
+    "explanation": "Baklava is a sweet pastry made with phyllo, nuts, and honey, popular in Greece and the Middle East."
+  },
+  {
+    "id": "cul-079",
+    "category": "culture",
+    "difficulty": "hard",
+    "prompt": "Where did the tradition of haiku poetry originate?",
+    "options": ["China", "Japan", "Korea", "Vietnam"],
+    "answer": "Japan",
+    "explanation": "Haiku is a traditional form of Japanese poetry with three lines in a 5-7-5 syllable pattern."
+  },
+  {
+    "id": "cul-080",
+    "category": "culture",
+    "difficulty": "medium",
+    "prompt": "What is the traditional Latin American dance with a partner called salsa?",
+    "options": ["Solo dance", "Couple dance", "Line dance", "Circle dance"],
+    "answer": "Couple dance",
+    "explanation": "Salsa is a vibrant Latin American couple dance originating from Cuba."
+  }
+]

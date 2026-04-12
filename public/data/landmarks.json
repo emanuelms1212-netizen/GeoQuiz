@@ -1,0 +1,978 @@
+[
+  {
+    "id": "eiffel-tower",
+    "name": "Eiffel Tower",
+    "country": "France",
+    "continent": "Europe",
+    "wikiTitle": "Eiffel_Tower",
+    "difficulty": 1
+  },
+  {
+    "id": "colosseum",
+    "name": "Colosseum",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Colosseum",
+    "difficulty": 1
+  },
+  {
+    "id": "taj-mahal",
+    "name": "Taj Mahal",
+    "country": "India",
+    "continent": "Asia",
+    "wikiTitle": "Taj_Mahal",
+    "difficulty": 1
+  },
+  {
+    "id": "machu-picchu",
+    "name": "Machu Picchu",
+    "country": "Peru",
+    "continent": "South America",
+    "wikiTitle": "Machu_Picchu",
+    "difficulty": 1
+  },
+  {
+    "id": "great-wall-of-china",
+    "name": "Great Wall of China",
+    "country": "China",
+    "continent": "Asia",
+    "wikiTitle": "Great_Wall_of_China",
+    "difficulty": 1
+  },
+  {
+    "id": "angkor-wat",
+    "name": "Angkor Wat",
+    "country": "Cambodia",
+    "continent": "Asia",
+    "wikiTitle": "Angkor_Wat",
+    "difficulty": 1
+  },
+  {
+    "id": "burj-khalifa",
+    "name": "Burj Khalifa",
+    "country": "United Arab Emirates",
+    "continent": "Middle East",
+    "wikiTitle": "Burj_Khalifa",
+    "difficulty": 1
+  },
+  {
+    "id": "sydney-opera-house",
+    "name": "Sydney Opera House",
+    "country": "Australia",
+    "continent": "Oceania",
+    "wikiTitle": "Sydney_Opera_House",
+    "difficulty": 1
+  },
+  {
+    "id": "christ-the-redeemer",
+    "name": "Christ the Redeemer",
+    "country": "Brazil",
+    "continent": "South America",
+    "wikiTitle": "Christ_the_Redeemer_(statue)",
+    "difficulty": 1
+  },
+  {
+    "id": "sagrada-familia",
+    "name": "Sagrada Família",
+    "country": "Spain",
+    "continent": "Europe",
+    "wikiTitle": "Sagrada_Família",
+    "difficulty": 1
+  },
+  {
+    "id": "great-pyramid-giza",
+    "name": "Great Pyramid of Giza",
+    "country": "Egypt",
+    "continent": "Africa",
+    "wikiTitle": "Great_Pyramid_of_Giza",
+    "difficulty": 1
+  },
+  {
+    "id": "stonehenge",
+    "name": "Stonehenge",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Stonehenge",
+    "difficulty": 1
+  },
+  {
+    "id": "acropolis-athens",
+    "name": "Acropolis of Athens",
+    "country": "Greece",
+    "continent": "Europe",
+    "wikiTitle": "Acropolis",
+    "difficulty": 1
+  },
+  {
+    "id": "hagia-sophia",
+    "name": "Hagia Sophia",
+    "country": "Turkey",
+    "continent": "Europe",
+    "wikiTitle": "Hagia_Sophia",
+    "difficulty": 1
+  },
+  {
+    "id": "leaning-tower-pisa",
+    "name": "Leaning Tower of Pisa",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Leaning_Tower_of_Pisa",
+    "difficulty": 1
+  },
+  {
+    "id": "neuschwanstein-castle",
+    "name": "Neuschwanstein Castle",
+    "country": "Germany",
+    "continent": "Europe",
+    "wikiTitle": "Neuschwanstein_Castle",
+    "difficulty": 2
+  },
+  {
+    "id": "golden-gate-bridge",
+    "name": "Golden Gate Bridge",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Golden_Gate_Bridge",
+    "difficulty": 1
+  },
+  {
+    "id": "mount-rushmore",
+    "name": "Mount Rushmore",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Mount_Rushmore",
+    "difficulty": 1
+  },
+  {
+    "id": "niagara-falls",
+    "name": "Niagara Falls",
+    "country": "Canada",
+    "continent": "North America",
+    "wikiTitle": "Niagara_Falls",
+    "difficulty": 1
+  },
+  {
+    "id": "chichen-itza",
+    "name": "Chichen Itza",
+    "country": "Mexico",
+    "continent": "North America",
+    "wikiTitle": "Chichen_Itza",
+    "difficulty": 1
+  },
+  {
+    "id": "victoria-falls",
+    "name": "Victoria Falls",
+    "country": "Zimbabwe",
+    "continent": "Africa",
+    "wikiTitle": "Victoria_Falls",
+    "difficulty": 1
+  },
+  {
+    "id": "uluru",
+    "name": "Uluru",
+    "country": "Australia",
+    "continent": "Oceania",
+    "wikiTitle": "Uluru",
+    "difficulty": 1
+  },
+  {
+    "id": "mount-fuji",
+    "name": "Mount Fuji",
+    "country": "Japan",
+    "continent": "Asia",
+    "wikiTitle": "Mount_Fuji",
+    "difficulty": 1
+  },
+  {
+    "id": "petra",
+    "name": "Petra",
+    "country": "Jordan",
+    "continent": "Middle East",
+    "wikiTitle": "Petra_(archaeology)",
+    "difficulty": 1
+  },
+  {
+    "id": "alhambra",
+    "name": "Alhambra",
+    "country": "Spain",
+    "continent": "Europe",
+    "wikiTitle": "Alhambra",
+    "difficulty": 2
+  },
+  {
+    "id": "colca-canyon",
+    "name": "Colca Canyon",
+    "country": "Peru",
+    "continent": "South America",
+    "wikiTitle": "Colca_Canyon",
+    "difficulty": 2
+  },
+  {
+    "id": "easter-island",
+    "name": "Easter Island",
+    "country": "Chile",
+    "continent": "South America",
+    "wikiTitle": "Easter_Island",
+    "difficulty": 1
+  },
+  {
+    "id": "borobudur",
+    "name": "Borobudur",
+    "country": "Indonesia",
+    "continent": "Asia",
+    "wikiTitle": "Borobudur",
+    "difficulty": 2
+  },
+  {
+    "id": "petronas-towers",
+    "name": "Petronas Towers",
+    "country": "Malaysia",
+    "continent": "Asia",
+    "wikiTitle": "Petronas_Twin_Towers",
+    "difficulty": 2
+  },
+  {
+    "id": "trevi-fountain",
+    "name": "Trevi Fountain",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Trevi_Fountain",
+    "difficulty": 1
+  },
+  {
+    "id": "pantheon-rome",
+    "name": "Pantheon",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Pantheon,_Rome",
+    "difficulty": 2
+  },
+  {
+    "id": "cappadocia",
+    "name": "Cappadocia",
+    "country": "Turkey",
+    "continent": "Europe",
+    "wikiTitle": "Cappadocia",
+    "difficulty": 2
+  },
+  {
+    "id": "serengeti",
+    "name": "Serengeti",
+    "country": "Tanzania",
+    "continent": "Africa",
+    "wikiTitle": "Serengeti",
+    "difficulty": 1
+  },
+  {
+    "id": "table-mountain",
+    "name": "Table Mountain",
+    "country": "South Africa",
+    "continent": "Africa",
+    "wikiTitle": "Table_Mountain",
+    "difficulty": 2
+  },
+  {
+    "id": "grand-canyon",
+    "name": "Grand Canyon",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Grand_Canyon",
+    "difficulty": 1
+  },
+  {
+    "id": "cn-tower",
+    "name": "CN Tower",
+    "country": "Canada",
+    "continent": "North America",
+    "wikiTitle": "CN_Tower",
+    "difficulty": 2
+  },
+  {
+    "id": "galapagos-islands",
+    "name": "Galápagos Islands",
+    "country": "Ecuador",
+    "continent": "South America",
+    "wikiTitle": "Galápagos_Islands",
+    "difficulty": 1
+  },
+  {
+    "id": "salar-de-uyuni",
+    "name": "Salar de Uyuni",
+    "country": "Bolivia",
+    "continent": "South America",
+    "wikiTitle": "Salar_de_Uyuni",
+    "difficulty": 2
+  },
+  {
+    "id": "mont-saint-michel",
+    "name": "Mont Saint-Michel",
+    "country": "France",
+    "continent": "Europe",
+    "wikiTitle": "Mont_Saint-Michel",
+    "difficulty": 1
+  },
+  {
+    "id": "edinburgh-castle",
+    "name": "Edinburgh Castle",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Edinburgh_Castle",
+    "difficulty": 2
+  },
+  {
+    "id": "cliffs-of-moher",
+    "name": "Cliffs of Moher",
+    "country": "Ireland",
+    "continent": "Europe",
+    "wikiTitle": "Cliffs_of_Moher",
+    "difficulty": 2
+  },
+  {
+    "id": "plitvice-lakes",
+    "name": "Plitvice Lakes",
+    "country": "Croatia",
+    "continent": "Europe",
+    "wikiTitle": "Plitvice_Lakes",
+    "difficulty": 2
+  },
+  {
+    "id": "meteora",
+    "name": "Meteora",
+    "country": "Greece",
+    "continent": "Europe",
+    "wikiTitle": "Meteora",
+    "difficulty": 2
+  },
+  {
+    "id": "santorini",
+    "name": "Santorini",
+    "country": "Greece",
+    "continent": "Europe",
+    "wikiTitle": "Santorini",
+    "difficulty": 1
+  },
+  {
+    "id": "pompeii",
+    "name": "Pompeii",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Pompeii",
+    "difficulty": 1
+  },
+  {
+    "id": "sigiriya",
+    "name": "Sigiriya",
+    "country": "Sri Lanka",
+    "continent": "Asia",
+    "wikiTitle": "Sigiriya",
+    "difficulty": 2
+  },
+  {
+    "id": "ha-long-bay",
+    "name": "Ha Long Bay",
+    "country": "Vietnam",
+    "continent": "Asia",
+    "wikiTitle": "Ha_Long_Bay",
+    "difficulty": 2
+  },
+  {
+    "id": "forbidden-city",
+    "name": "Forbidden City",
+    "country": "China",
+    "continent": "Asia",
+    "wikiTitle": "Forbidden_City",
+    "difficulty": 1
+  },
+  {
+    "id": "potala-palace",
+    "name": "Potala Palace",
+    "country": "China",
+    "continent": "Asia",
+    "wikiTitle": "Potala_Palace",
+    "difficulty": 2
+  },
+  {
+    "id": "terracotta-army",
+    "name": "Terracotta Army",
+    "country": "China",
+    "continent": "Asia",
+    "wikiTitle": "Terracotta_Army",
+    "difficulty": 1
+  },
+  {
+    "id": "lake-titicaca",
+    "name": "Lake Titicaca",
+    "country": "Peru",
+    "continent": "South America",
+    "wikiTitle": "Lake_Titicaca",
+    "difficulty": 2
+  },
+  {
+    "id": "nazca-lines",
+    "name": "Nazca Lines",
+    "country": "Peru",
+    "continent": "South America",
+    "wikiTitle": "Nazca_Lines",
+    "difficulty": 1
+  },
+  {
+    "id": "western-wall",
+    "name": "Western Wall",
+    "country": "Israel",
+    "continent": "Middle East",
+    "wikiTitle": "Western_Wall",
+    "difficulty": 2
+  },
+  {
+    "id": "dead-sea",
+    "name": "Dead Sea",
+    "country": "Jordan",
+    "continent": "Middle East",
+    "wikiTitle": "Dead_Sea",
+    "difficulty": 1
+  },
+  {
+    "id": "valley-of-kings",
+    "name": "Valley of the Kings",
+    "country": "Egypt",
+    "continent": "Africa",
+    "wikiTitle": "Valley_of_the_Kings",
+    "difficulty": 1
+  },
+  {
+    "id": "abu-simbel",
+    "name": "Abu Simbel",
+    "country": "Egypt",
+    "continent": "Africa",
+    "wikiTitle": "Abu_Simbel",
+    "difficulty": 2
+  },
+  {
+    "id": "mount-kilimanjaro",
+    "name": "Mount Kilimanjaro",
+    "country": "Tanzania",
+    "continent": "Africa",
+    "wikiTitle": "Mount_Kilimanjaro",
+    "difficulty": 1
+  },
+  {
+    "id": "red-square",
+    "name": "Red Square",
+    "country": "Russia",
+    "continent": "Europe",
+    "wikiTitle": "Red_Square",
+    "difficulty": 1
+  },
+  {
+    "id": "palace-of-versailles",
+    "name": "Palace of Versailles",
+    "country": "France",
+    "continent": "Europe",
+    "wikiTitle": "Palace_of_Versailles",
+    "difficulty": 1
+  },
+  {
+    "id": "iguazu-falls",
+    "name": "Iguazu Falls",
+    "country": "Argentina",
+    "continent": "South America",
+    "wikiTitle": "Iguazu_Falls",
+    "difficulty": 1
+  },
+  {
+    "id": "yellowstone-national-park",
+    "name": "Yellowstone National Park",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Yellowstone_National_Park",
+    "difficulty": 1
+  },
+  {
+    "id": "antelope-canyon",
+    "name": "Antelope Canyon",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Antelope_Canyon",
+    "difficulty": 2
+  },
+  {
+    "id": "monument-valley",
+    "name": "Monument Valley",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Monument_Valley",
+    "difficulty": 2
+  },
+  {
+    "id": "great-barrier-reef",
+    "name": "Great Barrier Reef",
+    "country": "Australia",
+    "continent": "Oceania",
+    "wikiTitle": "Great_Barrier_Reef",
+    "difficulty": 1
+  },
+  {
+    "id": "milford-sound",
+    "name": "Milford Sound",
+    "country": "New Zealand",
+    "continent": "Oceania",
+    "wikiTitle": "Milford_Sound",
+    "difficulty": 2
+  },
+  {
+    "id": "banff-national-park",
+    "name": "Banff National Park",
+    "country": "Canada",
+    "continent": "North America",
+    "wikiTitle": "Banff_National_Park",
+    "difficulty": 2
+  },
+  {
+    "id": "ephesus",
+    "name": "Ephesus",
+    "country": "Turkey",
+    "continent": "Europe",
+    "wikiTitle": "Ephesus",
+    "difficulty": 2
+  },
+  {
+    "id": "louvre",
+    "name": "Louvre",
+    "country": "France",
+    "continent": "Europe",
+    "wikiTitle": "Louvre",
+    "difficulty": 1
+  },
+  {
+    "id": "buckingham-palace",
+    "name": "Buckingham Palace",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Buckingham_Palace",
+    "difficulty": 1
+  },
+  {
+    "id": "tower-of-london",
+    "name": "Tower of London",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Tower_of_London",
+    "difficulty": 2
+  },
+  {
+    "id": "vatican-city",
+    "name": "St. Peter's Basilica",
+    "country": "Vatican City",
+    "continent": "Europe",
+    "wikiTitle": "St._Peter's_Basilica",
+    "difficulty": 1
+  },
+  {
+    "id": "notre-dame",
+    "name": "Notre-Dame de Reims",
+    "country": "France",
+    "continent": "Europe",
+    "wikiTitle": "Reims_Cathedral",
+    "difficulty": 2
+  },
+  {
+    "id": "kremlin",
+    "name": "Kremlin",
+    "country": "Russia",
+    "continent": "Europe",
+    "wikiTitle": "Kremlin",
+    "difficulty": 2
+  },
+  {
+    "id": "angkor-thom",
+    "name": "Angkor Thom",
+    "country": "Cambodia",
+    "continent": "Asia",
+    "wikiTitle": "Angkor_Thom",
+    "difficulty": 2
+  },
+  {
+    "id": "bagan",
+    "name": "Bagan",
+    "country": "Myanmar",
+    "continent": "Asia",
+    "wikiTitle": "Bagan",
+    "difficulty": 2
+  },
+  {
+    "id": "taj-mahal-agra",
+    "name": "Taj Mahal Complex",
+    "country": "India",
+    "continent": "Asia",
+    "wikiTitle": "Taj_Mahal",
+    "difficulty": 2
+  },
+  {
+    "id": "gateway-of-india",
+    "name": "Gateway of India",
+    "country": "India",
+    "continent": "Asia",
+    "wikiTitle": "Gateway_of_India",
+    "difficulty": 2
+  },
+  {
+    "id": "angkor-siemreap",
+    "name": "Angkor Archaeological Park",
+    "country": "Cambodia",
+    "continent": "Asia",
+    "wikiTitle": "Angkor",
+    "difficulty": 2
+  },
+  {
+    "id": "palenque",
+    "name": "Palenque",
+    "country": "Mexico",
+    "continent": "North America",
+    "wikiTitle": "Palenque",
+    "difficulty": 2
+  },
+  {
+    "id": "tulum",
+    "name": "Tulum",
+    "country": "Mexico",
+    "continent": "North America",
+    "wikiTitle": "Tulum",
+    "difficulty": 2
+  },
+  {
+    "id": "inca-trail",
+    "name": "Inca Trail",
+    "country": "Peru",
+    "continent": "South America",
+    "wikiTitle": "Inca_Trail",
+    "difficulty": 2
+  },
+  {
+    "id": "cristo-redentor",
+    "name": "Cristo Redentor",
+    "country": "Brazil",
+    "continent": "South America",
+    "wikiTitle": "Christ_the_Redeemer_(statue)",
+    "difficulty": 2
+  },
+  {
+    "id": "amazon-rainforest",
+    "name": "Amazon Rainforest",
+    "country": "Brazil",
+    "continent": "South America",
+    "wikiTitle": "Amazon_rainforest",
+    "difficulty": 1
+  },
+  {
+    "id": "atacama-desert",
+    "name": "Atacama Desert",
+    "country": "Chile",
+    "continent": "South America",
+    "wikiTitle": "Atacama_Desert",
+    "difficulty": 2
+  },
+  {
+    "id": "barajas-madrid",
+    "name": "Barcelona Cathedral",
+    "country": "Spain",
+    "continent": "Europe",
+    "wikiTitle": "Barcelona_Cathedral",
+    "difficulty": 2
+  },
+  {
+    "id": "cologne-cathedral",
+    "name": "Cologne Cathedral",
+    "country": "Germany",
+    "continent": "Europe",
+    "wikiTitle": "Cologne_Cathedral",
+    "difficulty": 2
+  },
+  {
+    "id": "kinkaku-ji",
+    "name": "Kinkaku-ji",
+    "country": "Japan",
+    "continent": "Asia",
+    "wikiTitle": "Kinkaku-ji",
+    "difficulty": 2
+  },
+  {
+    "id": "fushimi-inari",
+    "name": "Fushimi Inari",
+    "country": "Japan",
+    "continent": "Asia",
+    "wikiTitle": "Fushimi_Inari_Taisha",
+    "difficulty": 2
+  },
+  {
+    "id": "bay-of-kotor",
+    "name": "Bay of Kotor",
+    "country": "Montenegro",
+    "continent": "Europe",
+    "wikiTitle": "Bay_of_Kotor",
+    "difficulty": 2
+  },
+  {
+    "id": "dolomites",
+    "name": "Dolomites",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Dolomites",
+    "difficulty": 2
+  },
+  {
+    "id": "swiss-alps",
+    "name": "Swiss Alps",
+    "country": "Switzerland",
+    "continent": "Europe",
+    "wikiTitle": "Swiss_Alps",
+    "difficulty": 2
+  },
+  {
+    "id": "loch-ness",
+    "name": "Loch Ness",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Loch_Ness",
+    "difficulty": 2
+  },
+  {
+    "id": "giant-causeway",
+    "name": "Giant's Causeway",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Giant's_Causeway",
+    "difficulty": 2
+  },
+  {
+    "id": "blue-grotto",
+    "name": "Blue Grotto",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Blue_Grotto",
+    "difficulty": 2
+  },
+  {
+    "id": "trolltunga",
+    "name": "Trolltunga",
+    "country": "Norway",
+    "continent": "Europe",
+    "wikiTitle": "Trolltunga",
+    "difficulty": 2
+  },
+  {
+    "id": "northern-lights",
+    "name": "Northern Lights (Aurora Borealis)",
+    "country": "Norway",
+    "continent": "Europe",
+    "wikiTitle": "Aurora",
+    "difficulty": 1
+  },
+  {
+    "id": "white-cliffs-dover",
+    "name": "White Cliffs of Dover",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "White_Cliffs_of_Dover",
+    "difficulty": 2
+  },
+  {
+    "id": "dubrovnik",
+    "name": "Dubrovnik",
+    "country": "Croatia",
+    "continent": "Europe",
+    "wikiTitle": "Dubrovnik",
+    "difficulty": 2
+  },
+  {
+    "id": "venice",
+    "name": "Venice",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Venice",
+    "difficulty": 1
+  },
+  {
+    "id": "amsterdam-canals",
+    "name": "Amsterdam Canals",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "wikiTitle": "Amsterdam_Canal_Ring",
+    "difficulty": 2
+  },
+  {
+    "id": "fjords-norway",
+    "name": "Norwegian Fjords",
+    "country": "Norway",
+    "continent": "Europe",
+    "wikiTitle": "Fjord",
+    "difficulty": 1
+  },
+  {
+    "id": "amalfi-coast",
+    "name": "Amalfi Coast",
+    "country": "Italy",
+    "continent": "Europe",
+    "wikiTitle": "Amalfi_Coast",
+    "difficulty": 2
+  },
+  {
+    "id": "acropolis-corinth",
+    "name": "Acrocorinth",
+    "country": "Greece",
+    "continent": "Europe",
+    "wikiTitle": "Acrocorinth",
+    "difficulty": 2
+  },
+  {
+    "id": "parthenon",
+    "name": "Parthenon",
+    "country": "Greece",
+    "continent": "Europe",
+    "wikiTitle": "Parthenon",
+    "difficulty": 2
+  },
+  {
+    "id": "statue-of-liberty",
+    "name": "Statue of Liberty",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Statue_of_Liberty",
+    "difficulty": 1
+  },
+  {
+    "id": "empire-state-building",
+    "name": "Empire State Building",
+    "country": "United States",
+    "continent": "North America",
+    "wikiTitle": "Empire_State_Building",
+    "difficulty": 1
+  },
+  {
+    "id": "tower-bridge-london",
+    "name": "Tower Bridge",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Tower_Bridge",
+    "difficulty": 1
+  },
+  {
+    "id": "big-ben",
+    "name": "Big Ben",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Big_Ben",
+    "difficulty": 1
+  },
+  {
+    "id": "westminster-abbey",
+    "name": "Westminster Abbey",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "wikiTitle": "Westminster_Abbey",
+    "difficulty": 2
+  },
+  {
+    "id": "aya-sophia",
+    "name": "Aya Sophia",
+    "country": "Turkey",
+    "continent": "Europe",
+    "wikiTitle": "Hagia_Sophia",
+    "difficulty": 2
+  },
+  {
+    "id": "topkapi-palace",
+    "name": "Topkapi Palace",
+    "country": "Turkey",
+    "continent": "Europe",
+    "wikiTitle": "Topkapi_Palace",
+    "difficulty": 2
+  },
+  {
+    "id": "blue-mosque",
+    "name": "Blue Mosque",
+    "country": "Turkey",
+    "continent": "Europe",
+    "wikiTitle": "Blue_Mosque",
+    "difficulty": 2
+  },
+  {
+    "id": "galata-tower",
+    "name": "Galata Tower",
+    "country": "Turkey",
+    "continent": "Europe",
+    "wikiTitle": "Galata_Tower",
+    "difficulty": 2
+  },
+  {
+    "id": "cairo-museum",
+    "name": "Egyptian Museum",
+    "country": "Egypt",
+    "continent": "Africa",
+    "wikiTitle": "Egyptian_Museum",
+    "difficulty": 2
+  },
+  {
+    "id": "karnak-temple",
+    "name": "Karnak Temple",
+    "country": "Egypt",
+    "continent": "Africa",
+    "wikiTitle": "Karnak",
+    "difficulty": 2
+  },
+  {
+    "id": "luxor-temple",
+    "name": "Luxor Temple",
+    "country": "Egypt",
+    "continent": "Africa",
+    "wikiTitle": "Luxor_Temple",
+    "difficulty": 2
+  },
+  {
+    "id": "rock-hewn-churches",
+    "name": "Rock-Hewn Churches of Lalibela",
+    "country": "Ethiopia",
+    "continent": "Africa",
+    "wikiTitle": "Rock-hewn_churches",
+    "difficulty": 2
+  },
+  {
+    "id": "djinguereber-mosque",
+    "name": "Djinguereber Mosque",
+    "country": "Mali",
+    "continent": "Africa",
+    "wikiTitle": "Djinguereber_Mosque",
+    "difficulty": 2
+  },
+  {
+    "id": "great-zimbabwe",
+    "name": "Great Zimbabwe",
+    "country": "Zimbabwe",
+    "continent": "Africa",
+    "wikiTitle": "Great_Zimbabwe",
+    "difficulty": 2
+  },
+  {
+    "id": "robben-island",
+    "name": "Robben Island",
+    "country": "South Africa",
+    "continent": "Africa",
+    "wikiTitle": "Robben_Island",
+    "difficulty": 2
+  },
+  {
+    "id": "masai-mara",
+    "name": "Maasai Mara",
+    "country": "Kenya",
+    "continent": "Africa",
+    "wikiTitle": "Maasai_Mara",
+    "difficulty": 2
+  },
+  {
+    "id": "kruger-national-park",
+    "name": "Kruger National Park",
+    "country": "South Africa",
+    "continent": "Africa",
+    "wikiTitle": "Kruger_National_Park",
+    "difficulty": 2
+  }
+]

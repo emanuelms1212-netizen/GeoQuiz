@@ -11,16 +11,18 @@ export default function Navbar({ modes, activeMode, onSelect }) {
 
   return (
     <nav
-      style={{ background: '#1e293b' }}
+      style={{
+        background: '#1e293b',
+        /* Push content below the notch on iPhones */
+        paddingTop: 'max(0.5rem, env(safe-area-inset-top, 0px))',
+      }}
       className="sticky top-0 z-50 shadow-lg border-b border-slate-700/60"
     >
-      {/* Top row: title + difficulty */}
-      <div className="flex items-center justify-between px-3 pt-2 pb-1 gap-2">
+      {/* Title + difficulty selector */}
+      <div className="flex items-center justify-between px-3 pb-1 gap-2">
         <span className="text-base font-bold text-white tracking-tight select-none whitespace-nowrap">
           🌍 <span className="text-cyan-400">Geo</span>Quiz
         </span>
-
-        {/* Difficulty pill group */}
         <div className="flex rounded-lg overflow-hidden border border-slate-600 text-xs shrink-0">
           {Object.entries(DIFF_STYLES).map(([d, s]) => (
             <button
@@ -36,7 +38,7 @@ export default function Navbar({ modes, activeMode, onSelect }) {
         </div>
       </div>
 
-      {/* Mode tabs — scrollable on mobile */}
+      {/* Mode tabs */}
       <div className="flex gap-1.5 px-3 pb-2 overflow-x-auto scrollbar-hide">
         {modes.map(mode => (
           <button

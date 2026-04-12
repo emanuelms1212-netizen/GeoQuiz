@@ -1,0 +1,542 @@
+[
+  {
+    "id": "sci-001",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which continent is the coldest?",
+    "options": ["Greenland", "Antarctica", "Arctic", "North Pole"],
+    "answer": "Antarctica",
+    "explanation": "Antarctica is the coldest continent, with temperatures dropping below -80°C in winter."
+  },
+  {
+    "id": "sci-002",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the largest ocean by volume?",
+    "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "answer": "Pacific",
+    "explanation": "The Pacific Ocean contains more water than all other oceans combined."
+  },
+  {
+    "id": "sci-003",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which rainforest is known as the 'lungs of the Earth'?",
+    "options": ["Congo Rainforest", "Southeast Asian Rainforest", "Amazon Rainforest", "Daintree Rainforest"],
+    "answer": "Amazon Rainforest",
+    "explanation": "The Amazon produces about 20% of the world's oxygen and is crucial for climate regulation."
+  },
+  {
+    "id": "sci-004",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which animals are found only in Australia?",
+    "options": ["Koalas", "Kangaroos", "Platypuses", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Koalas, kangaroos, and platypuses are endemic to Australia."
+  },
+  {
+    "id": "sci-005",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the largest land animal?",
+    "options": ["Giraffe", "Hippopotamus", "Rhinoceros", "African Elephant"],
+    "answer": "African Elephant",
+    "explanation": "African elephants can weigh up to 6,000 kg and stand 4 meters tall."
+  },
+  {
+    "id": "sci-006",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which biome receives the most rainfall?",
+    "options": ["Grassland", "Rainforest", "Tundra", "Desert"],
+    "answer": "Rainforest",
+    "explanation": "Tropical rainforests receive over 2,000 mm of rain annually."
+  },
+  {
+    "id": "sci-007",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the deepest ocean trench called?",
+    "options": ["Tonga Trench", "Philippine Trench", "Mariana Trench", "Java Trench"],
+    "answer": "Mariana Trench",
+    "explanation": "The Mariana Trench's Challenger Deep is the deepest known point in the ocean."
+  },
+  {
+    "id": "sci-008",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which climate zone has the most biodiversity?",
+    "options": ["Temperate", "Tropical", "Polar", "Arid"],
+    "answer": "Tropical",
+    "explanation": "Tropical regions near the equator have the highest biodiversity on Earth."
+  },
+  {
+    "id": "sci-009",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What percentage of Earth's oxygen is produced by the ocean?",
+    "options": ["10%", "30%", "50%", "70%"],
+    "answer": "50%",
+    "explanation": "Marine phytoplankton produce approximately half of Earth's oxygen."
+  },
+  {
+    "id": "sci-010",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which bird can fly the highest?",
+    "options": ["Peregrine Falcon", "Bar-tailed Godwit", "Rüppell's Vulture", "Andean Condor"],
+    "answer": "Rüppell's Vulture",
+    "explanation": "Rüppell's Vulture has been recorded at altitudes exceeding 11,000 meters."
+  },
+  {
+    "id": "sci-011",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Which ocean current significantly affects European climate?",
+    "options": ["California Current", "Humboldt Current", "Gulf Stream", "Kuroshio Current"],
+    "answer": "Gulf Stream",
+    "explanation": "The Gulf Stream brings warm water northward, making Europe warmer than other regions at similar latitudes."
+  },
+  {
+    "id": "sci-012",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the largest animal on Earth?",
+    "options": ["Whale Shark", "Giant Squid", "Blue Whale", "African Elephant"],
+    "answer": "Blue Whale",
+    "explanation": "Blue whales can exceed 30 meters in length and weigh over 150,000 kg."
+  },
+  {
+    "id": "sci-013",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which climate zone is characterized by permafrost?",
+    "options": ["Tundra", "Taiga", "Grassland", "Desert"],
+    "answer": "Tundra",
+    "explanation": "Tundra regions have permanently frozen ground (permafrost) beneath the surface."
+  },
+  {
+    "id": "sci-014",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal has the longest lifespan?",
+    "options": ["Elephant", "Parrot", "Greenland Shark", "Tortoise"],
+    "answer": "Greenland Shark",
+    "explanation": "Greenland sharks can live over 400 years, making them the longest-lived vertebrates."
+  },
+  {
+    "id": "sci-015",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Which ocean zone has the most biodiversity?",
+    "options": ["Abyssal", "Bathyal", "Twilight", "Euphotic"],
+    "answer": "Euphotic",
+    "explanation": "The euphotic (sunlit) zone contains 90% of ocean life due to photosynthesis."
+  },
+  {
+    "id": "sci-016",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the smallest mammal?",
+    "options": ["Shrew", "Bee Hummingbird", "Bumblebee Bat", "Aye-aye"],
+    "answer": "Bumblebee Bat",
+    "explanation": "The bumblebee bat weighs less than 2 grams and is the smallest mammal known."
+  },
+  {
+    "id": "sci-017",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which desert is the largest hot desert?",
+    "options": ["Kalahari", "Sahara", "Arabian", "Gobi"],
+    "answer": "Sahara",
+    "explanation": "The Sahara covers 9 million square kilometers across North Africa."
+  },
+  {
+    "id": "sci-018",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the fastest land animal?",
+    "options": ["Greyhound", "Pronghorn Antelope", "Cheetah", "Lion"],
+    "answer": "Cheetah",
+    "explanation": "Cheetahs can reach speeds of 120 km/h in short bursts."
+  },
+  {
+    "id": "sci-019",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Which phenomenon causes the migration of monarch butterflies?",
+    "options": ["Magnetic field", "Temperature change", "Daylight length", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Multiple environmental factors trigger monarch butterfly migration."
+  },
+  {
+    "id": "sci-020",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What percentage of the Amazon is located in Brazil?",
+    "options": ["40%", "50%", "60%", "70%"],
+    "answer": "60%",
+    "explanation": "Approximately 60% of the Amazon Rainforest is located in Brazil."
+  },
+  {
+    "id": "sci-021",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which biome has the least rainfall?",
+    "options": ["Savanna", "Steppe", "Desert", "Tundra"],
+    "answer": "Desert",
+    "explanation": "Deserts receive less than 250 mm of rainfall annually."
+  },
+  {
+    "id": "sci-022",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal migrates the longest distance?",
+    "options": ["Wildebeest", "Arctic Tern", "Caribou", "Humpback Whale"],
+    "answer": "Arctic Tern",
+    "explanation": "Arctic terns migrate approximately 90,000 km annually, the longest animal migration."
+  },
+  {
+    "id": "sci-023",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the boreal forest biome also called?",
+    "options": ["Taiga", "Tundra", "Temperate Forest", "Deciduous Forest"],
+    "answer": "Taiga",
+    "explanation": "The taiga or boreal forest is the world's largest terrestrial biome."
+  },
+  {
+    "id": "sci-024",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which country has the greatest number of endemic species?",
+    "options": ["Brazil", "Indonesia", "Madagascar", "Costa Rica"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia has an exceptionally high number of endemic species in its biodiversity hotspot."
+  },
+  {
+    "id": "sci-025",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the highest mountain in the world?",
+    "options": ["K2", "Kangchenjunga", "Mount Everest", "Lhotse"],
+    "answer": "Mount Everest",
+    "explanation": "Mount Everest stands at 8,849 meters above sea level."
+  },
+  {
+    "id": "sci-026",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which type of forest has four distinct seasons?",
+    "options": ["Tropical", "Temperate Deciduous", "Boreal", "Tropical Dry"],
+    "answer": "Temperate Deciduous",
+    "explanation": "Temperate deciduous forests experience all four seasons distinctly."
+  },
+  {
+    "id": "sci-027",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the primary driver of the Atlantic Meridional Overturning Circulation?",
+    "options": ["Wind", "Temperature and salinity differences", "Tides", "Earthquakes"],
+    "answer": "Temperature and salinity differences",
+    "explanation": "Density differences caused by temperature and salinity drive ocean circulation patterns."
+  },
+  {
+    "id": "sci-028",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal can survive the longest without water?",
+    "options": ["Camel", "Elephant", "Kangaroo Rat", "Scorpion"],
+    "answer": "Kangaroo Rat",
+    "explanation": "Kangaroo rats can survive indefinitely without drinking water."
+  },
+  {
+    "id": "sci-029",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the largest coral reef system in the world?",
+    "options": ["Coral Triangle", "Mesoamerican Barrier Reef", "Palau Barrier Reef", "Great Barrier Reef"],
+    "answer": "Great Barrier Reef",
+    "explanation": "The Great Barrier Reef covers 2,300 square kilometers off Australia."
+  },
+  {
+    "id": "sci-030",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which region has the most active volcanoes?",
+    "options": ["Mediterranean", "Ring of Fire", "East African Rift", "Mid-Atlantic Ridge"],
+    "answer": "Ring of Fire",
+    "explanation": "The Ring of Fire in the Pacific basin contains about 75% of the world's active volcanoes."
+  },
+  {
+    "id": "sci-031",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What phenomenon causes the aurora borealis?",
+    "options": ["Atmospheric reflection", "Charged particles from sun interacting with magnetosphere", "Reflection from ice", "Volcanic gases"],
+    "answer": "Charged particles from sun interacting with magnetosphere",
+    "explanation": "The northern lights result from solar wind particles colliding with atmospheric gases."
+  },
+  {
+    "id": "sci-032",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which ocean has the most islands?",
+    "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
+    "answer": "Pacific",
+    "explanation": "The Pacific Ocean contains thousands of islands in Polynesia and Micronesia."
+  },
+  {
+    "id": "sci-033",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the primary cause of monsoons?",
+    "options": ["Latitude", "Seasonal wind shift", "Mountain ranges", "Ocean currents"],
+    "answer": "Seasonal wind shift",
+    "explanation": "Monsoons result from seasonal reversals in wind patterns."
+  },
+  {
+    "id": "sci-034",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal has the largest brain relative to body size?",
+    "options": ["Sperm Whale", "Elephant", "Dolphin", "Human"],
+    "answer": "Dolphin",
+    "explanation": "Dolphins have one of the largest brain-to-body ratios among animals."
+  },
+  {
+    "id": "sci-035",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the average depth of the ocean?",
+    "options": ["2,000 meters", "3,700 meters", "5,000 meters", "7,000 meters"],
+    "answer": "3,700 meters",
+    "explanation": "The average ocean depth is approximately 3,700 meters."
+  },
+  {
+    "id": "sci-036",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which ecosystem has the fastest growing trees?",
+    "options": ["Temperate Forest", "Boreal Forest", "Tropical Rainforest", "Desert"],
+    "answer": "Tropical Rainforest",
+    "explanation": "Tropical rainforests have rapid tree growth due to warm temperatures and high rainfall."
+  },
+  {
+    "id": "sci-037",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What causes the tides in the ocean?",
+    "options": ["Wind", "Moon's gravitational pull", "Earth's rotation", "Ocean currents"],
+    "answer": "Moon's gravitational pull",
+    "explanation": "The Moon's gravity causes the ocean to bulge, creating tides."
+  },
+  {
+    "id": "sci-038",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal is the deepest-diving mammal?",
+    "options": ["Blue Whale", "Sperm Whale", "Dolphin", "Seal"],
+    "answer": "Sperm Whale",
+    "explanation": "Sperm whales can dive deeper than 2,000 meters in search of giant squid."
+  },
+  {
+    "id": "sci-039",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the primary effect of the El Niño phenomenon?",
+    "options": ["Cooling of Atlantic waters", "Warming of eastern Pacific waters", "Increased Antarctic ice", "Decrease in monsoon rainfall"],
+    "answer": "Warming of eastern Pacific waters",
+    "explanation": "El Niño causes anomalous warming of the eastern Pacific Ocean affecting global climate."
+  },
+  {
+    "id": "sci-040",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which continent has the most varied ecosystems?",
+    "options": ["Africa", "South America", "Asia", "Europe"],
+    "answer": "Asia",
+    "explanation": "Asia contains diverse ecosystems from tropical rainforests to alpine tundra."
+  },
+  {
+    "id": "sci-041",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What percentage of Earth's land is covered by forests?",
+    "options": ["10%", "20%", "30%", "40%"],
+    "answer": "30%",
+    "explanation": "Approximately 30% of Earth's land surface is covered by forests."
+  },
+  {
+    "id": "sci-042",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal has the most legs?",
+    "options": ["Millipede", "Centipede", "Octopus", "Spider"],
+    "answer": "Millipede",
+    "explanation": "Some millipede species have over 750 legs."
+  },
+  {
+    "id": "sci-043",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What causes the formation of atolls?",
+    "options": ["Volcanic activity", "Sediment deposition", "Coral growth on sinking volcanic island", "Tidal action"],
+    "answer": "Coral growth on sinking volcanic island",
+    "explanation": "Atolls form when coral grows on a sinking volcanic island, leaving a lagoon."
+  },
+  {
+    "id": "sci-044",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which country has the most protected land area?",
+    "options": ["Australia", "Brazil", "United States", "Greenland"],
+    "answer": "Greenland",
+    "explanation": "Greenland has a high percentage of protected land area."
+  },
+  {
+    "id": "sci-045",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the largest lake in the world?",
+    "options": ["Lake Superior", "Lake Baikal", "Caspian Sea", "Lake Victoria"],
+    "answer": "Caspian Sea",
+    "explanation": "The Caspian Sea is 371,000 square kilometers, the world's largest lake."
+  },
+  {
+    "id": "sci-046",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which biome is most threatened by desertification?",
+    "options": ["Rainforest", "Grassland", "Desert", "Temperate Forest"],
+    "answer": "Grassland",
+    "explanation": "Grasslands are most vulnerable to desertification due to overgrazing."
+  },
+  {
+    "id": "sci-047",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What percentage of species are estimated to be undiscovered?",
+    "options": ["50%", "70%", "80%", "90%"],
+    "answer": "90%",
+    "explanation": "Scientists estimate 90% of ocean species and many terrestrial species remain undiscovered."
+  },
+  {
+    "id": "sci-048",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal produces the most offspring at once?",
+    "options": ["Elephant", "Fish", "Opossum", "Octopus"],
+    "answer": "Fish",
+    "explanation": "Some fish species release millions of eggs at once."
+  },
+  {
+    "id": "sci-049",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the primary source of fresh water on Earth?",
+    "options": ["Glaciers", "Ice caps", "Groundwater", "Rivers"],
+    "answer": "Ice caps",
+    "explanation": "About 69% of Earth's fresh water is locked in ice caps and glaciers."
+  },
+  {
+    "id": "sci-050",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which region experiences the most earthquakes?",
+    "options": ["Mediterranean", "Ring of Fire", "Mid-Atlantic Ridge", "East African Rift"],
+    "answer": "Ring of Fire",
+    "explanation": "The Ring of Fire accounts for about 90% of the world's earthquakes."
+  },
+  {
+    "id": "sci-051",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What causes the stratification of ocean layers?",
+    "options": ["Temperature", "Salinity", "Density", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Temperature, salinity, and density differences create ocean stratification."
+  },
+  {
+    "id": "sci-052",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which animal has the fastest metabolic rate?",
+    "options": ["Shrew", "Hummingbird", "Mouse", "Flying Squirrel"],
+    "answer": "Hummingbird",
+    "explanation": "Hummingbirds have the fastest metabolic rate of any animal, requiring food constantly."
+  },
+  {
+    "id": "sci-053",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the primary cause of the seasons?",
+    "options": ["Distance from sun", "Tilt of Earth's axis", "Ocean currents", "Atmospheric pressure"],
+    "answer": "Tilt of Earth's axis",
+    "explanation": "Earth's 23.5-degree axial tilt causes seasonal changes in sunlight."
+  },
+  {
+    "id": "sci-054",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which ecosystem stores the most carbon?",
+    "options": ["Rainforest", "Ocean", "Peatlands", "Grassland"],
+    "answer": "Ocean",
+    "explanation": "The ocean is the largest carbon sink on Earth."
+  },
+  {
+    "id": "sci-055",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the thermohaline circulation also known as?",
+    "options": ["Global conveyor belt", "Ocean gyre", "Upwelling", "Downwelling"],
+    "answer": "Global conveyor belt",
+    "explanation": "The thermohaline circulation is called the global conveyor belt due to its worldwide circulation pattern."
+  },
+  {
+    "id": "sci-056",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which region has the most species of frogs?",
+    "options": ["Amazon Rainforest", "Southeast Asia", "Madagascar", "New Guinea"],
+    "answer": "Amazon Rainforest",
+    "explanation": "The Amazon contains the highest diversity of amphibian species."
+  },
+  {
+    "id": "sci-057",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the process by which water changes from liquid to vapor?",
+    "options": ["Condensation", "Evaporation", "Sublimation", "Precipitation"],
+    "answer": "Evaporation",
+    "explanation": "Evaporation is the process of water becoming water vapor from liquid or solid state."
+  },
+  {
+    "id": "sci-058",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which country has the most earthquakes annually?",
+    "options": ["Japan", "Indonesia", "Chile", "Turkey"],
+    "answer": "Japan",
+    "explanation": "Japan experiences thousands of earthquakes annually due to its position on the Ring of Fire."
+  },
+  {
+    "id": "sci-059",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the primary driver of the water cycle?",
+    "options": ["Moon", "Ocean", "Sun", "Atmosphere"],
+    "answer": "Sun",
+    "explanation": "Solar energy drives evaporation, which is the primary engine of the water cycle."
+  },
+  {
+    "id": "sci-060",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which ecosystem has the highest primary productivity?",
+    "options": ["Coral reef", "Tropical rainforest", "Estuary", "Open ocean"],
+    "answer": "Estuary",
+    "explanation": "Estuaries have the highest primary productivity due to nutrient-rich water from rivers and tides."
+  }
+]

@@ -1,130 +1,121 @@
 /**
- * Smart question selection with history tracking
- * - Avoids recent questions (last 20 per mode)
- * - Weights missed questions 2x more likely
- * - Balances category/continent selection
- * - Persists history to localStorage
+ * Smart question selection
+ * - Tracks recently seen item IDs per mode (last 12)
+ * - Weights missed items 3x more likely
+ * - Rotates continents to avoid streaks from one region
+ * - Persists to localStorage
  */
 
-const HISTORY_SIZE = 20
-const STORAGE_KEY = 'geoQuizQuestionHistory'
+const RECENT_SIZE   = 12
+const STORAGE_KEY   = 'geoQuizSeen'
+const SCORE_KEY     = 'geoQuizMisses'
 
-/**
- * Get recent question IDs for a mode
- */
-function getRecentHistory(mode) {
-  try {
-    const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
-    return stored[mode] || []
-  } catch {
-    return []
-  }
+// ── LocalStorage helpers ────────────────────────────────────────────────────
+
+function readSeen() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') } catch { return {} }
+}
+function readMisses() {
+  try { return JSON.parse(localStorage.getItem(SCORE_KEY) || '{}') } catch { return {} }
 }
 
-/**
- * Record a question was asked for a mode
- */
-function recordQuestion(mode, questionId, correct) {
-  try {
-    const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
-    if (!stored[mode]) stored[mode] = []
+function saveSeen(data)   { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data))  } catch {} }
+function saveMisses(data) { try { localStorage.setItem(SCORE_KEY, JSON.stringify(data))    } catch {} }
 
-    const history = stored[mode]
-    history.unshift({ id: questionId, correct, timestamp: Date.now() })
-
-    // Keep only recent history
-    if (history.length > HISTORY_SIZE) {
-      history.pop()
-    }
-
-    stored[mode] = history
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(stored))
-  } catch (error) {
-    console.error('Failed to record question:', error)
-  }
-}
+// ── Public API ──────────────────────────────────────────────────────────────
 
 /**
- * Get weighted pool of questions based on difficulty and history
- * Missed questions are weighted 2x more likely to appear
+ * Pick one item from `pool` smartly:
+ *   - Excludes recently seen IDs (last RECENT_SIZE per mode)
+ *   - Weights missed items 3x
+ *   - Balances by continent when items have a .continent field
+ *
+ * @param {Array}  pool    - Items that must each have an `.id` field
+ * @param {string} mode    - e.g. 'capital', 'flag', 'trivia'
+ * @returns one item from pool
  */
-export function getWeightedPool(questions, mode) {
-  if (!questions || questions.length === 0) return []
+export function smartPick(pool, mode) {
+  if (!pool || pool.length === 0) return null
 
-  const history = getRecentHistory(mode)
-  const recentIds = new Set(history.map(h => h.id))
+  const seen    = readSeen()
+  const misses  = readMisses()
+  const recentIds  = new Set((seen[mode]  || []))
+  const missedIds  = new Set((misses[mode] || []))
 
-  // Filter out recently asked questions
-  const available = questions.filter(q => !recentIds.has(q.id))
+  // Step 1: exclude recently seen (fall back to full pool if everything was recent)
+  let available = pool.filter(item => !recentIds.has(item.id))
+  if (available.length < 4) available = pool   // always have enough for answer options
 
-  if (available.length === 0) {
-    // If all questions were recent, return all (rotation)
-    return questions
-  }
+  // Step 2: continent balance — find underrepresented continents
+  if (available[0]?.continent) {
+    const recentItems = pool.filter(item => recentIds.has(item.id))
+    const recentContinents = recentItems.map(i => i.continent)
+    const allContinents    = [...new Set(pool.map(i => i.continent))]
 
-  // Build weighted pool: missed questions get 2x weight
-  const missedIds = new Set(history.filter(h => !h.correct).map(h => h.id))
-  const weightedPool = []
+    // Count how many recent questions came from each continent
+    const counts = {}
+    allContinents.forEach(c => { counts[c] = recentContinents.filter(r => r === c).length })
+    const minCount = Math.min(...Object.values(counts))
+    const underrep = allContinents.filter(c => counts[c] === minCount)
 
-  for (const question of available) {
-    weightedPool.push(question)
-    // Add again if it was missed (doubling weight)
-    if (missedIds.has(question.id)) {
-      weightedPool.push(question)
+    // Prefer items from underrepresented continents if possible (30% chance)
+    if (Math.random() < 0.3) {
+      const balanced = available.filter(i => underrep.includes(i.continent))
+      if (balanced.length >= 4) available = balanced
     }
   }
 
-  return weightedPool
-}
-
-/**
- * Select a random question from pool
- * Optionally filters by continent for balance
- */
-export function selectQuestion(questions, mode, difficulty) {
-  const weighted = getWeightedPool(questions, mode)
-
-  if (weighted.length === 0) {
-    return questions[Math.floor(Math.random() * questions.length)] || null
+  // Step 3: weighted sampling — missed items appear 3x as often
+  const weighted = []
+  for (const item of available) {
+    weighted.push(item)
+    if (missedIds.has(item.id)) {
+      weighted.push(item)
+      weighted.push(item) // ×3 total weight
+    }
   }
 
   return weighted[Math.floor(Math.random() * weighted.length)]
 }
 
 /**
- * Record result of a question attempt
+ * Record whether the user got an item right or wrong.
+ * Call this after every question, before generating the next one.
+ *
+ * @param {string}  id       - item.id
+ * @param {boolean} correct
+ * @param {string}  mode
  */
-export function recordResult(questionId, correct, mode) {
-  recordQuestion(mode, questionId, correct)
-}
+export function recordResult(id, correct, mode) {
+  if (!id) return
 
-/**
- * Clear history for a specific mode or all modes
- */
-export function clearHistory(mode = null) {
-  try {
-    if (!mode) {
-      localStorage.removeItem(STORAGE_KEY)
-    } else {
-      const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
-      delete stored[mode]
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(stored))
+  // Update seen list
+  const seen = readSeen()
+  if (!seen[mode]) seen[mode] = []
+  seen[mode] = [id, ...seen[mode].filter(x => x !== id)].slice(0, RECENT_SIZE)
+  saveSeen(seen)
+
+  // Update misses list
+  const misses = readMisses()
+  if (!misses[mode]) misses[mode] = []
+  if (correct) {
+    // Remove from misses on correct answer
+    misses[mode] = misses[mode].filter(x => x !== id)
+  } else {
+    // Add to misses if not already there
+    if (!misses[mode].includes(id)) {
+      misses[mode] = [id, ...misses[mode]].slice(0, 40) // track last 40 misses
     }
-  } catch (error) {
-    console.error('Failed to clear history:', error)
   }
+  saveMisses(misses)
 }
 
 /**
- * Get statistics for a mode (used by history dashboard)
+ * Clear all smart-selection state (call from History reset)
  */
-export function getModeStats(mode) {
-  const history = getRecentHistory(mode)
-  if (history.length === 0) return null
-
-  const correct = history.filter(h => h.correct).length
-  const total = history.length
-  const accuracy = Math.round((correct / total) * 100)
-
-  return { correct, total, accuracy, recent: history }
+export function clearSelectionHistory() {
+  try {
+    localStorage.removeItem(STORAGE_KEY)
+    localStorage.removeItem(SCORE_KEY)
+  } catch {}
 }

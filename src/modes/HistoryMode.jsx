@@ -75,6 +75,9 @@ export default function HistoryMode() {
       localStorage.removeItem('geoQuizHistory')
       localStorage.removeItem('geoQuizStreak')
       localStorage.removeItem('geoQuizMistakes')
+      localStorage.removeItem('geoQuizSeen')
+      localStorage.removeItem('geoQuizMisses')
+      localStorage.removeItem('geoQuizLandmarkImgs')
       setHistory({})
       setStreak({ current: 0, best: 0, lastDate: null })
     }

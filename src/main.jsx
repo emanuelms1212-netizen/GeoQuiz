@@ -3,27 +3,19 @@ import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 import './index.css'
 
-// Register service worker for PWA support
+// Register service worker for PWA / offline support
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').then(
-      registration => {
-        console.log('✓ Service Worker registered:', registration.scope)
+    navigator.serviceWorker.register('/sw.js').then(reg => {
+      console.log('[SW] Registered:', reg.scope)
+      // Poll for updates every 60 s
+      setInterval(() => reg.update(), 60_000)
+    }).catch(err => console.warn('[SW] Registration failed:', err))
 
-        // Check for updates periodically
-        setInterval(() => {
-          registration.update()
-        }, 60000) // Check every minute
-      },
-      error => {
-        console.log('✗ Service Worker registration failed:', error)
-      }
-    )
-
-    // Listen for controller change (new service worker activated)
+    // When new SW activates, reload to get fresh assets
     navigator.serviceWorker.addEventListener('controllerchange', () => {
-      console.log('✓ Service Worker updated')
-      // Optionally notify user of update
+      console.log('[SW] New version activated — reloading for fresh assets')
+      window.location.reload()
     })
   })
 }

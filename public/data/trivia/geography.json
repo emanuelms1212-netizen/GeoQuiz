@@ -1,0 +1,902 @@
+[
+  {
+    "id": "geo-001",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the longest river in the world?",
+    "options": ["Nile", "Amazon", "Yangtze", "Mississippi"],
+    "answer": "Nile",
+    "explanation": "The Nile stretches 6,650 km through northeastern Africa, making it the world's longest river by most measurements."
+  },
+  {
+    "id": "geo-002",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which is the largest ocean on Earth?",
+    "options": ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+    "answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean covers approximately 165 million square kilometers, making it larger than all other oceans combined."
+  },
+  {
+    "id": "geo-003",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of France?",
+    "options": ["Paris", "Lyon", "Marseille", "Nice"],
+    "answer": "Paris",
+    "explanation": "Paris has been the capital of France since the 12th century and is located on the Seine River."
+  },
+  {
+    "id": "geo-004",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "How many continents are there?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7",
+    "explanation": "The seven continents are Africa, Antarctica, Asia, Europe, North America, Oceania, and South America."
+  },
+  {
+    "id": "geo-005",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the largest desert in the world?",
+    "options": ["Sahara", "Arabian Desert", "Gobi Desert", "Antarctic Desert"],
+    "answer": "Antarctic Desert",
+    "explanation": "Antarctica is technically a desert with minimal precipitation, covering 14 million square kilometers."
+  },
+  {
+    "id": "geo-006",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which mountain range is the longest in the world?",
+    "options": ["Andes", "Rocky Mountains", "Mid-Ocean Ridge", "Himalayas"],
+    "answer": "Mid-Ocean Ridge",
+    "explanation": "The Mid-Ocean Ridge system stretches 65,000 km underwater, making it longer than any surface mountain range."
+  },
+  {
+    "id": "geo-007",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the smallest country in the world by area?",
+    "options": ["Monaco", "Liechtenstein", "Vatican City", "San Marino"],
+    "answer": "Vatican City",
+    "explanation": "Vatican City covers only 0.44 square kilometers and is located within Rome, Italy."
+  },
+  {
+    "id": "geo-008",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which is the largest island in the world?",
+    "options": ["Borneo", "Madagascar", "Greenland", "Sumatra"],
+    "answer": "Greenland",
+    "explanation": "Greenland covers 2.166 million square kilometers, though most is covered in ice."
+  },
+  {
+    "id": "geo-009",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the deepest ocean trench?",
+    "options": ["Mariana Trench", "Tonga Trench", "Kuril-Kamchatka Trench", "Philippine Trench"],
+    "answer": "Mariana Trench",
+    "explanation": "The Mariana Trench reaches a depth of 11,034 meters at its deepest point, Challenger Deep."
+  },
+  {
+    "id": "geo-010",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country has the most islands?",
+    "options": ["Indonesia", "Philippines", "Norway", "Sweden"],
+    "answer": "Sweden",
+    "explanation": "Sweden has approximately 50,000 islands, more than any other country in the world."
+  },
+  {
+    "id": "geo-011",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the only landlocked country in South America?",
+    "options": ["Paraguay", "Bolivia", "Guyana", "Suriname"],
+    "answer": "Bolivia",
+    "explanation": "Bolivia lost its Pacific coastline to Chile in the War of the Pacific (1879-1884) and remains landlocked."
+  },
+  {
+    "id": "geo-012",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which river forms the border between India and Bangladesh?",
+    "options": ["Ganges", "Bramaputra", "Meghna", "Padma"],
+    "answer": "Padma",
+    "explanation": "The Padma River forms much of the border between Bangladesh and West Bengal in India."
+  },
+  {
+    "id": "geo-013",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the second-longest river in Asia?",
+    "options": ["Yellow River", "Mekong River", "Brahmaputra", "Yangtze"],
+    "answer": "Yellow River",
+    "explanation": "The Yellow River is 5,464 km long, making it Asia's second-longest after the Yangtze."
+  },
+  {
+    "id": "geo-014",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which desert is the largest in North Africa?",
+    "options": ["Kalahari", "Sahara", "Namib", "Atacama"],
+    "answer": "Sahara",
+    "explanation": "The Sahara Desert covers 9 million square kilometers across North Africa."
+  },
+  {
+    "id": "geo-015",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the highest peak in North America?",
+    "options": ["Mount Whitney", "Mount Elbert", "Denali", "Mount Rainier"],
+    "answer": "Denali",
+    "explanation": "Denali in Alaska stands at 6,190 meters, making it North America's tallest mountain."
+  },
+  {
+    "id": "geo-016",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which strait separates Spain from Morocco?",
+    "options": ["Strait of Gibraltar", "Strait of Sicily", "Strait of Dover", "Bering Strait"],
+    "answer": "Strait of Gibraltar",
+    "explanation": "The Strait of Gibraltar is only 14 km wide at its narrowest point between Europe and Africa."
+  },
+  {
+    "id": "geo-017",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest lake in the world?",
+    "options": ["Lake Superior", "Lake Victoria", "Caspian Sea", "Lake Baikal"],
+    "answer": "Caspian Sea",
+    "explanation": "The Caspian Sea is 371,000 square kilometers, technically classified as a sea but often called the world's largest lake."
+  },
+  {
+    "id": "geo-018",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which South American country is the largest by area?",
+    "options": ["Peru", "Colombia", "Brazil", "Argentina"],
+    "answer": "Brazil",
+    "explanation": "Brazil covers 8.5 million square kilometers, accounting for about half of South America's total area."
+  },
+  {
+    "id": "geo-019",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Australia?",
+    "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+    "answer": "Canberra",
+    "explanation": "Canberra was purpose-built as the capital city in 1913, chosen as a compromise between Sydney and Melbourne."
+  },
+  {
+    "id": "geo-020",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which African country has the most borders with other countries?",
+    "options": ["Nigeria", "South Africa", "Democratic Republic of Congo", "Kenya"],
+    "answer": "Democratic Republic of Congo",
+    "explanation": "The Democratic Republic of Congo shares borders with 9 countries, more than any other African nation."
+  },
+  {
+    "id": "geo-021",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the only landlocked country in Southeast Asia?",
+    "options": ["Thailand", "Laos", "Myanmar", "Cambodia"],
+    "answer": "Laos",
+    "explanation": "Laos is the only Southeast Asian country with no coastline, bordered by Thailand, China, Vietnam, and Cambodia."
+  },
+  {
+    "id": "geo-022",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which European country has the longest coastline?",
+    "options": ["France", "Germany", "Norway", "Greece"],
+    "answer": "Norway",
+    "explanation": "Norway's coastline, including islands and fjords, stretches over 25,000 km, longer than France's."
+  },
+  {
+    "id": "geo-023",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the highest point in Africa?",
+    "options": ["Mount Kenya", "Mount Kilimanjaro", "Mount Stanley", "Mount Speke"],
+    "answer": "Mount Kilimanjaro",
+    "explanation": "Mount Kilimanjaro in Tanzania stands at 5,895 meters, making it Africa's highest peak."
+  },
+  {
+    "id": "geo-024",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which Asian country has the longest land borders?",
+    "options": ["China", "Russia", "Kazakhstan", "Mongolia"],
+    "answer": "Russia",
+    "explanation": "Russia's land borders exceed 14,000 km, shared with 14 countries including Kazakhstan and Mongolia."
+  },
+  {
+    "id": "geo-025",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the lowest point on Earth's surface?",
+    "options": ["Mariana Trench", "Dead Sea", "Turpan Depression", "Jericho"],
+    "answer": "Mariana Trench",
+    "explanation": "The Mariana Trench's Challenger Deep at 10,994 meters below sea level is Earth's lowest known point."
+  },
+  {
+    "id": "geo-026",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is the world's largest by area?",
+    "options": ["Canada", "United States", "China", "Russia"],
+    "answer": "Russia",
+    "explanation": "Russia spans 17.1 million square kilometers across Eastern Europe and Asia."
+  },
+  {
+    "id": "geo-027",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the Great Barrier Reef composed of?",
+    "options": ["Coral polyps", "Seaweed", "Rock formations", "Sand banks"],
+    "answer": "Coral polyps",
+    "explanation": "The Great Barrier Reef is the world's largest coral reef system, made up of millions of coral polyps."
+  },
+  {
+    "id": "geo-028",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is entirely surrounded by another country?",
+    "options": ["Lesotho", "Vatican City", "Monaco", "Liechtenstein"],
+    "answer": "Lesotho",
+    "explanation": "Lesotho is completely surrounded by South Africa, making it the only country in this situation."
+  },
+  {
+    "id": "geo-029",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the widest waterfall in the world?",
+    "options": ["Niagara Falls", "Inga Falls", "Boyoma Falls", "Khone Falls"],
+    "answer": "Khone Falls",
+    "explanation": "Khone Falls in Laos is approximately 11 km wide, making it the world's widest waterfall."
+  },
+  {
+    "id": "geo-030",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which mountain is the highest outside of Asia?",
+    "options": ["Mount Kenya", "Mount Elbrus", "Mount Aconcagua", "Mont Blanc"],
+    "answer": "Mount Aconcagua",
+    "explanation": "Mount Aconcagua in Argentina stands at 6,961 meters, the highest mountain in the Americas."
+  },
+  {
+    "id": "geo-031",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the most populous country in Africa?",
+    "options": ["Egypt", "Nigeria", "Ethiopia", "Congo"],
+    "answer": "Nigeria",
+    "explanation": "Nigeria has over 220 million people, making it the most populous country on the African continent."
+  },
+  {
+    "id": "geo-032",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which European country has the most time zones?",
+    "options": ["France", "Spain", "United Kingdom", "Netherlands"],
+    "answer": "France",
+    "explanation": "France has 12 time zones due to its overseas territories spread across the Pacific, Atlantic, and Indian Oceans."
+  },
+  {
+    "id": "geo-033",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the oldest desert in the world?",
+    "options": ["Sahara", "Arabian Desert", "Namib Desert", "Atacama Desert"],
+    "answer": "Namib Desert",
+    "explanation": "The Namib Desert in southern Africa has existed for at least 80 million years, making it the world's oldest."
+  },
+  {
+    "id": "geo-034",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which sea is the saltiest body of water on Earth?",
+    "options": ["Mediterranean Sea", "Dead Sea", "Red Sea", "Baltic Sea"],
+    "answer": "Dead Sea",
+    "explanation": "The Dead Sea has a salinity of about 34%, nearly 10 times saltier than the ocean."
+  },
+  {
+    "id": "geo-035",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the driest place on Earth?",
+    "options": ["Atacama Desert", "Sahara Desert", "Death Valley", "Atacama-Sechura Desert"],
+    "answer": "Atacama Desert",
+    "explanation": "The Atacama Desert in Chile receives less than 1mm of rainfall annually in some areas."
+  },
+  {
+    "id": "geo-036",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country has the most active volcanoes?",
+    "options": ["Iceland", "Philippines", "Indonesia", "Japan"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia has approximately 130 active volcanoes, the most of any country in the world."
+  },
+  {
+    "id": "geo-037",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the most populated city in the world?",
+    "options": ["New York", "Tokyo", "Shanghai", "Delhi"],
+    "answer": "Tokyo",
+    "explanation": "Tokyo metropolitan area has over 37 million people, making it the world's most populous urban area."
+  },
+  {
+    "id": "geo-038",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which Asian country is an archipelago with over 17,000 islands?",
+    "options": ["Malaysia", "Thailand", "Philippines", "Indonesia"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia is the world's largest archipelago, stretching over 5,000 km with 17,508 named islands."
+  },
+  {
+    "id": "geo-039",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Kazakhstan?",
+    "options": ["Almaty", "Astana", "Shymkent", "Karaganda"],
+    "answer": "Astana",
+    "explanation": "Astana became the capital in 1997, replacing Almaty. It's one of the world's newest planned capitals."
+  },
+  {
+    "id": "geo-040",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which African lake is the deepest?",
+    "options": ["Lake Victoria", "Lake Tanganyika", "Lake Malawi", "Lake Chad"],
+    "answer": "Lake Tanganyika",
+    "explanation": "Lake Tanganyika reaches depths of 1,470 meters, making it Africa's deepest lake and the world's second-deepest freshwater lake."
+  },
+  {
+    "id": "geo-041",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "How many countries border the Mediterranean Sea?",
+    "options": ["18", "21", "25", "30"],
+    "answer": "21",
+    "explanation": "21 countries have coastlines on the Mediterranean Sea, spanning Europe, Asia, and Africa."
+  },
+  {
+    "id": "geo-042",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which peninsula is the largest in Europe?",
+    "options": ["Iberian Peninsula", "Scandinavian Peninsula", "Balkan Peninsula", "Italian Peninsula"],
+    "answer": "Scandinavian Peninsula",
+    "explanation": "The Scandinavian Peninsula covers approximately 1.5 million square kilometers, including Norway and Sweden."
+  },
+  {
+    "id": "geo-043",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of New Zealand?",
+    "options": ["Auckland", "Christchurch", "Wellington", "Dunedin"],
+    "answer": "Wellington",
+    "explanation": "Wellington is New Zealand's capital city, located at the southern tip of the North Island."
+  },
+  {
+    "id": "geo-044",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country has the most lakes?",
+    "options": ["Russia", "Canada", "Finland", "Sweden"],
+    "answer": "Canada",
+    "explanation": "Canada has over 31,000 lakes, more than any other country, covering about 9% of its total area."
+  },
+  {
+    "id": "geo-045",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the second-highest mountain in the world?",
+    "options": ["Kangchenjunga", "Lhotse", "Makalu", "K2"],
+    "answer": "K2",
+    "explanation": "K2, standing at 8,611 meters, is the second-highest mountain in the world after Mount Everest."
+  },
+  {
+    "id": "geo-046",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which continent has no active volcanoes?",
+    "options": ["Antarctica", "Australia", "Europe", "South America"],
+    "answer": "Australia",
+    "explanation": "Australia has no active volcanoes, though it has numerous extinct volcanic formations."
+  },
+  {
+    "id": "geo-047",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest rainforest in the world?",
+    "options": ["Congo Rainforest", "Southeast Asian Rainforest", "Amazon Rainforest", "New Guinea Rainforest"],
+    "answer": "Amazon Rainforest",
+    "explanation": "The Amazon Rainforest covers approximately 5.5 million square kilometers across South America."
+  },
+  {
+    "id": "geo-048",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which European capital is on two continents?",
+    "options": ["Athens", "Istanbul", "Moscow", "Ankara"],
+    "answer": "Istanbul",
+    "explanation": "Istanbul spans the Bosporus Strait, with part in Europe and part in Asia Minor."
+  },
+  {
+    "id": "geo-049",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the third-longest river in the world?",
+    "options": ["Yangtze", "Mississippi-Missouri", "Yenisei", "Lena"],
+    "answer": "Yangtze",
+    "explanation": "The Yangtze River in China is approximately 6,300 km long, making it the world's third-longest."
+  },
+  {
+    "id": "geo-050",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which ocean is the coldest?",
+    "options": ["Arctic Ocean", "Southern Ocean", "North Atlantic Ocean", "Bering Sea"],
+    "answer": "Southern Ocean",
+    "explanation": "The Southern Ocean surrounding Antarctica is the coldest ocean, with average temperatures below 0°C."
+  },
+  {
+    "id": "geo-051",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Brazil?",
+    "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+    "answer": "Brasília",
+    "explanation": "Brasília was built as a purpose-built capital in the interior in 1960 to promote inland development."
+  },
+  {
+    "id": "geo-052",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which African country is located on the equator?",
+    "options": ["Kenya", "Congo", "Gabon", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "Kenya, Congo (both), and Gabon all straddle the equator in Africa."
+  },
+  {
+    "id": "geo-053",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the coldest inhabited place on Earth?",
+    "options": ["Siberia, Russia", "Oymyakon, Russia", "Antarctica", "Greenland"],
+    "answer": "Oymyakon, Russia",
+    "explanation": "Oymyakon in northeastern Siberia recorded a temperature of -67.7°C, making it one of the coldest inhabited settlements."
+  },
+  {
+    "id": "geo-054",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is known as the Land of a Thousand Lakes?",
+    "options": ["Norway", "Canada", "Finland", "Sweden"],
+    "answer": "Finland",
+    "explanation": "Finland has approximately 188,000 lakes, earning its nickname as the 'Land of a Thousand Lakes.'"
+  },
+  {
+    "id": "geo-055",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the only Asian country that borders the Atlantic Ocean?",
+    "options": ["Russia", "Turkey", "Azerbaijan", "None"],
+    "answer": "None",
+    "explanation": "No Asian country borders the Atlantic Ocean. Russia borders the Arctic Ocean, not the Atlantic."
+  },
+  {
+    "id": "geo-056",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is the highest in the world in terms of average elevation?",
+    "options": ["Tibet", "Nepal", "Bhutan", "Bolivia"],
+    "answer": "Bolivia",
+    "explanation": "Bolivia has an average elevation of 3,640 meters, the highest of any independent nation."
+  },
+  {
+    "id": "geo-057",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which US state is the largest by area?",
+    "options": ["Texas", "Montana", "Alaska", "California"],
+    "answer": "Alaska",
+    "explanation": "Alaska covers 1.73 million square kilometers, making it the largest US state by far."
+  },
+  {
+    "id": "geo-058",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of South Africa?",
+    "options": ["Johannesburg", "Cape Town", "Pretoria", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "South Africa has three capitals: Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial)."
+  },
+  {
+    "id": "geo-059",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which Asian mountain range forms a natural border between continents?",
+    "options": ["Caucasus Mountains", "Ural Mountains", "Hindu Kush", "Pamir Mountains"],
+    "answer": "Ural Mountains",
+    "explanation": "The Ural Mountains traditionally mark the boundary between Europe and Asia."
+  },
+  {
+    "id": "geo-060",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the longest river in Europe?",
+    "options": ["Danube", "Rhine", "Volga", "Loire"],
+    "answer": "Volga",
+    "explanation": "The Volga River in Russia is approximately 3,530 km long, making it Europe's longest river."
+  },
+  {
+    "id": "geo-061",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which African country is the most populous?",
+    "options": ["Egypt", "Ethiopia", "Nigeria", "Kenya"],
+    "answer": "Nigeria",
+    "explanation": "Nigeria has a population exceeding 220 million people, more than any other African nation."
+  },
+  {
+    "id": "geo-062",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Switzerland?",
+    "options": ["Zurich", "Geneva", "Bern", "Basel"],
+    "answer": "Bern",
+    "explanation": "Bern is the capital of Switzerland, though Zurich and Geneva are larger cities."
+  },
+  {
+    "id": "geo-063",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country has the most natural UNESCO World Heritage Sites?",
+    "options": ["China", "Italy", "Spain", "Germany"],
+    "answer": "China",
+    "explanation": "China has 57 UNESCO World Heritage Sites, more than any other country."
+  },
+  {
+    "id": "geo-064",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest landlocked country in the world?",
+    "options": ["Kazakhstan", "Mongolia", "Chad", "Niger"],
+    "answer": "Kazakhstan",
+    "explanation": "Kazakhstan covers 2.72 million square kilometers and is the largest landlocked country."
+  },
+  {
+    "id": "geo-065",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is often called the 'Land of Fire and Ice'?",
+    "options": ["Norway", "Greenland", "Iceland", "Antarctica"],
+    "answer": "Iceland",
+    "explanation": "Iceland earned this nickname due to its glaciers (ice) and active volcanoes (fire)."
+  },
+  {
+    "id": "geo-066",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the second-largest country in Africa?",
+    "options": ["Kenya", "Chad", "Democratic Republic of Congo", "South Africa"],
+    "answer": "Democratic Republic of Congo",
+    "explanation": "The DRC covers 2.34 million square kilometers, making it Africa's second-largest country after Algeria."
+  },
+  {
+    "id": "geo-067",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which African country is also a desert island nation?",
+    "options": ["Cape Verde", "Mauritius", "Madagascar", "Seychelles"],
+    "answer": "Cape Verde",
+    "explanation": "Cape Verde is an island nation off West Africa with an arid desert climate."
+  },
+  {
+    "id": "geo-068",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Turkey?",
+    "options": ["Istanbul", "Ankara", "Izmir", "Antalya"],
+    "answer": "Ankara",
+    "explanation": "Ankara became Turkey's capital in 1923, replacing Istanbul (formerly Constantinople)."
+  },
+  {
+    "id": "geo-069",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which Central Asian country was once the capital of the Soviet Union?",
+    "options": ["Kazakhstan", "Uzbekistan", "Tajikistan", "Turkmenistan"],
+    "answer": "Uzbekistan",
+    "explanation": "Samarkand and Bukhara in Uzbekistan were important historical centers, though never formal Soviet capitals."
+  },
+  {
+    "id": "geo-070",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the most sparsely populated continent?",
+    "options": ["Asia", "South America", "Africa", "Antarctica"],
+    "answer": "Antarctica",
+    "explanation": "Antarctica has no permanent indigenous population, only temporary research stations."
+  },
+  {
+    "id": "geo-071",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which South American country is the longest from north to south?",
+    "options": ["Argentina", "Brazil", "Peru", "Chile"],
+    "answer": "Chile",
+    "explanation": "Chile stretches 4,270 km from north to south, making it the world's longest north-south country."
+  },
+  {
+    "id": "geo-072",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Kyrgyzstan?",
+    "options": ["Dushanbe", "Bishkek", "Ashgabat", "Tashkent"],
+    "answer": "Bishkek",
+    "explanation": "Bishkek is the capital and largest city of Kyrgyzstan, located in the north-central part of the country."
+  },
+  {
+    "id": "geo-073",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is home to the world's largest untouched rainforest?",
+    "options": ["Indonesia", "Peru", "Brazil", "Congo"],
+    "answer": "Brazil",
+    "explanation": "The Amazon Rainforest, primarily in Brazil, is the world's largest untouched rainforest."
+  },
+  {
+    "id": "geo-074",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Mexico?",
+    "options": ["Cancun", "Guadalajara", "Mexico City", "Monterrey"],
+    "answer": "Mexico City",
+    "explanation": "Mexico City is the capital and largest city of Mexico, built on the site of the ancient Aztec capital Tenochtitlan."
+  },
+  {
+    "id": "geo-075",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which European country is the least populated?",
+    "options": ["Vatican City", "Liechtenstein", "Malta", "Cyprus"],
+    "answer": "Vatican City",
+    "explanation": "Vatican City has only about 800 residents, making it Europe's least populated country."
+  },
+  {
+    "id": "geo-076",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Indonesia?",
+    "options": ["Surabaya", "Bandung", "Jakarta", "Medan"],
+    "answer": "Jakarta",
+    "explanation": "Jakarta is the capital and largest city of Indonesia, located on the island of Java."
+  },
+  {
+    "id": "geo-077",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which body of water separates the United Kingdom from France?",
+    "options": ["Irish Sea", "North Sea", "English Channel", "Celtic Sea"],
+    "answer": "English Channel",
+    "explanation": "The English Channel is only 33 km wide at its narrowest point between Dover and Calais."
+  },
+  {
+    "id": "geo-078",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of the Philippines?",
+    "options": ["Cebu", "Davao", "Manila", "Quezon City"],
+    "answer": "Manila",
+    "explanation": "Manila is the capital of the Philippines, located on the island of Luzon."
+  },
+  {
+    "id": "geo-079",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which Asian country is mostly covered by forest?",
+    "options": ["Malaysia", "Brunei", "Laos", "Papua New Guinea"],
+    "answer": "Laos",
+    "explanation": "Laos is approximately 80% covered by forests, making it one of the most forested nations."
+  },
+  {
+    "id": "geo-080",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Vietnam?",
+    "options": ["Ho Chi Minh City", "Da Nang", "Hanoi", "Can Tho"],
+    "answer": "Hanoi",
+    "explanation": "Hanoi is the capital of Vietnam, located in the north on the Red River."
+  },
+  {
+    "id": "geo-081",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country contains the Panama Canal?",
+    "options": ["Costa Rica", "Colombia", "Panama", "Nicaragua"],
+    "answer": "Panama",
+    "explanation": "The Panama Canal connects the Atlantic and Pacific Oceans through Central America."
+  },
+  {
+    "id": "geo-082",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Thailand?",
+    "options": ["Chiang Mai", "Phuket", "Bangkok", "Pattaya"],
+    "answer": "Bangkok",
+    "explanation": "Bangkok is the capital and largest city of Thailand, located on the Chao Phraya River."
+  },
+  {
+    "id": "geo-083",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country has the world's longest border?",
+    "options": ["Russia", "Kazakhstan", "Canada", "United States"],
+    "answer": "Canada",
+    "explanation": "Canada's border with the United States exceeds 8,890 km, the world's longest international border."
+  },
+  {
+    "id": "geo-084",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Myanmar?",
+    "options": ["Yangon", "Mandalay", "Naypyidaw", "Mawlamyine"],
+    "answer": "Naypyidaw",
+    "explanation": "Naypyidaw became the capital in 2006, replacing Yangon, the former capital and largest city."
+  },
+  {
+    "id": "geo-085",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which mountain range is the longest in the world?",
+    "options": ["Andes", "Rocky Mountains", "Mid-Ocean Ridge", "Himalayas"],
+    "answer": "Mid-Ocean Ridge",
+    "explanation": "The underwater Mid-Ocean Ridge system exceeds 65,000 km, longer than any surface mountain range."
+  },
+  {
+    "id": "geo-086",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Sri Lanka?",
+    "options": ["Colombo", "Kandy", "Colombo and Sri Jayawardanapura Kotte", "Galle"],
+    "answer": "Colombo and Sri Jayawardanapura Kotte",
+    "explanation": "Sri Lanka has two capitals: Colombo (commercial) and Sri Jayawardanapura Kotte (administrative)."
+  },
+  {
+    "id": "geo-087",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which African country is also known as the 'Pearl of Africa'?",
+    "options": ["Tanzania", "Kenya", "Uganda", "Rwanda"],
+    "answer": "Uganda",
+    "explanation": "Uganda is called the 'Pearl of Africa' due to its natural beauty and scenic landscapes."
+  },
+  {
+    "id": "geo-088",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Pakistan?",
+    "options": ["Karachi", "Lahore", "Islamabad", "Peshawar"],
+    "answer": "Islamabad",
+    "explanation": "Islamabad is the capital of Pakistan, built as a planned city in the 1960s."
+  },
+  {
+    "id": "geo-089",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which US state is geographically furthest west?",
+    "options": ["California", "Oregon", "Alaska", "Hawaii"],
+    "answer": "Alaska",
+    "explanation": "Alaska extends further west than Hawaii when including its Aleutian Islands."
+  },
+  {
+    "id": "geo-090",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Bangladesh?",
+    "options": ["Chittagong", "Khulna", "Dhaka", "Sylhet"],
+    "answer": "Dhaka",
+    "explanation": "Dhaka is the capital and largest city of Bangladesh, located on the Buriganga River."
+  },
+  {
+    "id": "geo-091",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is the world's leading producer of vanilla?",
+    "options": ["Madagascar", "Mexico", "Tahiti", "Indonesia"],
+    "answer": "Madagascar",
+    "explanation": "Madagascar produces approximately 80% of the world's vanilla supply."
+  },
+  {
+    "id": "geo-092",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Nepal?",
+    "options": ["Pokhara", "Kathmandu", "Panauti", "Lalitpur"],
+    "answer": "Kathmandu",
+    "explanation": "Kathmandu is the capital and largest city of Nepal, located in the Kathmandu Valley."
+  },
+  {
+    "id": "geo-093",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is the world's leading oil producer?",
+    "options": ["Russia", "United States", "Saudi Arabia", "Iraq"],
+    "answer": "United States",
+    "explanation": "The United States has become the world's largest oil producer in recent years."
+  },
+  {
+    "id": "geo-094",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Colombia?",
+    "options": ["Medellín", "Cali", "Bogotá", "Barranquilla"],
+    "answer": "Bogotá",
+    "explanation": "Bogotá is the capital and largest city of Colombia, located in the Andes at high elevation."
+  },
+  {
+    "id": "geo-095",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country has the most mountains over 7,000 meters?",
+    "options": ["China", "Nepal", "Pakistan", "Peru"],
+    "answer": "China",
+    "explanation": "China has numerous peaks exceeding 7,000 meters, more than any other country."
+  },
+  {
+    "id": "geo-096",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Venezuela?",
+    "options": ["Maracaibo", "Valencia", "Caracas", "Mérida"],
+    "answer": "Caracas",
+    "explanation": "Caracas is the capital and largest city of Venezuela, located on the Caribbean coast."
+  },
+  {
+    "id": "geo-097",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is home to the Sahara Desert?",
+    "options": ["Egypt", "Algeria", "Morocco", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "The Sahara Desert spans multiple North African countries including Egypt, Algeria, and Morocco."
+  },
+  {
+    "id": "geo-098",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Ecuador?",
+    "options": ["Guayaquil", "Cuenca", "Quito", "Ambato"],
+    "answer": "Quito",
+    "explanation": "Quito is the capital of Ecuador, located high in the Andes mountains."
+  },
+  {
+    "id": "geo-099",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is the world's largest producer of tin?",
+    "options": ["China", "Indonesia", "Bolivia", "Peru"],
+    "answer": "China",
+    "explanation": "China is the world's leading tin producer, accounting for about 40% of global production."
+  },
+  {
+    "id": "geo-100",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Paraguay?",
+    "options": ["Asunción", "Encarnación", "Ciudad del Este", "Villarrica"],
+    "answer": "Asunción",
+    "explanation": "Asunción is the capital and largest city of Paraguay, located on the Paraguay River."
+  }
+]
