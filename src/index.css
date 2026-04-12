@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  background: #0f172a;
+  color: #f1f5f9;
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  /* Prevent text size adjustment on iOS after orientation change */
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Hide scrollbar on nav tab row (mobile) */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Improve tap highlight on iOS */
+button { -webkit-tap-highlight-color: transparent; }
+
+/* Prevent pull-to-refresh fighting with scroll on mobile */
+html { overscroll-behavior: none; }
