@@ -1,9 +1,10 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, useEffect } from 'react'
 import { useDifficulty } from '../context/DifficultyContext'
 import { getCountriesByDifficulty } from '../data/countries'
 import { sample, formatPop } from '../utils/quiz'
 
 function makeQ(pool) {
+  if (!pool || pool.length < 2) return { a: {}, b: {}, answer: '', options: [] }
   const [a, b] = sample(pool, 2)
   return { a, b, answer: a.population > b.population ? a.name : b.name, options: [a.name, b.name] }
 }
@@ -19,14 +20,27 @@ function persist(isCorrect) {
 
 export default function PopulationQuiz() {
   const { difficulty } = useDifficulty()
-  const pool = getCountriesByDifficulty(difficulty)
+  const [pool, setPool] = useState([])
+  const [loading, setLoading] = useState(true)
 
-  const [question, setQuestion] = useState(() => makeQ(pool))
+  const [question, setQuestion] = useState({ a: {}, b: {}, answer: '', options: [] })
   const [selected, setSelected] = useState(null)
   const [answered, setAnswered] = useState(false)
   const [score, setScore]       = useState({ correct: 0, total: 0 })
   const poolRef = useRef(pool)
   poolRef.current = pool
+
+  // Load countries data
+  useEffect(() => {
+    const load = async () => {
+      setLoading(true)
+      const countries = await getCountriesByDifficulty(difficulty)
+      setPool(countries)
+      setQuestion(makeQ(countries))
+      setLoading(false)
+    }
+    load()
+  }, [difficulty])
 
   function pick(name) {
     if (answered) return
@@ -40,6 +54,14 @@ export default function PopulationQuiz() {
       setSelected(null)
       setAnswered(false)
     }, 1600)
+  }
+
+  if (loading) {
+    return (
+      <div className="max-w-2xl mx-auto w-full px-1 py-8 text-center">
+        <div className="text-slate-400">Loading countries...</div>
+      </div>
+    )
   }
 
   const pct = score.total > 0 ? Math.round((score.correct / score.total) * 100) : null

@@ -11,6 +11,13 @@ body {
   margin: 0;
   /* Prevent text size adjustment on iOS after orientation change */
   -webkit-text-size-adjust: 100%;
+  /* Support safe area insets for notched devices */
+  padding: max(0px, env(safe-area-inset-top)) max(0px, env(safe-area-inset-right)) max(0px, env(safe-area-inset-bottom)) max(0px, env(safe-area-inset-left));
+}
+
+html {
+  /* Prevent pull-to-refresh fighting with scroll on mobile */
+  overscroll-behavior: none;
 }
 
 /* Hide scrollbar on nav tab row (mobile) */
@@ -20,5 +27,87 @@ body {
 /* Improve tap highlight on iOS */
 button { -webkit-tap-highlight-color: transparent; }
 
-/* Prevent pull-to-refresh fighting with scroll on mobile */
-html { overscroll-behavior: none; }
+/* ───────────────────────────────────────────── */
+/* Quiz Card Animations */
+/* ───────────────────────────────────────────── */
+
+/* Green pulse animation for correct answers */
+@keyframes pulse-green {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.3);
+  }
+  50% {
+    opacity: 0.9;
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(34, 197, 94, 0);
+  }
+}
+
+@keyframes pulse-green-scale {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+.animate-pulse-green {
+  animation: pulse-green 0.6s ease-out, pulse-green-scale 0.6s ease-out;
+}
+
+/* Red shake animation for wrong answers */
+@keyframes shake-red {
+  0%, 100% {
+    transform: translateX(0);
+    background-color: rgba(30, 41, 59, 1);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-4px);
+    background-color: rgba(127, 29, 29, 0.2);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(4px);
+    background-color: rgba(127, 29, 29, 0.2);
+  }
+}
+
+.animate-shake-red {
+  animation: shake-red 0.6s ease-in-out;
+}
+
+/* Loading spinner */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Better focus states for accessibility */
+button:focus-visible {
+  outline: 2px solid #06b6d4;
+  outline-offset: 2px;
+}
+
+/* Responsive typography */
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; }
+  h3 { font-size: 1.1rem; }
+}

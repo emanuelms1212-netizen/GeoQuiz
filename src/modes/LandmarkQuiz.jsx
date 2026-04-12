@@ -1,3 +1,4 @@
+import { useEffect, useState, useRef } from 'react'
 import { useDifficulty } from '../context/DifficultyContext'
 import { getCountriesByDifficulty, getLandmarksByDifficulty } from '../data/countries'
 import { useQuizMode } from '../hooks/useQuizMode'
@@ -5,6 +6,9 @@ import QuizCard from '../components/QuizCard'
 import { sample, shuffle } from '../utils/quiz'
 
 function makeQ(countryPool, landmarkPool) {
+  if (!countryPool || !landmarkPool || landmarkPool.length === 0) {
+    return { landmark: '', answer: '', aliases: [], options: [] }
+  }
   const item   = sample(landmarkPool)[0]
   const wrongs = sample(countryPool.filter(c => c.name !== item.country), 3).map(c => c.name)
   return {
@@ -17,10 +21,40 @@ function makeQ(countryPool, landmarkPool) {
 
 export default function LandmarkQuiz() {
   const { difficulty } = useDifficulty()
-  const countryPool   = getCountriesByDifficulty(difficulty)
-  const landmarkPool  = getLandmarksByDifficulty(difficulty)
+  const [countryPool, setCountryPool] = useState([])
+  const [landmarkPool, setLandmarkPool] = useState([])
+  const [loading, setLoading] = useState(true)
+  const countryPoolRef = useRef(countryPool)
+  const landmarkPoolRef = useRef(landmarkPool)
+  countryPoolRef.current = countryPool
+  landmarkPoolRef.current = landmarkPool
+
+  // Load countries and landmarks data
+  useEffect(() => {
+    const load = async () => {
+      setLoading(true)
+      const countries = await getCountriesByDifficulty(difficulty)
+      const landmarks = await getLandmarksByDifficulty(difficulty)
+      setCountryPool(countries)
+      setLandmarkPool(landmarks)
+      setLoading(false)
+    }
+    load()
+  }, [difficulty])
+
   const { question, selected, answered, score, handleAnswer, handleHardResult } =
-    useQuizMode(() => makeQ(countryPool, landmarkPool), 'landmark')
+    useQuizMode(
+      () => makeQ(countryPoolRef.current, landmarkPoolRef.current),
+      'landmark'
+    )
+
+  if (loading) {
+    return (
+      <div className="max-w-2xl mx-auto w-full px-1 py-8 text-center">
+        <div className="text-slate-400">Loading landmarks...</div>
+      </div>
+    )
+  }
 
   return (
     <QuizCard

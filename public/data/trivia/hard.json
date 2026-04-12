@@ -1,0 +1,362 @@
+[
+  {
+    "id": "hard_1",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Burkina Faso?",
+    "options": ["Ouagadougou", "Bamako", "Niamey", "Lomé"],
+    "answer": "Ouagadougou",
+    "explanation": "Ouagadougou has been the capital since 1960 and is the country's largest city with over 2 million inhabitants.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_2",
+    "difficulty": "hard",
+    "prompt": "Which country has the longest land border?",
+    "options": ["China", "Russia", "Brazil", "India"],
+    "answer": "China",
+    "explanation": "China has a total land border of approximately 22,457 km, longer than any other country in the world.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_3",
+    "difficulty": "hard",
+    "prompt": "What is the smallest country in Africa?",
+    "options": ["Seychelles", "São Tomé and Príncipe", "Comoros", "Djibouti"],
+    "answer": "Seychelles",
+    "explanation": "Seychelles is an island nation with an area of 455 square kilometers, the smallest country by area in Africa.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_4",
+    "difficulty": "hard",
+    "prompt": "Which country is home to the Danakil Depression, one of the hottest places on Earth?",
+    "options": ["Ethiopia", "Eritrea", "Djibouti", "Somalia"],
+    "answer": "Ethiopia",
+    "explanation": "The Danakil Depression in Ethiopia is the lowest point in Africa at 125 meters below sea level, with temperatures exceeding 50°C.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_5",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Kazakhstan?",
+    "options": ["Astana", "Almaty", "Shymkent", "Aktobe"],
+    "answer": "Astana",
+    "explanation": "Astana became the capital in 1997, replacing Almaty. Also known as Nur-Sultan from 2019-2022, it's a modern planned city.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_6",
+    "difficulty": "hard",
+    "prompt": "Which two countries share the longest international border?",
+    "options": ["Canada and USA", "Russia and China", "Russia and Kazakhstan", "Chile and Argentina"],
+    "answer": "Canada and USA",
+    "explanation": "The Canada-US border is 8,893 km long, the longest international border between two countries.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "hard_7",
+    "difficulty": "hard",
+    "prompt": "What is the only country in the world named after a woman?",
+    "options": ["Saint Lucia", "Grenada", "Dominica", "Barbados"],
+    "answer": "Saint Lucia",
+    "explanation": "Saint Lucia is named after Saint Lucy of Syracuse, a Christian martyr, making it unique in being named after a woman.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "hard_8",
+    "difficulty": "hard",
+    "prompt": "Which sea has no coastline?",
+    "options": ["Sargasso Sea", "Arabian Sea", "Coral Sea", "Andaman Sea"],
+    "answer": "Sargasso Sea",
+    "explanation": "The Sargasso Sea is a region of the North Atlantic Ocean with no land borders, bounded by ocean currents instead.",
+    "continentTags": []
+  },
+  {
+    "id": "hard_9",
+    "difficulty": "hard",
+    "prompt": "How many countries are in the Caribbean?",
+    "options": ["13", "20", "15", "9"],
+    "answer": "13",
+    "explanation": "The Caribbean Community (CARICOM) has 13 full member states, plus several associate members.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "hard_10",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Timor-Leste (East Timor)?",
+    "options": ["Dili", "Kupang", "Maliana", "Baucau"],
+    "answer": "Dili",
+    "explanation": "Dili is the capital of Timor-Leste and one of Southeast Asia's most fragile states, gaining independence in 2002.",
+    "continentTags": ["Oceania", "Asia"]
+  },
+  {
+    "id": "hard_11",
+    "difficulty": "hard",
+    "prompt": "Which country has the most pyramids in the world?",
+    "options": ["Sudan", "Egypt", "Mexico", "Peru"],
+    "answer": "Sudan",
+    "explanation": "Sudan has approximately 220 pyramids, significantly more than Egypt's 120, mostly from the Nubian Kingdom period.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_12",
+    "difficulty": "hard",
+    "prompt": "What is the only country that is also a continent?",
+    "options": ["Australia", "Greenland", "Antarctica", "Iceland"],
+    "answer": "Australia",
+    "explanation": "Australia is unique as both a country and a continent, encompassing the entire Australasian landmass.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "hard_13",
+    "difficulty": "hard",
+    "prompt": "Which country has the largest exclusive economic zone (EEZ)?",
+    "options": ["France", "United States", "Australia", "Russia"],
+    "answer": "France",
+    "explanation": "France has the largest EEZ at 11.7 million square kilometers, due to its overseas territories worldwide.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "hard_14",
+    "difficulty": "hard",
+    "prompt": "What is the world's oldest desert?",
+    "options": ["Namib Desert", "Sahara", "Atacama", "Arabian"],
+    "answer": "Namib Desert",
+    "explanation": "The Namib Desert in southern Africa is approximately 80 million years old, making it the world's oldest desert.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_15",
+    "difficulty": "hard",
+    "prompt": "Which country straddles the most climate zones?",
+    "options": ["Russia", "China", "Canada", "Brazil"],
+    "answer": "Russia",
+    "explanation": "Russia spans 11 climate zones due to its vast territory from arctic tundra to temperate forests.",
+    "continentTags": ["Europe", "Asia"]
+  },
+  {
+    "id": "hard_16",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Kyrgyzstan?",
+    "options": ["Bishkek", "Dushanbe", "Ashgabat", "Tashkent"],
+    "answer": "Bishkek",
+    "explanation": "Bishkek is the capital and largest city of Kyrgyzstan, located in the northern part of the country.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_17",
+    "difficulty": "hard",
+    "prompt": "Which African country has the most languages spoken within its borders?",
+    "options": ["Nigeria", "Cameroon", "DR Congo", "Ethiopia"],
+    "answer": "Nigeria",
+    "explanation": "Nigeria has over 500 languages spoken, more than any other African country, reflecting its ethnic diversity.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_18",
+    "difficulty": "hard",
+    "prompt": "The Bosporus Strait is located in which country?",
+    "options": ["Turkey", "Greece", "Bulgaria", "Romania"],
+    "answer": "Turkey",
+    "explanation": "The Bosporus Strait connects the Black Sea to the Sea of Marmara and separates Europe from Asia in Turkey.",
+    "continentTags": ["Europe", "Asia"]
+  },
+  {
+    "id": "hard_19",
+    "difficulty": "hard",
+    "prompt": "What percentage of the world's freshwater is frozen in glaciers and ice caps?",
+    "options": ["69%", "59%", "79%", "49%"],
+    "answer": "69%",
+    "explanation": "Approximately 69% of Earth's fresh water is locked in ice caps and glaciers, with the Antarctic ice sheet being the largest.",
+    "continentTags": []
+  },
+  {
+    "id": "hard_20",
+    "difficulty": "hard",
+    "prompt": "Which country is home to the most active volcanoes?",
+    "options": ["Indonesia", "Japan", "United States", "Philippines"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia has the most volcanoes of any country, with about 130 active volcanoes, due to its location on the Pacific Ring of Fire.",
+    "continentTags": ["Asia", "Oceania"]
+  },
+  {
+    "id": "hard_21",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Mauritania?",
+    "options": ["Nouakchott", "Dakar", "Bamako", "Conakry"],
+    "answer": "Nouakchott",
+    "explanation": "Nouakchott is the capital of Mauritania and its largest city, located on the Atlantic coast.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_22",
+    "difficulty": "hard",
+    "prompt": "Which country has the lowest point in Africa (Lake Assal)?",
+    "options": ["Djibouti", "Eritrea", "Ethiopia", "Somalia"],
+    "answer": "Djibouti",
+    "explanation": "Lake Assal in Djibouti is 155 meters below sea level, the lowest point in Africa and second-lowest on Earth.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_23",
+    "difficulty": "hard",
+    "prompt": "What is the name of the deepest point in the ocean?",
+    "options": ["Challenger Deep", "Mariana Trench", "Puerto Rico Trench", "Java Trench"],
+    "answer": "Challenger Deep",
+    "explanation": "Challenger Deep in the Mariana Trench is 10,994 meters below sea level, the deepest point in any ocean.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "hard_24",
+    "difficulty": "hard",
+    "prompt": "In which country is the Sundarbans, the world's largest mangrove forest?",
+    "options": ["Bangladesh", "India", "Indonesia", "Myanmar"],
+    "answer": "Bangladesh",
+    "explanation": "The Sundarbans spans between Bangladesh and India, with about 60% in Bangladesh, covering 10,000 square kilometers.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_25",
+    "difficulty": "hard",
+    "prompt": "What is the only country that has a Bible on its flag?",
+    "options": ["Dominican Republic", "Vatican City", "Israel", "El Salvador"],
+    "answer": "Dominican Republic",
+    "explanation": "The Dominican Republic's flag features a centered white cross, symbolizing Christianity and the Bible's significance.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "hard_26",
+    "difficulty": "hard",
+    "prompt": "Which country has the most borders with other countries?",
+    "options": ["China", "Russia", "Brazil", "Germany"],
+    "answer": "China",
+    "explanation": "China shares land borders with 14 countries, the most of any country in the world.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_27",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Papua New Guinea?",
+    "options": ["Port Moresby", "Honiara", "Suva", "Apia"],
+    "answer": "Port Moresby",
+    "explanation": "Port Moresby is the capital and largest city of Papua New Guinea, located on the southern coast.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "hard_28",
+    "difficulty": "hard",
+    "prompt": "Which ocean current keeps Western Europe warmer than its latitude would suggest?",
+    "options": ["Gulf Stream", "North Atlantic Drift", "Labrador Current", "Canary Current"],
+    "answer": "Gulf Stream",
+    "explanation": "The Gulf Stream, part of the Atlantic Meridional Overturning Circulation, brings warm water northward, making Western Europe unusually warm.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "hard_29",
+    "difficulty": "hard",
+    "prompt": "What is the world's newest country (gained independence in 2011)?",
+    "options": ["South Sudan", "Kosovo", "East Timor", "Montenegro"],
+    "answer": "South Sudan",
+    "explanation": "South Sudan became the world's youngest country when it separated from Sudan on July 9, 2011.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_30",
+    "difficulty": "hard",
+    "prompt": "Which country has the highest capital city in the world?",
+    "options": ["Bolivia", "Peru", "Ecuador", "Colombia"],
+    "answer": "Bolivia",
+    "explanation": "La Paz, Bolivia is the highest capital city at 3,648 meters above sea level, with Sucre serving as the constitutional capital.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "hard_31",
+    "difficulty": "hard",
+    "prompt": "What is the currency of South Africa?",
+    "options": ["Rand", "Shilling", "Kwacha", "Naira"],
+    "answer": "Rand",
+    "explanation": "The South African Rand (ZAR) is the official currency of South Africa, subdivided into 100 cents.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "hard_32",
+    "difficulty": "hard",
+    "prompt": "The Atacama Desert spans primarily through which two countries?",
+    "options": ["Chile and Peru", "Argentina and Chile", "Peru and Bolivia", "Chile and Bolivia"],
+    "answer": "Chile and Peru",
+    "explanation": "The Atacama Desert is found primarily in Chile with a portion extending into southern Peru.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "hard_33",
+    "difficulty": "hard",
+    "prompt": "Which country has the most earthquakes per year?",
+    "options": ["Japan", "Indonesia", "Chile", "Turkey"],
+    "answer": "Japan",
+    "explanation": "Japan experiences over 1,000 earthquakes annually due to its location on the Pacific Ring of Fire.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_34",
+    "difficulty": "hard",
+    "prompt": "What is the name of the body of water between India and Sri Lanka?",
+    "options": ["Palk Strait", "Gulf of Mannar", "Laccadive Sea", "Bay of Bengal"],
+    "answer": "Palk Strait",
+    "explanation": "Palk Strait is a narrow passage of water between Tamil Nadu, India and northern Sri Lanka.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_35",
+    "difficulty": "hard",
+    "prompt": "Which is the only country with a non-rectangular flag?",
+    "options": ["Nepal", "Switzerland", "Vatican City", "Vatican"],
+    "answer": "Nepal",
+    "explanation": "Nepal's flag consists of two stacked triangles, making it the only non-quadrilateral flag of any nation.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "hard_36",
+    "difficulty": "hard",
+    "prompt": "Which European capital has a name that sounds like an unpleasant smell?",
+    "options": ["Sofia", "Athens", "Vienna", "Brussels"],
+    "answer": "Sofia",
+    "explanation": "Sofia, Bulgaria's capital, has a name that phonetically resembles an unflattering English term, though the city is beautiful.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "hard_37",
+    "difficulty": "hard",
+    "prompt": "What is the only desert that touches both a mountain range and an ocean?",
+    "options": ["Atacama Desert", "Kalahari Desert", "Namib Desert", "Arabian Desert"],
+    "answer": "Atacama Desert",
+    "explanation": "The Atacama Desert in Chile is bounded by the Andes Mountains to the east and the Pacific Ocean to the west.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "hard_38",
+    "difficulty": "hard",
+    "prompt": "Which country is the only one that stretches across three continents?",
+    "options": ["Russia", "Turkey", "Egypt", "Panama"],
+    "answer": "Russia",
+    "explanation": "Russia spans Europe, Asia, and partially North America (Bering Strait region), making it transcontinental.",
+    "continentTags": ["Europe", "Asia", "North America"]
+  },
+  {
+    "id": "hard_39",
+    "difficulty": "hard",
+    "prompt": "What is the deepest cave system in the world?",
+    "options": ["Krubera Cave", "Son Doong Cave", "Pozzo del Merro", "Zacatón"],
+    "answer": "Krubera Cave",
+    "explanation": "Krubera Cave in Georgia reaches a depth of 2,197 meters, making it the world's deepest cave.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "hard_40",
+    "difficulty": "hard",
+    "prompt": "Which country has a flag with exactly 50 stars and 13 stripes?",
+    "options": ["United States", "Liberia", "Malaysia", "Turkey"],
+    "answer": "United States",
+    "explanation": "The US flag has 50 white stars on a blue background (representing states) and 13 red and white stripes (representing original colonies).",
+    "continentTags": ["North America"]
+  }
+]

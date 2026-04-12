@@ -1,5 +1,6 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { DifficultyProvider } from './context/DifficultyContext'
+import { preloadAll } from './utils/questionLoader'
 import Navbar from './components/Navbar'
 import MapQuiz from './modes/MapQuiz'
 import CapitalQuiz from './modes/CapitalQuiz'
@@ -35,6 +36,9 @@ const COMPONENTS = {
 export default function App() {
   const [activeMode, setActiveMode] = useState('capital')
   const ActiveComponent = COMPONENTS[activeMode]
+
+  // Warm all data caches on first render so modes feel instant
+  useEffect(() => { preloadAll() }, [])
 
   return (
     <DifficultyProvider>

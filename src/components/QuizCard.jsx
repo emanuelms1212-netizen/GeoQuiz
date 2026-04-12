@@ -20,10 +20,15 @@ export default function QuizCard({
 }) {
   const pct = score.total > 0 ? Math.round((score.correct / score.total) * 100) : null
   const isHard = difficulty === 'hard'
+  const isCorrect = answered && selected === question.answer
 
   const diffColor = difficulty === 'easy'
     ? 'text-green-400' : difficulty === 'medium'
     ? 'text-yellow-400' : 'text-red-400'
+
+  const animationClass = answered
+    ? isCorrect ? 'animate-pulse-green' : 'animate-shake-red'
+    : ''
 
   return (
     <div className="max-w-2xl mx-auto w-full px-1">
@@ -45,7 +50,7 @@ export default function QuizCard({
       </div>
 
       {/* Question card */}
-      <div className="bg-slate-800 rounded-2xl p-5 sm:p-8 mb-4 text-center min-h-[120px] sm:min-h-[140px] flex flex-col items-center justify-center">
+      <div className={`bg-slate-800 rounded-2xl p-5 sm:p-8 mb-4 text-center min-h-[120px] sm:min-h-[140px] flex flex-col items-center justify-center ${animationClass}`}>
         {children}
       </div>
 
@@ -80,12 +85,21 @@ export default function QuizCard({
           </div>
 
           {answered && (
-            <p className={`mt-3 text-center font-semibold text-sm
-              ${selected === question.answer ? 'text-green-400' : 'text-red-400'}`}>
-              {selected === question.answer
-                ? '✓ Correct!'
-                : `✗ The answer was ${question.answer}`}
-            </p>
+            <>
+              <p className={`mt-3 text-center font-semibold text-sm
+                ${selected === question.answer ? 'text-green-400' : 'text-red-400'}`}>
+                {selected === question.answer
+                  ? '✓ Correct!'
+                  : `✗ The answer was ${question.answer}`}
+              </p>
+
+              {question.explanation && (
+                <div className="mt-4 pt-4 border-t border-slate-700 bg-slate-700/30 rounded-lg p-3">
+                  <p className="text-xs text-slate-400 font-semibold mb-1">💡 Did you know?</p>
+                  <p className="text-sm text-slate-300">{question.explanation}</p>
+                </div>
+              )}
+            </>
           )}
         </>
       )}

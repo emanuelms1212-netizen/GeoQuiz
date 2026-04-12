@@ -1,0 +1,299 @@
+[
+  {
+    "id": "easy_1",
+    "difficulty": "easy",
+    "prompt": "What is the largest country in the world by land area?",
+    "options": ["Russia", "Canada", "China", "United States"],
+    "answer": "Russia",
+    "explanation": "Russia spans over 17 million square kilometers across Eastern Europe and Northern Asia, making it the largest country by land area.",
+    "continentTags": ["Europe", "Asia"]
+  },
+  {
+    "id": "easy_2",
+    "difficulty": "easy",
+    "prompt": "What is the smallest country in the world?",
+    "options": ["Vatican City", "Monaco", "San Marino", "Liechtenstein"],
+    "answer": "Vatican City",
+    "explanation": "Vatican City is an independent city-state surrounded by Rome, Italy, covering only about 0.44 square kilometers.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "easy_3",
+    "difficulty": "easy",
+    "prompt": "Which continent has the most countries?",
+    "options": ["Africa", "Asia", "Europe", "South America"],
+    "answer": "Africa",
+    "explanation": "Africa has 54 recognized sovereign states, more than any other continent.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "easy_4",
+    "difficulty": "easy",
+    "prompt": "What is the longest river in the world?",
+    "options": ["The Nile", "The Amazon", "The Yangtze", "The Mississippi"],
+    "answer": "The Nile",
+    "explanation": "The Nile River in northeastern Africa is approximately 6,650 kilometers long, flowing through 11 countries.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "easy_5",
+    "difficulty": "easy",
+    "prompt": "What is the highest mountain in the world?",
+    "options": ["Mount Everest", "K2", "Kangchenjunga", "Mont Blanc"],
+    "answer": "Mount Everest",
+    "explanation": "Mount Everest stands at 8,848.86 meters and is located in the Himalayas on the Nepal-China border.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_6",
+    "difficulty": "easy",
+    "prompt": "Which ocean is the largest?",
+    "options": ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+    "answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean covers approximately 165 million square kilometers, nearly 46% of the world's ocean surface.",
+    "continentTags": ["Oceania", "Asia", "Americas"]
+  },
+  {
+    "id": "easy_7",
+    "difficulty": "easy",
+    "prompt": "What is the official capital of Australia?",
+    "options": ["Canberra", "Sydney", "Melbourne", "Brisbane"],
+    "answer": "Canberra",
+    "explanation": "Canberra was purpose-built as a compromise capital between rival cities Sydney and Melbourne, founded in 1913.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "easy_8",
+    "difficulty": "easy",
+    "prompt": "Which country has the world's longest coastline?",
+    "options": ["Canada", "Norway", "Russia", "Australia"],
+    "answer": "Canada",
+    "explanation": "Canada has a coastline of approximately 243,000 kilometers, largely due to its complex archipelago and fjords.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "easy_9",
+    "difficulty": "easy",
+    "prompt": "What is the world's most widely spoken language by native speakers?",
+    "options": ["Mandarin Chinese", "Spanish", "English", "Hindi"],
+    "answer": "Mandarin Chinese",
+    "explanation": "Mandarin Chinese is the native language of over 900 million people, primarily in China and Taiwan.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_10",
+    "difficulty": "easy",
+    "prompt": "Which country is the world's largest producer of coffee?",
+    "options": ["Brazil", "Colombia", "Ethiopia", "Vietnam"],
+    "answer": "Brazil",
+    "explanation": "Brazil produces about one-third of the world's coffee, with ideal climate and geography in the Southeast region.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "easy_11",
+    "difficulty": "easy",
+    "prompt": "What is the deepest lake in the world?",
+    "options": ["Lake Baikal", "Caspian Sea", "Lake Tanganyika", "Lake Superior"],
+    "answer": "Lake Baikal",
+    "explanation": "Lake Baikal in Siberia reaches a maximum depth of 1,642 meters and contains about 23% of the world's fresh water.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_12",
+    "difficulty": "easy",
+    "prompt": "Which country has more ancient pyramids than Egypt?",
+    "options": ["Sudan", "Mexico", "Peru", "Jordan"],
+    "answer": "Sudan",
+    "explanation": "Sudan has approximately 220 pyramids, significantly more than Egypt's 120, mostly from the Nubian kingdom.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "easy_13",
+    "difficulty": "easy",
+    "prompt": "What percentage of Earth's surface is covered by water?",
+    "options": ["71%", "61%", "81%", "51%"],
+    "answer": "71%",
+    "explanation": "Approximately 71% of Earth's surface is covered by water, earning it the nickname 'The Blue Planet'.",
+    "continentTags": []
+  },
+  {
+    "id": "easy_14",
+    "difficulty": "easy",
+    "prompt": "Which country contains the largest portion of the Amazon rainforest?",
+    "options": ["Brazil", "Peru", "Colombia", "Venezuela"],
+    "answer": "Brazil",
+    "explanation": "Brazil contains about 60% of the Amazon rainforest, covering over 5 million square kilometers.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "easy_15",
+    "difficulty": "easy",
+    "prompt": "What is the world's most populous city?",
+    "options": ["Tokyo", "Delhi", "Shanghai", "São Paulo"],
+    "answer": "Tokyo",
+    "explanation": "Tokyo has over 37 million residents in its metropolitan area, making it the world's most populous city.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_16",
+    "difficulty": "easy",
+    "prompt": "Which country is known as the 'Land of the Rising Sun'?",
+    "options": ["Japan", "China", "South Korea", "Thailand"],
+    "answer": "Japan",
+    "explanation": "Japan is called 'Nippon' or 'Nihon' in Japanese, literally meaning 'Origin of the Sun', referring to its eastern location.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_17",
+    "difficulty": "easy",
+    "prompt": "What is the world's largest lake by surface area?",
+    "options": ["Caspian Sea", "Lake Superior", "Lake Victoria", "Lake Baikal"],
+    "answer": "Caspian Sea",
+    "explanation": "The Caspian Sea covers 371,000 square kilometers and is bordered by five countries: Russia, Iran, Kazakhstan, Turkmenistan, and Azerbaijan.",
+    "continentTags": ["Europe", "Asia"]
+  },
+  {
+    "id": "easy_18",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Brazil?",
+    "options": ["Brasília", "Rio de Janeiro", "São Paulo", "Salvador"],
+    "answer": "Brasília",
+    "explanation": "Brasília became the capital in 1960, replacing Rio de Janeiro. It was purpose-built as a modern planned city.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "easy_19",
+    "difficulty": "easy",
+    "prompt": "What language is spoken in Brazil?",
+    "options": ["Portuguese", "Spanish", "Brazilian", "French"],
+    "answer": "Portuguese",
+    "explanation": "Portuguese is the official language of Brazil, inherited from its colonial past as a former Portuguese colony.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "easy_20",
+    "difficulty": "easy",
+    "prompt": "Which country's flag features a maple leaf?",
+    "options": ["Canada", "Australia", "New Zealand", "Ireland"],
+    "answer": "Canada",
+    "explanation": "The Canadian flag features a red maple leaf in the center, adopted in 1965 as a symbol of national identity.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "easy_21",
+    "difficulty": "easy",
+    "prompt": "Which sea is the saltiest in the world?",
+    "options": ["Dead Sea", "Red Sea", "Mediterranean Sea", "Caspian Sea"],
+    "answer": "Dead Sea",
+    "explanation": "The Dead Sea has a salinity of about 34.2%, nearly 10 times saltier than regular seawater, making swimming effortless.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_22",
+    "difficulty": "easy",
+    "prompt": "Which country is home to the ancient city of Petra?",
+    "options": ["Jordan", "Israel", "Saudi Arabia", "Egypt"],
+    "answer": "Jordan",
+    "explanation": "Petra is an ancient Nabatean city carved from rose-colored stone cliffs in southern Jordan, a UNESCO World Heritage Site.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_23",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Canada?",
+    "options": ["Ottawa", "Toronto", "Vancouver", "Montreal"],
+    "answer": "Ottawa",
+    "explanation": "Ottawa is the capital and fourth-largest city of Canada, located on the Ottawa River in Ontario.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "easy_24",
+    "difficulty": "easy",
+    "prompt": "Which country is home to Angel Falls, the world's highest waterfall?",
+    "options": ["Venezuela", "Brazil", "Colombia", "Peru"],
+    "answer": "Venezuela",
+    "explanation": "Angel Falls plunges 979 meters from a table-top mountain in southeastern Venezuela, discovered by American Jimmy Angel.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "easy_25",
+    "difficulty": "easy",
+    "prompt": "What is the Great Barrier Reef closest to?",
+    "options": ["Australia", "New Zealand", "Philippines", "Indonesia"],
+    "answer": "Australia",
+    "explanation": "The Great Barrier Reef extends along the northeastern coast of Australia for over 2,300 kilometers.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "easy_26",
+    "difficulty": "easy",
+    "prompt": "Which country has the world's tallest building (Burj Khalifa)?",
+    "options": ["United Arab Emirates", "Saudi Arabia", "China", "Malaysia"],
+    "answer": "United Arab Emirates",
+    "explanation": "The Burj Khalifa in Dubai, UAE stands at 828 meters and has held the title of world's tallest building since 2010.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "easy_27",
+    "difficulty": "easy",
+    "prompt": "What is the smallest continent by area?",
+    "options": ["Australia", "Europe", "Antarctica", "South America"],
+    "answer": "Australia",
+    "explanation": "Australia is the smallest continent at approximately 7.7 million square kilometers.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "easy_28",
+    "difficulty": "easy",
+    "prompt": "How many countries are there in Africa?",
+    "options": ["54", "47", "62", "38"],
+    "answer": "54",
+    "explanation": "Africa has 54 recognized sovereign states as of 2023, making it the continent with the most countries.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "easy_29",
+    "difficulty": "easy",
+    "prompt": "Which African country was never colonized by a European power?",
+    "options": ["Ethiopia", "Liberia", "South Africa", "Nigeria"],
+    "answer": "Ethiopia",
+    "explanation": "Ethiopia maintained its independence throughout the era of European colonization, particularly after defeating Italy at Adwa in 1896.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "easy_30",
+    "difficulty": "easy",
+    "prompt": "What is the world's largest hot desert?",
+    "options": ["Sahara", "Arabian Desert", "Gobi Desert", "Great Victorian Desert"],
+    "answer": "Sahara",
+    "explanation": "The Sahara Desert covers approximately 9 million square kilometers across North Africa.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "easy_31",
+    "difficulty": "easy",
+    "prompt": "Which city is known as the 'City of Love'?",
+    "options": ["Paris", "Rome", "Venice", "Madrid"],
+    "answer": "Paris",
+    "explanation": "Paris earned its romantic reputation due to its historic architecture, art, cuisine, and cultural significance.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "easy_32",
+    "difficulty": "easy",
+    "prompt": "Which country has the most time zones?",
+    "options": ["France", "Russia", "United States", "China"],
+    "answer": "France",
+    "explanation": "France has 12 time zones due to its overseas territories spread across the Pacific, Atlantic, and Indian Oceans.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "easy_33",
+    "difficulty": "easy",
+    "prompt": "What is the driest non-polar place on Earth?",
+    "options": ["Atacama Desert", "Sahara Desert", "Gobi Desert", "Death Valley"],
+    "answer": "Atacama Desert",
+    "explanation": "The Atacama Desert in Chile receives less than 1mm of rain annually in some areas, making it the driest non-polar desert.",
+    "continentTags": ["South America"]
+  }
+]

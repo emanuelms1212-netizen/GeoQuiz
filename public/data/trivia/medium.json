@@ -1,0 +1,362 @@
+[
+  {
+    "id": "medium_1",
+    "difficulty": "medium",
+    "prompt": "Which mountain range separates Europe from Asia?",
+    "options": ["Ural Mountains", "Caucasus Mountains", "Alps", "Carpathians"],
+    "answer": "Ural Mountains",
+    "explanation": "The Ural Mountains form a natural boundary between European and Asian Russia, stretching 2,500 km from the Arctic to Kazakhstan.",
+    "continentTags": ["Europe", "Asia"]
+  },
+  {
+    "id": "medium_2",
+    "difficulty": "medium",
+    "prompt": "What is the world's largest island?",
+    "options": ["Greenland", "New Guinea", "Borneo", "Madagascar"],
+    "answer": "Greenland",
+    "explanation": "Greenland covers 2.166 million square kilometers. Though an autonomous territory of Denmark, it is geographically the largest island.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "medium_3",
+    "difficulty": "medium",
+    "prompt": "Which country has the most UNESCO World Heritage Sites?",
+    "options": ["Italy", "China", "Spain", "Germany"],
+    "answer": "Italy",
+    "explanation": "Italy has 58 UNESCO World Heritage Sites, reflecting its extraordinary historical and cultural significance from Roman times to the Renaissance.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "medium_4",
+    "difficulty": "medium",
+    "prompt": "How many time zones does Russia span?",
+    "options": ["11", "8", "13", "9"],
+    "answer": "11",
+    "explanation": "Russia spans 11 time zones, the most of any country, due to its vast east-west extent across 11,000 kilometers.",
+    "continentTags": ["Europe", "Asia"]
+  },
+  {
+    "id": "medium_5",
+    "difficulty": "medium",
+    "prompt": "Which country has the most natural lakes?",
+    "options": ["Canada", "Russia", "Finland", "United States"],
+    "answer": "Canada",
+    "explanation": "Canada has over 31,000 lakes, more than any other country in the world, created by glacial activity.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "medium_6",
+    "difficulty": "medium",
+    "prompt": "Which country has the world's largest Hindu population?",
+    "options": ["India", "Nepal", "Indonesia", "Bangladesh"],
+    "answer": "India",
+    "explanation": "India is home to approximately 1 billion Hindus, more than 80% of the world's Hindu population.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_7",
+    "difficulty": "medium",
+    "prompt": "What is the currency of Japan?",
+    "options": ["Yen", "Won", "Yuan", "Baht"],
+    "answer": "Yen",
+    "explanation": "The Japanese Yen (¥) has been the official currency of Japan since 1871 and is one of the world's major reserve currencies.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_8",
+    "difficulty": "medium",
+    "prompt": "How many countries share a border with China?",
+    "options": ["14", "11", "16", "9"],
+    "answer": "14",
+    "explanation": "China shares land borders with 14 countries: Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan, Pakistan, India, Nepal, Bhutan, Myanmar, Laos, Vietnam, Mongolia, and North Korea.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_9",
+    "difficulty": "medium",
+    "prompt": "Which is the only country that borders both the Atlantic and Indian oceans?",
+    "options": ["South Africa", "Mozambique", "Angola", "Namibia"],
+    "answer": "South Africa",
+    "explanation": "South Africa borders the Atlantic Ocean on its west coast and the Indian Ocean on its east coast, meeting at Cape Agulhas.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "medium_10",
+    "difficulty": "medium",
+    "prompt": "Which country has the most islands?",
+    "options": ["Sweden", "Indonesia", "Philippines", "Norway"],
+    "answer": "Sweden",
+    "explanation": "Sweden has approximately 267,570 islands, more than any other country, mostly along its Baltic Sea coast.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "medium_11",
+    "difficulty": "medium",
+    "prompt": "What mountain range runs along the border of Argentina and Chile?",
+    "options": ["Andes", "Rockies", "Pyrenees", "Sierra Madre"],
+    "answer": "Andes",
+    "explanation": "The Andes Mountains form a natural border between Argentina and Chile for much of its 6,962 km length.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_12",
+    "difficulty": "medium",
+    "prompt": "Which sea lies between Italy and the Balkan Peninsula?",
+    "options": ["Adriatic Sea", "Aegean Sea", "Tyrrhenian Sea", "Ionian Sea"],
+    "answer": "Adriatic Sea",
+    "explanation": "The Adriatic Sea is bordered by Italy to the west and Croatia, Bosnia, and Albania to the east.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "medium_13",
+    "difficulty": "medium",
+    "prompt": "What is the longest mountain range in the world?",
+    "options": ["Andes", "Rockies", "Himalayas", "Alps"],
+    "answer": "Andes",
+    "explanation": "The Andes Mountains stretch over 7,000 kilometers along the western coast of South America.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_14",
+    "difficulty": "medium",
+    "prompt": "Which country has the world's highest average elevation?",
+    "options": ["Bhutan", "Nepal", "Bolivia", "China"],
+    "answer": "Bhutan",
+    "explanation": "Bhutan has an average elevation of 3,280 meters due to its location in the eastern Himalayas.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_15",
+    "difficulty": "medium",
+    "prompt": "What is the name of the sea between Australia and New Zealand?",
+    "options": ["Tasman Sea", "Coral Sea", "Timor Sea", "Arafura Sea"],
+    "answer": "Tasman Sea",
+    "explanation": "The Tasman Sea separates Australia and New Zealand by approximately 2,000 kilometers.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "medium_16",
+    "difficulty": "medium",
+    "prompt": "Which country contains the most biodiversity in the world?",
+    "options": ["Brazil", "Colombia", "Ecuador", "Indonesia"],
+    "answer": "Brazil",
+    "explanation": "Brazil is home to about 10% of all species on Earth, primarily due to the Amazon rainforest's incredible diversity.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_17",
+    "difficulty": "medium",
+    "prompt": "How many countries are in the European Union?",
+    "options": ["27", "25", "28", "30"],
+    "answer": "27",
+    "explanation": "As of 2023, the EU has 27 member states after the United Kingdom left the EU on January 31, 2020.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "medium_18",
+    "difficulty": "medium",
+    "prompt": "Which river runs through Egypt?",
+    "options": ["The Nile", "The Congo", "The Niger", "The Tigris"],
+    "answer": "The Nile",
+    "explanation": "The Nile River is crucial to Egypt's civilization and economy, with 95% of Egypt's population living along its banks.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "medium_19",
+    "difficulty": "medium",
+    "prompt": "What is the world's largest archipelago by number of islands?",
+    "options": ["Indonesia", "Philippines", "Japan", "Greece"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia comprises approximately 17,508 islands, the world's largest archipelago, spanning three time zones.",
+    "continentTags": ["Asia", "Oceania"]
+  },
+  {
+    "id": "medium_20",
+    "difficulty": "medium",
+    "prompt": "Which country is the world's top exporter of oil?",
+    "options": ["Saudi Arabia", "Russia", "United States", "Iraq"],
+    "answer": "Saudi Arabia",
+    "explanation": "Saudi Arabia is the world's largest oil exporter and second-largest producer, controlling vast reserves in the Arabian Peninsula.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_21",
+    "difficulty": "medium",
+    "prompt": "What is the official language of Brazil?",
+    "options": ["Portuguese", "Spanish", "English", "French"],
+    "answer": "Portuguese",
+    "explanation": "Portuguese is the sole official language of Brazil, spoken by over 215 million people.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_22",
+    "difficulty": "medium",
+    "prompt": "Which ocean lies between Africa and Australia?",
+    "options": ["Indian Ocean", "Pacific Ocean", "Southern Ocean", "Atlantic Ocean"],
+    "answer": "Indian Ocean",
+    "explanation": "The Indian Ocean is the third-largest ocean and provides crucial trade routes between Africa, Asia, and Australia.",
+    "continentTags": ["Africa", "Asia", "Oceania"]
+  },
+  {
+    "id": "medium_23",
+    "difficulty": "medium",
+    "prompt": "Which European country is made up of more than 700 islands?",
+    "options": ["Greece", "Croatia", "Norway", "Iceland"],
+    "answer": "Greece",
+    "explanation": "Greece has approximately 6,000 islands, of which around 227 are inhabited, scattered across the Aegean and Ionian Seas.",
+    "continentTags": ["Europe"]
+  },
+  {
+    "id": "medium_24",
+    "difficulty": "medium",
+    "prompt": "What is the largest country in South America?",
+    "options": ["Brazil", "Argentina", "Colombia", "Peru"],
+    "answer": "Brazil",
+    "explanation": "Brazil covers 8.5 million square kilometers, nearly half of South America's total land area.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_25",
+    "difficulty": "medium",
+    "prompt": "What is the largest country in Africa?",
+    "options": ["Algeria", "DR Congo", "Sudan", "Libya"],
+    "answer": "Algeria",
+    "explanation": "Algeria covers 2.38 million square kilometers, making it the largest country on the African continent.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "medium_26",
+    "difficulty": "medium",
+    "prompt": "Which country is home to the Galapagos Islands?",
+    "options": ["Ecuador", "Peru", "Colombia", "Chile"],
+    "answer": "Ecuador",
+    "explanation": "The Galapagos Islands, located 1,000 km west of Ecuador, inspired Darwin's theory of evolution.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_27",
+    "difficulty": "medium",
+    "prompt": "What percentage of the world's oxygen comes from the Amazon rainforest?",
+    "options": ["20%", "10%", "30%", "40%"],
+    "answer": "20%",
+    "explanation": "The Amazon rainforest produces about 20% of the world's oxygen through photosynthesis by millions of trees.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_28",
+    "difficulty": "medium",
+    "prompt": "Which country has the longest railway network?",
+    "options": ["United States", "Russia", "China", "India"],
+    "answer": "United States",
+    "explanation": "The United States has approximately 228,000 km of railway, the longest network in the world.",
+    "continentTags": ["North America"]
+  },
+  {
+    "id": "medium_29",
+    "difficulty": "medium",
+    "prompt": "The Strait of Gibraltar separates Spain from which African country?",
+    "options": ["Morocco", "Algeria", "Tunisia", "Libya"],
+    "answer": "Morocco",
+    "explanation": "The Strait of Gibraltar, only 14 km wide at its narrowest, separates Spain from Morocco and connects the Atlantic Ocean to the Mediterranean Sea.",
+    "continentTags": ["Europe", "Africa"]
+  },
+  {
+    "id": "medium_30",
+    "difficulty": "medium",
+    "prompt": "What is the world's largest landlocked country?",
+    "options": ["Kazakhstan", "Mongolia", "Chad", "Mali"],
+    "answer": "Kazakhstan",
+    "explanation": "Kazakhstan covers 2.7 million square kilometers and is the world's largest landlocked country.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_31",
+    "difficulty": "medium",
+    "prompt": "What is the capital of New Zealand?",
+    "options": ["Wellington", "Auckland", "Christchurch", "Hamilton"],
+    "answer": "Wellington",
+    "explanation": "Wellington is the second-largest city by population but serves as New Zealand's capital, located at the southern tip of the North Island.",
+    "continentTags": ["Oceania"]
+  },
+  {
+    "id": "medium_32",
+    "difficulty": "medium",
+    "prompt": "Which country has the world's most spoken language as its primary language?",
+    "options": ["China", "India", "United States", "Indonesia"],
+    "answer": "China",
+    "explanation": "China is the primary speaker of Mandarin Chinese, the world's most spoken language by native speakers.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_33",
+    "difficulty": "medium",
+    "prompt": "In which country is Machu Picchu located?",
+    "options": ["Peru", "Bolivia", "Ecuador", "Colombia"],
+    "answer": "Peru",
+    "explanation": "Machu Picchu is an ancient Incan citadel perched high in the Andes Mountains of Peru, built in the 15th century.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_34",
+    "difficulty": "medium",
+    "prompt": "What is the largest desert in Asia?",
+    "options": ["Gobi Desert", "Taklamakan", "Thar", "Karakum"],
+    "answer": "Gobi Desert",
+    "explanation": "The Gobi Desert spans across southern Mongolia and northern China, covering approximately 1.3 million square kilometers.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_35",
+    "difficulty": "medium",
+    "prompt": "Which African nation has the highest mountain peak?",
+    "options": ["Tanzania", "Kenya", "Uganda", "Rwanda"],
+    "answer": "Tanzania",
+    "explanation": "Mount Kilimanjaro in Tanzania stands at 5,895 meters, Africa's tallest mountain and a UNESCO World Heritage Site.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "medium_36",
+    "difficulty": "medium",
+    "prompt": "What is the only South American country that doesn't share a border with Brazil?",
+    "options": ["Chile", "Ecuador", "Guyana", "Suriname"],
+    "answer": "Chile",
+    "explanation": "Chile is bordered by Peru, Bolivia, and Argentina, but not Brazil, despite being on the South American continent.",
+    "continentTags": ["South America"]
+  },
+  {
+    "id": "medium_37",
+    "difficulty": "medium",
+    "prompt": "Which Middle Eastern country has a coastline on two different seas?",
+    "options": ["Israel", "Saudi Arabia", "Oman", "United Arab Emirates"],
+    "answer": "Israel",
+    "explanation": "Israel has a coastline on both the Mediterranean Sea to the west and the Dead Sea to the east.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_38",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Mongolia?",
+    "options": ["Ulaanbaatar", "Darkhan", "Erdenet", "Choibalsan"],
+    "answer": "Ulaanbaatar",
+    "explanation": "Ulaanbaatar is the capital and largest city of Mongolia, home to about 45% of the country's population.",
+    "continentTags": ["Asia"]
+  },
+  {
+    "id": "medium_39",
+    "difficulty": "medium",
+    "prompt": "Which country produces the most cocoa?",
+    "options": ["Ivory Coast", "Ghana", "Indonesia", "Cameroon"],
+    "answer": "Ivory Coast",
+    "explanation": "Ivory Coast (Côte d'Ivoire) produces about 30% of the world's cocoa, making it the largest producer.",
+    "continentTags": ["Africa"]
+  },
+  {
+    "id": "medium_40",
+    "difficulty": "medium",
+    "prompt": "What is the smallest independent nation in South America?",
+    "options": ["Suriname", "Guyana", "Ecuador", "Uruguay"],
+    "answer": "Suriname",
+    "explanation": "Suriname, with an area of 163,820 square kilometers, is the smallest independent country in South America.",
+    "continentTags": ["South America"]
+  }
+]
