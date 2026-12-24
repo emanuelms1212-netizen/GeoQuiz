@@ -11,6 +11,7 @@ const STATE = {
 const LOUD = new Set(['target', 'selected', 'correct', 'wrong'])
 const rgb = (c, a = 1) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${a})`
 const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]
+const widest = q => (q.widest ||= Math.max(...q.polys.map(p => Math.max(p.box[2] - p.box[0], p.box[3] - p.box[1]))))
 const hash = s => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 97; return h / 97 }
 
 export function createPainter(canvas, model, continentOf, { calm }) {
@@ -96,7 +97,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
         if ((p.box[2] - p.box[0] + p.box[3] - p.box[1]) * s > 6) { const path = pathOf(L.land, p, L.level, true); ctx.fill(path); ctx.stroke(path) }
         else specks.push(p.box)
       }
-      if (q.span * s < 90) for (const b of specks) { ctx.beginPath(); ctx.arc((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, 2 * px, 0, 7); ctx.fill() }
+      for (const b of specks) { ctx.beginPath(); ctx.arc((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, 2 * px, 0, 7); ctx.fill() }
     }
 
     screen()
@@ -108,7 +109,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
       for (const p of q.pins) {
         const X = sx(p[0]), Y = sy(p[1]); if (X < -20 || Y < -20 || X > w + 20 || Y > h + 20) continue
         const big = p === main, r = loud ? (big ? 5 : 3.2) : hot ? 4 : Math.min(3.1, 1.5 + s * 0.35)
-        if (loud && q.span * s > 40) continue
+        if (loud && widest(q) * s > 22) continue     // its land is plain to see
         if (hot || s > 1.6) { ctx.beginPath(); ctx.arc(X, Y, r + (loud ? 5 : 3.5), 0, 7); ctx.lineWidth = loud ? 2 : 1; ctx.strokeStyle = rgb(mix(c, [255, 255, 255], loud ? 0.35 : 0.5), fade * (loud ? 1 : big ? 0.6 : 0.3)); ctx.stroke() }
         ctx.beginPath(); ctx.arc(X, Y, r, 0, 7); ctx.fillStyle = rgb(mix(c, [255, 255, 255], loud ? 0.1 : 0.3), fade); ctx.fill()
         ctx.lineWidth = 1; ctx.strokeStyle = `rgba(9,25,36,${0.7 * fade})`; ctx.stroke()

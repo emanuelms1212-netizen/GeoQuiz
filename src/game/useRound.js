@@ -57,6 +57,7 @@ export function useRound(data, first) {
     return () => clearInterval(id)
   }, [commit])
   useEffect(() => {
+    if (!ref.current.review && ref.current.phase !== 'over') write(SAVED, ref.current)     // so a refresh on question one keeps question one
     const keep = () => { const r = ref.current; if (!r.review && r.phase !== 'over') write(SAVED, r) }
     document.addEventListener('visibilitychange', keep); window.addEventListener('pagehide', keep)
     return () => { document.removeEventListener('visibilitychange', keep); window.removeEventListener('pagehide', keep) }

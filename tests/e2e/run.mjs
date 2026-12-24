@@ -6,7 +6,7 @@ import { spawn } from 'node:child_process'
 import os from 'node:os'
 import { closeAll, URL } from './kit.mjs'
 const [, , only = '', match = ''] = process.argv, own = !process.env.GEO_URL
-const server = own ? spawn('node_modules/.bin/vite', ['preview', '--port', '4187', '--strictPort', '--host', '127.0.0.1'], { stdio: 'ignore' }) : null
+const server = own ? spawn('node_modules/.bin/vite', ['preview', '--port', new globalThis.URL(URL).port, '--strictPort', '--host', '127.0.0.1'], { stdio: 'ignore' }) : null
 for (let i = 0; ; i++) { try { await fetch(URL); break } catch { if (i > 60) { console.error('server did not start'); process.exit(1) } await new Promise(r => setTimeout(r, 200)) } }
 const files = ['countries', 'modes', 'flows'].filter(f => !only || f === only), mods = await Promise.all(files.map(f => import(`./${f}.mjs`)))
 const queue = mods.flatMap(m => m.default).filter(([n]) => n.includes(match)), total = queue.length, t0 = Date.now(); let bad = 0

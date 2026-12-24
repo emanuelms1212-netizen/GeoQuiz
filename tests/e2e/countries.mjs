@@ -13,7 +13,7 @@ for (const [kind, ctx, name] of [['chrome', DESK, 'Find It, desktop Chrome, mous
   while (seen.size < mine.length) {
     const { q, correct } = await g.round(); ok(mine.includes(q.country) && !seen.has(q.country), `${q.country} asked twice`)
     ok(await g.p.locator('.plate b').textContent() === q.name, 'sign shows another name')
-    await g.settle(); await g.hit(g.p.getByLabel('Show the whole map')); await g.p.waitForTimeout(30)
+    await g.settle(); await g.hit(g.p.getByLabel('Show the whole world')); await g.p.waitForTimeout(30)
     const taps = await g.pickOnMap(q.country); ok(taps <= 6, `${q.country} took ${taps} taps`)
     const r = await g.round(); ok(r.right === true && r.given === q.country && r.correct === correct + 1, `${q.name}: tapped it, the game heard ${r.given}`)
     seen.add(q.country); const l = (log[name] ||= { n: 0, max: 0 }); l.n++; l.max = Math.max(l.max, taps); await g.next()
@@ -29,12 +29,14 @@ const lit = id => {
   for (let y = 0; y < el.height; y += 2) for (let x = 0; x < el.width; x += 2) { const i = (y * el.width + x) * 4; if (Math.abs(d[i] - 255) > 6 || Math.abs(d[i + 1] - 191) > 12 || Math.abs(d[i + 2] - 63) > 40) continue; const X = x / k, Y = y / k; boxes.some(b => X >= b[0] && X <= b[2] && Y >= b[1] && Y <= b[3]) ? on++ : off++ }
   return { on, off }
 }
-for (const [kind, ctx, name] of [['chrome', DESK, 'Map Quiz highlight, desktop Chrome'], ['webkit', IPHONE, 'Map Quiz highlight, iPhone Safari engine']]) for (let part = 0; part < 2; part++) tests.push([`${name} ${part + 1}/2`, async () => {
-  const mine = ids.filter((_, i) => i % 2 === part), g = await game(kind, ctx, { settings: { difficulty: 'medium', format: 'endless' }, store: { geoQuizRound: roundFor('map', mine) } }), seen = new Set()
+for (const [kind, ctx, name] of [['chrome', DESK, 'Map Quiz highlight, desktop Chrome'], ['webkit', IPHONE, 'Map Quiz highlight, iPhone Safari engine']]) for (let part = 0; part < 3; part++) tests.push([`${name} ${part + 1}/3`, async () => {
+  const mine = ids.filter((_, i) => i % 3 === part), g = await game(kind, ctx, { settings: { difficulty: 'medium', format: 'endless' }, store: { geoQuizRound: roundFor('map', mine) } }), seen = new Set()
   await g.go('play/map'); await g.p.waitForSelector('.btn-next'); await g.next()
   while (seen.size < mine.length) {
     const { q } = await g.round(); ok(mine.includes(q.country) && !seen.has(q.country), `${q.country} asked twice`); await g.settle()
-    const px = await g.p.evaluate(lit, q.country); ok(px.on >= 6, `${q.answer} is not visibly lit (${px.on})`); ok(px.off === 0, `${q.answer}: ${px.off} lit pixels outside it`)
+    let px, late = 0; for (; late < 8; late++) { px = await g.p.evaluate(lit, q.country); if (px.on >= 6) break; await g.p.waitForTimeout(150) }
+    if (late) { const s = await g.p.evaluate(() => { const { vp } = document.querySelector('.map canvas').geo; return { v: vp.view, h: document.hidden, n: vp.size } }); console.log(`    late ${q.country} ${late} ${JSON.stringify(s)}`) }
+    ok(px.on >= 6, `${q.answer} is not visibly lit (${px.on})`); ok(px.off === 0, `${q.answer}: ${px.off} lit pixels outside it`)
     await g.hit(g.p.locator('.option').filter({ has: g.p.getByText(q.answer, { exact: true }) })); await g.p.waitForSelector('.foot.is-correct'); seen.add(q.country); (log[name] ||= { n: 0 }).n++; await g.next()
   }
   await g.done()

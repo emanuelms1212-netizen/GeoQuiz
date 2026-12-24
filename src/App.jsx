@@ -68,15 +68,16 @@ function Game() {
   // Arriving at a game without a round (a refresh, or the forward button): pick up where it stopped.
   useEffect(() => {
     if (!data) return
-    if (page === 'play' && !session) { const saved = revive(read(SAVED, null), data); if (saved?.mode === arg) begin(saved); else newRound(arg) }
-    else if (page === 'practice' && !session) { if (!startReview({ only: reviewOnly.current })) swap('review') }
+    const fits = session && (page === 'play' ? !session.first.review && session.first.mode === arg : page === 'practice' && session.first.review)
+    if (page === 'play' && !fits) { const saved = revive(read(SAVED, null), data); if (saved?.mode === arg) begin(saved); else newRound(arg) }
+    else if (page === 'practice' && !fits) { if (!startReview({ only: reviewOnly.current })) swap('review') }
     else if (page !== 'play' && page !== 'practice' && session) setSession(null)
     if (page === '') settle()
     if (page !== 'play' && page !== 'practice') window.scrollTo(0, 0)
     document.body.dataset.page = page || 'home'
   }, [page, arg, data, session, begin, newRound, startReview, swap])
 
-  const saved = useMemo(() => (data && !session && page === '' ? revive(read(SAVED, null), data) : null), [data, session, page, serial.current]) // eslint-disable-line react-hooks/exhaustive-deps
+  const saved = useMemo(() => { const r = data && !session && page === '' ? revive(read(SAVED, null), data) : null; return r?.marks.length ? r : null }, [data, session, page, serial.current]) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (fault) return <Trouble title="The questions did not load" text="Check your connection. After the first visit the game also works offline." onRetry={load} />
   if (!data) return <Splash />

@@ -15,18 +15,19 @@ self.addEventListener('message', e => {
   e.waitUntil(caches.open(FLAG_CACHE).then(async c => { for (const u of FLAGS) if (!await c.match(u)) await c.add(u).catch(() => {}) }))
 })
 
+const SAME = { ignoreVary: true }     // servers add Vary headers that would make saved copies look different
 const keep = async (name, req, res, max) => {
   if (!res.ok && res.type !== 'opaque') return
   const c = await caches.open(name); await c.put(req, res)
   if (max) { const ks = await c.keys(); for (const k of ks.slice(0, Math.max(0, ks.length - max))) await c.delete(k) }
 }
-const cacheFirst = (e, name, max) => e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request).then(res => { const copy = res.clone(); e.waitUntil(keep(name, e.request, copy, max).catch(() => {})); return res })))
+const cacheFirst = (e, name, max) => e.respondWith(caches.match(e.request, SAME).then(hit => hit || fetch(e.request).then(res => { const copy = res.clone(); e.waitUntil(keep(name, e.request, copy, max).catch(() => {})); return res })))
 
 self.addEventListener('fetch', e => {
   const { request } = e; if (request.method !== 'GET') return
   const url = new URL(request.url)
   if (request.mode === 'navigate') {
-    e.respondWith(fetch(request).then(res => { if (res.ok) { const copy = res.clone(); e.waitUntil(caches.open(APP).then(c => c.put('/', copy)).catch(() => {})) } return res }).catch(() => caches.match('/')))
+    e.respondWith(fetch(request).then(res => { if (res.ok) { const copy = res.clone(); e.waitUntil(caches.open(APP).then(c => c.put('/', copy)).catch(() => {})) } return res }).catch(() => caches.match('/', SAME)))
   } else if (url.origin === location.origin) {
     if (url.pathname.startsWith('/flags/')) cacheFirst(e, FLAG_CACHE)
     else if (/^\/(assets|data|icons)\//.test(url.pathname) || url.pathname === '/manifest.json') cacheFirst(e, APP)
