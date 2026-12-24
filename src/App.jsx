@@ -6,6 +6,7 @@ import { modeById } from './game/modes.js'
 import { revive, start } from './game/round.js'
 import { SAVED } from './game/useRound.js'
 import * as Review from './lib/review.js'
+import { splitHard } from './lib/progress.js'
 import { getSettings, setSettings, useSettings } from './lib/settings.js'
 import { play, wakeSound } from './lib/sound.js'
 import { read, remove } from './lib/store.js'
@@ -54,7 +55,7 @@ function Game() {
   const { sound } = useSettings()
 
   const load = useCallback(() => {
-    setFault(null); setMapFault(false)
+    setFault(null); setMapFault(false); splitHard()
     loadGame().then(d => { Review.importOld(readMisses(), describe(d)); setData(d) }).catch(setFault)
     loadMap().then(setModel).catch(() => setMapFault(true))
   }, [])

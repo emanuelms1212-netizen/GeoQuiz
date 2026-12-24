@@ -7,8 +7,8 @@ import { FORMATS, setSettings, useSettings } from '../lib/settings.js'
 import { Segmented } from '../parts/bits.jsx'
 import Vignette from '../parts/Vignette.jsx'
 
-const LEVELS = [{ id: 'easy', name: 'Easy' }, { id: 'medium', name: 'Medium' }, { id: 'hard', name: 'Hard' }]
-const LEVEL_NOTE = { easy: 'Well-known countries, four choices.', medium: 'All 197 countries, trickier choices.', hard: 'All 197 countries. You type the answer.' }
+const LEVELS = [{ id: 'easy', name: 'Easy' }, { id: 'medium', name: 'Medium' }, { id: 'hard', name: 'Hard' }, { id: 'extreme', name: 'Extreme' }]
+const LEVEL_NOTE = { easy: 'Well-known countries, four choices.', medium: 'All 197 countries, trickier choices.', hard: 'Lesser-known countries, choices from the same region.', extreme: 'You type the answer. Find It and Population get tougher picks.' }
 const FORMAT_NOTE = { ten: 'Ten questions.', lives: 'Three misses and it’s over.', rush: 'As many as you can in a minute.', endless: 'Keep going until you stop.' }
 
 export function KnownMap({ data, model, children }) {

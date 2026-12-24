@@ -51,5 +51,7 @@ export const finish = r => (r.phase === 'over' ? r : { ...r, phase: 'over' })
 /** A saved round is only used if it still makes sense. */
 export function revive(saved, data, now = Date.now()) {
   if (!saved || saved.v !== 1 || saved.review || saved.phase === 'over' || now - saved.at > 864e5 || !Array.isArray(saved.marks) || !saved.q) return null
-  return make(saved.q.mode, saved.q.id, data) && saved.q.answer ? saved : null
+  if (!make(saved.q.mode, saved.q.id, data) || !saved.q.answer) return null
+  // typing used to be part of Hard; it is Extreme now
+  return saved.q.typed && saved.difficulty === 'hard' ? { ...saved, difficulty: 'extreme' } : saved
 }

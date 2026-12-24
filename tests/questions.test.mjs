@@ -5,7 +5,7 @@ import { isRight, make, pick, poolFor, TWINS } from '../src/game/questions.js'
 import { MODES } from '../src/game/modes.js'
 import { fuzzyMatch, normalize } from '../src/utils/fuzzy.js'
 fakeStorage()
-const LEVELS = ['easy', 'medium', 'hard'], ids = { landmark: landmarks, trivia }
+const LEVELS = ['easy', 'medium', 'hard', 'extreme'], ids = { landmark: landmarks, trivia }
 const check = (q, mode, level) => {
   const at = `${mode} ${q.id} ${level}`
   assert.ok(q.answer && q.q && q.c, at)
@@ -18,7 +18,7 @@ for (const m of MODES.filter(m => m.id !== 'population')) test(`${m.name}: every
   const r = seeded(5); for (const level of LEVELS) for (const x of ids[m.id] || countries) check(make(m.id, x.id, data, { difficulty: level, random: r }), m.id, level)
 })
 test('Population: pairs are always different, fair, and the bigger one wins', () => {
-  const r = seeded(9), floor = { easy: 2.5, medium: 1.35, hard: 1.08 }
+  const r = seeded(9), floor = { easy: 2.5, medium: 1.35, hard: 1.08, extreme: 1.04 }
   for (const level of LEVELS) for (let i = 0; i < 700; i++) {
     const q = pick('population', data, { difficulty: level, heat: i % 10 / 10, random: r }), [a, b] = q.sides, ratio = Math.max(a.population, b.population) / Math.min(a.population, b.population)
     check(q, 'population', level); assert.ok(ratio >= floor[level] - 1e-9, `${q.id} ${ratio}`); assert.equal(q.answer, a.population > b.population ? a.name : b.name)
@@ -33,23 +33,31 @@ test('no option is a second right answer: lookalike flags, shared landmarks, sha
 test('Identify never asks for a country named like its capital', () => { for (const level of LEVELS) for (const c of poolFor('identify', data, level)) assert.notEqual(c.name, c.capital) })
 test('typed: every country, capital and accepted spelling counts, and never counts for another country', () => {
   for (const c of countries) for (const mode of ['map', 'capital']) {
-    const q = make(mode, c.id, data, { difficulty: 'hard' }), names = [q.answer, ...q.accept]
+    const q = make(mode, c.id, data, { difficulty: 'extreme' }), names = [q.answer, ...q.accept]
     assert.ok(q.typed)
     for (const n of names) for (const t of [n, n.toLowerCase(), ` ${n.toUpperCase()} `, normalize(n)]) assert.ok(isRight(q, t, data), `${c.name}: "${t}"`)
     for (const o of countries) if (o !== c) assert.ok(!isRight(q, mode === 'map' ? o.name : o.capital, data), `${o.name} accepted for ${c.name}`)
     for (const bad of ['', '   ', '?', 'a', null]) assert.equal(isRight(q, bad, data), false)
   }
 })
+test('Hard is four choices from the same part of the world, never typed; Extreme is typed', () => {
+  const r = seeded(8)
+  for (const mode of ['map', 'capital', 'flag', 'identify']) for (const c of countries) { const q = make(mode, c.id, data, { difficulty: 'hard', random: r }); assert.equal(q.typed, false); assert.equal(q.options.length, 4); for (const o of q.options) assert.equal(countries.find(x => (mode === 'capital' ? x.capital : x.name) === o).continent, c.continent); assert.equal(make(mode, c.id, data, { difficulty: 'extreme' }).typed, true) }
+  for (const t of trivia) assert.equal(make('trivia', t.id, data, { difficulty: 'hard' }).typed, false)
+  let typed = 0; for (let i = 0; i < 600; i++) typed += pick('trivia', data, { difficulty: 'extreme', random: r }).typed; assert.ok(typed / 600 > 0.6, `${typed / 6}% typed`); console.log(`extreme trivia typed: ${(typed / 6).toFixed(0)}%`)
+  const share = d => { const s = seeded(4); let n = 0; for (let i = 0; i < 1500; i++) n += data.byId.get(pick('capital', data, { difficulty: d, heat: 0.5, random: s }).id).tier !== 1; return n / 1500 }
+  assert.ok(share('medium') < share('hard') && share('hard') < share('extreme'))
+})
 test('typed: small slips are forgiven, half names and near neighbors are not', () => {
-  const T = (id, t, mode = 'map') => isRight(make(mode, id, data, { difficulty: 'hard' }), t, data)
+  const T = (id, t, mode = 'map') => isRight(make(mode, id, data, { difficulty: 'extreme' }), t, data)
   for (const [id, t] of [['KZ', 'Kazakstan'], ['MG', 'Madagasgar'], ['PH', 'Phillipines'], ['US', 'usa'], ['GB', 'uk'], ['CI', "Cote d'Ivoire"], ['TR', 'Türkiye'], ['ST', 'sao tome and principe'], ['CO', 'Columbia']]) assert.ok(T(id, t), t)
   for (const [id, t] of [['NG', 'Niger'], ['NE', 'Nigeria'], ['IR', 'Iraq'], ['IQ', 'Iran'], ['AT', 'Australia'], ['KP', 'South Korea'], ['KP', 'Korea'], ['GN', 'Guinea-Bissau'], ['CD', 'Congo Republic'], ['SK', 'Slovenia'], ['MR', 'Mauritius'], ['ML', 'Malta'], ['US', 'United']]) assert.ok(!T(id, t), `${t} accepted for ${id}`)
   assert.ok(T('UA', 'Kiev', 'capital')); assert.ok(T('US', 'washington dc', 'capital')); assert.ok(!T('AU', 'Sydney', 'capital'))
   assert.ok(!fuzzyMatch('Tchad', 'Chile'))
 })
-test('typed flags accept the identical twin', () => { for (const [a, b] of Object.entries(TWINS)) assert.ok(isRight(make('flag', a, data, { difficulty: 'hard' }), data.byId.get(b).name, data)) })
+test('typed flags accept the identical twin', () => { for (const [a, b] of Object.entries(TWINS)) assert.ok(isRight(make('flag', a, data, { difficulty: 'extreme' }), data.byId.get(b).name, data)) })
 test('trivia is only typed when a short, unique answer is fair', () => {
-  let n = 0; for (const t of trivia) { const q = make('trivia', t.id, data, { difficulty: 'hard' }); if (!q.typed) continue; n++; assert.ok(isRight(q, q.answer, data), q.q); for (const o of q.options) if (o !== q.answer) assert.ok(!isRight(q, o, data), `${q.q}: ${o}`) }
+  let n = 0; for (const t of trivia) { const q = make('trivia', t.id, data, { difficulty: 'extreme' }); if (!q.typed) continue; n++; assert.ok(isRight(q, q.answer, data), q.q); for (const o of q.options) if (o !== q.answer) assert.ok(!isRight(q, o, data), `${q.q}: ${o}`) }
   assert.ok(n > 40, `${n} typed`)
 })
 test('trivia capitals and populations agree with the country data', () => {

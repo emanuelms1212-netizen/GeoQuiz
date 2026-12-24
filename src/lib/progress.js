@@ -7,6 +7,7 @@ const DAYS = 'geoQuizDays'            // { '2026-12-24': { n, ok } }
 const BESTS = 'geoQuizBests'          // { 'capital|easy|ten': { score, streak, at } }
 const ATLAS = 'geoQuizAtlas'          // { FR: ['capital', 'flag'] }, modes it was right in
 const STAMPS = 'geoQuizStamps'        // { id: timestamp }
+const SPLIT = 'geoQuizSplit'          // Hard has been split into Hard and Extreme
 const RUN = 'geoQuizRun'              // best answer streak
 
 const obj = k => { const v = read(k, {}); return isObject(v) ? v : {} }
@@ -42,6 +43,17 @@ export function recordAnswer({ mode, right, country, run = 0 }, today = dayKey()
 
 export const bestKey = (mode, difficulty, format) => `${mode}|${difficulty}|${format}`
 export const getBest = key => { const b = obj(BESTS)[key]; return isObject(b) ? b : null }
+/** Once: Hard used to mean typing. Bests earned that way now belong to Extreme. */
+export function splitHard() {
+  if (read(SPLIT, null)) return
+  const all = obj(BESTS)
+  for (const k of Object.keys(all)) {
+    const [mode, level, format] = k.split('|')
+    if (level !== 'hard' || mode === 'find' || mode === 'population') continue
+    all[bestKey(mode, 'extreme', format)] ??= all[k]; delete all[k]
+  }
+  write(BESTS, all); write(SPLIT, 1)
+}
 /** Saves a finished round. Returns the previous best and whether this one beat it. */
 export function recordRound(key, score, streak) {
   const all = obj(BESTS), old = isObject(all[key]) ? all[key] : null

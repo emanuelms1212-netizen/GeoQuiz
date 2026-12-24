@@ -2,7 +2,7 @@ import { useSyncExternalStore } from 'react'
 import { isObject, read, write } from './store.js'
 
 const KEY = 'geoQuizSettings'
-export const DIFFICULTIES = ['easy', 'medium', 'hard']
+export const DIFFICULTIES = ['easy', 'medium', 'hard', 'extreme']
 export const FORMATS = [
   { id: 'ten', name: '10 questions', short: '10' },
   { id: 'lives', name: '3 lives', short: 'Lives' },

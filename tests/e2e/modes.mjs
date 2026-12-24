@@ -29,11 +29,16 @@ for (const [id, name] of MODES) {
     await g.hit(p.getByRole('radio', { name: 'Endless' })); await g.hit(p.locator('.game').filter({ has: p.getByText(name, { exact: true }) })); for (let i = 0; i < 12; i++) { await g.answer(true); await g.next() }
     await g.hit(p.getByText('Finish here')); await p.waitForSelector('.results'); same(await score(g), 12, 'endless score'); await g.done()
   }])
-  if (!['find', 'population'].includes(id)) tests.push([`${name}: hard, typed answers`, async () => {
-    const g = await game(id === 'map' ? 'webkit' : 'chrome', id === 'map' ? IPHONE : SE, { settings: { difficulty: 'hard' } }), { p } = g; let typed = 0
-    await g.go(`play/${id}`); await p.waitForSelector('.play-stage')
-    for (let i = 0; i < 10; i++) { const q = await g.answer(i !== 4); typed += q.typed; if (i < 5) await g.fits(`${name} hard`); await g.next() }
-    await p.waitForSelector('.results'); same(await score(g), 9, 'score'); ok(typed === 10 || id === 'trivia', `${typed} typed`); await g.done()
+  tests.push([`${name}: hard, picked from the menu, four choices`, async () => {
+    const g = await game('webkit', IPHONE), { p } = g; await g.go(''); await g.hit(p.getByRole('radio', { name: 'Hard' })); await g.hit(p.locator('.game').filter({ has: p.getByText(name, { exact: true }) }))
+    for (let i = 0; i < 10; i++) { const q = await g.answer(true); same([q.typed, await p.locator('#answer').count()], [false, 0], 'typing on hard'); if (i < 3) await g.fits(`${name} hard`); await g.next() }
+    await p.waitForSelector('.results'); same(await score(g), 10, 'score'); ok(await g.read('geoQuizBests').then(b => b[`${id}|hard|ten`].score === 10), 'best not saved under hard'); await g.done()
+  }])
+  tests.push([`${name}: extreme${['find', 'population'].includes(id) ? '' : ', typed answers'}`, async () => {
+    const g = await game(id === 'map' ? 'webkit' : 'chrome', id === 'map' ? IPHONE : SE, {}), { p } = g; let typed = 0
+    await g.go(''); await g.hit(p.getByRole('radio', { name: 'Extreme' })); await g.fits('menu'); await g.hit(p.locator('.game').filter({ has: p.getByText(name, { exact: true }) })); await p.waitForSelector('.play-stage')
+    for (let i = 0; i < 10; i++) { const q = await g.answer(i !== 4); typed += q.typed; if (i < 5) await g.fits(`${name} extreme`); await g.next() }
+    await p.waitForSelector('.results'); same(await score(g), 9, 'score'); ok(['find', 'population'].includes(id) ? typed === 0 : typed === 10 || (id === 'trivia' && typed > 2), `${typed} typed`); await g.done()
   }])
 }
 export default tests

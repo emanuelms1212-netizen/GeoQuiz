@@ -1,0 +1,67 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import * as R from './round.js'
+import * as Review from '../lib/review.js'
+import { recordAnswer } from '../lib/progress.js'
+import { recordResult } from '../utils/questionSelector.js'
+import { play } from '../lib/sound.js'
+import { remove, write } from '../lib/store.js'
+import { flagUrl } from '../parts/flagUrl.js'
+
+export const SAVED = 'geoQuizRound'
+const GUARD_MS = 220      // ignore a tap that was meant for the previous screen
+
+const warm = q => {
+  if (!q) return
+  const urls = q.mode === 'landmark' ? [q.img] : q.mode === 'population' ? q.sides.map(s => flagUrl(s.id)) : ['flag', 'capital'].includes(q.mode) ? [flagUrl(q.country)] : []
+  for (const u of urls) if (u) new Image().src = u
+}
+
+/** Runs one round: keeps score, saves everything, and never lets one question count twice. */
+export function useRound(data, first) {
+  const [round, setRound] = useState(first)
+  const ref = useRef(round), after = useRef(null), shown = useRef(performance.now()), notes = useRef({})
+  const commit = useCallback(r => { ref.current = r; setRound(r); if (!r.review) r.phase === 'over' ? remove(SAVED) : write(SAVED, r) }, [])
+
+  const submit = useCallback(given => {
+    const r = ref.current
+    if (r.phase !== 'ask' || performance.now() - shown.current < GUARD_MS) return false
+    const n = R.answer(r, given, data), q = r.q, right = n.right
+    const { first: isNew } = recordAnswer({ mode: q.mode, right, country: q.country, run: n.streak })
+    recordResult(q.id, right, q.mode)
+    if (r.review) notes.current.review = Review.answer(Review.keyOf(q.mode, q.id), right)
+    else if (!right) Review.add({ mode: q.mode, id: q.id, q: q.q, c: q.c })
+    play(right ? 'right' : 'wrong', { run: n.streak })
+    try { navigator.vibrate?.(right ? 12 : [22, 40, 22]) } catch { /* not allowed here */ }
+    commit(isNew ? { ...n, found: [...n.found, q.country] } : n)
+    after.current = R.next(ref.current, data); warm(after.current.q)
+    return true
+  }, [data, commit])
+
+  const advance = useCallback(() => {
+    if (ref.current.phase !== 'told') return
+    const n = after.current || R.next(ref.current, data); after.current = null
+    shown.current = performance.now(); commit(n)
+  }, [data, commit])
+
+  const finish = useCallback(() => commit(R.finish(ref.current)), [commit])
+
+  // The clock only runs while a question is on screen and the page is visible.
+  const clock = useCallback(ready => {
+    let last = performance.now()
+    const id = setInterval(() => {
+      const now = performance.now(), ms = Math.min(400, now - last); last = now
+      if (!ready || document.hidden || ref.current.phase !== 'ask') return
+      const n = R.tick(ref.current, ms), low = n.left !== null && n.left < 5000 && Math.ceil(n.left / 1000) !== Math.ceil(ref.current.left / 1000)
+      if (n.phase === 'over') commit(n); else { ref.current = n; if (low) play('tick') }
+    }, 100)
+    return () => clearInterval(id)
+  }, [commit])
+  useEffect(() => {
+    if (!ref.current.review && ref.current.phase !== 'over') write(SAVED, ref.current)     // so a refresh on question one keeps question one
+    const keep = () => { const r = ref.current; if (!r.review && r.phase !== 'over') write(SAVED, r) }
+    document.addEventListener('visibilitychange', keep); window.addEventListener('pagehide', keep)
+    return () => { document.removeEventListener('visibilitychange', keep); window.removeEventListener('pagehide', keep) }
+  }, [])
+
+  return { round, submit, advance, finish, clock, notes: notes.current, live: ref }
+}

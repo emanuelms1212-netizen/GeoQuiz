@@ -29,6 +29,11 @@ test('days in a row: grows daily, once a day, and breaks after a gap', () => {
   assert.equal(P.getStreak('2027-01-01').current, 3); assert.equal(P.getStreak('2027-01-02').current, 3); assert.equal(P.getStreak('2027-01-03').current, 0); P.recordAnswer({ mode: 'map', right: true }, '2027-01-05'); assert.deepEqual(P.getStreak('2027-01-05'), { current: 1, best: 3, today: true })
 })
 test('bests: only beaten by more, never by zero', () => { fresh(); const k = P.bestKey('map', 'easy', 'ten'); assert.deepEqual(P.recordRound(k, 0, 0), { old: null, better: false, first: false }); P.recordRound(k, 6, 3); assert.equal(P.recordRound(k, 6, 4).better, false); assert.deepEqual(P.recordRound(k, 9, 1), { old: 6, better: true, first: false }); assert.equal(P.getBest(k).streak, 4) })
+test('bests typed on the old Hard move to Extreme, once', () => {
+  fresh(); store.set('geoQuizBests', '{"flag|hard|ten":{"score":8,"streak":5},"find|hard|ten":{"score":6,"streak":2},"flag|easy|ten":{"score":9,"streak":9}}'); P.splitHard()
+  assert.equal(P.getBest('flag|extreme|ten').score, 8); assert.equal(P.getBest('flag|hard|ten'), null); assert.equal(P.getBest('find|hard|ten').score, 6); assert.equal(P.getBest('flag|easy|ten').score, 9)
+  P.recordRound('flag|hard|ten', 4, 1); P.splitHard(); assert.equal(P.getBest('flag|hard|ten').score, 4)
+})
 test('stamps: earned once, continents and the whole world count real countries', () => {
   fresh(); assert.deepEqual(P.checkStamps({ countries, round: null }), []); assert.ok(P.checkStamps({ countries, round: { format: 'ten', right: 10 } }).map(s => s.id).includes('perfect')); assert.equal(P.checkStamps({ countries, round: { format: 'ten', right: 10 } }).length, 0)
   for (const c of countries.filter(c => c.continent === 'Oceania')) P.recordAnswer({ mode: 'flag', right: true, country: c.id }); assert.deepEqual(P.checkStamps({ countries }).map(s => s.id), ['c-Oceania'])
