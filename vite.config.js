@@ -9,7 +9,7 @@ const serviceWorker = () => ({
   name: 'service-worker',
   apply: 'build',
   closeBundle() {
-    const dist = 'dist', list = (dir, keep = () => true) => fs.readdirSync(path.join(dist, dir), { recursive: true }).map(f => `/${dir}/${f}`.replaceAll('\\', '/')).filter(f => /\.\w+$/.test(f) && keep(f))
+    const dist = 'dist', list = (dir, keep = () => true) => fs.readdirSync(path.join(dist, dir), { recursive: true }).map(f => `/${dir}/${f}`.replaceAll('\\', '/')).filter(f => /\.\w+$/.test(f) && !/ \d+\.\w+$/.test(f) && keep(f))
     // other alphabets' font files are only fetched if a name needs them; unused legacy trivia files stay out
     const shell = ['/', '/manifest.json', ...list('assets', f => !/cyrillic|vietnamese|\.woff$/.test(f)), ...list('data', f => !/(easy|medium|hard)\.json$/.test(f)), ...list('icons')]
     const hash = createHash('sha256')

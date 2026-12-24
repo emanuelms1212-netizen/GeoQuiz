@@ -34,9 +34,10 @@ const spent = r => (totalOf(r) !== null && r.marks.length >= totalOf(r)) || r.li
 export function next(r, data, random = Math.random) {
   if (r.phase !== 'told') return r
   if (spent(r)) return { ...r, phase: 'over' }
-  const q = draw(r, data, random)
+  let q = draw(r, data, random)
   if (!q) return { ...r, phase: 'over' }
-  // once everything has been asked, start over rather than stop
+  // everything has been asked: begin again, just not with the one that was only now on screen
+  if (!r.review && r.asked.includes(q.id)) q = draw({ ...r, asked: [r.q.id] }, data, random)
   const asked = r.asked.includes(q.id) ? [q.id] : [...r.asked, q.id]
   return { ...r, phase: 'ask', given: null, right: null, q, n: r.n + 1, asked }
 }
