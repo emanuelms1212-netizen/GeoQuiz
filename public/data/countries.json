@@ -1,3205 +1,3542 @@
 [
-  {
-    "id": "DZ",
-    "name": "Algeria",
-    "capital": "Algiers",
-    "flag": "🇩🇿",
-    "population": 44616624,
-    "continent": "Africa",
-    "numericCode": 12,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Tassili n'Ajjer",
-      "Casbah of Algiers",
-      "Timgad Roman Ruins"
-    ]
-  },
-  {
-    "id": "AO",
-    "name": "Angola",
-    "capital": "Luanda",
-    "flag": "🇦🇴",
-    "population": 32866272,
-    "continent": "Africa",
-    "numericCode": 24,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Kalandula Falls",
-      "Tunda-Vala Fissure"
-    ]
-  },
-  {
-    "id": "BJ",
-    "name": "Benin",
-    "capital": "Porto-Novo",
-    "flag": "🇧🇯",
-    "population": 12123200,
-    "continent": "Africa",
-    "numericCode": 204,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Royal Palaces of Abomey",
-      "Ganvié Lake Village"
-    ]
-  },
-  {
-    "id": "BW",
-    "name": "Botswana",
-    "capital": "Gaborone",
-    "flag": "🇧🇼",
-    "population": 2351627,
-    "continent": "Africa",
-    "numericCode": 72,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Okavango Delta",
-      "Chobe National Park"
-    ]
-  },
-  {
-    "id": "BF",
-    "name": "Burkina Faso",
-    "capital": "Ouagadougou",
-    "flag": "🇧🇫",
-    "population": 21510181,
-    "continent": "Africa",
-    "numericCode": 854,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Ruins of Loropéni",
-      "Sindou Peaks"
-    ]
-  },
-  {
-    "id": "BI",
-    "name": "Burundi",
-    "capital": "Gitega",
-    "flag": "🇧🇮",
-    "population": 11890784,
-    "continent": "Africa",
-    "numericCode": 108,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Kibira National Park",
-      "Source of the Nile"
-    ]
-  },
-  {
-    "id": "CV",
-    "name": "Cabo Verde",
-    "capital": "Praia",
-    "flag": "🇨🇻",
-    "population": 555987,
-    "continent": "Africa",
-    "numericCode": 132,
-    "tier": 2,
-    "aliases": [
-      "Cape Verde"
-    ],
-    "landmarks": [
-      "Fogo Volcano",
-      "Santa Maria Beach"
-    ]
-  },
-  {
-    "id": "CM",
-    "name": "Cameroon",
-    "capital": "Yaoundé",
-    "flag": "🇨🇲",
-    "population": 26545863,
-    "continent": "Africa",
-    "numericCode": 120,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Mount Cameroon",
-      "Waza National Park"
-    ]
-  },
-  {
-    "id": "CF",
-    "name": "Central African Republic",
-    "capital": "Bangui",
-    "flag": "🇨🇫",
-    "population": 4829767,
-    "continent": "Africa",
-    "numericCode": 140,
-    "tier": 2,
-    "aliases": [
-      "CAR"
-    ],
-    "landmarks": [
-      "Dzanga-Sangha Forest",
-      "Chinko Nature Reserve"
-    ]
-  },
-  {
-    "id": "TD",
-    "name": "Chad",
-    "capital": "N'Djamena",
-    "flag": "🇹🇩",
-    "population": 16425864,
-    "continent": "Africa",
-    "numericCode": 148,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Ennedi Plateau",
-      "Lake Chad"
-    ]
-  },
-  {
-    "id": "KM",
-    "name": "Comoros",
-    "capital": "Moroni",
-    "flag": "🇰🇲",
-    "population": 869601,
-    "continent": "Africa",
-    "numericCode": 174,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Mount Karthala",
-      "Itsandra Palace"
-    ]
-  },
-  {
-    "id": "CI",
-    "name": "Ivory Coast",
-    "capital": "Yamoussoukro",
-    "flag": "🇨🇮",
-    "population": 26378274,
-    "continent": "Africa",
-    "numericCode": 384,
-    "tier": 2,
-    "aliases": [
-      "Côte d'Ivoire",
-      "Cote d'Ivoire"
-    ],
-    "landmarks": [
-      "Basilica of Our Lady of Peace",
-      "Comoe National Park"
-    ]
-  },
-  {
-    "id": "CD",
-    "name": "DR Congo",
-    "capital": "Kinshasa",
-    "flag": "🇨🇩",
-    "population": 89561403,
-    "continent": "Africa",
-    "numericCode": 180,
-    "tier": 1,
-    "aliases": [
-      "Democratic Republic of Congo",
-      "DRC",
-      "Congo-Kinshasa"
-    ],
-    "landmarks": [
-      "Congo River",
-      "Virunga National Park",
-      "Kahuzi-Biéga National Park"
-    ]
-  },
-  {
-    "id": "DJ",
-    "name": "Djibouti",
-    "capital": "Djibouti City",
-    "flag": "🇩🇯",
-    "population": 988000,
-    "continent": "Africa",
-    "numericCode": 262,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Lake Assal",
-      "Gulf of Tadjoura"
-    ]
-  },
-  {
-    "id": "EG",
-    "name": "Egypt",
-    "capital": "Cairo",
-    "flag": "🇪🇬",
-    "population": 102334404,
-    "continent": "Africa",
-    "numericCode": 818,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Pyramids of Giza",
-      "Great Sphinx",
-      "Valley of the Kings"
-    ]
-  },
-  {
-    "id": "GQ",
-    "name": "Equatorial Guinea",
-    "capital": "Malabo",
-    "flag": "🇬🇶",
-    "population": 1402985,
-    "continent": "Africa",
-    "numericCode": 226,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Monte Alén National Park",
-      "Pico Basile"
-    ]
-  },
-  {
-    "id": "ER",
-    "name": "Eritrea",
-    "capital": "Asmara",
-    "flag": "🇪🇷",
-    "population": 3546421,
-    "continent": "Africa",
-    "numericCode": 232,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Dahlak Archipelago",
-      "Asmara Art Deco Buildings"
-    ]
-  },
-  {
-    "id": "SZ",
-    "name": "Eswatini",
-    "capital": "Mbabane",
-    "flag": "🇸🇿",
-    "population": 1172000,
-    "continent": "Africa",
-    "numericCode": 748,
-    "tier": 2,
-    "aliases": [
-      "Swaziland"
-    ],
-    "landmarks": [
-      "Hlane Royal National Park",
-      "Mlilwane Wildlife Sanctuary"
-    ]
-  },
-  {
-    "id": "ET",
-    "name": "Ethiopia",
-    "capital": "Addis Ababa",
-    "flag": "🇪🇹",
-    "population": 120812698,
-    "continent": "Africa",
-    "numericCode": 231,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Lalibela Rock Churches",
-      "Simien Mountains",
-      "Danakil Depression"
-    ]
-  },
-  {
-    "id": "GA",
-    "name": "Gabon",
-    "capital": "Libreville",
-    "flag": "🇬🇦",
-    "population": 2225734,
-    "continent": "Africa",
-    "numericCode": 266,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Lopé National Park",
-      "Crystal Mountains"
-    ]
-  },
-  {
-    "id": "GM",
-    "name": "Gambia",
-    "capital": "Banjul",
-    "flag": "🇬🇲",
-    "population": 2416668,
-    "continent": "Africa",
-    "numericCode": 270,
-    "tier": 2,
-    "aliases": [
-      "The Gambia"
-    ],
-    "landmarks": [
-      "Kunta Kinteh Island",
-      "Abuko Nature Reserve"
-    ]
-  },
-  {
-    "id": "GH",
-    "name": "Ghana",
-    "capital": "Accra",
-    "flag": "🇬🇭",
-    "population": 31072940,
-    "continent": "Africa",
-    "numericCode": 288,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Cape Coast Castle",
-      "Lake Volta",
-      "Mole National Park"
-    ]
-  },
-  {
-    "id": "GN",
-    "name": "Guinea",
-    "capital": "Conakry",
-    "flag": "🇬🇳",
-    "population": 13132795,
-    "continent": "Africa",
-    "numericCode": 324,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Fouta Djallon Highlands",
-      "Mount Nimba"
-    ]
-  },
-  {
-    "id": "GW",
-    "name": "Guinea-Bissau",
-    "capital": "Bissau",
-    "flag": "🇬🇼",
-    "population": 1968001,
-    "continent": "Africa",
-    "numericCode": 624,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Bijagós Archipelago",
-      "Cacheu Mangroves"
-    ]
-  },
-  {
-    "id": "KE",
-    "name": "Kenya",
-    "capital": "Nairobi",
-    "flag": "🇰🇪",
-    "population": 53771296,
-    "continent": "Africa",
-    "numericCode": 404,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Maasai Mara",
-      "Mount Kenya",
-      "Amboseli National Park"
-    ]
-  },
-  {
-    "id": "LS",
-    "name": "Lesotho",
-    "capital": "Maseru",
-    "flag": "🇱🇸",
-    "population": 2142252,
-    "continent": "Africa",
-    "numericCode": 426,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Maletsunyane Falls",
-      "Semonkong Lodge"
-    ]
-  },
-  {
-    "id": "LR",
-    "name": "Liberia",
-    "capital": "Monrovia",
-    "flag": "🇱🇷",
-    "population": 5057681,
-    "continent": "Africa",
-    "numericCode": 430,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Sapo National Park",
-      "Kpatawee Waterfall"
-    ]
-  },
-  {
-    "id": "LY",
-    "name": "Libya",
-    "capital": "Tripoli",
-    "flag": "🇱🇾",
-    "population": 6871292,
-    "continent": "Africa",
-    "numericCode": 434,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Leptis Magna",
-      "Sabratha Ruins",
-      "Sahara Desert Dunes"
-    ]
-  },
-  {
-    "id": "MG",
-    "name": "Madagascar",
-    "capital": "Antananarivo",
-    "flag": "🇲🇬",
-    "population": 27691018,
-    "continent": "Africa",
-    "numericCode": 450,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Avenue of the Baobabs",
-      "Tsingy de Bemaraha",
-      "Isalo National Park"
-    ]
-  },
-  {
-    "id": "MW",
-    "name": "Malawi",
-    "capital": "Lilongwe",
-    "flag": "🇲🇼",
-    "population": 19129952,
-    "continent": "Africa",
-    "numericCode": 454,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Lake Malawi",
-      "Liwonde National Park"
-    ]
-  },
-  {
-    "id": "ML",
-    "name": "Mali",
-    "capital": "Bamako",
-    "flag": "🇲🇱",
-    "population": 20250833,
-    "continent": "Africa",
-    "numericCode": 466,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Djinguereber Mosque",
-      "Timbuktu",
-      "Cliff of Bandiagara"
-    ]
-  },
-  {
-    "id": "MR",
-    "name": "Mauritania",
-    "capital": "Nouakchott",
-    "flag": "🇲🇷",
-    "population": 4649658,
-    "continent": "Africa",
-    "numericCode": 478,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Ancient Ksour of Ouadane",
-      "Banc d'Arguin National Park"
-    ]
-  },
-  {
-    "id": "MU",
-    "name": "Mauritius",
-    "capital": "Port Louis",
-    "flag": "🇲🇺",
-    "population": 1265711,
-    "continent": "Africa",
-    "numericCode": 480,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Black River Gorges National Park",
-      "Le Morne Brabant"
-    ]
-  },
-  {
-    "id": "MA",
-    "name": "Morocco",
-    "capital": "Rabat",
-    "flag": "🇲🇦",
-    "population": 36910560,
-    "continent": "Africa",
-    "numericCode": 504,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Hassan II Mosque",
-      "Medina of Fez",
-      "Sahara Desert",
-      "Ait Benhaddou"
-    ]
-  },
-  {
-    "id": "MZ",
-    "name": "Mozambique",
-    "capital": "Maputo",
-    "flag": "🇲🇿",
-    "population": 31255435,
-    "continent": "Africa",
-    "numericCode": 508,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Bazaruto Archipelago",
-      "Gorongosa National Park"
-    ]
-  },
-  {
-    "id": "NA",
-    "name": "Namibia",
-    "capital": "Windhoek",
-    "flag": "🇳🇦",
-    "population": 2540905,
-    "continent": "Africa",
-    "numericCode": 516,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Namib Desert",
-      "Fish River Canyon",
-      "Etosha National Park"
-    ]
-  },
-  {
-    "id": "NE",
-    "name": "Niger",
-    "capital": "Niamey",
-    "flag": "🇳🇪",
-    "population": 24206644,
-    "continent": "Africa",
-    "numericCode": 562,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Agadez Grand Mosque",
-      "Aïr and Ténéré Natural Reserve"
-    ]
-  },
-  {
-    "id": "NG",
-    "name": "Nigeria",
-    "capital": "Abuja",
-    "flag": "🇳🇬",
-    "population": 206139589,
-    "continent": "Africa",
-    "numericCode": 566,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Zuma Rock",
-      "Olumo Rock",
-      "Yankari Game Reserve"
-    ]
-  },
-  {
-    "id": "CG",
-    "name": "Republic of the Congo",
-    "capital": "Brazzaville",
-    "flag": "🇨🇬",
-    "population": 5518092,
-    "continent": "Africa",
-    "numericCode": 178,
-    "tier": 2,
-    "aliases": [
-      "Congo",
-      "Congo-Brazzaville"
-    ],
-    "landmarks": [
-      "Nouabalé-Ndoki National Park",
-      "Congo River"
-    ]
-  },
-  {
-    "id": "RW",
-    "name": "Rwanda",
-    "capital": "Kigali",
-    "flag": "🇷🇼",
-    "population": 12952218,
-    "continent": "Africa",
-    "numericCode": 646,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Volcanoes National Park",
-      "Nyungwe Forest",
-      "Kigali Genocide Memorial"
-    ]
-  },
-  {
-    "id": "ST",
-    "name": "São Tomé and Príncipe",
-    "capital": "São Tomé",
-    "flag": "🇸🇹",
-    "population": 219159,
-    "continent": "Africa",
-    "numericCode": 678,
-    "tier": 2,
-    "aliases": [
-      "Sao Tome and Principe"
-    ],
-    "landmarks": [
-      "Pico de São Tomé",
-      "Obo National Park"
-    ]
-  },
-  {
-    "id": "SN",
-    "name": "Senegal",
-    "capital": "Dakar",
-    "flag": "🇸🇳",
-    "population": 17196301,
-    "continent": "Africa",
-    "numericCode": 686,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Goree Island",
-      "Pink Lake (Lac Rose)",
-      "Casamance River"
-    ]
-  },
-  {
-    "id": "SC",
-    "name": "Seychelles",
-    "capital": "Victoria",
-    "flag": "🇸🇨",
-    "population": 98347,
-    "continent": "Africa",
-    "numericCode": 690,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Vallée de Mai",
-      "Anse Source d'Argent Beach"
-    ]
-  },
-  {
-    "id": "SL",
-    "name": "Sierra Leone",
-    "capital": "Freetown",
-    "flag": "🇸🇱",
-    "population": 7976983,
-    "continent": "Africa",
-    "numericCode": 694,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Bunce Island",
-      "Tiwai Island Wildlife Sanctuary"
-    ]
-  },
-  {
-    "id": "SO",
-    "name": "Somalia",
-    "capital": "Mogadishu",
-    "flag": "🇸🇴",
-    "population": 15893222,
-    "continent": "Africa",
-    "numericCode": 706,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Laas Geel Cave Paintings",
-      "Mogadishu Cathedral Ruins"
-    ]
-  },
-  {
-    "id": "ZA",
-    "name": "South Africa",
-    "capital": "Pretoria",
-    "flag": "🇿🇦",
-    "population": 59308690,
-    "continent": "Africa",
-    "numericCode": 710,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Table Mountain",
-      "Cape of Good Hope",
-      "Kruger National Park"
-    ]
-  },
-  {
-    "id": "SS",
-    "name": "South Sudan",
-    "capital": "Juba",
-    "flag": "🇸🇸",
-    "population": 11193725,
-    "continent": "Africa",
-    "numericCode": 728,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Boma National Park",
-      "Sudd Wetlands"
-    ]
-  },
-  {
-    "id": "SD",
-    "name": "Sudan",
-    "capital": "Khartoum",
-    "flag": "🇸🇩",
-    "population": 43849260,
-    "continent": "Africa",
-    "numericCode": 729,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Meroe Pyramids",
-      "Nile River"
-    ]
-  },
-  {
-    "id": "TZ",
-    "name": "Tanzania",
-    "capital": "Dodoma",
-    "flag": "🇹🇿",
-    "population": 59734218,
-    "continent": "Africa",
-    "numericCode": 834,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Mount Kilimanjaro",
-      "Serengeti National Park",
-      "Zanzibar"
-    ]
-  },
-  {
-    "id": "TG",
-    "name": "Togo",
-    "capital": "Lomé",
-    "flag": "🇹🇬",
-    "population": 8278724,
-    "continent": "Africa",
-    "numericCode": 768,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Koutammakou (Land of the Batammariba)",
-      "Fazao-Malfakassa National Park"
-    ]
-  },
-  {
-    "id": "TN",
-    "name": "Tunisia",
-    "capital": "Tunis",
-    "flag": "🇹🇳",
-    "population": 11818619,
-    "continent": "Africa",
-    "numericCode": 788,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Carthage Ruins",
-      "Medina of Tunis",
-      "El Djem Amphitheatre"
-    ]
-  },
-  {
-    "id": "UG",
-    "name": "Uganda",
-    "capital": "Kampala",
-    "flag": "🇺🇬",
-    "population": 45741007,
-    "continent": "Africa",
-    "numericCode": 800,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Bwindi Impenetrable Forest",
-      "Murchison Falls"
-    ]
-  },
-  {
-    "id": "ZM",
-    "name": "Zambia",
-    "capital": "Lusaka",
-    "flag": "🇿🇲",
-    "population": 18383955,
-    "continent": "Africa",
-    "numericCode": 894,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Victoria Falls",
-      "South Luangwa National Park"
-    ]
-  },
-  {
-    "id": "ZW",
-    "name": "Zimbabwe",
-    "capital": "Harare",
-    "flag": "🇿🇼",
-    "population": 14862924,
-    "continent": "Africa",
-    "numericCode": 716,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Victoria Falls",
-      "Great Zimbabwe Ruins",
-      "Hwange National Park"
-    ]
-  },
-  {
-    "id": "AF",
-    "name": "Afghanistan",
-    "capital": "Kabul",
-    "flag": "🇦🇫",
-    "population": 38928346,
-    "continent": "Asia",
-    "numericCode": 4,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Band-e-Amir Lakes",
-      "Minaret of Jam",
-      "Buddhas of Bamiyan (ruins)"
-    ]
-  },
-  {
-    "id": "AM",
-    "name": "Armenia",
-    "capital": "Yerevan",
-    "flag": "🇦🇲",
-    "population": 2963243,
-    "continent": "Asia",
-    "numericCode": 51,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Geghard Monastery",
-      "Tatev Monastery",
-      "Mount Ararat (view)"
-    ]
-  },
-  {
-    "id": "AZ",
-    "name": "Azerbaijan",
-    "capital": "Baku",
-    "flag": "🇦🇿",
-    "population": 10139177,
-    "continent": "Asia",
-    "numericCode": 31,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Flame Towers",
-      "Walled City of Baku",
-      "Gobustan Rock Art"
-    ]
-  },
-  {
-    "id": "BH",
-    "name": "Bahrain",
-    "capital": "Manama",
-    "flag": "🇧🇭",
-    "population": 1701575,
-    "continent": "Asia",
-    "numericCode": 48,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Bahrain Fort",
-      "Tree of Life",
-      "Al-Fatih Mosque"
-    ]
-  },
-  {
-    "id": "BD",
-    "name": "Bangladesh",
-    "capital": "Dhaka",
-    "flag": "🇧🇩",
-    "population": 164689383,
-    "continent": "Asia",
-    "numericCode": 50,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Sundarbans Mangrove Forest",
-      "Sixty Dome Mosque",
-      "Lalbagh Fort"
-    ]
-  },
-  {
-    "id": "BT",
-    "name": "Bhutan",
-    "capital": "Thimphu",
-    "flag": "🇧🇹",
-    "population": 771608,
-    "continent": "Asia",
-    "numericCode": 64,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Tiger's Nest Monastery (Paro Taktsang)",
-      "Punakha Dzong"
-    ]
-  },
-  {
-    "id": "BN",
-    "name": "Brunei",
-    "capital": "Bandar Seri Begawan",
-    "flag": "🇧🇳",
-    "population": 437479,
-    "continent": "Asia",
-    "numericCode": 96,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Omar Ali Saifuddien Mosque",
-      "Ulu Temburong National Park"
-    ]
-  },
-  {
-    "id": "KH",
-    "name": "Cambodia",
-    "capital": "Phnom Penh",
-    "flag": "🇰🇭",
-    "population": 16718965,
-    "continent": "Asia",
-    "numericCode": 116,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Angkor Wat",
-      "Bayon Temple",
-      "Royal Palace Phnom Penh"
-    ]
-  },
-  {
-    "id": "CN",
-    "name": "China",
-    "capital": "Beijing",
-    "flag": "🇨🇳",
-    "population": 1402112000,
-    "continent": "Asia",
-    "numericCode": 156,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Great Wall of China",
-      "Forbidden City",
-      "Terracotta Warriors"
-    ]
-  },
-  {
-    "id": "CY",
-    "name": "Cyprus",
-    "capital": "Nicosia",
-    "flag": "🇨🇾",
-    "population": 1207359,
-    "continent": "Asia",
-    "numericCode": 196,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Aphrodite's Rock",
-      "Kolossi Castle",
-      "Troodos Mountains"
-    ]
-  },
-  {
-    "id": "GE",
-    "name": "Georgia",
-    "capital": "Tbilisi",
-    "flag": "🇬🇪",
-    "population": 3989167,
-    "continent": "Asia",
-    "numericCode": 268,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Vardzia Cave Monastery",
-      "Svetitskhoveli Cathedral",
-      "Gergeti Trinity Church"
-    ]
-  },
-  {
-    "id": "IN",
-    "name": "India",
-    "capital": "New Delhi",
-    "flag": "🇮🇳",
-    "population": 1380004385,
-    "continent": "Asia",
-    "numericCode": 356,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Taj Mahal",
-      "Red Fort",
-      "Gateway of India",
-      "Hawa Mahal"
-    ]
-  },
-  {
-    "id": "ID",
-    "name": "Indonesia",
-    "capital": "Jakarta",
-    "flag": "🇮🇩",
-    "population": 273523615,
-    "continent": "Asia",
-    "numericCode": 360,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Borobudur Temple",
-      "Prambanan Temple",
-      "Komodo Island",
-      "Bali Beaches"
-    ]
-  },
-  {
-    "id": "IR",
-    "name": "Iran",
-    "capital": "Tehran",
-    "flag": "🇮🇷",
-    "population": 83992949,
-    "continent": "Asia",
-    "numericCode": 364,
-    "tier": 1,
-    "aliases": [
-      "Persia"
-    ],
-    "landmarks": [
-      "Persepolis",
-      "Naqsh-e Jahan Square",
-      "Golestan Palace"
-    ]
-  },
-  {
-    "id": "IQ",
-    "name": "Iraq",
-    "capital": "Baghdad",
-    "flag": "🇮🇶",
-    "population": 40222493,
-    "continent": "Asia",
-    "numericCode": 368,
-    "tier": 1,
-    "aliases": [
-      "Mesopotamia"
-    ],
-    "landmarks": [
-      "Ancient Babylon",
-      "Ziggurat of Ur",
-      "Erbil Citadel"
-    ]
-  },
-  {
-    "id": "IL",
-    "name": "Israel",
-    "capital": "Jerusalem",
-    "flag": "🇮🇱",
-    "population": 8655535,
-    "continent": "Asia",
-    "numericCode": 376,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Western Wall",
-      "Dead Sea",
-      "Masada Fortress",
-      "Church of the Holy Sepulchre"
-    ]
-  },
-  {
-    "id": "JP",
-    "name": "Japan",
-    "capital": "Tokyo",
-    "flag": "🇯🇵",
-    "population": 125960000,
-    "continent": "Asia",
-    "numericCode": 392,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Mount Fuji",
-      "Fushimi Inari Shrine",
-      "Senso-ji Temple",
-      "Hiroshima Peace Memorial"
-    ]
-  },
-  {
-    "id": "JO",
-    "name": "Jordan",
-    "capital": "Amman",
-    "flag": "🇯🇴",
-    "population": 10203134,
-    "continent": "Asia",
-    "numericCode": 400,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Petra (The Treasury)",
-      "Wadi Rum",
-      "Dead Sea"
-    ]
-  },
-  {
-    "id": "KZ",
-    "name": "Kazakhstan",
-    "capital": "Astana",
-    "flag": "🇰🇿",
-    "population": 18776707,
-    "continent": "Asia",
-    "numericCode": 398,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Charyn Canyon",
-      "Baikonur Cosmodrome",
-      "Khan Shatyr"
-    ]
-  },
-  {
-    "id": "KW",
-    "name": "Kuwait",
-    "capital": "Kuwait City",
-    "flag": "🇰🇼",
-    "population": 4270571,
-    "continent": "Asia",
-    "numericCode": 414,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Kuwait Towers",
-      "Grand Mosque",
-      "Liberation Tower"
-    ]
-  },
-  {
-    "id": "KG",
-    "name": "Kyrgyzstan",
-    "capital": "Bishkek",
-    "flag": "🇰🇬",
-    "population": 6592800,
-    "continent": "Asia",
-    "numericCode": 417,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Ala Archa National Park",
-      "Son Kul Lake",
-      "Tash Rabat Caravanserai"
-    ]
-  },
-  {
-    "id": "LA",
-    "name": "Laos",
-    "capital": "Vientiane",
-    "flag": "🇱🇦",
-    "population": 7275560,
-    "continent": "Asia",
-    "numericCode": 418,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Luang Prabang",
-      "Pha That Luang",
-      "Kuang Si Falls"
-    ]
-  },
-  {
-    "id": "LB",
-    "name": "Lebanon",
-    "capital": "Beirut",
-    "flag": "🇱🇧",
-    "population": 6825445,
-    "continent": "Asia",
-    "numericCode": 422,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Baalbek Roman Ruins",
-      "Byblos Ancient City",
-      "Cedars of God"
-    ]
-  },
-  {
-    "id": "MY",
-    "name": "Malaysia",
-    "capital": "Kuala Lumpur",
-    "flag": "🇲🇾",
-    "population": 32365999,
-    "continent": "Asia",
-    "numericCode": 458,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Petronas Twin Towers",
-      "Batu Caves",
-      "Mount Kinabalu"
-    ]
-  },
-  {
-    "id": "MV",
-    "name": "Maldives",
-    "capital": "Malé",
-    "flag": "🇲🇻",
-    "population": 541000,
-    "continent": "Asia",
-    "numericCode": 462,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Atolls & Coral Reefs",
-      "Male Friday Mosque"
-    ]
-  },
-  {
-    "id": "MN",
-    "name": "Mongolia",
-    "capital": "Ulaanbaatar",
-    "flag": "🇲🇳",
-    "population": 3278290,
-    "continent": "Asia",
-    "numericCode": 496,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Gobi Desert",
-      "Erdene Zuu Monastery",
-      "Khuvsgul Lake"
-    ]
-  },
-  {
-    "id": "MM",
-    "name": "Myanmar",
-    "capital": "Naypyidaw",
-    "flag": "🇲🇲",
-    "population": 54409800,
-    "continent": "Asia",
-    "numericCode": 104,
-    "tier": 1,
-    "aliases": [
-      "Burma"
-    ],
-    "landmarks": [
-      "Bagan Temples",
-      "Shwedagon Pagoda",
-      "Inle Lake"
-    ]
-  },
-  {
-    "id": "NP",
-    "name": "Nepal",
-    "capital": "Kathmandu",
-    "flag": "🇳🇵",
-    "population": 29136808,
-    "continent": "Asia",
-    "numericCode": 524,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Mount Everest",
-      "Pashupatinath Temple",
-      "Boudhanath Stupa"
-    ]
-  },
-  {
-    "id": "KP",
-    "name": "North Korea",
-    "capital": "Pyongyang",
-    "flag": "🇰🇵",
-    "population": 25778816,
-    "continent": "Asia",
-    "numericCode": 408,
-    "tier": 2,
-    "aliases": [
-      "DPRK"
-    ],
-    "landmarks": [
-      "Kumsusan Palace",
-      "Ryugyong Hotel",
-      "Paektu Mountain"
-    ]
-  },
-  {
-    "id": "OM",
-    "name": "Oman",
-    "capital": "Muscat",
-    "flag": "🇴🇲",
-    "population": 4974986,
-    "continent": "Asia",
-    "numericCode": 512,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Sultan Qaboos Grand Mosque",
-      "Wahiba Sands",
-      "Wadi Shab"
-    ]
-  },
-  {
-    "id": "PK",
-    "name": "Pakistan",
-    "capital": "Islamabad",
-    "flag": "🇵🇰",
-    "population": 220892340,
-    "continent": "Asia",
-    "numericCode": 586,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Lahore Fort",
-      "Badshahi Mosque",
-      "K2 Mountain",
-      "Mohenjo-daro"
-    ]
-  },
-  {
-    "id": "PS",
-    "name": "Palestine",
-    "capital": "Ramallah",
-    "flag": "🇵🇸",
-    "population": 5100000,
-    "continent": "Asia",
-    "numericCode": 275,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Church of the Nativity",
-      "Al-Aqsa Mosque"
-    ]
-  },
-  {
-    "id": "PH",
-    "name": "Philippines",
-    "capital": "Manila",
-    "flag": "🇵🇭",
-    "population": 109581078,
-    "continent": "Asia",
-    "numericCode": 608,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Chocolate Hills",
-      "Mayon Volcano",
-      "Intramuros",
-      "Tubbataha Reef"
-    ]
-  },
-  {
-    "id": "QA",
-    "name": "Qatar",
-    "capital": "Doha",
-    "flag": "🇶🇦",
-    "population": 2881053,
-    "continent": "Asia",
-    "numericCode": 634,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Museum of Islamic Art",
-      "Souq Waqif",
-      "The Pearl-Qatar"
-    ]
-  },
-  {
-    "id": "SA",
-    "name": "Saudi Arabia",
-    "capital": "Riyadh",
-    "flag": "🇸🇦",
-    "population": 34813871,
-    "continent": "Asia",
-    "numericCode": 682,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Al-Masjid al-Haram (Mecca)",
-      "Hegra (Al-Hijr)",
-      "Edge of the World"
-    ]
-  },
-  {
-    "id": "SG",
-    "name": "Singapore",
-    "capital": "Singapore",
-    "flag": "🇸🇬",
-    "population": 5850342,
-    "continent": "Asia",
-    "numericCode": 702,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Marina Bay Sands",
-      "Gardens by the Bay",
-      "Sentosa Island"
-    ]
-  },
-  {
-    "id": "KR",
-    "name": "South Korea",
-    "capital": "Seoul",
-    "flag": "🇰🇷",
-    "population": 51780579,
-    "continent": "Asia",
-    "numericCode": 410,
-    "tier": 1,
-    "aliases": [
-      "Korea"
-    ],
-    "landmarks": [
-      "Gyeongbokgung Palace",
-      "DMZ",
-      "Jeju Island",
-      "Bulguksa Temple"
-    ]
-  },
-  {
-    "id": "LK",
-    "name": "Sri Lanka",
-    "capital": "Sri Jayawardenepura Kotte",
-    "flag": "🇱🇰",
-    "population": 21919000,
-    "continent": "Asia",
-    "numericCode": 144,
-    "tier": 2,
-    "aliases": [
-      "Ceylon"
-    ],
-    "landmarks": [
-      "Sigiriya Rock Fortress",
-      "Temple of the Tooth",
-      "Adam's Peak"
-    ]
-  },
-  {
-    "id": "SY",
-    "name": "Syria",
-    "capital": "Damascus",
-    "flag": "🇸🇾",
-    "population": 17500658,
-    "continent": "Asia",
-    "numericCode": 760,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Umayyad Mosque",
-      "Krak des Chevaliers",
-      "Palmyra (ruins)"
-    ]
-  },
-  {
-    "id": "TW",
-    "name": "Taiwan",
-    "capital": "Taipei",
-    "flag": "🇹🇼",
-    "population": 23570000,
-    "continent": "Asia",
-    "numericCode": 158,
-    "tier": 2,
-    "aliases": [
-      "Republic of China"
-    ],
-    "landmarks": [
-      "Taipei 101",
-      "Taroko Gorge",
-      "Sun Moon Lake"
-    ]
-  },
-  {
-    "id": "TJ",
-    "name": "Tajikistan",
-    "capital": "Dushanbe",
-    "flag": "🇹🇯",
-    "population": 9537645,
-    "continent": "Asia",
-    "numericCode": 762,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Pamir Mountains",
-      "Iskanderkul Lake",
-      "Hissar Fortress"
-    ]
-  },
-  {
-    "id": "TH",
-    "name": "Thailand",
-    "capital": "Bangkok",
-    "flag": "🇹🇭",
-    "population": 69799978,
-    "continent": "Asia",
-    "numericCode": 764,
-    "tier": 1,
-    "aliases": [
-      "Siam"
-    ],
-    "landmarks": [
-      "Grand Palace",
-      "Wat Phra Kaew",
-      "Phi Phi Islands",
-      "Chiang Mai Old City"
-    ]
-  },
-  {
-    "id": "TL",
-    "name": "Timor-Leste",
-    "capital": "Dili",
-    "flag": "🇹🇱",
-    "population": 1318445,
-    "continent": "Asia",
-    "numericCode": 626,
-    "tier": 2,
-    "aliases": [
-      "East Timor"
-    ],
-    "landmarks": [
-      "Cristo Rei of Dili",
-      "Atauro Island"
-    ]
-  },
-  {
-    "id": "TR",
-    "name": "Turkey",
-    "capital": "Ankara",
-    "flag": "🇹🇷",
-    "population": 84339067,
-    "continent": "Asia",
-    "numericCode": 792,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Hagia Sophia",
-      "Cappadocia",
-      "Ephesus Ancient City",
-      "Pamukkale"
-    ]
-  },
-  {
-    "id": "TM",
-    "name": "Turkmenistan",
-    "capital": "Ashgabat",
-    "flag": "🇹🇲",
-    "population": 6031187,
-    "continent": "Asia",
-    "numericCode": 795,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Door to Hell (Darvaza Gas Crater)",
-      "Ancient Merv"
-    ]
-  },
-  {
-    "id": "AE",
-    "name": "United Arab Emirates",
-    "capital": "Abu Dhabi",
-    "flag": "🇦🇪",
-    "population": 9890402,
-    "continent": "Asia",
-    "numericCode": 784,
-    "tier": 1,
-    "aliases": [
-      "UAE",
-      "Emirates"
-    ],
-    "landmarks": [
-      "Burj Khalifa",
-      "Sheikh Zayed Grand Mosque",
-      "Palm Jumeirah"
-    ]
-  },
-  {
-    "id": "UZ",
-    "name": "Uzbekistan",
-    "capital": "Tashkent",
-    "flag": "🇺🇿",
-    "population": 33469203,
-    "continent": "Asia",
-    "numericCode": 860,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Registan Square",
-      "Samarkand Old City",
-      "Khiva Old Town"
-    ]
-  },
-  {
-    "id": "VN",
-    "name": "Vietnam",
-    "capital": "Hanoi",
-    "flag": "🇻🇳",
-    "population": 97338579,
-    "continent": "Asia",
-    "numericCode": 704,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Ha Long Bay",
-      "Hoi An Ancient Town",
-      "Phong Nha-Ke Bang Caves"
-    ]
-  },
-  {
-    "id": "YE",
-    "name": "Yemen",
-    "capital": "Sana'a",
-    "flag": "🇾🇪",
-    "population": 29825968,
-    "continent": "Asia",
-    "numericCode": 887,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Old City of Sana'a",
-      "Socotra Island",
-      "Shibam Mud Skyscrapers"
-    ]
-  },
-  {
-    "id": "AL",
-    "name": "Albania",
-    "capital": "Tirana",
-    "flag": "🇦🇱",
-    "population": 2845955,
-    "continent": "Europe",
-    "numericCode": 8,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Gjirokastër Fortress",
-      "Albanian Riviera",
-      "Butrint"
-    ]
-  },
-  {
-    "id": "AD",
-    "name": "Andorra",
-    "capital": "Andorra la Vella",
-    "flag": "🇦🇩",
-    "population": 77265,
-    "continent": "Europe",
-    "numericCode": 20,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Madriu-Perafita-Claror Valley",
-      "Casa de la Vall"
-    ]
-  },
-  {
-    "id": "AT",
-    "name": "Austria",
-    "capital": "Vienna",
-    "flag": "🇦🇹",
-    "population": 9006398,
-    "continent": "Europe",
-    "numericCode": 40,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Schönbrunn Palace",
-      "Vienna State Opera",
-      "Hallstatt Village"
-    ]
-  },
-  {
-    "id": "BY",
-    "name": "Belarus",
-    "capital": "Minsk",
-    "flag": "🇧🇾",
-    "population": 9449323,
-    "continent": "Europe",
-    "numericCode": 112,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Mir Castle",
-      "Brest Fortress",
-      "Belavezhskaya Pushcha Forest"
-    ]
-  },
-  {
-    "id": "BE",
-    "name": "Belgium",
-    "capital": "Brussels",
-    "flag": "🇧🇪",
-    "population": 11589623,
-    "continent": "Europe",
-    "numericCode": 56,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Grand Place Brussels",
-      "Atomium",
-      "Bruges Historic Centre",
-      "Ghent Gravensteen"
-    ]
-  },
-  {
-    "id": "BA",
-    "name": "Bosnia and Herzegovina",
-    "capital": "Sarajevo",
-    "flag": "🇧🇦",
-    "population": 3280819,
-    "continent": "Europe",
-    "numericCode": 70,
-    "tier": 2,
-    "aliases": [
-      "Bosnia",
-      "BiH"
-    ],
-    "landmarks": [
-      "Stari Most Bridge (Mostar)",
-      "Sarajevo Old Bazaar",
-      "Kravica Waterfall"
-    ]
-  },
-  {
-    "id": "BG",
-    "name": "Bulgaria",
-    "capital": "Sofia",
-    "flag": "🇧🇬",
-    "population": 6520314,
-    "continent": "Europe",
-    "numericCode": 100,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Rila Monastery",
-      "Plovdiv Old Town",
-      "Boyana Church"
-    ]
-  },
-  {
-    "id": "HR",
-    "name": "Croatia",
-    "capital": "Zagreb",
-    "flag": "🇭🇷",
-    "population": 3871833,
-    "continent": "Europe",
-    "numericCode": 191,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Plitvice Lakes",
-      "Dubrovnik Old City",
-      "Diocletian's Palace"
-    ]
-  },
-  {
-    "id": "CZ",
-    "name": "Czech Republic",
-    "capital": "Prague",
-    "flag": "🇨🇿",
-    "population": 10708981,
-    "continent": "Europe",
-    "numericCode": 203,
-    "tier": 1,
-    "aliases": [
-      "Czechia"
-    ],
-    "landmarks": [
-      "Prague Castle",
-      "Charles Bridge",
-      "Old Town Square Clock"
-    ]
-  },
-  {
-    "id": "DK",
-    "name": "Denmark",
-    "capital": "Copenhagen",
-    "flag": "🇩🇰",
-    "population": 5792202,
-    "continent": "Europe",
-    "numericCode": 208,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Tivoli Gardens",
-      "Nyhavn Harbour",
-      "The Little Mermaid"
-    ]
-  },
-  {
-    "id": "EE",
-    "name": "Estonia",
-    "capital": "Tallinn",
-    "flag": "🇪🇪",
-    "population": 1328976,
-    "continent": "Europe",
-    "numericCode": 233,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Tallinn Old Town",
-      "Lahemaa National Park"
-    ]
-  },
-  {
-    "id": "FI",
-    "name": "Finland",
-    "capital": "Helsinki",
-    "flag": "🇫🇮",
-    "population": 5540720,
-    "continent": "Europe",
-    "numericCode": 246,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Helsinki Cathedral",
-      "Northern Lights",
-      "Santa Claus Village (Rovaniemi)"
-    ]
-  },
-  {
-    "id": "FR",
-    "name": "France",
-    "capital": "Paris",
-    "flag": "🇫🇷",
-    "population": 67391582,
-    "continent": "Europe",
-    "numericCode": 250,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Eiffel Tower",
-      "Louvre Museum",
-      "Mont Saint-Michel",
-      "Palace of Versailles"
-    ]
-  },
-  {
-    "id": "DE",
-    "name": "Germany",
-    "capital": "Berlin",
-    "flag": "🇩🇪",
-    "population": 83783942,
-    "continent": "Europe",
-    "numericCode": 276,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Brandenburg Gate",
-      "Neuschwanstein Castle",
-      "Cologne Cathedral",
-      "Berlin Wall Memorial"
-    ]
-  },
-  {
-    "id": "GR",
-    "name": "Greece",
-    "capital": "Athens",
-    "flag": "🇬🇷",
-    "population": 10423054,
-    "continent": "Europe",
-    "numericCode": 300,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Parthenon (Acropolis)",
-      "Santorini Caldera",
-      "Meteora Monasteries",
-      "Delphi"
-    ]
-  },
-  {
-    "id": "HU",
-    "name": "Hungary",
-    "capital": "Budapest",
-    "flag": "🇭🇺",
-    "population": 9660351,
-    "continent": "Europe",
-    "numericCode": 348,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Hungarian Parliament",
-      "Buda Castle",
-      "Fisherman's Bastion",
-      "Lake Balaton"
-    ]
-  },
-  {
-    "id": "IS",
-    "name": "Iceland",
-    "capital": "Reykjavik",
-    "flag": "🇮🇸",
-    "population": 341243,
-    "continent": "Europe",
-    "numericCode": 352,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Geysir Hot Spring",
-      "Blue Lagoon",
-      "Northern Lights",
-      "Skógafoss Waterfall"
-    ]
-  },
-  {
-    "id": "IE",
-    "name": "Ireland",
-    "capital": "Dublin",
-    "flag": "🇮🇪",
-    "population": 4994724,
-    "continent": "Europe",
-    "numericCode": 372,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Cliffs of Moher",
-      "Rock of Cashel",
-      "Giant's Causeway",
-      "Trinity College"
-    ]
-  },
-  {
-    "id": "IT",
-    "name": "Italy",
-    "capital": "Rome",
-    "flag": "🇮🇹",
-    "population": 60461826,
-    "continent": "Europe",
-    "numericCode": 380,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Colosseum",
-      "Leaning Tower of Pisa",
-      "Vatican City",
-      "Venice Canals"
-    ]
-  },
-  {
-    "id": "XK",
-    "name": "Kosovo",
-    "capital": "Pristina",
-    "flag": "🇽🇰",
-    "population": 1775680,
-    "continent": "Europe",
-    "numericCode": 383,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Pristina National Library",
-      "Gazimestan Monument",
-      "Visoki Dečani Monastery"
-    ]
-  },
-  {
-    "id": "LV",
-    "name": "Latvia",
-    "capital": "Riga",
-    "flag": "🇱🇻",
-    "population": 1886198,
-    "continent": "Europe",
-    "numericCode": 428,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Riga Old Town",
-      "Jūrmala Beach",
-      "Gauja National Park"
-    ]
-  },
-  {
-    "id": "LI",
-    "name": "Liechtenstein",
-    "capital": "Vaduz",
-    "flag": "🇱🇮",
-    "population": 38128,
-    "continent": "Europe",
-    "numericCode": 438,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Vaduz Castle",
-      "Gutenberg Castle"
-    ]
-  },
-  {
-    "id": "LT",
-    "name": "Lithuania",
-    "capital": "Vilnius",
-    "flag": "🇱🇹",
-    "population": 2722289,
-    "continent": "Europe",
-    "numericCode": 440,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Vilnius Old Town",
-      "Hill of Crosses",
-      "Trakai Castle"
-    ]
-  },
-  {
-    "id": "LU",
-    "name": "Luxembourg",
-    "capital": "Luxembourg City",
-    "flag": "🇱🇺",
-    "population": 625978,
-    "continent": "Europe",
-    "numericCode": 442,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Luxembourg City Fortifications",
-      "Vianden Castle"
-    ]
-  },
-  {
-    "id": "MT",
-    "name": "Malta",
-    "capital": "Valletta",
-    "flag": "🇲🇹",
-    "population": 514564,
-    "continent": "Europe",
-    "numericCode": 470,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Ħaġar Qim Temples",
-      "Valletta Baroque Architecture",
-      "Blue Lagoon"
-    ]
-  },
-  {
-    "id": "MD",
-    "name": "Moldova",
-    "capital": "Chișinău",
-    "flag": "🇲🇩",
-    "population": 2657637,
-    "continent": "Europe",
-    "numericCode": 498,
-    "tier": 2,
-    "aliases": [
-      "Chisinau"
-    ],
-    "landmarks": [
-      "Orheiul Vechi Monastery",
-      "Cricova Wine Cellars"
-    ]
-  },
-  {
-    "id": "MC",
-    "name": "Monaco",
-    "capital": "Monaco",
-    "flag": "🇲🇨",
-    "population": 39242,
-    "continent": "Europe",
-    "numericCode": 492,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Monte Carlo Casino",
-      "Prince's Palace",
-      "Oceanographic Museum"
-    ]
-  },
-  {
-    "id": "ME",
-    "name": "Montenegro",
-    "capital": "Podgorica",
-    "flag": "🇲🇪",
-    "population": 621718,
-    "continent": "Europe",
-    "numericCode": 499,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Bay of Kotor",
-      "Durmitor National Park",
-      "Old Town Budva"
-    ]
-  },
-  {
-    "id": "NL",
-    "name": "Netherlands",
-    "capital": "Amsterdam",
-    "flag": "🇳🇱",
-    "population": 17134872,
-    "continent": "Europe",
-    "numericCode": 528,
-    "tier": 1,
-    "aliases": [
-      "Holland"
-    ],
-    "landmarks": [
-      "Windmills of Kinderdijk",
-      "Anne Frank House",
-      "Rijksmuseum",
-      "Keukenhof Gardens"
-    ]
-  },
-  {
-    "id": "MK",
-    "name": "North Macedonia",
-    "capital": "Skopje",
-    "flag": "🇲🇰",
-    "population": 2083459,
-    "continent": "Europe",
-    "numericCode": 807,
-    "tier": 2,
-    "aliases": [
-      "Macedonia"
-    ],
-    "landmarks": [
-      "Ohrid Old City",
-      "Matka Canyon",
-      "Skopje Fortress"
-    ]
-  },
-  {
-    "id": "NO",
-    "name": "Norway",
-    "capital": "Oslo",
-    "flag": "🇳🇴",
-    "population": 5421241,
-    "continent": "Europe",
-    "numericCode": 578,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Geirangerfjord",
-      "Bryggen Wharf Bergen",
-      "Viking Ship Museum",
-      "Northern Lights"
-    ]
-  },
-  {
-    "id": "PL",
-    "name": "Poland",
-    "capital": "Warsaw",
-    "flag": "🇵🇱",
-    "population": 37846611,
-    "continent": "Europe",
-    "numericCode": 616,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Wieliczka Salt Mine",
-      "Wawel Castle",
-      "Auschwitz-Birkenau",
-      "Kraków Old Town"
-    ]
-  },
-  {
-    "id": "PT",
-    "name": "Portugal",
-    "capital": "Lisbon",
-    "flag": "🇵🇹",
-    "population": 10196709,
-    "continent": "Europe",
-    "numericCode": 620,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Tower of Belém",
-      "Jerónimos Monastery",
-      "Sintra Palaces",
-      "Douro Valley"
-    ]
-  },
-  {
-    "id": "RO",
-    "name": "Romania",
-    "capital": "Bucharest",
-    "flag": "🇷🇴",
-    "population": 19237691,
-    "continent": "Europe",
-    "numericCode": 642,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Bran Castle",
-      "Palace of the Parliament",
-      "Peles Castle",
-      "Transylvania"
-    ]
-  },
-  {
-    "id": "RU",
-    "name": "Russia",
-    "capital": "Moscow",
-    "flag": "🇷🇺",
-    "population": 145934462,
-    "continent": "Europe",
-    "numericCode": 643,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Kremlin",
-      "Red Square",
-      "Saint Basil's Cathedral",
-      "Lake Baikal",
-      "Trans-Siberian Railway"
-    ]
-  },
-  {
-    "id": "SM",
-    "name": "San Marino",
-    "capital": "San Marino",
-    "flag": "🇸🇲",
-    "population": 33938,
-    "continent": "Europe",
-    "numericCode": 674,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Three Towers of San Marino",
-      "Guaita Tower"
-    ]
-  },
-  {
-    "id": "RS",
-    "name": "Serbia",
-    "capital": "Belgrade",
-    "flag": "🇷🇸",
-    "population": 6804596,
-    "continent": "Europe",
-    "numericCode": 688,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Belgrade Fortress",
-      "Đavolja Varoš",
-      "Exit Festival Novi Sad"
-    ]
-  },
-  {
-    "id": "SK",
-    "name": "Slovakia",
-    "capital": "Bratislava",
-    "flag": "🇸🇰",
-    "population": 5459642,
-    "continent": "Europe",
-    "numericCode": 703,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Bratislava Castle",
-      "Spiš Castle",
-      "Slovak Paradise National Park"
-    ]
-  },
-  {
-    "id": "SI",
-    "name": "Slovenia",
-    "capital": "Ljubljana",
-    "flag": "🇸🇮",
-    "population": 2100126,
-    "continent": "Europe",
-    "numericCode": 705,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Lake Bled",
-      "Predjama Castle",
-      "Postojna Cave"
-    ]
-  },
-  {
-    "id": "ES",
-    "name": "Spain",
-    "capital": "Madrid",
-    "flag": "🇪🇸",
-    "population": 46754778,
-    "continent": "Europe",
-    "numericCode": 724,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Sagrada Familia",
-      "Alhambra Palace",
-      "Park Güell",
-      "Prado Museum"
-    ]
-  },
-  {
-    "id": "SE",
-    "name": "Sweden",
-    "capital": "Stockholm",
-    "flag": "🇸🇪",
-    "population": 10099265,
-    "continent": "Europe",
-    "numericCode": 752,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Vasa Museum",
-      "Stockholm City Hall",
-      "Gamla Stan",
-      "ABBA Museum"
-    ]
-  },
-  {
-    "id": "CH",
-    "name": "Switzerland",
-    "capital": "Bern",
-    "flag": "🇨🇭",
-    "population": 8654622,
-    "continent": "Europe",
-    "numericCode": 756,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Matterhorn",
-      "Château de Chillon",
-      "Rhine Falls",
-      "Jungfraujoch"
-    ]
-  },
-  {
-    "id": "UA",
-    "name": "Ukraine",
-    "capital": "Kyiv",
-    "flag": "🇺🇦",
-    "population": 44134693,
-    "continent": "Europe",
-    "numericCode": 804,
-    "tier": 1,
-    "aliases": [
-      "Kiev"
-    ],
-    "landmarks": [
-      "Saint Sophia Cathedral",
-      "Kyiv Pechersk Lavra",
-      "Chernobyl Exclusion Zone"
-    ]
-  },
-  {
-    "id": "GB",
-    "name": "United Kingdom",
-    "capital": "London",
-    "flag": "🇬🇧",
-    "population": 67886011,
-    "continent": "Europe",
-    "numericCode": 826,
-    "tier": 1,
-    "aliases": [
-      "UK",
-      "Great Britain",
-      "England"
-    ],
-    "landmarks": [
-      "Big Ben",
-      "Tower of London",
-      "Stonehenge",
-      "Edinburgh Castle"
-    ]
-  },
-  {
-    "id": "VA",
-    "name": "Vatican City",
-    "capital": "Vatican City",
-    "flag": "🇻🇦",
-    "population": 800,
-    "continent": "Europe",
-    "numericCode": 336,
-    "tier": 2,
-    "aliases": [
-      "Holy See"
-    ],
-    "landmarks": [
-      "St. Peter's Basilica",
-      "Sistine Chapel",
-      "Vatican Museums"
-    ]
-  },
-  {
-    "id": "AG",
-    "name": "Antigua and Barbuda",
-    "capital": "Saint John's",
-    "flag": "🇦🇬",
-    "population": 97929,
-    "continent": "North America",
-    "numericCode": 28,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Nelson's Dockyard",
-      "Shirley Heights Lookout"
-    ]
-  },
-  {
-    "id": "AR",
-    "name": "Argentina",
-    "capital": "Buenos Aires",
-    "flag": "🇦🇷",
-    "population": 45195774,
-    "continent": "South America",
-    "numericCode": 32,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Iguazu Falls",
-      "Perito Moreno Glacier",
-      "Buenos Aires Obelisk",
-      "Tierra del Fuego"
-    ]
-  },
-  {
-    "id": "BS",
-    "name": "Bahamas",
-    "capital": "Nassau",
-    "flag": "🇧🇸",
-    "population": 393244,
-    "continent": "North America",
-    "numericCode": 44,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Atlantis Resort",
-      "Blue Holes National Park",
-      "Dean's Blue Hole"
-    ]
-  },
-  {
-    "id": "BB",
-    "name": "Barbados",
-    "capital": "Bridgetown",
-    "flag": "🇧🇧",
-    "population": 287375,
-    "continent": "North America",
-    "numericCode": 52,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Harrison's Cave",
-      "Sandy Lane Beach",
-      "Historic Bridgetown"
-    ]
-  },
-  {
-    "id": "BZ",
-    "name": "Belize",
-    "capital": "Belmopan",
-    "flag": "🇧🇿",
-    "population": 397628,
-    "continent": "North America",
-    "numericCode": 84,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Great Blue Hole",
-      "Caracol Maya Ruins",
-      "Actun Tunichil Muknal"
-    ]
-  },
-  {
-    "id": "BO",
-    "name": "Bolivia",
-    "capital": "Sucre",
-    "flag": "🇧🇴",
-    "population": 11673021,
-    "continent": "South America",
-    "numericCode": 68,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Salar de Uyuni",
-      "Lake Titicaca",
-      "Death Road",
-      "Tiwanaku Ruins"
-    ]
-  },
-  {
-    "id": "BR",
-    "name": "Brazil",
-    "capital": "Brasília",
-    "flag": "🇧🇷",
-    "population": 212559417,
-    "continent": "South America",
-    "numericCode": 76,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Christ the Redeemer",
-      "Iguazu Falls",
-      "Amazon Rainforest",
-      "Rio Carnival"
-    ]
-  },
-  {
-    "id": "CA",
-    "name": "Canada",
-    "capital": "Ottawa",
-    "flag": "🇨🇦",
-    "population": 37742154,
-    "continent": "North America",
-    "numericCode": 124,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Niagara Falls",
-      "CN Tower",
-      "Banff National Park",
-      "Quebec City Walls"
-    ]
-  },
-  {
-    "id": "CL",
-    "name": "Chile",
-    "capital": "Santiago",
-    "flag": "🇨🇱",
-    "population": 19116201,
-    "continent": "South America",
-    "numericCode": 152,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Easter Island Moai",
-      "Atacama Desert",
-      "Torres del Paine",
-      "Marble Caves"
-    ]
-  },
-  {
-    "id": "CO",
-    "name": "Colombia",
-    "capital": "Bogotá",
-    "flag": "🇨🇴",
-    "population": 50882891,
-    "continent": "South America",
-    "numericCode": 170,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Cartagena Walled City",
-      "Tatacoa Desert",
-      "Caño Cristales River"
-    ]
-  },
-  {
-    "id": "CR",
-    "name": "Costa Rica",
-    "capital": "San José",
-    "flag": "🇨🇷",
-    "population": 5094118,
-    "continent": "North America",
-    "numericCode": 188,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Arenal Volcano",
-      "Manuel Antonio National Park",
-      "Monteverde Cloud Forest"
-    ]
-  },
-  {
-    "id": "CU",
-    "name": "Cuba",
-    "capital": "Havana",
-    "flag": "🇨🇺",
-    "population": 11326616,
-    "continent": "North America",
-    "numericCode": 192,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Old Havana",
-      "Viñales Valley",
-      "Malecón Seawall",
-      "Trinidad Colonial Town"
-    ]
-  },
-  {
-    "id": "DM",
-    "name": "Dominica",
-    "capital": "Roseau",
-    "flag": "🇩🇲",
-    "population": 71986,
-    "continent": "North America",
-    "numericCode": 212,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Boiling Lake",
-      "Trafalgar Falls",
-      "Morne Trois Pitons National Park"
-    ]
-  },
-  {
-    "id": "DO",
-    "name": "Dominican Republic",
-    "capital": "Santo Domingo",
-    "flag": "🇩🇴",
-    "population": 10847904,
-    "continent": "North America",
-    "numericCode": 214,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Colonial City of Santo Domingo",
-      "Saona Island",
-      "Los Tres Ojos"
-    ]
-  },
-  {
-    "id": "EC",
-    "name": "Ecuador",
-    "capital": "Quito",
-    "flag": "🇪🇨",
-    "population": 17643054,
-    "continent": "South America",
-    "numericCode": 218,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Galápagos Islands",
-      "Quito Historic Centre",
-      "Cotopaxi Volcano"
-    ]
-  },
-  {
-    "id": "SV",
-    "name": "El Salvador",
-    "capital": "San Salvador",
-    "flag": "🇸🇻",
-    "population": 6486205,
-    "continent": "North America",
-    "numericCode": 222,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Joya de Cerén",
-      "Ruta de Las Flores",
-      "Lake Coatepeque"
-    ]
-  },
-  {
-    "id": "GD",
-    "name": "Grenada",
-    "capital": "Saint George's",
-    "flag": "🇬🇩",
-    "population": 112523,
-    "continent": "North America",
-    "numericCode": 308,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Grand Anse Beach",
-      "Underwater Sculpture Park"
-    ]
-  },
-  {
-    "id": "GT",
-    "name": "Guatemala",
-    "capital": "Guatemala City",
-    "flag": "🇬🇹",
-    "population": 17109746,
-    "continent": "North America",
-    "numericCode": 320,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Tikal Maya Ruins",
-      "Antigua Guatemala",
-      "Lake Atitlán"
-    ]
-  },
-  {
-    "id": "GY",
-    "name": "Guyana",
-    "capital": "Georgetown",
-    "flag": "🇬🇾",
-    "population": 786552,
-    "continent": "South America",
-    "numericCode": 328,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Kaieteur Falls",
-      "Iwokrama Rainforest",
-      "Shell Beach"
-    ]
-  },
-  {
-    "id": "HT",
-    "name": "Haiti",
-    "capital": "Port-au-Prince",
-    "flag": "🇭🇹",
-    "population": 11402528,
-    "continent": "North America",
-    "numericCode": 332,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Citadelle Laferrière",
-      "Sans-Souci Palace",
-      "Bassin Bleu"
-    ]
-  },
-  {
-    "id": "HN",
-    "name": "Honduras",
-    "capital": "Tegucigalpa",
-    "flag": "🇭🇳",
-    "population": 9904607,
-    "continent": "North America",
-    "numericCode": 340,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Copán Maya Ruins",
-      "Roatán Island",
-      "Pico Bonito National Park"
-    ]
-  },
-  {
-    "id": "JM",
-    "name": "Jamaica",
-    "capital": "Kingston",
-    "flag": "🇯🇲",
-    "population": 2961167,
-    "continent": "North America",
-    "numericCode": 388,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Dunn's River Falls",
-      "Blue Mountains",
-      "Bob Marley Museum"
-    ]
-  },
-  {
-    "id": "MX",
-    "name": "Mexico",
-    "capital": "Mexico City",
-    "flag": "🇲🇽",
-    "population": 128932753,
-    "continent": "North America",
-    "numericCode": 484,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Chichen Itza",
-      "Teotihuacan Pyramids",
-      "Palenque Ruins",
-      "Tulum"
-    ]
-  },
-  {
-    "id": "NI",
-    "name": "Nicaragua",
-    "capital": "Managua",
-    "flag": "🇳🇮",
-    "population": 6624554,
-    "continent": "North America",
-    "numericCode": 558,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Masaya Volcano",
-      "Colonial León",
-      "Ometepe Island"
-    ]
-  },
-  {
-    "id": "PA",
-    "name": "Panama",
-    "capital": "Panama City",
-    "flag": "🇵🇦",
-    "population": 4314767,
-    "continent": "North America",
-    "numericCode": 591,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Panama Canal",
-      "Bocas del Toro Archipelago",
-      "Casco Viejo"
-    ]
-  },
-  {
-    "id": "PY",
-    "name": "Paraguay",
-    "capital": "Asunción",
-    "flag": "🇵🇾",
-    "population": 7132538,
-    "continent": "South America",
-    "numericCode": 600,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Jesuit Missions of La Santísima Trinidad",
-      "Pantanal"
-    ]
-  },
-  {
-    "id": "PE",
-    "name": "Peru",
-    "capital": "Lima",
-    "flag": "🇵🇪",
-    "population": 32971854,
-    "continent": "South America",
-    "numericCode": 604,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Machu Picchu",
-      "Nazca Lines",
-      "Sacred Valley of the Incas",
-      "Lake Titicaca"
-    ]
-  },
-  {
-    "id": "KN",
-    "name": "Saint Kitts and Nevis",
-    "capital": "Basseterre",
-    "flag": "🇰🇳",
-    "population": 53192,
-    "continent": "North America",
-    "numericCode": 659,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Brimstone Hill Fortress",
-      "Mount Liamuiga"
-    ]
-  },
-  {
-    "id": "LC",
-    "name": "Saint Lucia",
-    "capital": "Castries",
-    "flag": "🇱🇨",
-    "population": 183627,
-    "continent": "North America",
-    "numericCode": 662,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "The Pitons",
-      "Sulphur Springs",
-      "Pigeon Island"
-    ]
-  },
-  {
-    "id": "VC",
-    "name": "Saint Vincent and the Grenadines",
-    "capital": "Kingstown",
-    "flag": "🇻🇨",
-    "population": 110940,
-    "continent": "North America",
-    "numericCode": 670,
-    "tier": 2,
-    "aliases": [
-      "St Vincent"
-    ],
-    "landmarks": [
-      "La Soufrière Volcano",
-      "Bequia Island"
-    ]
-  },
-  {
-    "id": "SR",
-    "name": "Suriname",
-    "capital": "Paramaribo",
-    "flag": "🇸🇷",
-    "population": 586632,
-    "continent": "South America",
-    "numericCode": 740,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Historic Paramaribo",
-      "Central Suriname Nature Reserve"
-    ]
-  },
-  {
-    "id": "TT",
-    "name": "Trinidad and Tobago",
-    "capital": "Port of Spain",
-    "flag": "🇹🇹",
-    "population": 1399488,
-    "continent": "North America",
-    "numericCode": 780,
-    "tier": 2,
-    "aliases": [
-      "Trinidad",
-      "Tobago"
-    ],
-    "landmarks": [
-      "Pitch Lake",
-      "Caroni Bird Sanctuary"
-    ]
-  },
-  {
-    "id": "US",
-    "name": "United States",
-    "capital": "Washington D.C.",
-    "flag": "🇺🇸",
-    "population": 331002651,
-    "continent": "North America",
-    "numericCode": 840,
-    "tier": 1,
-    "aliases": [
-      "USA",
-      "America",
-      "United States of America"
-    ],
-    "landmarks": [
-      "Statue of Liberty",
-      "Grand Canyon",
-      "Yellowstone National Park",
-      "Mount Rushmore"
-    ]
-  },
-  {
-    "id": "UY",
-    "name": "Uruguay",
-    "capital": "Montevideo",
-    "flag": "🇺🇾",
-    "population": 3473730,
-    "continent": "South America",
-    "numericCode": 858,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Colonia del Sacramento",
-      "Punta del Este",
-      "Casapueblo"
-    ]
-  },
-  {
-    "id": "VE",
-    "name": "Venezuela",
-    "capital": "Caracas",
-    "flag": "🇻🇪",
-    "population": 28435943,
-    "continent": "South America",
-    "numericCode": 862,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Angel Falls",
-      "Los Roques Archipelago",
-      "Canaima National Park"
-    ]
-  },
-  {
-    "id": "AU",
-    "name": "Australia",
-    "capital": "Canberra",
-    "flag": "🇦🇺",
-    "population": 25499884,
-    "continent": "Oceania",
-    "numericCode": 36,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Sydney Opera House",
-      "Great Barrier Reef",
-      "Uluru (Ayers Rock)",
-      "Great Ocean Road"
-    ]
-  },
-  {
-    "id": "FJ",
-    "name": "Fiji",
-    "capital": "Suva",
-    "flag": "🇫🇯",
-    "population": 896445,
-    "continent": "Oceania",
-    "numericCode": 242,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Yasawa Islands",
-      "Bouma National Heritage Park",
-      "Garden of the Sleeping Giant"
-    ]
-  },
-  {
-    "id": "KI",
-    "name": "Kiribati",
-    "capital": "South Tarawa",
-    "flag": "🇰🇮",
-    "population": 119449,
-    "continent": "Oceania",
-    "numericCode": 296,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Phoenix Islands Protected Area",
-      "Millennium Island"
-    ]
-  },
-  {
-    "id": "MH",
-    "name": "Marshall Islands",
-    "capital": "Majuro",
-    "flag": "🇲🇭",
-    "population": 59190,
-    "continent": "Oceania",
-    "numericCode": 584,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Bikini Atoll",
-      "Majuro Atoll"
-    ]
-  },
-  {
-    "id": "FM",
-    "name": "Micronesia",
-    "capital": "Palikir",
-    "flag": "🇫🇲",
-    "population": 115023,
-    "continent": "Oceania",
-    "numericCode": 583,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Nan Madol Ruins",
-      "Chuuk Lagoon Shipwrecks"
-    ]
-  },
-  {
-    "id": "NR",
-    "name": "Nauru",
-    "capital": "Yaren",
-    "flag": "🇳🇷",
-    "population": 10824,
-    "continent": "Oceania",
-    "numericCode": 520,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Anibare Bay",
-      "Command Ridge"
-    ]
-  },
-  {
-    "id": "NZ",
-    "name": "New Zealand",
-    "capital": "Wellington",
-    "flag": "🇳🇿",
-    "population": 4822233,
-    "continent": "Oceania",
-    "numericCode": 554,
-    "tier": 1,
-    "aliases": [],
-    "landmarks": [
-      "Milford Sound",
-      "Hobbiton Movie Set",
-      "Waitomo Glowworm Caves",
-      "Franz Josef Glacier"
-    ]
-  },
-  {
-    "id": "PW",
-    "name": "Palau",
-    "capital": "Ngerulmud",
-    "flag": "🇵🇼",
-    "population": 18008,
-    "continent": "Oceania",
-    "numericCode": 585,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Jellyfish Lake",
-      "Blue Corner Dive Site",
-      "Rock Islands"
-    ]
-  },
-  {
-    "id": "PG",
-    "name": "Papua New Guinea",
-    "capital": "Port Moresby",
-    "flag": "🇵🇬",
-    "population": 8947024,
-    "continent": "Oceania",
-    "numericCode": 598,
-    "tier": 1,
-    "aliases": [
-      "PNG"
-    ],
-    "landmarks": [
-      "Kokoda Track",
-      "Tufi Fjords",
-      "Sepik River"
-    ]
-  },
-  {
-    "id": "WS",
-    "name": "Samoa",
-    "capital": "Apia",
-    "flag": "🇼🇸",
-    "population": 218764,
-    "continent": "Oceania",
-    "numericCode": 882,
-    "tier": 1,
-    "aliases": [
-      "Western Samoa"
-    ],
-    "landmarks": [
-      "To Sua Ocean Trench",
-      "Papapapaitai Falls"
-    ]
-  },
-  {
-    "id": "SB",
-    "name": "Solomon Islands",
-    "capital": "Honiara",
-    "flag": "🇸🇧",
-    "population": 686884,
-    "continent": "Oceania",
-    "numericCode": 90,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Marovo Lagoon",
-      "Skull Island",
-      "Florida Islands"
-    ]
-  },
-  {
-    "id": "TO",
-    "name": "Tonga",
-    "capital": "Nukuʻalofa",
-    "flag": "🇹🇴",
-    "population": 105695,
-    "continent": "Oceania",
-    "numericCode": 776,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Ha'amonga 'a Maui Trilithon",
-      "Swallows' Cave"
-    ]
-  },
-  {
-    "id": "TV",
-    "name": "Tuvalu",
-    "capital": "Funafuti",
-    "flag": "🇹🇻",
-    "population": 11792,
-    "continent": "Oceania",
-    "numericCode": 798,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Funafuti Conservation Area",
-      "Nanumea Atoll"
-    ]
-  },
-  {
-    "id": "VU",
-    "name": "Vanuatu",
-    "capital": "Port Vila",
-    "flag": "🇻🇺",
-    "population": 307145,
-    "continent": "Oceania",
-    "numericCode": 548,
-    "tier": 2,
-    "aliases": [],
-    "landmarks": [
-      "Mount Yasur Volcano",
-      "Blue Hole",
-      "Millennium Cave"
-    ]
-  }
+ {
+  "id": "DZ",
+  "name": "Algeria",
+  "capital": "Algiers",
+  "flag": "🇩🇿",
+  "population": 47435312,
+  "continent": "Africa",
+  "numericCode": 12,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Tassili n'Ajjer",
+   "Casbah of Algiers",
+   "Timgad Roman Ruins"
+  ],
+  "fact": "Algeria is the largest country in Africa, and more than four-fifths of it is Sahara."
+ },
+ {
+  "id": "AO",
+  "name": "Angola",
+  "capital": "Luanda",
+  "flag": "🇦🇴",
+  "population": 39040039,
+  "continent": "Africa",
+  "numericCode": 24,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Kalandula Falls",
+   "Tunda-Vala Fissure"
+  ],
+  "fact": "Angola has a separate piece, Cabinda, cut off from the rest by DR Congo."
+ },
+ {
+  "id": "BJ",
+  "name": "Benin",
+  "capital": "Porto-Novo",
+  "flag": "🇧🇯",
+  "population": 14814460,
+  "continent": "Africa",
+  "numericCode": 204,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Royal Palaces of Abomey",
+   "Ganvié Lake Village"
+  ],
+  "fact": "Benin's lake village of Ganvié stands on stilts and is home to about 20,000 people."
+ },
+ {
+  "id": "BW",
+  "name": "Botswana",
+  "capital": "Gaborone",
+  "flag": "🇧🇼",
+  "population": 2562122,
+  "continent": "Africa",
+  "numericCode": 72,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Okavango Delta",
+   "Chobe National Park"
+  ],
+  "fact": "Botswana has more elephants than any other country."
+ },
+ {
+  "id": "BF",
+  "name": "Burkina Faso",
+  "capital": "Ouagadougou",
+  "flag": "🇧🇫",
+  "population": 24074580,
+  "continent": "Africa",
+  "numericCode": 854,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Ruins of Loropéni",
+   "Sindou Peaks"
+  ],
+  "fact": "Burkina Faso means 'land of upright people'."
+ },
+ {
+  "id": "BI",
+  "name": "Burundi",
+  "capital": "Gitega",
+  "flag": "🇧🇮",
+  "population": 14390003,
+  "continent": "Africa",
+  "numericCode": 108,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Kibira National Park",
+   "Source of the Nile"
+  ],
+  "fact": "Burundi's royal drummers carry their huge drums on their heads."
+ },
+ {
+  "id": "CV",
+  "name": "Cabo Verde",
+  "capital": "Praia",
+  "flag": "🇨🇻",
+  "population": 527326,
+  "continent": "Africa",
+  "numericCode": 132,
+  "tier": 2,
+  "aliases": [
+   "Cape Verde"
+  ],
+  "landmarks": [
+   "Fogo Volcano",
+   "Santa Maria Beach"
+  ],
+  "fact": "Cabo Verde is ten volcanic islands, and more of its people live abroad than at home."
+ },
+ {
+  "id": "CM",
+  "name": "Cameroon",
+  "capital": "Yaoundé",
+  "flag": "🇨🇲",
+  "population": 29879337,
+  "continent": "Africa",
+  "numericCode": 120,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Mount Cameroon",
+   "Waza National Park"
+  ],
+  "fact": "Cameroon is called 'Africa in miniature' for its beaches, desert, mountains and rainforest."
+ },
+ {
+  "id": "CF",
+  "name": "Central African Republic",
+  "capital": "Bangui",
+  "flag": "🇨🇫",
+  "population": 5513282,
+  "continent": "Africa",
+  "numericCode": 140,
+  "tier": 2,
+  "aliases": [
+   "CAR"
+  ],
+  "landmarks": [
+   "Dzanga-Sangha Forest",
+   "Chinko Nature Reserve"
+  ],
+  "fact": "Dzanga-Sangha, in the far southwest, is one of the best places to see forest elephants."
+ },
+ {
+  "id": "TD",
+  "name": "Chad",
+  "capital": "N'Djamena",
+  "flag": "🇹🇩",
+  "population": 21003705,
+  "continent": "Africa",
+  "numericCode": 148,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Ennedi Plateau",
+   "Lake Chad"
+  ],
+  "capitalAliases": [
+   "Ndjamena"
+  ],
+  "fact": "Lake Chad has shrunk by about 90% since the 1960s."
+ },
+ {
+  "id": "KM",
+  "name": "Comoros",
+  "capital": "Moroni",
+  "flag": "🇰🇲",
+  "population": 882847,
+  "continent": "Africa",
+  "numericCode": 174,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Mount Karthala",
+   "Itsandra Palace"
+  ],
+  "fact": "The coelacanth, a fish thought extinct for 66 million years, lives off the Comoros."
+ },
+ {
+  "id": "CI",
+  "name": "Ivory Coast",
+  "capital": "Yamoussoukro",
+  "flag": "🇨🇮",
+  "population": 32711547,
+  "continent": "Africa",
+  "numericCode": 384,
+  "tier": 2,
+  "aliases": [
+   "Côte d'Ivoire",
+   "Cote d'Ivoire"
+  ],
+  "landmarks": [
+   "Basilica of Our Lady of Peace",
+   "Comoe National Park"
+  ],
+  "fact": "Ivory Coast grows more cocoa than any other country."
+ },
+ {
+  "id": "CD",
+  "name": "DR Congo",
+  "capital": "Kinshasa",
+  "flag": "🇨🇩",
+  "population": 112832473,
+  "continent": "Africa",
+  "numericCode": 180,
+  "tier": 1,
+  "aliases": [
+   "Democratic Republic of Congo",
+   "DRC",
+   "Congo-Kinshasa",
+   "Democratic Republic of the Congo",
+   "Congo Kinshasa"
+  ],
+  "landmarks": [
+   "Congo River",
+   "Virunga National Park",
+   "Kahuzi-Biéga National Park"
+  ],
+  "fact": "DR Congo's river is the deepest in the world, at more than 220 m."
+ },
+ {
+  "id": "DJ",
+  "name": "Djibouti",
+  "capital": "Djibouti City",
+  "flag": "🇩🇯",
+  "population": 1184076,
+  "continent": "Africa",
+  "numericCode": 262,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Lake Assal",
+   "Gulf of Tadjoura"
+  ],
+  "capitalAliases": [
+   "Djibouti"
+  ],
+  "fact": "Lake Assal is the lowest point in Africa, 155 m below sea level."
+ },
+ {
+  "id": "EG",
+  "name": "Egypt",
+  "capital": "Cairo",
+  "flag": "🇪🇬",
+  "population": 118365995,
+  "continent": "Africa",
+  "numericCode": 818,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Pyramids of Giza",
+   "Great Sphinx",
+   "Valley of the Kings"
+  ],
+  "fact": "About 95% of Egyptians live along the Nile, on around 5% of the land."
+ },
+ {
+  "id": "GQ",
+  "name": "Equatorial Guinea",
+  "capital": "Malabo",
+  "flag": "🇬🇶",
+  "population": 1938431,
+  "continent": "Africa",
+  "numericCode": 226,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Monte Alén National Park",
+   "Pico Basile"
+  ],
+  "fact": "Equatorial Guinea is the only African country where Spanish is an official language."
+ },
+ {
+  "id": "ER",
+  "name": "Eritrea",
+  "capital": "Asmara",
+  "flag": "🇪🇷",
+  "population": 3607003,
+  "continent": "Africa",
+  "numericCode": 232,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Dahlak Archipelago",
+   "Asmara Art Deco Buildings"
+  ],
+  "fact": "Asmara is famous for its Art Deco buildings, including a gas station shaped like an airplane."
+ },
+ {
+  "id": "SZ",
+  "name": "Eswatini",
+  "capital": "Mbabane",
+  "flag": "🇸🇿",
+  "population": 1256174,
+  "continent": "Africa",
+  "numericCode": 748,
+  "tier": 2,
+  "aliases": [
+   "Swaziland"
+  ],
+  "landmarks": [
+   "Hlane Royal National Park",
+   "Mlilwane Wildlife Sanctuary"
+  ],
+  "capitalAliases": [
+   "Lobamba"
+  ],
+  "fact": "Eswatini was called Swaziland until 2018 and is Africa's last absolute monarchy."
+ },
+ {
+  "id": "ET",
+  "name": "Ethiopia",
+  "capital": "Addis Ababa",
+  "flag": "🇪🇹",
+  "population": 135472051,
+  "continent": "Africa",
+  "numericCode": 231,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Lalibela Rock Churches",
+   "Simien Mountains",
+   "Danakil Depression"
+  ],
+  "fact": "Ethiopia's calendar has 13 months and runs seven to eight years behind."
+ },
+ {
+  "id": "GA",
+  "name": "Gabon",
+  "capital": "Libreville",
+  "flag": "🇬🇦",
+  "population": 2593130,
+  "continent": "Africa",
+  "numericCode": 266,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Lopé National Park",
+   "Crystal Mountains"
+  ],
+  "fact": "Forest covers almost nine-tenths of Gabon."
+ },
+ {
+  "id": "GM",
+  "name": "Gambia",
+  "capital": "Banjul",
+  "flag": "🇬🇲",
+  "population": 2822093,
+  "continent": "Africa",
+  "numericCode": 270,
+  "tier": 2,
+  "aliases": [
+   "The Gambia"
+  ],
+  "landmarks": [
+   "Kunta Kinteh Island",
+   "Abuko Nature Reserve"
+  ],
+  "fact": "The Gambia follows its river and is less than 50 km wide at its widest point."
+ },
+ {
+  "id": "GH",
+  "name": "Ghana",
+  "capital": "Accra",
+  "flag": "🇬🇭",
+  "population": 35064272,
+  "continent": "Africa",
+  "numericCode": 288,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Cape Coast Castle",
+   "Lake Volta",
+   "Mole National Park"
+  ],
+  "fact": "Ghana's Lake Volta is one of the largest artificial lakes on Earth."
+ },
+ {
+  "id": "GN",
+  "name": "Guinea",
+  "capital": "Conakry",
+  "flag": "🇬🇳",
+  "population": 15099727,
+  "continent": "Africa",
+  "numericCode": 324,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Fouta Djallon Highlands",
+   "Mount Nimba"
+  ],
+  "fact": "Guinea has about a quarter of the world's bauxite, the ore used to make aluminum."
+ },
+ {
+  "id": "GW",
+  "name": "Guinea-Bissau",
+  "capital": "Bissau",
+  "flag": "🇬🇼",
+  "population": 2249515,
+  "continent": "Africa",
+  "numericCode": 624,
+  "tier": 2,
+  "aliases": [
+   "Guinea Bissau"
+  ],
+  "landmarks": [
+   "Bijagós Archipelago",
+   "Cacheu Mangroves"
+  ],
+  "fact": "Guinea-Bissau includes the Bijagós, an archipelago where hippos swim in the sea."
+ },
+ {
+  "id": "KE",
+  "name": "Kenya",
+  "capital": "Nairobi",
+  "flag": "🇰🇪",
+  "population": 57532493,
+  "continent": "Africa",
+  "numericCode": 404,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Maasai Mara",
+   "Mount Kenya",
+   "Amboseli National Park"
+  ],
+  "fact": "Kenya's Great Rift Valley is slowly pulling Africa apart."
+ },
+ {
+  "id": "LS",
+  "name": "Lesotho",
+  "capital": "Maseru",
+  "flag": "🇱🇸",
+  "population": 2363325,
+  "continent": "Africa",
+  "numericCode": 426,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Maletsunyane Falls",
+   "Semonkong Lodge"
+  ],
+  "fact": "All of Lesotho lies above 1,400 m, the highest low point of any country."
+ },
+ {
+  "id": "LR",
+  "name": "Liberia",
+  "capital": "Monrovia",
+  "flag": "🇱🇷",
+  "population": 5731206,
+  "continent": "Africa",
+  "numericCode": 430,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Sapo National Park",
+   "Kpatawee Waterfall"
+  ],
+  "fact": "Liberia was founded by freed people from the United States. Its capital is named after President Monroe."
+ },
+ {
+  "id": "LY",
+  "name": "Libya",
+  "capital": "Tripoli",
+  "flag": "🇱🇾",
+  "population": 7458555,
+  "continent": "Africa",
+  "numericCode": 434,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Leptis Magna",
+   "Sabratha Ruins",
+   "Sahara Desert Dunes"
+  ],
+  "fact": "More than 90% of Libya is desert."
+ },
+ {
+  "id": "MG",
+  "name": "Madagascar",
+  "capital": "Antananarivo",
+  "flag": "🇲🇬",
+  "population": 32740678,
+  "continent": "Africa",
+  "numericCode": 450,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Avenue of the Baobabs",
+   "Tsingy de Bemaraha",
+   "Isalo National Park"
+  ],
+  "fact": "About nine in ten of Madagascar's plants and animals live nowhere else."
+ },
+ {
+  "id": "MW",
+  "name": "Malawi",
+  "capital": "Lilongwe",
+  "flag": "🇲🇼",
+  "population": 22216120,
+  "continent": "Africa",
+  "numericCode": 454,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Lake Malawi",
+   "Liwonde National Park"
+  ],
+  "fact": "Lake Malawi has more species of fish than any other lake."
+ },
+ {
+  "id": "ML",
+  "name": "Mali",
+  "capital": "Bamako",
+  "flag": "🇲🇱",
+  "population": 25198821,
+  "continent": "Africa",
+  "numericCode": 466,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Djinguereber Mosque",
+   "Timbuktu",
+   "Cliff of Bandiagara"
+  ],
+  "fact": "Timbuktu was a center of learning with tens of thousands of manuscripts."
+ },
+ {
+  "id": "MR",
+  "name": "Mauritania",
+  "capital": "Nouakchott",
+  "flag": "🇲🇷",
+  "population": 5315065,
+  "continent": "Africa",
+  "numericCode": 478,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Ancient Ksour of Ouadane",
+   "Banc d'Arguin National Park"
+  ],
+  "fact": "Mauritania's iron-ore trains can be more than 2 km long."
+ },
+ {
+  "id": "MU",
+  "name": "Mauritius",
+  "capital": "Port Louis",
+  "flag": "🇲🇺",
+  "population": 1243741,
+  "continent": "Africa",
+  "numericCode": 480,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Black River Gorges National Park",
+   "Le Morne Brabant"
+  ],
+  "fact": "Mauritius was the only home of the dodo."
+ },
+ {
+  "id": "MA",
+  "name": "Morocco",
+  "capital": "Rabat",
+  "flag": "🇲🇦",
+  "population": 38430770,
+  "continent": "Africa",
+  "numericCode": 504,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Hassan II Mosque",
+   "Medina of Fez",
+   "Sahara Desert",
+   "Ait Benhaddou"
+  ],
+  "fact": "The University of al-Qarawiyyin in Fez has been teaching since 859."
+ },
+ {
+  "id": "MZ",
+  "name": "Mozambique",
+  "capital": "Maputo",
+  "flag": "🇲🇿",
+  "population": 35631653,
+  "continent": "Africa",
+  "numericCode": 508,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Bazaruto Archipelago",
+   "Gorongosa National Park"
+  ],
+  "fact": "Mozambique's flag is the only national flag that shows a modern rifle."
+ },
+ {
+  "id": "NA",
+  "name": "Namibia",
+  "capital": "Windhoek",
+  "flag": "🇳🇦",
+  "population": 3092816,
+  "continent": "Africa",
+  "numericCode": 516,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Namib Desert",
+   "Fish River Canyon",
+   "Etosha National Park"
+  ],
+  "fact": "The Namib is the oldest desert in the world and runs straight into the Atlantic."
+ },
+ {
+  "id": "NE",
+  "name": "Niger",
+  "capital": "Niamey",
+  "flag": "🇳🇪",
+  "population": 27917831,
+  "continent": "Africa",
+  "numericCode": 562,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Agadez Grand Mosque",
+   "Aïr and Ténéré Natural Reserve"
+  ],
+  "fact": "Niger is named after the river that crosses its southwest corner."
+ },
+ {
+  "id": "NG",
+  "name": "Nigeria",
+  "capital": "Abuja",
+  "flag": "🇳🇬",
+  "population": 237527782,
+  "continent": "Africa",
+  "numericCode": 566,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Zuma Rock",
+   "Olumo Rock",
+   "Yankari Game Reserve"
+  ],
+  "fact": "One in every six Africans is Nigerian."
+ },
+ {
+  "id": "CG",
+  "name": "Republic of the Congo",
+  "capital": "Brazzaville",
+  "flag": "🇨🇬",
+  "population": 6484437,
+  "continent": "Africa",
+  "numericCode": 178,
+  "tier": 2,
+  "aliases": [
+   "Congo",
+   "Congo-Brazzaville",
+   "Republic of Congo",
+   "Congo Republic"
+  ],
+  "landmarks": [
+   "Nouabalé-Ndoki National Park",
+   "Congo River"
+  ],
+  "fact": "Brazzaville and Kinshasa face each other across the Congo River, closer than any other two capitals except Rome and Vatican City."
+ },
+ {
+  "id": "RW",
+  "name": "Rwanda",
+  "capital": "Kigali",
+  "flag": "🇷🇼",
+  "population": 14569341,
+  "continent": "Africa",
+  "numericCode": 646,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Volcanoes National Park",
+   "Nyungwe Forest",
+   "Kigali Genocide Memorial"
+  ],
+  "fact": "Rwanda has a higher share of women in parliament than any other country."
+ },
+ {
+  "id": "ST",
+  "name": "São Tomé and Príncipe",
+  "capital": "São Tomé",
+  "flag": "🇸🇹",
+  "population": 240254,
+  "continent": "Africa",
+  "numericCode": 678,
+  "tier": 2,
+  "aliases": [
+   "Sao Tome and Principe"
+  ],
+  "landmarks": [
+   "Pico de São Tomé",
+   "Obo National Park"
+  ],
+  "fact": "São Tomé and Príncipe was once the world's largest cocoa producer."
+ },
+ {
+  "id": "SN",
+  "name": "Senegal",
+  "capital": "Dakar",
+  "flag": "🇸🇳",
+  "population": 18931966,
+  "continent": "Africa",
+  "numericCode": 686,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Goree Island",
+   "Pink Lake (Lac Rose)",
+   "Casamance River"
+  ],
+  "fact": "Dakar is the westernmost city on the African mainland."
+ },
+ {
+  "id": "SC",
+  "name": "Seychelles",
+  "capital": "Victoria",
+  "flag": "🇸🇨",
+  "population": 122730,
+  "continent": "Africa",
+  "numericCode": 690,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Vallée de Mai",
+   "Anse Source d'Argent Beach"
+  ],
+  "fact": "The Seychelles grows the coco de mer, the largest seed in the plant kingdom."
+ },
+ {
+  "id": "SL",
+  "name": "Sierra Leone",
+  "capital": "Freetown",
+  "flag": "🇸🇱",
+  "population": 8819794,
+  "continent": "Africa",
+  "numericCode": 694,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Bunce Island",
+   "Tiwai Island Wildlife Sanctuary"
+  ],
+  "fact": "Freetown was founded in 1792 as a home for formerly enslaved people."
+ },
+ {
+  "id": "SO",
+  "name": "Somalia",
+  "capital": "Mogadishu",
+  "flag": "🇸🇴",
+  "population": 19654739,
+  "continent": "Africa",
+  "numericCode": 706,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Laas Geel Cave Paintings",
+   "Mogadishu Cathedral Ruins"
+  ],
+  "fact": "Somalia has the longest coastline in mainland Africa."
+ },
+ {
+  "id": "ZA",
+  "name": "South Africa",
+  "capital": "Pretoria",
+  "flag": "🇿🇦",
+  "population": 64747319,
+  "continent": "Africa",
+  "numericCode": 710,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Table Mountain",
+   "Cape of Good Hope",
+   "Kruger National Park"
+  ],
+  "capitalAliases": [
+   "Cape Town",
+   "Bloemfontein"
+  ],
+  "fact": "South Africa has three capitals and twelve official languages."
+ },
+ {
+  "id": "SS",
+  "name": "South Sudan",
+  "capital": "Juba",
+  "flag": "🇸🇸",
+  "population": 12188788,
+  "continent": "Africa",
+  "numericCode": 728,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Boma National Park",
+   "Sudd Wetlands"
+  ],
+  "fact": "South Sudan is the world's newest country, independent since 2011."
+ },
+ {
+  "id": "SD",
+  "name": "Sudan",
+  "capital": "Khartoum",
+  "flag": "🇸🇩",
+  "population": 51662147,
+  "continent": "Africa",
+  "numericCode": 729,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Meroe Pyramids",
+   "Nile River"
+  ],
+  "fact": "Sudan has more pyramids than Egypt."
+ },
+ {
+  "id": "TZ",
+  "name": "Tanzania",
+  "capital": "Dodoma",
+  "flag": "🇹🇿",
+  "population": 70545865,
+  "continent": "Africa",
+  "numericCode": 834,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Mount Kilimanjaro",
+   "Serengeti National Park",
+   "Zanzibar"
+  ],
+  "fact": "Tanzania has Africa's highest mountain, Kilimanjaro, and its largest lake, Victoria."
+ },
+ {
+  "id": "TG",
+  "name": "Togo",
+  "capital": "Lomé",
+  "flag": "🇹🇬",
+  "population": 8591626,
+  "continent": "Africa",
+  "numericCode": 768,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Koutammakou (Land of the Batammariba)",
+   "Fazao-Malfakassa National Park"
+  ],
+  "fact": "Togo is only about 56 km wide at the coast."
+ },
+ {
+  "id": "TN",
+  "name": "Tunisia",
+  "capital": "Tunis",
+  "flag": "🇹🇳",
+  "population": 12348573,
+  "continent": "Africa",
+  "numericCode": 788,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Carthage Ruins",
+   "Medina of Tunis",
+   "El Djem Amphitheatre"
+  ],
+  "fact": "Tunisia's desert town of Tataouine gave its name to a planet in Star Wars."
+ },
+ {
+  "id": "UG",
+  "name": "Uganda",
+  "capital": "Kampala",
+  "flag": "🇺🇬",
+  "population": 51384894,
+  "continent": "Africa",
+  "numericCode": 800,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Bwindi Impenetrable Forest",
+   "Murchison Falls"
+  ],
+  "fact": "About half of the world's mountain gorillas live in Uganda."
+ },
+ {
+  "id": "ZM",
+  "name": "Zambia",
+  "capital": "Lusaka",
+  "flag": "🇿🇲",
+  "population": 21913874,
+  "continent": "Africa",
+  "numericCode": 894,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Victoria Falls",
+   "South Luangwa National Park"
+  ],
+  "fact": "The spray of Victoria Falls can be seen from 50 km away."
+ },
+ {
+  "id": "ZW",
+  "name": "Zimbabwe",
+  "capital": "Harare",
+  "flag": "🇿🇼",
+  "population": 16950795,
+  "continent": "Africa",
+  "numericCode": 716,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Victoria Falls",
+   "Great Zimbabwe Ruins",
+   "Hwange National Park"
+  ],
+  "fact": "Zimbabwe is named after a stone city built between the 11th and 15th centuries."
+ },
+ {
+  "id": "AF",
+  "name": "Afghanistan",
+  "capital": "Kabul",
+  "flag": "🇦🇫",
+  "population": 43844111,
+  "continent": "Asia",
+  "numericCode": 4,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Band-e-Amir Lakes",
+   "Minaret of Jam",
+   "Buddhas of Bamiyan (ruins)"
+  ],
+  "fact": "Lapis lazuli has been mined in Afghanistan for more than 6,000 years."
+ },
+ {
+  "id": "AM",
+  "name": "Armenia",
+  "capital": "Yerevan",
+  "flag": "🇦🇲",
+  "population": 3086600,
+  "continent": "Asia",
+  "numericCode": 51,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Geghard Monastery",
+   "Tatev Monastery",
+   "Mount Ararat (view)"
+  ],
+  "fact": "In 301 Armenia became the first state to adopt Christianity."
+ },
+ {
+  "id": "AZ",
+  "name": "Azerbaijan",
+  "capital": "Baku",
+  "flag": "🇦🇿",
+  "population": 10243620,
+  "continent": "Asia",
+  "numericCode": 31,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Flame Towers",
+   "Walled City of Baku",
+   "Gobustan Rock Art"
+  ],
+  "fact": "Fires fed by natural gas have burned on Azerbaijan's hillsides for centuries."
+ },
+ {
+  "id": "BH",
+  "name": "Bahrain",
+  "capital": "Manama",
+  "flag": "🇧🇭",
+  "population": 1603260,
+  "continent": "Asia",
+  "numericCode": 48,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Bahrain Fort",
+   "Tree of Life",
+   "Al-Fatih Mosque"
+  ],
+  "fact": "Bahrain means 'two seas'."
+ },
+ {
+  "id": "BD",
+  "name": "Bangladesh",
+  "capital": "Dhaka",
+  "flag": "🇧🇩",
+  "population": 175686899,
+  "continent": "Asia",
+  "numericCode": 50,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Sundarbans Mangrove Forest",
+   "Sixty Dome Mosque",
+   "Lalbagh Fort"
+  ],
+  "fact": "Bangladesh has the longest natural sea beach in the world, at Cox's Bazar."
+ },
+ {
+  "id": "BT",
+  "name": "Bhutan",
+  "capital": "Thimphu",
+  "flag": "🇧🇹",
+  "population": 796682,
+  "continent": "Asia",
+  "numericCode": 64,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Tiger's Nest Monastery (Paro Taktsang)",
+   "Punakha Dzong"
+  ],
+  "fact": "Bhutan measures its success with Gross National Happiness."
+ },
+ {
+  "id": "BN",
+  "name": "Brunei",
+  "capital": "Bandar Seri Begawan",
+  "flag": "🇧🇳",
+  "population": 466330,
+  "continent": "Asia",
+  "numericCode": 96,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Omar Ali Saifuddien Mosque",
+   "Ulu Temburong National Park"
+  ],
+  "capitalAliases": [
+   "BSB"
+  ],
+  "fact": "Brunei's water village, Kampong Ayer, has stood on stilts for centuries."
+ },
+ {
+  "id": "KH",
+  "name": "Cambodia",
+  "capital": "Phnom Penh",
+  "flag": "🇰🇭",
+  "population": 17847982,
+  "continent": "Asia",
+  "numericCode": 116,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Angkor Wat",
+   "Bayon Temple",
+   "Royal Palace Phnom Penh"
+  ],
+  "fact": "Angkor Wat, on Cambodia's flag, is the largest religious monument in the world."
+ },
+ {
+  "id": "CN",
+  "name": "China",
+  "capital": "Beijing",
+  "flag": "🇨🇳",
+  "population": 1406585000,
+  "continent": "Asia",
+  "numericCode": 156,
+  "tier": 1,
+  "aliases": [
+   "People's Republic of China",
+   "PRC"
+  ],
+  "landmarks": [
+   "Great Wall of China",
+   "Forbidden City",
+   "Terracotta Warriors"
+  ],
+  "fact": "All of China uses a single time zone, although it spans five."
+ },
+ {
+  "id": "CY",
+  "name": "Cyprus",
+  "capital": "Nicosia",
+  "flag": "🇨🇾",
+  "population": 1370754,
+  "continent": "Asia",
+  "numericCode": 196,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Aphrodite's Rock",
+   "Kolossi Castle",
+   "Troodos Mountains"
+  ],
+  "fact": "In myth, Aphrodite rose from the sea off Cyprus."
+ },
+ {
+  "id": "GE",
+  "name": "Georgia",
+  "capital": "Tbilisi",
+  "flag": "🇬🇪",
+  "population": 3935766,
+  "continent": "Asia",
+  "numericCode": 268,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Vardzia Cave Monastery",
+   "Svetitskhoveli Cathedral",
+   "Gergeti Trinity Church"
+  ],
+  "fact": "Georgia has made wine for about 8,000 years, longer than anywhere else."
+ },
+ {
+  "id": "IN",
+  "name": "India",
+  "capital": "New Delhi",
+  "flag": "🇮🇳",
+  "population": 1463865525,
+  "continent": "Asia",
+  "numericCode": 356,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Taj Mahal",
+   "Red Fort",
+   "Gateway of India",
+   "Hawa Mahal"
+  ],
+  "capitalAliases": [
+   "Delhi"
+  ],
+  "fact": "India has more people than any other country."
+ },
+ {
+  "id": "ID",
+  "name": "Indonesia",
+  "capital": "Jakarta",
+  "flag": "🇮🇩",
+  "population": 285721236,
+  "continent": "Asia",
+  "numericCode": 360,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Borobudur Temple",
+   "Prambanan Temple",
+   "Komodo Island",
+   "Bali Beaches"
+  ],
+  "fact": "Indonesia is the largest country made up entirely of islands, with more than 17,000."
+ },
+ {
+  "id": "IR",
+  "name": "Iran",
+  "capital": "Tehran",
+  "flag": "🇮🇷",
+  "population": 92417681,
+  "continent": "Asia",
+  "numericCode": 364,
+  "tier": 1,
+  "aliases": [
+   "Persia"
+  ],
+  "landmarks": [
+   "Persepolis",
+   "Naqsh-e Jahan Square",
+   "Golestan Palace"
+  ],
+  "fact": "Iran grows most of the world's saffron."
+ },
+ {
+  "id": "IQ",
+  "name": "Iraq",
+  "capital": "Baghdad",
+  "flag": "🇮🇶",
+  "population": 47020774,
+  "continent": "Asia",
+  "numericCode": 368,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Ancient Babylon",
+   "Ziggurat of Ur",
+   "Erbil Citadel"
+  ],
+  "fact": "Writing was invented in what is now Iraq more than 5,000 years ago."
+ },
+ {
+  "id": "IL",
+  "name": "Israel",
+  "capital": "Jerusalem",
+  "flag": "🇮🇱",
+  "population": 10122800,
+  "continent": "Asia",
+  "numericCode": 376,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Western Wall",
+   "Dead Sea",
+   "Masada Fortress",
+   "Church of the Holy Sepulchre"
+  ],
+  "fact": "The shore of the Dead Sea, on Israel's border, is the lowest place on dry land."
+ },
+ {
+  "id": "JP",
+  "name": "Japan",
+  "capital": "Tokyo",
+  "flag": "🇯🇵",
+  "population": 123366734,
+  "continent": "Asia",
+  "numericCode": 392,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Mount Fuji",
+   "Fushimi Inari Shrine",
+   "Senso-ji Temple",
+   "Hiroshima Peace Memorial"
+  ],
+  "fact": "Japan has around 14,000 islands, according to a 2023 recount."
+ },
+ {
+  "id": "JO",
+  "name": "Jordan",
+  "capital": "Amman",
+  "flag": "🇯🇴",
+  "population": 11520684,
+  "continent": "Asia",
+  "numericCode": 400,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Petra (The Treasury)",
+   "Wadi Rum",
+   "Dead Sea"
+  ],
+  "fact": "The city of Petra in Jordan was carved out of rose-red cliffs."
+ },
+ {
+  "id": "KZ",
+  "name": "Kazakhstan",
+  "capital": "Astana",
+  "flag": "🇰🇿",
+  "population": 20843754,
+  "continent": "Asia",
+  "numericCode": 398,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Charyn Canyon",
+   "Baikonur Cosmodrome",
+   "Khan Shatyr"
+  ],
+  "capitalAliases": [
+   "Nur-Sultan"
+  ],
+  "fact": "Apples come from the mountains of Kazakhstan."
+ },
+ {
+  "id": "KW",
+  "name": "Kuwait",
+  "capital": "Kuwait City",
+  "flag": "🇰🇼",
+  "population": 4865298,
+  "continent": "Asia",
+  "numericCode": 414,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Kuwait Towers",
+   "Grand Mosque",
+   "Liberation Tower"
+  ],
+  "capitalAliases": [
+   "Kuwait"
+  ],
+  "fact": "Kuwait has no permanent rivers, so nearly all its drinking water comes from the sea."
+ },
+ {
+  "id": "KG",
+  "name": "Kyrgyzstan",
+  "capital": "Bishkek",
+  "flag": "🇰🇬",
+  "population": 7343064,
+  "continent": "Asia",
+  "numericCode": 417,
+  "tier": 2,
+  "aliases": [
+   "Kirghizstan"
+  ],
+  "landmarks": [
+   "Ala Archa National Park",
+   "Son Kul Lake",
+   "Tash Rabat Caravanserai"
+  ],
+  "fact": "The Epic of Manas, from Kyrgyzstan, is one of the longest poems in the world."
+ },
+ {
+  "id": "LA",
+  "name": "Laos",
+  "capital": "Vientiane",
+  "flag": "🇱🇦",
+  "population": 7873046,
+  "continent": "Asia",
+  "numericCode": 418,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Luang Prabang",
+   "Pha That Luang",
+   "Kuang Si Falls"
+  ],
+  "fact": "Laos is the only landlocked country in Southeast Asia."
+ },
+ {
+  "id": "LB",
+  "name": "Lebanon",
+  "capital": "Beirut",
+  "flag": "🇱🇧",
+  "population": 5849421,
+  "continent": "Asia",
+  "numericCode": 422,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Baalbek Roman Ruins",
+   "Byblos Ancient City",
+   "Cedars of God"
+  ],
+  "fact": "Byblos in Lebanon has been lived in for about 7,000 years."
+ },
+ {
+  "id": "MY",
+  "name": "Malaysia",
+  "capital": "Kuala Lumpur",
+  "flag": "🇲🇾",
+  "population": 35977838,
+  "continent": "Asia",
+  "numericCode": 458,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Petronas Twin Towers",
+   "Batu Caves",
+   "Mount Kinabalu"
+  ],
+  "fact": "Malaysia's king is elected: nine royal rulers take turns, five years at a time."
+ },
+ {
+  "id": "MV",
+  "name": "Maldives",
+  "capital": "Malé",
+  "flag": "🇲🇻",
+  "population": 529676,
+  "continent": "Asia",
+  "numericCode": 462,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Atolls & Coral Reefs",
+   "Male Friday Mosque"
+  ],
+  "capitalAliases": [
+   "Male"
+  ],
+  "fact": "The Maldives is the lowest country on Earth, with an average height of about 1.5 m."
+ },
+ {
+  "id": "MN",
+  "name": "Mongolia",
+  "capital": "Ulaanbaatar",
+  "flag": "🇲🇳",
+  "population": 3572835,
+  "continent": "Asia",
+  "numericCode": 496,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Gobi Desert",
+   "Erdene Zuu Monastery",
+   "Khuvsgul Lake"
+  ],
+  "capitalAliases": [
+   "Ulan Bator"
+  ],
+  "fact": "Mongolia is the most sparsely populated independent country."
+ },
+ {
+  "id": "MM",
+  "name": "Myanmar",
+  "capital": "Naypyidaw",
+  "flag": "🇲🇲",
+  "population": 54850648,
+  "continent": "Asia",
+  "numericCode": 104,
+  "tier": 1,
+  "aliases": [
+   "Burma"
+  ],
+  "landmarks": [
+   "Bagan Temples",
+   "Shwedagon Pagoda",
+   "Inle Lake"
+  ],
+  "capitalAliases": [
+   "Naypyitaw"
+  ],
+  "fact": "More than 2,000 temples still stand on the plain at Bagan."
+ },
+ {
+  "id": "NP",
+  "name": "Nepal",
+  "capital": "Kathmandu",
+  "flag": "🇳🇵",
+  "population": 29618118,
+  "continent": "Asia",
+  "numericCode": 524,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Mount Everest",
+   "Pashupatinath Temple",
+   "Boudhanath Stupa"
+  ],
+  "fact": "Eight of the world's ten highest mountains are in Nepal or on its border."
+ },
+ {
+  "id": "KP",
+  "name": "North Korea",
+  "capital": "Pyongyang",
+  "flag": "🇰🇵",
+  "population": 26571036,
+  "continent": "Asia",
+  "numericCode": 408,
+  "tier": 2,
+  "aliases": [
+   "DPRK"
+  ],
+  "landmarks": [
+   "Kumsusan Palace",
+   "Ryugyong Hotel",
+   "Paektu Mountain"
+  ],
+  "fact": "Pyongyang's metro is among the deepest in the world."
+ },
+ {
+  "id": "OM",
+  "name": "Oman",
+  "capital": "Muscat",
+  "flag": "🇴🇲",
+  "population": 5494691,
+  "continent": "Asia",
+  "numericCode": 512,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Sultan Qaboos Grand Mosque",
+   "Wahiba Sands",
+   "Wadi Shab"
+  ],
+  "fact": "Oman is home to frankincense trees, whose resin once was worth as much as gold."
+ },
+ {
+  "id": "PK",
+  "name": "Pakistan",
+  "capital": "Islamabad",
+  "flag": "🇵🇰",
+  "population": 255219554,
+  "continent": "Asia",
+  "numericCode": 586,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Lahore Fort",
+   "Badshahi Mosque",
+   "K2 Mountain",
+   "Mohenjo-daro"
+  ],
+  "fact": "Pakistan has K2, the second-highest mountain in the world."
+ },
+ {
+  "id": "PS",
+  "name": "Palestine",
+  "capital": "Ramallah",
+  "flag": "🇵🇸",
+  "population": 5413596,
+  "continent": "Asia",
+  "numericCode": 275,
+  "tier": 2,
+  "aliases": [
+   "State of Palestine"
+  ],
+  "landmarks": [
+   "Church of the Nativity",
+   "Al-Aqsa Mosque"
+  ],
+  "fact": "Jericho is one of the oldest cities in the world, settled about 11,000 years ago."
+ },
+ {
+  "id": "PH",
+  "name": "Philippines",
+  "capital": "Manila",
+  "flag": "🇵🇭",
+  "population": 116786962,
+  "continent": "Asia",
+  "numericCode": 608,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Chocolate Hills",
+   "Mayon Volcano",
+   "Intramuros",
+   "Tubbataha Reef"
+  ],
+  "fact": "The Philippines has more than 7,600 islands."
+ },
+ {
+  "id": "QA",
+  "name": "Qatar",
+  "capital": "Doha",
+  "flag": "🇶🇦",
+  "population": 2873401,
+  "continent": "Asia",
+  "numericCode": 634,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Museum of Islamic Art",
+   "Souq Waqif",
+   "The Pearl-Qatar"
+  ],
+  "fact": "Citizens are only about one in ten of the people living in Qatar."
+ },
+ {
+  "id": "SA",
+  "name": "Saudi Arabia",
+  "capital": "Riyadh",
+  "flag": "🇸🇦",
+  "population": 36973555,
+  "continent": "Asia",
+  "numericCode": 682,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Al-Masjid al-Haram (Mecca)",
+   "Hegra (Al-Hijr)",
+   "Edge of the World"
+  ],
+  "fact": "Saudi Arabia is the largest country without a permanent river."
+ },
+ {
+  "id": "SG",
+  "name": "Singapore",
+  "capital": "Singapore",
+  "flag": "🇸🇬",
+  "population": 6111175,
+  "continent": "Asia",
+  "numericCode": 702,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Marina Bay Sands",
+   "Gardens by the Bay",
+   "Sentosa Island"
+  ],
+  "fact": "Singapore has grown by about a quarter since independence, by reclaiming land from the sea."
+ },
+ {
+  "id": "KR",
+  "name": "South Korea",
+  "capital": "Seoul",
+  "flag": "🇰🇷",
+  "population": 51684564,
+  "continent": "Asia",
+  "numericCode": 410,
+  "tier": 1,
+  "aliases": [
+   "Korea"
+  ],
+  "landmarks": [
+   "Gyeongbokgung Palace",
+   "DMZ",
+   "Jeju Island",
+   "Bulguksa Temple"
+  ],
+  "fact": "Koreans make kimchi in hundreds of varieties."
+ },
+ {
+  "id": "LK",
+  "name": "Sri Lanka",
+  "capital": "Sri Jayawardenepura Kotte",
+  "flag": "🇱🇰",
+  "population": 21756000,
+  "continent": "Asia",
+  "numericCode": 144,
+  "tier": 2,
+  "aliases": [
+   "Ceylon"
+  ],
+  "landmarks": [
+   "Sigiriya Rock Fortress",
+   "Temple of the Tooth",
+   "Adam's Peak"
+  ],
+  "capitalAliases": [
+   "Kotte",
+   "Sri Jayawardenepura",
+   "Colombo"
+  ],
+  "fact": "Sri Lanka is where cinnamon first came from."
+ },
+ {
+  "id": "SY",
+  "name": "Syria",
+  "capital": "Damascus",
+  "flag": "🇸🇾",
+  "population": 25731836,
+  "continent": "Asia",
+  "numericCode": 760,
+  "tier": 2,
+  "aliases": [
+   "Syrian Arab Republic"
+  ],
+  "landmarks": [
+   "Umayyad Mosque",
+   "Krak des Chevaliers",
+   "Palmyra (ruins)"
+  ],
+  "fact": "Damascus is one of the oldest continuously inhabited cities."
+ },
+ {
+  "id": "TW",
+  "name": "Taiwan",
+  "capital": "Taipei",
+  "flag": "🇹🇼",
+  "population": 23300000,
+  "continent": "Asia",
+  "numericCode": 158,
+  "tier": 2,
+  "aliases": [
+   "Republic of China"
+  ],
+  "landmarks": [
+   "Taipei 101",
+   "Taroko Gorge",
+   "Sun Moon Lake"
+  ],
+  "fact": "Taiwan has more than 260 peaks over 3,000 m."
+ },
+ {
+  "id": "TJ",
+  "name": "Tajikistan",
+  "capital": "Dushanbe",
+  "flag": "🇹🇯",
+  "population": 10786734,
+  "continent": "Asia",
+  "numericCode": 762,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Pamir Mountains",
+   "Iskanderkul Lake",
+   "Hissar Fortress"
+  ],
+  "fact": "More than 90% of Tajikistan is mountains."
+ },
+ {
+  "id": "TH",
+  "name": "Thailand",
+  "capital": "Bangkok",
+  "flag": "🇹🇭",
+  "population": 71619863,
+  "continent": "Asia",
+  "numericCode": 764,
+  "tier": 1,
+  "aliases": [
+   "Siam"
+  ],
+  "landmarks": [
+   "Grand Palace",
+   "Wat Phra Kaew",
+   "Phi Phi Islands",
+   "Chiang Mai Old City"
+  ],
+  "fact": "Thailand is the only country in Southeast Asia that was never colonized by Europeans."
+ },
+ {
+  "id": "TL",
+  "name": "Timor-Leste",
+  "capital": "Dili",
+  "flag": "🇹🇱",
+  "population": 1418517,
+  "continent": "Asia",
+  "numericCode": 626,
+  "tier": 2,
+  "aliases": [
+   "East Timor"
+  ],
+  "landmarks": [
+   "Cristo Rei of Dili",
+   "Atauro Island"
+  ],
+  "fact": "Timor-Leste became the first new country of the 21st century, in 2002."
+ },
+ {
+  "id": "TR",
+  "name": "Turkey",
+  "capital": "Ankara",
+  "flag": "🇹🇷",
+  "population": 85878556,
+  "continent": "Asia",
+  "numericCode": 792,
+  "tier": 1,
+  "aliases": [
+   "Türkiye",
+   "Turkiye"
+  ],
+  "landmarks": [
+   "Hagia Sophia",
+   "Cappadocia",
+   "Ephesus Ancient City",
+   "Pamukkale"
+  ],
+  "fact": "Istanbul in Turkey is the largest city that lies on two continents."
+ },
+ {
+  "id": "TM",
+  "name": "Turkmenistan",
+  "capital": "Ashgabat",
+  "flag": "🇹🇲",
+  "population": 7618847,
+  "continent": "Asia",
+  "numericCode": 795,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Door to Hell (Darvaza Gas Crater)",
+   "Ancient Merv"
+  ],
+  "fact": "A gas crater in Turkmenistan has been burning since the Soviet era."
+ },
+ {
+  "id": "AE",
+  "name": "United Arab Emirates",
+  "capital": "Abu Dhabi",
+  "flag": "🇦🇪",
+  "population": 11513149,
+  "continent": "Asia",
+  "numericCode": 784,
+  "tier": 1,
+  "aliases": [
+   "UAE",
+   "Emirates",
+   "U.A.E."
+  ],
+  "landmarks": [
+   "Burj Khalifa",
+   "Sheikh Zayed Grand Mosque",
+   "Palm Jumeirah"
+  ],
+  "fact": "The Burj Khalifa in Dubai is the tallest building in the world."
+ },
+ {
+  "id": "UZ",
+  "name": "Uzbekistan",
+  "capital": "Tashkent",
+  "flag": "🇺🇿",
+  "population": 37053428,
+  "continent": "Asia",
+  "numericCode": 860,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Registan Square",
+   "Samarkand Old City",
+   "Khiva Old Town"
+  ],
+  "fact": "Uzbekistan is one of two countries surrounded only by landlocked countries."
+ },
+ {
+  "id": "VN",
+  "name": "Vietnam",
+  "capital": "Hanoi",
+  "flag": "🇻🇳",
+  "population": 101598527,
+  "continent": "Asia",
+  "numericCode": 704,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Ha Long Bay",
+   "Hoi An Ancient Town",
+   "Phong Nha-Ke Bang Caves"
+  ],
+  "fact": "Son Doong in Vietnam is the largest known cave passage in the world."
+ },
+ {
+  "id": "YE",
+  "name": "Yemen",
+  "capital": "Sana'a",
+  "flag": "🇾🇪",
+  "population": 41773878,
+  "continent": "Asia",
+  "numericCode": 887,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Old City of Sana'a",
+   "Socotra Island",
+   "Shibam Mud Skyscrapers"
+  ],
+  "capitalAliases": [
+   "Sanaa"
+  ],
+  "fact": "Mocha coffee is named after a port in Yemen."
+ },
+ {
+  "id": "AL",
+  "name": "Albania",
+  "capital": "Tirana",
+  "flag": "🇦🇱",
+  "population": 2349622,
+  "continent": "Europe",
+  "numericCode": 8,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Gjirokastër Fortress",
+   "Albanian Riviera",
+   "Butrint"
+  ],
+  "fact": "Albania built more than 170,000 concrete bunkers during the Cold War."
+ },
+ {
+  "id": "AD",
+  "name": "Andorra",
+  "capital": "Andorra la Vella",
+  "flag": "🇦🇩",
+  "population": 82904,
+  "continent": "Europe",
+  "numericCode": 20,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Madriu-Perafita-Claror Valley",
+   "Casa de la Vall"
+  ],
+  "fact": "Andorra has two heads of state: a Spanish bishop and the president of France."
+ },
+ {
+  "id": "AT",
+  "name": "Austria",
+  "capital": "Vienna",
+  "flag": "🇦🇹",
+  "population": 9206585,
+  "continent": "Europe",
+  "numericCode": 40,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Schönbrunn Palace",
+   "Vienna State Opera",
+   "Hallstatt Village"
+  ],
+  "fact": "Vienna has the oldest zoo in the world, opened in 1752."
+ },
+ {
+  "id": "BY",
+  "name": "Belarus",
+  "capital": "Minsk",
+  "flag": "🇧🇾",
+  "population": 9082690,
+  "continent": "Europe",
+  "numericCode": 112,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Mir Castle",
+   "Brest Fortress",
+   "Belavezhskaya Pushcha Forest"
+  ],
+  "fact": "Belarus shares Białowieża, one of Europe's last primeval forests, with Poland."
+ },
+ {
+  "id": "BE",
+  "name": "Belgium",
+  "capital": "Brussels",
+  "flag": "🇧🇪",
+  "population": 11919402,
+  "continent": "Europe",
+  "numericCode": 56,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Grand Place Brussels",
+   "Atomium",
+   "Bruges Historic Centre",
+   "Ghent Gravensteen"
+  ],
+  "fact": "The saxophone was invented by a Belgian, Adolphe Sax."
+ },
+ {
+  "id": "BA",
+  "name": "Bosnia and Herzegovina",
+  "capital": "Sarajevo",
+  "flag": "🇧🇦",
+  "population": 3140095,
+  "continent": "Europe",
+  "numericCode": 70,
+  "tier": 2,
+  "aliases": [
+   "Bosnia",
+   "BiH"
+  ],
+  "landmarks": [
+   "Stari Most Bridge (Mostar)",
+   "Sarajevo Old Bazaar",
+   "Kravica Waterfall"
+  ],
+  "fact": "Bosnia and Herzegovina has only about 20 km of coastline."
+ },
+ {
+  "id": "BG",
+  "name": "Bulgaria",
+  "capital": "Sofia",
+  "flag": "🇧🇬",
+  "population": 6430284,
+  "continent": "Europe",
+  "numericCode": 100,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Rila Monastery",
+   "Plovdiv Old Town",
+   "Boyana Church"
+  ],
+  "fact": "Bulgaria produces much of the world's rose oil."
+ },
+ {
+  "id": "HR",
+  "name": "Croatia",
+  "capital": "Zagreb",
+  "flag": "🇭🇷",
+  "population": 3874993,
+  "continent": "Europe",
+  "numericCode": 191,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Plitvice Lakes",
+   "Dubrovnik Old City",
+   "Diocletian's Palace"
+  ],
+  "fact": "Croatia has more than 1,000 islands. The necktie was born there too."
+ },
+ {
+  "id": "CZ",
+  "name": "Czech Republic",
+  "capital": "Prague",
+  "flag": "🇨🇿",
+  "population": 10912670,
+  "continent": "Europe",
+  "numericCode": 203,
+  "tier": 1,
+  "aliases": [
+   "Czechia"
+  ],
+  "landmarks": [
+   "Prague Castle",
+   "Charles Bridge",
+   "Old Town Square Clock"
+  ],
+  "fact": "Czechs drink more beer per person than anyone else."
+ },
+ {
+  "id": "DK",
+  "name": "Denmark",
+  "capital": "Copenhagen",
+  "flag": "🇩🇰",
+  "population": 6009169,
+  "continent": "Europe",
+  "numericCode": 208,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Tivoli Gardens",
+   "Nyhavn Harbour",
+   "The Little Mermaid"
+  ],
+  "fact": "Nowhere in mainland Denmark is more than about 50 km from the sea."
+ },
+ {
+  "id": "EE",
+  "name": "Estonia",
+  "capital": "Tallinn",
+  "flag": "🇪🇪",
+  "population": 1365370,
+  "continent": "Europe",
+  "numericCode": 233,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Tallinn Old Town",
+   "Lahemaa National Park"
+  ],
+  "fact": "Estonia held the world's first national election with internet voting."
+ },
+ {
+  "id": "FI",
+  "name": "Finland",
+  "capital": "Helsinki",
+  "flag": "🇫🇮",
+  "population": 5644426,
+  "continent": "Europe",
+  "numericCode": 246,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Helsinki Cathedral",
+   "Northern Lights",
+   "Santa Claus Village (Rovaniemi)"
+  ],
+  "fact": "Finland has about 188,000 lakes."
+ },
+ {
+  "id": "FR",
+  "name": "France",
+  "capital": "Paris",
+  "flag": "🇫🇷",
+  "population": 68997455,
+  "continent": "Europe",
+  "numericCode": 250,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Eiffel Tower",
+   "Louvre Museum",
+   "Mont Saint-Michel",
+   "Palace of Versailles"
+  ],
+  "fact": "France spans 12 time zones, more than any other country."
+ },
+ {
+  "id": "DE",
+  "name": "Germany",
+  "capital": "Berlin",
+  "flag": "🇩🇪",
+  "population": 83522129,
+  "continent": "Europe",
+  "numericCode": 276,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Brandenburg Gate",
+   "Neuschwanstein Castle",
+   "Cologne Cathedral",
+   "Berlin Wall Memorial"
+  ],
+  "fact": "Germany has more than 3,000 kinds of bread."
+ },
+ {
+  "id": "GR",
+  "name": "Greece",
+  "capital": "Athens",
+  "flag": "🇬🇷",
+  "population": 10369461,
+  "continent": "Europe",
+  "numericCode": 300,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Parthenon (Acropolis)",
+   "Santorini Caldera",
+   "Meteora Monasteries",
+   "Delphi"
+  ],
+  "fact": "No point in mainland Greece is more than about 140 km from the sea."
+ },
+ {
+  "id": "HU",
+  "name": "Hungary",
+  "capital": "Budapest",
+  "flag": "🇭🇺",
+  "population": 9513965,
+  "continent": "Europe",
+  "numericCode": 348,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Hungarian Parliament",
+   "Buda Castle",
+   "Fisherman's Bastion",
+   "Lake Balaton"
+  ],
+  "fact": "The Rubik's Cube was invented in Hungary in 1974."
+ },
+ {
+  "id": "IS",
+  "name": "Iceland",
+  "capital": "Reykjavik",
+  "flag": "🇮🇸",
+  "population": 391884,
+  "continent": "Europe",
+  "numericCode": 352,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Geysir Hot Spring",
+   "Blue Lagoon",
+   "Northern Lights",
+   "Skógafoss Waterfall"
+  ],
+  "capitalAliases": [
+   "Reykjavík"
+  ],
+  "fact": "Iceland's parliament, the Althing, first met in 930."
+ },
+ {
+  "id": "IE",
+  "name": "Ireland",
+  "capital": "Dublin",
+  "flag": "🇮🇪",
+  "population": 5475422,
+  "continent": "Europe",
+  "numericCode": 372,
+  "tier": 1,
+  "aliases": [
+   "Republic of Ireland",
+   "Eire"
+  ],
+  "landmarks": [
+   "Cliffs of Moher",
+   "Rock of Cashel",
+   "Giant's Causeway",
+   "Trinity College"
+  ],
+  "fact": "Halloween grew out of the Irish festival of Samhain."
+ },
+ {
+  "id": "IT",
+  "name": "Italy",
+  "capital": "Rome",
+  "flag": "🇮🇹",
+  "population": 58943146,
+  "continent": "Europe",
+  "numericCode": 380,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Colosseum",
+   "Leaning Tower of Pisa",
+   "Vatican City",
+   "Venice Canals"
+  ],
+  "fact": "Italy has more World Heritage Sites than any other country."
+ },
+ {
+  "id": "XK",
+  "name": "Kosovo",
+  "capital": "Pristina",
+  "flag": "🇽🇰",
+  "population": 1583956,
+  "continent": "Europe",
+  "numericCode": 383,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Pristina National Library",
+   "Gazimestan Monument",
+   "Visoki Dečani Monastery"
+  ],
+  "capitalAliases": [
+   "Prishtina"
+  ],
+  "fact": "Kosovo, independent since 2008, has one of the youngest populations in Europe."
+ },
+ {
+  "id": "LV",
+  "name": "Latvia",
+  "capital": "Riga",
+  "flag": "🇱🇻",
+  "population": 1852831,
+  "continent": "Europe",
+  "numericCode": 428,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Riga Old Town",
+   "Jūrmala Beach",
+   "Gauja National Park"
+  ],
+  "fact": "Latvia has one of the widest waterfalls in Europe, Venta Rapid, though it is only about 2 m high."
+ },
+ {
+  "id": "LI",
+  "name": "Liechtenstein",
+  "capital": "Vaduz",
+  "flag": "🇱🇮",
+  "population": 41057,
+  "continent": "Europe",
+  "numericCode": 438,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Vaduz Castle",
+   "Gutenberg Castle"
+  ],
+  "fact": "All of Liechtenstein is only about 25 km long."
+ },
+ {
+  "id": "LT",
+  "name": "Lithuania",
+  "capital": "Vilnius",
+  "flag": "🇱🇹",
+  "population": 2889128,
+  "continent": "Europe",
+  "numericCode": 440,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Vilnius Old Town",
+   "Hill of Crosses",
+   "Trakai Castle"
+  ],
+  "fact": "Lithuanian is one of the oldest living Indo-European languages."
+ },
+ {
+  "id": "LU",
+  "name": "Luxembourg",
+  "capital": "Luxembourg City",
+  "flag": "🇱🇺",
+  "population": 686466,
+  "continent": "Europe",
+  "numericCode": 442,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Luxembourg City Fortifications",
+   "Vianden Castle"
+  ],
+  "capitalAliases": [
+   "Luxembourg"
+  ],
+  "fact": "Luxembourg was the first country to make all public transport free."
+ },
+ {
+  "id": "MT",
+  "name": "Malta",
+  "capital": "Valletta",
+  "flag": "🇲🇹",
+  "population": 581252,
+  "continent": "Europe",
+  "numericCode": 470,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Ħaġar Qim Temples",
+   "Valletta Baroque Architecture",
+   "Blue Lagoon"
+  ],
+  "fact": "Malta's temples are older than the pyramids."
+ },
+ {
+  "id": "MD",
+  "name": "Moldova",
+  "capital": "Chișinău",
+  "flag": "🇲🇩",
+  "population": 2377108,
+  "continent": "Europe",
+  "numericCode": 498,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Orheiul Vechi Monastery",
+   "Cricova Wine Cellars"
+  ],
+  "fact": "Moldova's Mileștii Mici is the largest wine cellar in the world."
+ },
+ {
+  "id": "MC",
+  "name": "Monaco",
+  "capital": "Monaco",
+  "flag": "🇲🇨",
+  "population": 38341,
+  "continent": "Europe",
+  "numericCode": 492,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Monte Carlo Casino",
+   "Prince's Palace",
+   "Oceanographic Museum"
+  ],
+  "capitalAliases": [
+   "Monte Carlo",
+   "Monaco City"
+  ],
+  "fact": "Monaco is smaller than New York's Central Park."
+ },
+ {
+  "id": "ME",
+  "name": "Montenegro",
+  "capital": "Podgorica",
+  "flag": "🇲🇪",
+  "population": 623115,
+  "continent": "Europe",
+  "numericCode": 499,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Bay of Kotor",
+   "Durmitor National Park",
+   "Old Town Budva"
+  ],
+  "fact": "The Bay of Kotor in Montenegro looks like a fjord but is a drowned river valley."
+ },
+ {
+  "id": "NL",
+  "name": "Netherlands",
+  "capital": "Amsterdam",
+  "flag": "🇳🇱",
+  "population": 18087118,
+  "continent": "Europe",
+  "numericCode": 528,
+  "tier": 1,
+  "aliases": [
+   "Holland",
+   "The Netherlands"
+  ],
+  "landmarks": [
+   "Windmills of Kinderdijk",
+   "Anne Frank House",
+   "Rijksmuseum",
+   "Keukenhof Gardens"
+  ],
+  "fact": "About a quarter of the Netherlands lies below sea level."
+ },
+ {
+  "id": "MK",
+  "name": "North Macedonia",
+  "capital": "Skopje",
+  "flag": "🇲🇰",
+  "population": 1820509,
+  "continent": "Europe",
+  "numericCode": 807,
+  "tier": 2,
+  "aliases": [
+   "Macedonia"
+  ],
+  "landmarks": [
+   "Ohrid Old City",
+   "Matka Canyon",
+   "Skopje Fortress"
+  ],
+  "fact": "Mother Teresa was born in Skopje."
+ },
+ {
+  "id": "NO",
+  "name": "Norway",
+  "capital": "Oslo",
+  "flag": "🇳🇴",
+  "population": 5610870,
+  "continent": "Europe",
+  "numericCode": 578,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Geirangerfjord",
+   "Bryggen Wharf Bergen",
+   "Viking Ship Museum",
+   "Northern Lights"
+  ],
+  "fact": "In northern Norway the sun does not set for weeks in summer."
+ },
+ {
+  "id": "PL",
+  "name": "Poland",
+  "capital": "Warsaw",
+  "flag": "🇵🇱",
+  "population": 36415130,
+  "continent": "Europe",
+  "numericCode": 616,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Wieliczka Salt Mine",
+   "Wawel Castle",
+   "Auschwitz-Birkenau",
+   "Kraków Old Town"
+  ],
+  "fact": "Marie Curie, born in Poland, named the element polonium after it."
+ },
+ {
+  "id": "PT",
+  "name": "Portugal",
+  "capital": "Lisbon",
+  "flag": "🇵🇹",
+  "population": 11405627,
+  "continent": "Europe",
+  "numericCode": 620,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Tower of Belém",
+   "Jerónimos Monastery",
+   "Sintra Palaces",
+   "Douro Valley"
+  ],
+  "fact": "Portugal grows about half of the world's cork."
+ },
+ {
+  "id": "RO",
+  "name": "Romania",
+  "capital": "Bucharest",
+  "flag": "🇷🇴",
+  "population": 19042237,
+  "continent": "Europe",
+  "numericCode": 642,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Bran Castle",
+   "Palace of the Parliament",
+   "Peles Castle",
+   "Transylvania"
+  ],
+  "fact": "Romania has more brown bears than any other country in the European Union."
+ },
+ {
+  "id": "RU",
+  "name": "Russia",
+  "capital": "Moscow",
+  "flag": "🇷🇺",
+  "population": 143513328,
+  "continent": "Europe",
+  "numericCode": 643,
+  "tier": 1,
+  "aliases": [
+   "Russian Federation"
+  ],
+  "landmarks": [
+   "Kremlin",
+   "Red Square",
+   "Saint Basil's Cathedral",
+   "Lake Baikal",
+   "Trans-Siberian Railway"
+  ],
+  "fact": "Russia spans 11 time zones."
+ },
+ {
+  "id": "SM",
+  "name": "San Marino",
+  "capital": "San Marino",
+  "flag": "🇸🇲",
+  "population": 34109,
+  "continent": "Europe",
+  "numericCode": 674,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Three Towers of San Marino",
+   "Guaita Tower"
+  ],
+  "capitalAliases": [
+   "City of San Marino"
+  ],
+  "fact": "San Marino says it was founded in 301, which makes it the world's oldest republic."
+ },
+ {
+  "id": "RS",
+  "name": "Serbia",
+  "capital": "Belgrade",
+  "flag": "🇷🇸",
+  "population": 6549901,
+  "continent": "Europe",
+  "numericCode": 688,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Belgrade Fortress",
+   "Đavolja Varoš",
+   "Exit Festival Novi Sad"
+  ],
+  "fact": "Belgrade stands where the Sava meets the Danube."
+ },
+ {
+  "id": "SK",
+  "name": "Slovakia",
+  "capital": "Bratislava",
+  "flag": "🇸🇰",
+  "population": 5414429,
+  "continent": "Europe",
+  "numericCode": 703,
+  "tier": 2,
+  "aliases": [
+   "Slovak Republic"
+  ],
+  "landmarks": [
+   "Bratislava Castle",
+   "Spiš Castle",
+   "Slovak Paradise National Park"
+  ],
+  "fact": "Slovakia has more castles per person than almost anywhere else."
+ },
+ {
+  "id": "SI",
+  "name": "Slovenia",
+  "capital": "Ljubljana",
+  "flag": "🇸🇮",
+  "population": 2132979,
+  "continent": "Europe",
+  "numericCode": 705,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Lake Bled",
+   "Predjama Castle",
+   "Postojna Cave"
+  ],
+  "fact": "More than half of Slovenia is covered by forest."
+ },
+ {
+  "id": "ES",
+  "name": "Spain",
+  "capital": "Madrid",
+  "flag": "🇪🇸",
+  "population": 49359198,
+  "continent": "Europe",
+  "numericCode": 724,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Sagrada Familia",
+   "Alhambra Palace",
+   "Park Güell",
+   "Prado Museum"
+  ],
+  "fact": "Spain's national anthem has no words."
+ },
+ {
+  "id": "SE",
+  "name": "Sweden",
+  "capital": "Stockholm",
+  "flag": "🇸🇪",
+  "population": 10596620,
+  "continent": "Europe",
+  "numericCode": 752,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Vasa Museum",
+   "Stockholm City Hall",
+   "Gamla Stan",
+   "ABBA Museum"
+  ],
+  "fact": "Sweden has more islands than any other country, about 267,000."
+ },
+ {
+  "id": "CH",
+  "name": "Switzerland",
+  "capital": "Bern",
+  "flag": "🇨🇭",
+  "population": 9087659,
+  "continent": "Europe",
+  "numericCode": 756,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Matterhorn",
+   "Château de Chillon",
+   "Rhine Falls",
+   "Jungfraujoch"
+  ],
+  "fact": "Switzerland has four national languages."
+ },
+ {
+  "id": "UA",
+  "name": "Ukraine",
+  "capital": "Kyiv",
+  "flag": "🇺🇦",
+  "population": 38980376,
+  "continent": "Europe",
+  "numericCode": 804,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Saint Sophia Cathedral",
+   "Kyiv Pechersk Lavra",
+   "Chernobyl Exclusion Zone"
+  ],
+  "capitalAliases": [
+   "Kiev"
+  ],
+  "fact": "Ukraine is the largest country entirely in Europe."
+ },
+ {
+  "id": "GB",
+  "name": "United Kingdom",
+  "capital": "London",
+  "flag": "🇬🇧",
+  "population": 69502000,
+  "continent": "Europe",
+  "numericCode": 826,
+  "tier": 1,
+  "aliases": [
+   "UK",
+   "Great Britain",
+   "England",
+   "U.K.",
+   "Britain"
+  ],
+  "landmarks": [
+   "Big Ben",
+   "Tower of London",
+   "Stonehenge",
+   "Edinburgh Castle"
+  ],
+  "fact": "No point in Britain is more than about 113 km from the sea."
+ },
+ {
+  "id": "VA",
+  "name": "Vatican City",
+  "capital": "Vatican City",
+  "flag": "🇻🇦",
+  "population": 882,
+  "continent": "Europe",
+  "numericCode": 336,
+  "tier": 2,
+  "aliases": [
+   "Holy See",
+   "Vatican",
+   "The Vatican"
+  ],
+  "landmarks": [
+   "St. Peter's Basilica",
+   "Sistine Chapel",
+   "Vatican Museums"
+  ],
+  "capitalAliases": [
+   "Vatican"
+  ],
+  "fact": "Vatican City is the smallest country in the world. You can walk across it in 20 minutes."
+ },
+ {
+  "id": "AG",
+  "name": "Antigua and Barbuda",
+  "capital": "Saint John's",
+  "flag": "🇦🇬",
+  "population": 94209,
+  "continent": "North America",
+  "numericCode": 28,
+  "tier": 2,
+  "aliases": [
+   "Antigua"
+  ],
+  "landmarks": [
+   "Nelson's Dockyard",
+   "Shirley Heights Lookout"
+  ],
+  "capitalAliases": [
+   "St Johns"
+  ],
+  "fact": "Antigua is said to have 365 beaches, one for each day of the year."
+ },
+ {
+  "id": "AR",
+  "name": "Argentina",
+  "capital": "Buenos Aires",
+  "flag": "🇦🇷",
+  "population": 45851378,
+  "continent": "South America",
+  "numericCode": 32,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Iguazu Falls",
+   "Perito Moreno Glacier",
+   "Buenos Aires Obelisk",
+   "Tierra del Fuego"
+  ],
+  "fact": "Ushuaia in Argentina is often called the southernmost city in the world."
+ },
+ {
+  "id": "BS",
+  "name": "Bahamas",
+  "capital": "Nassau",
+  "flag": "🇧🇸",
+  "population": 403033,
+  "continent": "North America",
+  "numericCode": 44,
+  "tier": 2,
+  "aliases": [
+   "The Bahamas"
+  ],
+  "landmarks": [
+   "Atlantis Resort",
+   "Blue Holes National Park",
+   "Dean's Blue Hole"
+  ],
+  "fact": "Only about 30 of the Bahamas' 700 islands are inhabited."
+ },
+ {
+  "id": "BB",
+  "name": "Barbados",
+  "capital": "Bridgetown",
+  "flag": "🇧🇧",
+  "population": 282623,
+  "continent": "North America",
+  "numericCode": 52,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Harrison's Cave",
+   "Sandy Lane Beach",
+   "Historic Bridgetown"
+  ],
+  "fact": "Barbados is the birthplace of rum, first made there in the 1600s."
+ },
+ {
+  "id": "BZ",
+  "name": "Belize",
+  "capital": "Belmopan",
+  "flag": "🇧🇿",
+  "population": 422924,
+  "continent": "North America",
+  "numericCode": 84,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Great Blue Hole",
+   "Caracol Maya Ruins",
+   "Actun Tunichil Muknal"
+  ],
+  "fact": "Belize is the only country in Central America where English is the official language."
+ },
+ {
+  "id": "BO",
+  "name": "Bolivia",
+  "capital": "Sucre",
+  "flag": "🇧🇴",
+  "population": 12581843,
+  "continent": "South America",
+  "numericCode": 68,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Salar de Uyuni",
+   "Lake Titicaca",
+   "Death Road",
+   "Tiwanaku Ruins"
+  ],
+  "capitalAliases": [
+   "La Paz"
+  ],
+  "fact": "Bolivia's Salar de Uyuni is the largest salt flat in the world."
+ },
+ {
+  "id": "BR",
+  "name": "Brazil",
+  "capital": "Brasília",
+  "flag": "🇧🇷",
+  "population": 212812405,
+  "continent": "South America",
+  "numericCode": 76,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Christ the Redeemer",
+   "Iguazu Falls",
+   "Amazon Rainforest",
+   "Rio Carnival"
+  ],
+  "fact": "Brazil borders every country in South America except Chile and Ecuador."
+ },
+ {
+  "id": "CA",
+  "name": "Canada",
+  "capital": "Ottawa",
+  "flag": "🇨🇦",
+  "population": 41651653,
+  "continent": "North America",
+  "numericCode": 124,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Niagara Falls",
+   "CN Tower",
+   "Banff National Park",
+   "Quebec City Walls"
+  ],
+  "fact": "Canada has more lakes than the rest of the world combined."
+ },
+ {
+  "id": "CL",
+  "name": "Chile",
+  "capital": "Santiago",
+  "flag": "🇨🇱",
+  "population": 19859921,
+  "continent": "South America",
+  "numericCode": 152,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Easter Island Moai",
+   "Atacama Desert",
+   "Torres del Paine",
+   "Marble Caves"
+  ],
+  "fact": "Parts of Chile's Atacama have gone years without rain."
+ },
+ {
+  "id": "CO",
+  "name": "Colombia",
+  "capital": "Bogotá",
+  "flag": "🇨🇴",
+  "population": 53425635,
+  "continent": "South America",
+  "numericCode": 170,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Cartagena Walled City",
+   "Tatacoa Desert",
+   "Caño Cristales River"
+  ],
+  "fact": "Colombia has more species of birds than any other country."
+ },
+ {
+  "id": "CR",
+  "name": "Costa Rica",
+  "capital": "San José",
+  "flag": "🇨🇷",
+  "population": 5152950,
+  "continent": "North America",
+  "numericCode": 188,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Arenal Volcano",
+   "Manuel Antonio National Park",
+   "Monteverde Cloud Forest"
+  ],
+  "fact": "Costa Rica has had no army since 1948."
+ },
+ {
+  "id": "CU",
+  "name": "Cuba",
+  "capital": "Havana",
+  "flag": "🇨🇺",
+  "population": 10937203,
+  "continent": "North America",
+  "numericCode": 192,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Old Havana",
+   "Viñales Valley",
+   "Malecón Seawall",
+   "Trinidad Colonial Town"
+  ],
+  "fact": "Cuba is the largest island in the Caribbean."
+ },
+ {
+  "id": "DM",
+  "name": "Dominica",
+  "capital": "Roseau",
+  "flag": "🇩🇲",
+  "population": 65871,
+  "continent": "North America",
+  "numericCode": 212,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Boiling Lake",
+   "Trafalgar Falls",
+   "Morne Trois Pitons National Park"
+  ],
+  "fact": "Dominica's Boiling Lake bubbles at close to 90 °C."
+ },
+ {
+  "id": "DO",
+  "name": "Dominican Republic",
+  "capital": "Santo Domingo",
+  "flag": "🇩🇴",
+  "population": 11520487,
+  "continent": "North America",
+  "numericCode": 214,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Colonial City of Santo Domingo",
+   "Saona Island",
+   "Los Tres Ojos"
+  ],
+  "fact": "Santo Domingo is the oldest European-founded city in the Americas that is still lived in."
+ },
+ {
+  "id": "EC",
+  "name": "Ecuador",
+  "capital": "Quito",
+  "flag": "🇪🇨",
+  "population": 18289896,
+  "continent": "South America",
+  "numericCode": 218,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Galápagos Islands",
+   "Quito Historic Centre",
+   "Cotopaxi Volcano"
+  ],
+  "fact": "Ecuador is named after the equator."
+ },
+ {
+  "id": "SV",
+  "name": "El Salvador",
+  "capital": "San Salvador",
+  "flag": "🇸🇻",
+  "population": 6365503,
+  "continent": "North America",
+  "numericCode": 222,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Joya de Cerén",
+   "Ruta de Las Flores",
+   "Lake Coatepeque"
+  ],
+  "fact": "El Salvador is the smallest country on the American mainland."
+ },
+ {
+  "id": "GD",
+  "name": "Grenada",
+  "capital": "Saint George's",
+  "flag": "🇬🇩",
+  "population": 117303,
+  "continent": "North America",
+  "numericCode": 308,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Grand Anse Beach",
+   "Underwater Sculpture Park"
+  ],
+  "capitalAliases": [
+   "St Georges"
+  ],
+  "fact": "Grenada is called the Island of Spice and has a nutmeg on its flag."
+ },
+ {
+  "id": "GT",
+  "name": "Guatemala",
+  "capital": "Guatemala City",
+  "flag": "🇬🇹",
+  "population": 18687881,
+  "continent": "North America",
+  "numericCode": 320,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Tikal Maya Ruins",
+   "Antigua Guatemala",
+   "Lake Atitlán"
+  ],
+  "capitalAliases": [
+   "Guatemala"
+  ],
+  "fact": "Guatemala's national bird, the quetzal, is also its currency."
+ },
+ {
+  "id": "GY",
+  "name": "Guyana",
+  "capital": "Georgetown",
+  "flag": "🇬🇾",
+  "population": 835986,
+  "continent": "South America",
+  "numericCode": 328,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Kaieteur Falls",
+   "Iwokrama Rainforest",
+   "Shell Beach"
+  ],
+  "fact": "Guyana's Kaieteur Falls is about four times as high as Niagara."
+ },
+ {
+  "id": "HT",
+  "name": "Haiti",
+  "capital": "Port-au-Prince",
+  "flag": "🇭🇹",
+  "population": 11906095,
+  "continent": "North America",
+  "numericCode": 332,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Citadelle Laferrière",
+   "Sans-Souci Palace",
+   "Bassin Bleu"
+  ],
+  "fact": "Haiti won its independence through a revolution of enslaved people, in 1804."
+ },
+ {
+  "id": "HN",
+  "name": "Honduras",
+  "capital": "Tegucigalpa",
+  "flag": "🇭🇳",
+  "population": 11005850,
+  "continent": "North America",
+  "numericCode": 340,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Copán Maya Ruins",
+   "Roatán Island",
+   "Pico Bonito National Park"
+  ],
+  "fact": "The Maya city of Copán in Honduras has the longest known Maya inscription."
+ },
+ {
+  "id": "JM",
+  "name": "Jamaica",
+  "capital": "Kingston",
+  "flag": "🇯🇲",
+  "population": 2837077,
+  "continent": "North America",
+  "numericCode": 388,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Dunn's River Falls",
+   "Blue Mountains",
+   "Bob Marley Museum"
+  ],
+  "fact": "Jamaica was the first British Caribbean colony to become independent, in 1962."
+ },
+ {
+  "id": "MX",
+  "name": "Mexico",
+  "capital": "Mexico City",
+  "flag": "🇲🇽",
+  "population": 131946900,
+  "continent": "North America",
+  "numericCode": 484,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Chichen Itza",
+   "Teotihuacan Pyramids",
+   "Palenque Ruins",
+   "Tulum"
+  ],
+  "capitalAliases": [
+   "Mexico"
+  ],
+  "fact": "Mexico City is built on the bed of a lake and sinks a little every year."
+ },
+ {
+  "id": "NI",
+  "name": "Nicaragua",
+  "capital": "Managua",
+  "flag": "🇳🇮",
+  "population": 7007502,
+  "continent": "North America",
+  "numericCode": 558,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Masaya Volcano",
+   "Colonial León",
+   "Ometepe Island"
+  ],
+  "fact": "Lake Nicaragua is home to sharks that swim up from the Caribbean."
+ },
+ {
+  "id": "PA",
+  "name": "Panama",
+  "capital": "Panama City",
+  "flag": "🇵🇦",
+  "population": 4571189,
+  "continent": "North America",
+  "numericCode": 591,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Panama Canal",
+   "Bocas del Toro Archipelago",
+   "Casco Viejo"
+  ],
+  "capitalAliases": [
+   "Panama"
+  ],
+  "fact": "In Panama you can watch the sun rise over the Pacific and set over the Atlantic."
+ },
+ {
+  "id": "PY",
+  "name": "Paraguay",
+  "capital": "Asunción",
+  "flag": "🇵🇾",
+  "population": 7013078,
+  "continent": "South America",
+  "numericCode": 600,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Jesuit Missions of La Santísima Trinidad",
+   "Pantanal"
+  ],
+  "fact": "Paraguay's flag has a different emblem on each side."
+ },
+ {
+  "id": "PE",
+  "name": "Peru",
+  "capital": "Lima",
+  "flag": "🇵🇪",
+  "population": 34576665,
+  "continent": "South America",
+  "numericCode": 604,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Machu Picchu",
+   "Nazca Lines",
+   "Sacred Valley of the Incas",
+   "Lake Titicaca"
+  ],
+  "fact": "Potatoes were first farmed in Peru, which grows thousands of varieties."
+ },
+ {
+  "id": "KN",
+  "name": "Saint Kitts and Nevis",
+  "capital": "Basseterre",
+  "flag": "🇰🇳",
+  "population": 46922,
+  "continent": "North America",
+  "numericCode": 659,
+  "tier": 2,
+  "aliases": [
+   "St Kitts and Nevis",
+   "St Kitts"
+  ],
+  "landmarks": [
+   "Brimstone Hill Fortress",
+   "Mount Liamuiga"
+  ],
+  "fact": "Saint Kitts and Nevis is the smallest country in the Americas."
+ },
+ {
+  "id": "LC",
+  "name": "Saint Lucia",
+  "capital": "Castries",
+  "flag": "🇱🇨",
+  "population": 180149,
+  "continent": "North America",
+  "numericCode": 662,
+  "tier": 2,
+  "aliases": [
+   "St Lucia"
+  ],
+  "landmarks": [
+   "The Pitons",
+   "Sulphur Springs",
+   "Pigeon Island"
+  ],
+  "fact": "Saint Lucia is the only country named after a historical woman, Saint Lucy."
+ },
+ {
+  "id": "VC",
+  "name": "Saint Vincent and the Grenadines",
+  "capital": "Kingstown",
+  "flag": "🇻🇨",
+  "population": 99924,
+  "continent": "North America",
+  "numericCode": 670,
+  "tier": 2,
+  "aliases": [
+   "St Vincent",
+   "St Vincent and the Grenadines",
+   "Saint Vincent"
+  ],
+  "landmarks": [
+   "La Soufrière Volcano",
+   "Bequia Island"
+  ],
+  "fact": "Much of Pirates of the Caribbean was filmed in Saint Vincent and the Grenadines."
+ },
+ {
+  "id": "SR",
+  "name": "Suriname",
+  "capital": "Paramaribo",
+  "flag": "🇸🇷",
+  "population": 639850,
+  "continent": "South America",
+  "numericCode": 740,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Historic Paramaribo",
+   "Central Suriname Nature Reserve"
+  ],
+  "fact": "Forest covers about 93% of Suriname, more than any other country."
+ },
+ {
+  "id": "TT",
+  "name": "Trinidad and Tobago",
+  "capital": "Port of Spain",
+  "flag": "🇹🇹",
+  "population": 1367764,
+  "continent": "North America",
+  "numericCode": 780,
+  "tier": 2,
+  "aliases": [
+   "Trinidad"
+  ],
+  "landmarks": [
+   "Pitch Lake",
+   "Caroni Bird Sanctuary"
+  ],
+  "fact": "The steelpan was invented in Trinidad and Tobago."
+ },
+ {
+  "id": "US",
+  "name": "United States",
+  "capital": "Washington D.C.",
+  "flag": "🇺🇸",
+  "population": 341784857,
+  "continent": "North America",
+  "numericCode": 840,
+  "tier": 1,
+  "aliases": [
+   "USA",
+   "America",
+   "United States of America",
+   "U.S.",
+   "U.S.A."
+  ],
+  "landmarks": [
+   "Statue of Liberty",
+   "Grand Canyon",
+   "Yellowstone National Park",
+   "Mount Rushmore"
+  ],
+  "capitalAliases": [
+   "Washington",
+   "Washington DC",
+   "DC"
+  ],
+  "fact": "Alaska is both the westernmost and the easternmost state, because it crosses the 180th meridian."
+ },
+ {
+  "id": "UY",
+  "name": "Uruguay",
+  "capital": "Montevideo",
+  "flag": "🇺🇾",
+  "population": 3384688,
+  "continent": "South America",
+  "numericCode": 858,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Colonia del Sacramento",
+   "Punta del Este",
+   "Casapueblo"
+  ],
+  "fact": "Uruguay hosted and won the first World Cup, in 1930."
+ },
+ {
+  "id": "VE",
+  "name": "Venezuela",
+  "capital": "Caracas",
+  "flag": "🇻🇪",
+  "population": 28516896,
+  "continent": "South America",
+  "numericCode": 862,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Angel Falls",
+   "Los Roques Archipelago",
+   "Canaima National Park"
+  ],
+  "fact": "Angel Falls in Venezuela is the tallest waterfall in the world."
+ },
+ {
+  "id": "AU",
+  "name": "Australia",
+  "capital": "Canberra",
+  "flag": "🇦🇺",
+  "population": 27611026,
+  "continent": "Oceania",
+  "numericCode": 36,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Sydney Opera House",
+   "Great Barrier Reef",
+   "Uluru (Ayers Rock)",
+   "Great Ocean Road"
+  ],
+  "fact": "Australia is wider than the Moon."
+ },
+ {
+  "id": "FJ",
+  "name": "Fiji",
+  "capital": "Suva",
+  "flag": "🇫🇯",
+  "population": 933154,
+  "continent": "Oceania",
+  "numericCode": 242,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Yasawa Islands",
+   "Bouma National Heritage Park",
+   "Garden of the Sleeping Giant"
+  ],
+  "fact": "Fiji has more than 330 islands, and about 110 are inhabited."
+ },
+ {
+  "id": "KI",
+  "name": "Kiribati",
+  "capital": "South Tarawa",
+  "flag": "🇰🇮",
+  "population": 136488,
+  "continent": "Oceania",
+  "numericCode": 296,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Phoenix Islands Protected Area",
+   "Millennium Island"
+  ],
+  "capitalAliases": [
+   "Tarawa"
+  ],
+  "fact": "Kiribati is the only country in all four hemispheres."
+ },
+ {
+  "id": "MH",
+  "name": "Marshall Islands",
+  "capital": "Majuro",
+  "flag": "🇲🇭",
+  "population": 36282,
+  "continent": "Oceania",
+  "numericCode": 584,
+  "tier": 2,
+  "aliases": [
+   "Marshalls"
+  ],
+  "landmarks": [
+   "Bikini Atoll",
+   "Majuro Atoll"
+  ],
+  "fact": "The Marshall Islands made navigation charts out of sticks and shells."
+ },
+ {
+  "id": "FM",
+  "name": "Micronesia",
+  "capital": "Palikir",
+  "flag": "🇫🇲",
+  "population": 113683,
+  "continent": "Oceania",
+  "numericCode": 583,
+  "tier": 2,
+  "aliases": [
+   "Federated States of Micronesia",
+   "FSM"
+  ],
+  "landmarks": [
+   "Nan Madol Ruins",
+   "Chuuk Lagoon Shipwrecks"
+  ],
+  "fact": "Nan Madol in Micronesia is a ruined city built on a coral reef."
+ },
+ {
+  "id": "NR",
+  "name": "Nauru",
+  "capital": "Yaren",
+  "flag": "🇳🇷",
+  "population": 12025,
+  "continent": "Oceania",
+  "numericCode": 520,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Anibare Bay",
+   "Command Ridge"
+  ],
+  "capitalAliases": [
+   "Yaren District"
+  ],
+  "fact": "Nauru is the smallest island country and has no official capital city."
+ },
+ {
+  "id": "NZ",
+  "name": "New Zealand",
+  "capital": "Wellington",
+  "flag": "🇳🇿",
+  "population": 5324700,
+  "continent": "Oceania",
+  "numericCode": 554,
+  "tier": 1,
+  "aliases": [],
+  "landmarks": [
+   "Milford Sound",
+   "Hobbiton Movie Set",
+   "Waitomo Glowworm Caves",
+   "Franz Josef Glacier"
+  ],
+  "fact": "In 1893 New Zealand became the first country where women could vote."
+ },
+ {
+  "id": "PW",
+  "name": "Palau",
+  "capital": "Ngerulmud",
+  "flag": "🇵🇼",
+  "population": 17663,
+  "continent": "Oceania",
+  "numericCode": 585,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Jellyfish Lake",
+   "Blue Corner Dive Site",
+   "Rock Islands"
+  ],
+  "fact": "Palau created the world's first shark sanctuary."
+ },
+ {
+  "id": "PG",
+  "name": "Papua New Guinea",
+  "capital": "Port Moresby",
+  "flag": "🇵🇬",
+  "population": 10762817,
+  "continent": "Oceania",
+  "numericCode": 598,
+  "tier": 1,
+  "aliases": [
+   "PNG"
+  ],
+  "landmarks": [
+   "Kokoda Track",
+   "Tufi Fjords",
+   "Sepik River"
+  ],
+  "fact": "More than 800 languages are spoken in Papua New Guinea."
+ },
+ {
+  "id": "WS",
+  "name": "Samoa",
+  "capital": "Apia",
+  "flag": "🇼🇸",
+  "population": 219306,
+  "continent": "Oceania",
+  "numericCode": 882,
+  "tier": 1,
+  "aliases": [
+   "Western Samoa"
+  ],
+  "landmarks": [
+   "To Sua Ocean Trench",
+   "Papapapaitai Falls"
+  ],
+  "fact": "Samoa skipped December 30, 2011, when it moved across the date line."
+ },
+ {
+  "id": "SB",
+  "name": "Solomon Islands",
+  "capital": "Honiara",
+  "flag": "🇸🇧",
+  "population": 838645,
+  "continent": "Oceania",
+  "numericCode": 90,
+  "tier": 2,
+  "aliases": [
+   "Solomons"
+  ],
+  "landmarks": [
+   "Marovo Lagoon",
+   "Skull Island",
+   "Florida Islands"
+  ],
+  "fact": "Some children in the Solomon Islands are born with dark skin and blond hair."
+ },
+ {
+  "id": "TO",
+  "name": "Tonga",
+  "capital": "Nukuʻalofa",
+  "flag": "🇹🇴",
+  "population": 103742,
+  "continent": "Oceania",
+  "numericCode": 776,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Ha'amonga 'a Maui Trilithon",
+   "Swallows' Cave"
+  ],
+  "capitalAliases": [
+   "Nukualofa"
+  ],
+  "fact": "Tonga is the only Pacific island nation that was never formally colonized."
+ },
+ {
+  "id": "TV",
+  "name": "Tuvalu",
+  "capital": "Funafuti",
+  "flag": "🇹🇻",
+  "population": 9492,
+  "continent": "Oceania",
+  "numericCode": 798,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Funafuti Conservation Area",
+   "Nanumea Atoll"
+  ],
+  "fact": "Tuvalu earns part of its income from its web address, .tv."
+ },
+ {
+  "id": "VU",
+  "name": "Vanuatu",
+  "capital": "Port Vila",
+  "flag": "🇻🇺",
+  "population": 335169,
+  "continent": "Oceania",
+  "numericCode": 548,
+  "tier": 2,
+  "aliases": [],
+  "landmarks": [
+   "Mount Yasur Volcano",
+   "Blue Hole",
+   "Millennium Cave"
+  ],
+  "fact": "The commercial bungee jump was inspired by land diving in Vanuatu."
+ }
 ]

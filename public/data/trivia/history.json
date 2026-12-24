@@ -1,1122 +1,1122 @@
 [
-  {
-    "id": "his-001",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "In what year did Columbus arrive in the Americas?",
-    "options": [
-      "1491",
-      "1492",
-      "1493",
-      "1500"
-    ],
-    "answer": "1492",
-    "explanation": "Christopher Columbus's first voyage reached the Caribbean islands in 1492, though he didn't reach mainland North America."
-  },
-  {
-    "id": "his-002",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Which ancient wonder of the world still stands today?",
-    "options": [
-      "Colossus of Rhodes",
-      "Hanging Gardens",
-      "Great Pyramid of Giza",
-      "Mausoleum at Halicarnassus"
-    ],
-    "answer": "Great Pyramid of Giza",
-    "explanation": "The Great Pyramid of Giza is the only surviving ancient wonder of the world."
-  },
-  {
-    "id": "his-003",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "When did the Roman Empire fall?",
-    "options": [
-      "200 AD",
-      "376 AD",
-      "476 AD",
-      "500 AD"
-    ],
-    "answer": "476 AD",
-    "explanation": "The Western Roman Empire fell in 476 AD when the last emperor was deposed by Germanic tribes."
-  },
-  {
-    "id": "his-004",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "In what year did the Titanic sink?",
-    "options": [
-      "1910",
-      "1911",
-      "1912",
-      "1913"
-    ],
-    "answer": "1912",
-    "explanation": "The RMS Titanic sank on April 15, 1912, after hitting an iceberg on its maiden voyage."
-  },
-  {
-    "id": "his-005",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Which country declared independence on July 4, 1776?",
-    "options": [
-      "Canada",
-      "Australia",
-      "United States",
-      "Ireland"
-    ],
-    "answer": "United States",
-    "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia."
-  },
-  {
-    "id": "his-006",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Berlin Wall fall?",
-    "options": [
-      "1987",
-      "1988",
-      "1989",
-      "1990"
-    ],
-    "answer": "1989",
-    "explanation": "The Berlin Wall fell on November 9, 1989, symbolizing the end of the Cold War in Europe."
-  },
-  {
-    "id": "his-007",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "In which year did the French Revolution begin?",
-    "options": [
-      "1787",
-      "1788",
-      "1789",
-      "1790"
-    ],
-    "answer": "1789",
-    "explanation": "The French Revolution began in 1789 with the storming of the Bastille on July 14."
-  },
-  {
-    "id": "his-008",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Who was the first President of the United States?",
-    "options": [
-      "Thomas Jefferson",
-      "Benjamin Franklin",
-      "George Washington",
-      "John Adams"
-    ],
-    "answer": "George Washington",
-    "explanation": "George Washington served as the first US President from 1789 to 1797."
-  },
-  {
-    "id": "his-009",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which empire was ruled by Julius Caesar?",
-    "options": [
-      "Greek Empire",
-      "Roman Empire",
-      "Egyptian Empire",
-      "Persian Empire"
-    ],
-    "answer": "Roman Empire",
-    "explanation": "Julius Caesar was a military leader and statesman who rose to power in the Roman Empire."
-  },
-  {
-    "id": "his-010",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did World War I end?",
-    "options": [
-      "1917",
-      "1918",
-      "1919",
-      "1920"
-    ],
-    "answer": "1918",
-    "explanation": "World War I ended on November 11, 1918, with the Armistice."
-  },
-  {
-    "id": "his-011",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "Which ancient city was destroyed by Mount Vesuvius in 79 AD?",
-    "options": [
-      "Herculaneum",
-      "Pompeii",
-      "Stabiae",
-      "All of the above"
-    ],
-    "answer": "All of the above",
-    "explanation": "Mount Vesuvius's eruption in 79 AD destroyed multiple Roman cities including Pompeii, Herculaneum, and Stabiae."
-  },
-  {
-    "id": "his-012",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did India gain independence from British rule?",
-    "options": [
-      "1945",
-      "1946",
-      "1947",
-      "1948"
-    ],
-    "answer": "1947",
-    "explanation": "India achieved independence on August 15, 1947, ending nearly 200 years of British colonial rule."
-  },
-  {
-    "id": "his-013",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which explorer is known for his voyage around the world?",
-    "options": [
-      "Vasco da Gama",
-      "Ferdinand Magellan",
-      "John Cabot",
-      "Bartholomeu Dias"
-    ],
-    "answer": "Ferdinand Magellan",
-    "explanation": "Ferdinand Magellan led the first expedition to circumnavigate the globe from 1519-1522."
-  },
-  {
-    "id": "his-014",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "In what year did World War II end?",
-    "options": [
-      "1943",
-      "1944",
-      "1945",
-      "1946"
-    ],
-    "answer": "1945",
-    "explanation": "World War II ended in 1945 with Germany's surrender in May and Japan's in September."
-  },
-  {
-    "id": "his-015",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which ancient wonder was the Colossus of Rhodes?",
-    "options": [
-      "Temple",
-      "Statue",
-      "Lighthouse",
-      "Palace"
-    ],
-    "answer": "Statue",
-    "explanation": "The Colossus of Rhodes was a giant bronze statue of the Greek sun god Helios."
-  },
-  {
-    "id": "his-016",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did the Soviet Union collapse?",
-    "options": [
-      "1990",
-      "1991",
-      "1992",
-      "1993"
-    ],
-    "answer": "1991",
-    "explanation": "The Soviet Union officially dissolved on December 26, 1991, after the failed hardline coup."
-  },
-  {
-    "id": "his-017",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which Chinese dynasty built the Great Wall?",
-    "options": [
-      "Han Dynasty",
-      "Ming Dynasty",
-      "Qin Dynasty",
-      "All of the above"
-    ],
-    "answer": "All of the above",
-    "explanation": "Multiple dynasties built sections of the Great Wall, with the Ming Dynasty constructing most of what stands today."
-  },
-  {
-    "id": "his-018",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Who discovered America (the conventional narrative)?",
-    "options": [
-      "Leif Erikson",
-      "Christopher Columbus",
-      "John Cabot",
-      "Vasco da Gama"
-    ],
-    "answer": "Christopher Columbus",
-    "explanation": "Christopher Columbus is credited with the European discovery of the Americas in 1492."
-  },
-  {
-    "id": "his-019",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "In what year did the Magna Carta limit royal power in England?",
-    "options": [
-      "1200",
-      "1215",
-      "1220",
-      "1225"
-    ],
-    "answer": "1215",
-    "explanation": "King John of England signed the Magna Carta on June 15, 1215, establishing the rule of law."
-  },
-  {
-    "id": "his-020",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which empire was ruled by Napoleon Bonaparte?",
-    "options": [
-      "Austrian Empire",
-      "Russian Empire",
-      "French Empire",
-      "Ottoman Empire"
-    ],
-    "answer": "French Empire",
-    "explanation": "Napoleon founded the First French Empire and ruled as Emperor from 1804-1814."
-  },
-  {
-    "id": "his-021",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did the Ottoman Empire fall?",
-    "options": [
-      "1918",
-      "1919",
-      "1920",
-      "1922"
-    ],
-    "answer": "1922",
-    "explanation": "The Ottoman Empire officially ended in 1922 when the sultanate was abolished."
-  },
-  {
-    "id": "his-022",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Which country was called the Soviet Union?",
-    "options": [
-      "Russia",
-      "Ukraine",
-      "Union of Soviet Socialist Republics",
-      "Belarus"
-    ],
-    "answer": "Union of Soviet Socialist Republics",
-    "explanation": "The USSR, or Union of Soviet Socialist Republics, was officially called the Soviet Union."
-  },
-  {
-    "id": "his-023",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the American Civil War end?",
-    "options": [
-      "1863",
-      "1864",
-      "1865",
-      "1866"
-    ],
-    "answer": "1865",
-    "explanation": "The American Civil War ended in 1865 with the Union victory and abolition of slavery."
-  },
-  {
-    "id": "his-024",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "Which city was divided into East and West during the Cold War?",
-    "options": [
-      "Moscow",
-      "Leningrad",
-      "Berlin",
-      "Prague"
-    ],
-    "answer": "Berlin",
-    "explanation": "Berlin was divided into East and West sections from 1945 until the wall fell in 1989."
-  },
-  {
-    "id": "his-025",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Chinese Revolution establish the People's Republic?",
-    "options": [
-      "1947",
-      "1948",
-      "1949",
-      "1950"
-    ],
-    "answer": "1949",
-    "explanation": "The People's Republic of China was established on October 1, 1949, under Mao Zedong."
-  },
-  {
-    "id": "his-026",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Which Roman emperor ordered the construction of the Pantheon?",
-    "options": [
-      "Augustus",
-      "Nero",
-      "Trajan",
-      "Hadrian"
-    ],
-    "answer": "Hadrian",
-    "explanation": "Emperor Hadrian commissioned the Pantheon in Rome, which was completed around 126 AD."
-  },
-  {
-    "id": "his-027",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did Japan surrender in World War II?",
-    "options": [
-      "August 6, 1945",
-      "August 9, 1945",
-      "September 2, 1945",
-      "September 15, 1945"
-    ],
-    "answer": "September 2, 1945",
-    "explanation": "Japan formally surrendered on September 2, 1945, aboard the USS Missouri in Tokyo Bay."
-  },
-  {
-    "id": "his-028",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "What year was the Declaration of Independence signed?",
-    "options": [
-      "1775",
-      "1776",
-      "1777",
-      "1778"
-    ],
-    "answer": "1776",
-    "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia."
-  },
-  {
-    "id": "his-029",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did the Korean War begin?",
-    "options": [
-      "1948",
-      "1949",
-      "1950",
-      "1951"
-    ],
-    "answer": "1950",
-    "explanation": "The Korean War began on June 25, 1950, when North Korea invaded South Korea."
-  },
-  {
-    "id": "his-030",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Who was the first emperor of Rome?",
-    "options": [
-      "Julius Caesar",
-      "Augustus",
-      "Pompey",
-      "Marcus Aurelius"
-    ],
-    "answer": "Augustus",
-    "explanation": "Augustus became the first Roman Emperor around 27 BC, ending the Republic."
-  },
-  {
-    "id": "his-031",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did Brazil gain independence from Portugal?",
-    "options": [
-      "1820",
-      "1822",
-      "1824",
-      "1826"
-    ],
-    "answer": "1822",
-    "explanation": "Brazil declared independence on September 7, 1822, under Emperor Pedro I."
-  },
-  {
-    "id": "his-032",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which event marked the beginning of World War I?",
-    "options": [
-      "German invasion of Belgium",
-      "Assassination of Archduke Franz Ferdinand",
-      "Sinking of the Lusitania",
-      "Treaty of Brest-Litovsk"
-    ],
-    "answer": "Assassination of Archduke Franz Ferdinand",
-    "explanation": "The assassination of Archduke Franz Ferdinand on June 28, 1914, triggered the chain of events leading to World War I."
-  },
-  {
-    "id": "his-033",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did the Opium War between Britain and China occur?",
-    "options": [
-      "1820-1840",
-      "1840-1842",
-      "1860-1862",
-      "1900-1901"
-    ],
-    "answer": "1840-1842",
-    "explanation": "The First Opium War occurred from 1840-1842, resulting in British domination of China's trade."
-  },
-  {
-    "id": "his-034",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Who invented the printing press?",
-    "options": [
-      "Galileo",
-      "Johannes Gutenberg",
-      "Leonardo da Vinci",
-      "Isaac Newton"
-    ],
-    "answer": "Johannes Gutenberg",
-    "explanation": "Johannes Gutenberg invented the movable-type printing press around 1440, revolutionizing information distribution."
-  },
-  {
-    "id": "his-035",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did Greece gain independence from the Ottoman Empire?",
-    "options": [
-      "1815",
-      "1821",
-      "1830",
-      "1835"
-    ],
-    "answer": "1821",
-    "explanation": "Greece declared independence in 1821 and won recognition by 1830 after a long war."
-  },
-  {
-    "id": "his-036",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "Which treaty ended World War I?",
-    "options": [
-      "Treaty of Versailles",
-      "Treaty of Paris",
-      "Treaty of Brest-Litovsk",
-      "Treaty of Trentino"
-    ],
-    "answer": "Treaty of Versailles",
-    "explanation": "The Treaty of Versailles, signed in 1919, officially ended World War I and imposed harsh terms on Germany."
-  },
-  {
-    "id": "his-037",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Who was the first Prime Minister of India?",
-    "options": [
-      "Mahatma Gandhi",
-      "Jawaharlal Nehru",
-      "Sardar Patel",
-      "Indira Gandhi"
-    ],
-    "answer": "Jawaharlal Nehru",
-    "explanation": "Jawaharlal Nehru was India's first Prime Minister after independence, serving from 1947-1964."
-  },
-  {
-    "id": "his-038",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "When did the Crusades begin?",
-    "options": [
-      "1000 AD",
-      "1096 AD",
-      "1150 AD",
-      "1200 AD"
-    ],
-    "answer": "1096 AD",
-    "explanation": "The First Crusade began in 1096 AD when Pope Urban II called for a military campaign to recover the Holy Land."
-  },
-  {
-    "id": "his-039",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What year did the Vietnam War effectively end for the United States?",
-    "options": [
-      "1970",
-      "1972",
-      "1973",
-      "1975"
-    ],
-    "answer": "1973",
-    "explanation": "The US signed the Paris Peace Accords on January 27, 1973, ending American involvement in the Vietnam War."
-  },
-  {
-    "id": "his-040",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which explorer was the first to reach the South Pole?",
-    "options": [
-      "Robert Falcon Scott",
-      "Roald Amundsen",
-      "Ernest Shackleton",
-      "Richard Byrd"
-    ],
-    "answer": "Roald Amundsen",
-    "explanation": "Norwegian explorer Roald Amundsen reached the South Pole on December 14, 1911, before Robert Falcon Scott."
-  },
-  {
-    "id": "his-041",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did the Cuban Missile Crisis occur?",
-    "options": [
-      "1960",
-      "1961",
-      "1962",
-      "1963"
-    ],
-    "answer": "1962",
-    "explanation": "The Cuban Missile Crisis occurred in October 1962, bringing the US and Soviet Union to the brink of nuclear war."
-  },
-  {
-    "id": "his-042",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Which empire did Alexander the Great lead?",
-    "options": [
-      "Persian Empire",
-      "Greek Empire",
-      "Egyptian Empire",
-      "Macedonian Empire"
-    ],
-    "answer": "Macedonian Empire",
-    "explanation": "Alexander the Great was king of Macedonia and built one of the largest empires in history."
-  },
-  {
-    "id": "his-043",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Protestant Reformation begin?",
-    "options": [
-      "1500",
-      "1517",
-      "1520",
-      "1525"
-    ],
-    "answer": "1517",
-    "explanation": "Martin Luther initiated the Protestant Reformation in 1517 by posting his 95 Theses in Wittenberg."
-  },
-  {
-    "id": "his-044",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former name of Zimbabwe?",
-    "options": [
-      "Rhodesia",
-      "Northern Rhodesia",
-      "Southern Rhodesia",
-      "Bechuanaland"
-    ],
-    "answer": "Rhodesia",
-    "explanation": "Zimbabwe was called Rhodesia until 1980, when it gained independence and changed its name."
-  },
-  {
-    "id": "his-045",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Who was the first British Prime Minister?",
-    "options": [
-      "William Pitt",
-      "Edmund Burke",
-      "Robert Walpole",
-      "Lord North"
-    ],
-    "answer": "Robert Walpole",
-    "explanation": "Robert Walpole served as Prime Minister from 1721-1742, making him the first to hold the title."
-  },
-  {
-    "id": "his-046",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "When did the Renaissance begin?",
-    "options": [
-      "1300s",
-      "1400s",
-      "1500s",
-      "1600s"
-    ],
-    "answer": "1300s",
-    "explanation": "The Renaissance began in the 14th century in Italy and marked the transition from medieval to modern Europe."
-  },
-  {
-    "id": "his-047",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did Hong Kong revert to Chinese control?",
-    "options": [
-      "1995",
-      "1996",
-      "1997",
-      "1998"
-    ],
-    "answer": "1997",
-    "explanation": "Hong Kong returned to Chinese sovereignty on July 1, 1997, after 156 years of British rule."
-  },
-  {
-    "id": "his-048",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which revolution overthrew the Romanov dynasty in Russia?",
-    "options": [
-      "1905 Revolution",
-      "October Revolution",
-      "February Revolution",
-      "All of the above"
-    ],
-    "answer": "October Revolution",
-    "explanation": "The October Revolution of 1917 established the Soviet Union and ended Romanov rule."
-  },
-  {
-    "id": "his-049",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former name of Turkey?",
-    "options": [
-      "Anatolia",
-      "Ottoman Empire",
-      "Asia Minor",
-      "Byzantine Empire"
-    ],
-    "answer": "Ottoman Empire",
-    "explanation": "The Ottoman Empire controlled the region that is now Turkey until 1922 when the Turkish Republic was established."
-  },
-  {
-    "id": "his-050",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Spanish Armada attack England?",
-    "options": [
-      "1585",
-      "1586",
-      "1587",
-      "1588"
-    ],
-    "answer": "1588",
-    "explanation": "The Spanish Armada attempted to invade England in 1588 but was defeated by the English navy."
-  },
-  {
-    "id": "his-051",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Which country did Napoleon invade to begin his downfall?",
-    "options": [
-      "Russia",
-      "Austria",
-      "Prussia",
-      "Spain"
-    ],
-    "answer": "Russia",
-    "explanation": "Napoleon's 1812 invasion of Russia was disastrous and began his military decline."
-  },
-  {
-    "id": "his-052",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What year did Pakistan gain independence from Britain?",
-    "options": [
-      "1945",
-      "1946",
-      "1947",
-      "1948"
-    ],
-    "answer": "1947",
-    "explanation": "Pakistan gained independence on August 14, 1947, the same year as India."
-  },
-  {
-    "id": "his-053",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Industrial Revolution begin?",
-    "options": [
-      "1700s",
-      "1760s",
-      "1800s",
-      "1850s"
-    ],
-    "answer": "1760s",
-    "explanation": "The Industrial Revolution began in the 1760s in Britain, transforming production and society."
-  },
-  {
-    "id": "his-054",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former capital of Brazil before Brasília?",
-    "options": [
-      "São Paulo",
-      "Rio de Janeiro",
-      "Salvador",
-      "Belo Horizonte"
-    ],
-    "answer": "Rio de Janeiro",
-    "explanation": "Rio de Janeiro was Brazil's capital until 1960, when the purpose-built city of Brasília became the capital."
-  },
-  {
-    "id": "his-055",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Which country was formerly called Persia?",
-    "options": [
-      "Iraq",
-      "Saudi Arabia",
-      "Iran",
-      "Afghanistan"
-    ],
-    "answer": "Iran",
-    "explanation": "Iran was known as Persia in English until 1935 when the country requested it be called Iran officially."
-  },
-  {
-    "id": "his-056",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Berlin Blockade occur?",
-    "options": [
-      "1947",
-      "1948-1949",
-      "1950",
-      "1961"
-    ],
-    "answer": "1948-1949",
-    "explanation": "The Soviet Union blockaded West Berlin from 1948-1949, which the US and UK countered with an airlift."
-  },
-  {
-    "id": "his-057",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former name of Istanbul?",
-    "options": [
-      "Ankara",
-      "Smyrna",
-      "Constantinople",
-      "Ephesus"
-    ],
-    "answer": "Constantinople",
-    "explanation": "Constantinople (modern Istanbul) was the capital of the Byzantine Empire until 1453 and was renamed in 1930."
-  },
-  {
-    "id": "his-058",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the United Nations form?",
-    "options": [
-      "1943",
-      "1944",
-      "1945",
-      "1946"
-    ],
-    "answer": "1945",
-    "explanation": "The United Nations was founded on October 24, 1945, after World War II."
-  },
-  {
-    "id": "his-059",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former name of Myanmar?",
-    "options": [
-      "Siam",
-      "Indochina",
-      "Burma",
-      "Cochinchina"
-    ],
-    "answer": "Burma",
-    "explanation": "Myanmar was called Burma until 1989 when the military government changed the name to Myanmar."
-  },
-  {
-    "id": "his-060",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "When did the US moon landing occur?",
-    "options": [
-      "1967",
-      "1968",
-      "1969",
-      "1970"
-    ],
-    "answer": "1969",
-    "explanation": "Apollo 11 successfully landed humans on the moon on July 20, 1969."
-  },
-  {
-    "id": "his-061",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which historical period is also called the Dark Ages?",
-    "options": [
-      "Medieval Period",
-      "Early Medieval Period",
-      "Late Antiquity",
-      "Renaissance"
-    ],
-    "answer": "Early Medieval Period",
-    "explanation": "The Early Medieval Period (5th-10th centuries) is sometimes called the Dark Ages due to limited recorded history."
-  },
-  {
-    "id": "his-062",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did Poland gain independence after World War I?",
-    "options": [
-      "1916",
-      "1917",
-      "1918",
-      "1919"
-    ],
-    "answer": "1918",
-    "explanation": "Poland regained independence on November 11, 1918, after 123 years of partition among empires."
-  },
-  {
-    "id": "his-063",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which ancient civilization built Machu Picchu?",
-    "options": [
-      "Aztec",
-      "Maya",
-      "Inca",
-      "Olmec"
-    ],
-    "answer": "Inca",
-    "explanation": "The Inca built Machu Picchu in the 15th century in what is now Peru."
-  },
-  {
-    "id": "his-064",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "When did the Suez Crisis occur?",
-    "options": [
-      "1952",
-      "1954",
-      "1956",
-      "1958"
-    ],
-    "answer": "1956",
-    "explanation": "The Suez Crisis erupted in 1956 when Egypt nationalized the Suez Canal, prompting British and French intervention."
-  },
-  {
-    "id": "his-065",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What year did Ireland gain independence?",
-    "options": [
-      "1916",
-      "1920",
-      "1922",
-      "1926"
-    ],
-    "answer": "1922",
-    "explanation": "The Irish Free State was established in 1922, with most of Ireland gaining independence from Britain."
-  },
-  {
-    "id": "his-066",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Hundred Years' War end?",
-    "options": [
-      "1350",
-      "1400",
-      "1453",
-      "1500"
-    ],
-    "answer": "1453",
-    "explanation": "The Hundred Years' War between England and France ended in 1453 with French victory."
-  },
-  {
-    "id": "his-067",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the first country to abolish slavery?",
-    "options": [
-      "United States",
-      "Denmark",
-      "France",
-      "Britain"
-    ],
-    "answer": "Denmark",
-    "explanation": "Denmark was the first country to abolish the slave trade in 1803, though other nations did so later."
-  },
-  {
-    "id": "his-068",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which battle is considered the turning point of World War II in Europe?",
-    "options": [
-      "Battle of Britain",
-      "Battle of Stalingrad",
-      "Battle of Normandy",
-      "Battle of Kursk"
-    ],
-    "answer": "Battle of Stalingrad",
-    "explanation": "The Battle of Stalingrad (1942-1943) marked the beginning of Soviet military ascendancy in World War II."
-  },
-  {
-    "id": "his-069",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "What year did the Arab-Israeli War of 1967 occur?",
-    "options": [
-      "1965",
-      "1966",
-      "1967",
-      "1968"
-    ],
-    "answer": "1967",
-    "explanation": "The Six-Day War occurred in 1967, resulting in Israeli control of territories captured in the conflict."
-  },
-  {
-    "id": "his-070",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former name of Burkina Faso?",
-    "options": [
-      "French Sudan",
-      "French Guinea",
-      "Upper Volta",
-      "Ivory Coast"
-    ],
-    "answer": "Upper Volta",
-    "explanation": "Burkina Faso was known as Upper Volta until 1984 when the name was changed."
-  },
-  {
-    "id": "his-071",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did Morocco gain independence from France?",
-    "options": [
-      "1952",
-      "1954",
-      "1956",
-      "1958"
-    ],
-    "answer": "1956",
-    "explanation": "Morocco gained independence from France on March 2, 1956."
-  },
-  {
-    "id": "his-072",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former capital of Germany before Berlin?",
-    "options": [
-      "Munich",
-      "Frankfurt",
-      "Bonn",
-      "Dresden"
-    ],
-    "answer": "Bonn",
-    "explanation": "Bonn was the capital of West Germany from 1949-1990 until Berlin became the capital again after unification."
-  },
-  {
-    "id": "his-073",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "When did Nelson Mandela become President of South Africa?",
-    "options": [
-      "1991",
-      "1992",
-      "1993",
-      "1994"
-    ],
-    "answer": "1994",
-    "explanation": "Nelson Mandela was elected president in 1994, ending apartheid rule in South Africa."
-  },
-  {
-    "id": "his-074",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former capital of Nigeria?",
-    "options": [
-      "Lagos",
-      "Kano",
-      "Ibadan",
-      "Aba"
-    ],
-    "answer": "Lagos",
-    "explanation": "Lagos was Nigeria's capital until 1991 when the capital moved to Abuja in the interior."
-  },
-  {
-    "id": "his-075",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did the Chinese Civil War end?",
-    "options": [
-      "1947",
-      "1948",
-      "1949",
-      "1950"
-    ],
-    "answer": "1949",
-    "explanation": "The Chinese Civil War ended in 1949 with communist victory and the establishment of the People's Republic."
-  },
-  {
-    "id": "his-076",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "What was the former name of Lesotho?",
-    "options": [
-      "Bechuanaland",
-      "Basutoland",
-      "Swaziland",
-      "Transvaal"
-    ],
-    "answer": "Basutoland",
-    "explanation": "Lesotho was known as Basutoland during British colonial rule until 1966."
-  },
-  {
-    "id": "his-077",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "When did Indonesia gain independence from the Netherlands?",
-    "options": [
-      "1945",
-      "1947",
-      "1948",
-      "1949"
-    ],
-    "answer": "1949",
-    "explanation": "Indonesia declared independence in 1945 but gained international recognition in 1949."
-  },
-  {
-    "id": "his-078",
-    "category": "history",
-    "difficulty": "easy",
-    "prompt": "Who was the first President of Mexico?",
-    "options": [
-      "Benito Juárez",
-      "Guadalupe Victoria",
-      "Miguel Hidalgo",
-      "Pancho Villa"
-    ],
-    "answer": "Guadalupe Victoria",
-    "explanation": "Guadalupe Victoria served as Mexico's first president from 1824-1829."
-  },
-  {
-    "id": "his-079",
-    "category": "history",
-    "difficulty": "hard",
-    "prompt": "When did the Partition of India occur?",
-    "options": [
-      "1945",
-      "1946",
-      "1947",
-      "1948"
-    ],
-    "answer": "1947",
-    "explanation": "India was partitioned into India and Pakistan on August 15-14, 1947."
-  },
-  {
-    "id": "his-080",
-    "category": "history",
-    "difficulty": "medium",
-    "prompt": "Which ancient civilization is famous for its pyramids and pharaohs?",
-    "options": [
-      "Mesopotamia",
-      "Egypt",
-      "Minoan",
-      "Hittite"
-    ],
-    "answer": "Egypt",
-    "explanation": "Ancient Egypt is renowned for its pharaohs and monumental pyramid structures built as tombs."
-  }
+ {
+  "id": "his-001",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "In what year did Columbus arrive in the Americas?",
+  "options": [
+   "1491",
+   "1492",
+   "1493",
+   "1500"
+  ],
+  "answer": "1492",
+  "explanation": "Christopher Columbus's first voyage reached the Caribbean islands in 1492, though he didn't reach mainland North America."
+ },
+ {
+  "id": "his-002",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which ancient wonder of the world still stands today?",
+  "options": [
+   "Colossus of Rhodes",
+   "Hanging Gardens",
+   "Great Pyramid of Giza",
+   "Mausoleum at Halicarnassus"
+  ],
+  "answer": "Great Pyramid of Giza",
+  "explanation": "The Great Pyramid of Giza is the only surviving ancient wonder of the world."
+ },
+ {
+  "id": "his-003",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "When did the Western Roman Empire fall?",
+  "options": [
+   "200 AD",
+   "376 AD",
+   "476 AD",
+   "500 AD"
+  ],
+  "answer": "476 AD",
+  "explanation": "The last western emperor was deposed in 476 AD. The eastern empire lasted until 1453."
+ },
+ {
+  "id": "his-004",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "In what year did the Titanic sink?",
+  "options": [
+   "1910",
+   "1911",
+   "1912",
+   "1913"
+  ],
+  "answer": "1912",
+  "explanation": "The RMS Titanic sank on April 15, 1912, after hitting an iceberg on its maiden voyage."
+ },
+ {
+  "id": "his-005",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which country declared independence on July 4, 1776?",
+  "options": [
+   "Canada",
+   "Australia",
+   "United States",
+   "Ireland"
+  ],
+  "answer": "United States",
+  "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia."
+ },
+ {
+  "id": "his-006",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Berlin Wall fall?",
+  "options": [
+   "1987",
+   "1988",
+   "1989",
+   "1990"
+  ],
+  "answer": "1989",
+  "explanation": "The Berlin Wall fell on November 9, 1989, symbolizing the end of the Cold War in Europe."
+ },
+ {
+  "id": "his-007",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "In which year did the French Revolution begin?",
+  "options": [
+   "1787",
+   "1788",
+   "1789",
+   "1790"
+  ],
+  "answer": "1789",
+  "explanation": "The French Revolution began in 1789 with the storming of the Bastille on July 14."
+ },
+ {
+  "id": "his-008",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Who was the first President of the United States?",
+  "options": [
+   "Thomas Jefferson",
+   "Benjamin Franklin",
+   "George Washington",
+   "John Adams"
+  ],
+  "answer": "George Washington",
+  "explanation": "George Washington served as the first US President from 1789 to 1797."
+ },
+ {
+  "id": "his-009",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which state did Julius Caesar rule as dictator?",
+  "options": [
+   "Roman Republic",
+   "Carthage",
+   "Ptolemaic Egypt",
+   "Persian Empire"
+  ],
+  "answer": "Roman Republic",
+  "explanation": "Rome only became an empire after his death, under Augustus."
+ },
+ {
+  "id": "his-010",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did World War I end?",
+  "options": [
+   "1917",
+   "1918",
+   "1919",
+   "1920"
+  ],
+  "answer": "1918",
+  "explanation": "World War I ended on November 11, 1918, with the Armistice."
+ },
+ {
+  "id": "his-011",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which ancient city was destroyed by Mount Vesuvius in 79 AD?",
+  "options": [
+   "Herculaneum",
+   "Pompeii",
+   "Stabiae",
+   "All of the above"
+  ],
+  "answer": "All of the above",
+  "explanation": "Mount Vesuvius's eruption in 79 AD destroyed multiple Roman cities including Pompeii, Herculaneum, and Stabiae."
+ },
+ {
+  "id": "his-012",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did India gain independence from British rule?",
+  "options": [
+   "1945",
+   "1946",
+   "1947",
+   "1948"
+  ],
+  "answer": "1947",
+  "explanation": "India achieved independence on August 15, 1947, ending nearly 200 years of British colonial rule."
+ },
+ {
+  "id": "his-013",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Whose expedition was the first to sail around the world?",
+  "options": [
+   "Vasco da Gama",
+   "Ferdinand Magellan",
+   "John Cabot",
+   "Bartolomeu Dias"
+  ],
+  "answer": "Ferdinand Magellan",
+  "explanation": "Magellan died on the way. Juan Sebastián Elcano brought the last ship home in 1522."
+ },
+ {
+  "id": "his-014",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "In what year did World War II end?",
+  "options": [
+   "1943",
+   "1944",
+   "1945",
+   "1946"
+  ],
+  "answer": "1945",
+  "explanation": "World War II ended in 1945 with Germany's surrender in May and Japan's in September."
+ },
+ {
+  "id": "his-015",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which ancient wonder was the Colossus of Rhodes?",
+  "options": [
+   "Temple",
+   "Statue",
+   "Lighthouse",
+   "Palace"
+  ],
+  "answer": "Statue",
+  "explanation": "The Colossus of Rhodes was a giant bronze statue of the Greek sun god Helios."
+ },
+ {
+  "id": "his-016",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did the Soviet Union collapse?",
+  "options": [
+   "1990",
+   "1991",
+   "1992",
+   "1993"
+  ],
+  "answer": "1991",
+  "explanation": "The Soviet Union officially dissolved on December 26, 1991, after the failed hardline coup."
+ },
+ {
+  "id": "his-017",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which Chinese dynasty built the Great Wall?",
+  "options": [
+   "Han Dynasty",
+   "Ming Dynasty",
+   "Qin Dynasty",
+   "All of the above"
+  ],
+  "answer": "All of the above",
+  "explanation": "Multiple dynasties built sections of the Great Wall, with the Ming Dynasty constructing most of what stands today."
+ },
+ {
+  "id": "his-018",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which Norse explorer reached North America around the year 1000?",
+  "options": [
+   "Leif Erikson",
+   "Erik the Red",
+   "Harald Hardrada",
+   "Ragnar Lothbrok"
+  ],
+  "answer": "Leif Erikson",
+  "explanation": "A Norse settlement was found at L'Anse aux Meadows in Newfoundland."
+ },
+ {
+  "id": "his-019",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "In what year did the Magna Carta limit royal power in England?",
+  "options": [
+   "1200",
+   "1215",
+   "1220",
+   "1225"
+  ],
+  "answer": "1215",
+  "explanation": "King John of England signed the Magna Carta on June 15, 1215, establishing the rule of law."
+ },
+ {
+  "id": "his-020",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which empire was ruled by Napoleon Bonaparte?",
+  "options": [
+   "Austrian Empire",
+   "Russian Empire",
+   "French Empire",
+   "Ottoman Empire"
+  ],
+  "answer": "French Empire",
+  "explanation": "Napoleon founded the First French Empire and ruled as Emperor from 1804-1814."
+ },
+ {
+  "id": "his-021",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did the Ottoman Empire fall?",
+  "options": [
+   "1918",
+   "1919",
+   "1920",
+   "1922"
+  ],
+  "answer": "1922",
+  "explanation": "The Ottoman Empire officially ended in 1922 when the sultanate was abolished."
+ },
+ {
+  "id": "his-022",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "What did USSR stand for?",
+  "options": [
+   "United Soviet States of Russia",
+   "Union of Socialist Slavic Regions",
+   "Union of Soviet Socialist Republics",
+   "United Socialist State Republics"
+  ],
+  "answer": "Union of Soviet Socialist Republics",
+  "explanation": "The USSR was made up of 15 republics by the time it broke up in 1991."
+ },
+ {
+  "id": "his-023",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the American Civil War end?",
+  "options": [
+   "1863",
+   "1864",
+   "1865",
+   "1866"
+  ],
+  "answer": "1865",
+  "explanation": "The American Civil War ended in 1865 with the Union victory and abolition of slavery."
+ },
+ {
+  "id": "his-024",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which city was divided into East and West during the Cold War?",
+  "options": [
+   "Moscow",
+   "Leningrad",
+   "Berlin",
+   "Prague"
+  ],
+  "answer": "Berlin",
+  "explanation": "Berlin was divided into East and West sections from 1945 until the wall fell in 1989."
+ },
+ {
+  "id": "his-025",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Chinese Revolution establish the People's Republic?",
+  "options": [
+   "1947",
+   "1948",
+   "1949",
+   "1950"
+  ],
+  "answer": "1949",
+  "explanation": "The People's Republic of China was established on October 1, 1949, under Mao Zedong."
+ },
+ {
+  "id": "his-026",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which Roman emperor ordered the construction of the Pantheon?",
+  "options": [
+   "Augustus",
+   "Nero",
+   "Trajan",
+   "Hadrian"
+  ],
+  "answer": "Hadrian",
+  "explanation": "Emperor Hadrian commissioned the Pantheon in Rome, which was completed around 126 AD."
+ },
+ {
+  "id": "his-027",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did Japan formally sign its surrender in World War II?",
+  "options": [
+   "August 6, 1945",
+   "August 9, 1945",
+   "September 2, 1945",
+   "September 15, 1945"
+  ],
+  "answer": "September 2, 1945",
+  "explanation": "It was signed aboard the USS Missouri in Tokyo Bay."
+ },
+ {
+  "id": "his-028",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "What year was the Declaration of Independence signed?",
+  "options": [
+   "1775",
+   "1776",
+   "1777",
+   "1778"
+  ],
+  "answer": "1776",
+  "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia."
+ },
+ {
+  "id": "his-029",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did the Korean War begin?",
+  "options": [
+   "1948",
+   "1949",
+   "1950",
+   "1951"
+  ],
+  "answer": "1950",
+  "explanation": "The Korean War began on June 25, 1950, when North Korea invaded South Korea."
+ },
+ {
+  "id": "his-030",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Who was the first emperor of Rome?",
+  "options": [
+   "Julius Caesar",
+   "Augustus",
+   "Pompey",
+   "Marcus Aurelius"
+  ],
+  "answer": "Augustus",
+  "explanation": "Augustus became the first Roman Emperor around 27 BC, ending the Republic."
+ },
+ {
+  "id": "his-031",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did Brazil gain independence from Portugal?",
+  "options": [
+   "1820",
+   "1822",
+   "1824",
+   "1826"
+  ],
+  "answer": "1822",
+  "explanation": "Brazil declared independence on September 7, 1822, under Emperor Pedro I."
+ },
+ {
+  "id": "his-032",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which event marked the beginning of World War I?",
+  "options": [
+   "German invasion of Belgium",
+   "Assassination of Archduke Franz Ferdinand",
+   "Sinking of the Lusitania",
+   "Treaty of Brest-Litovsk"
+  ],
+  "answer": "Assassination of Archduke Franz Ferdinand",
+  "explanation": "The assassination of Archduke Franz Ferdinand on June 28, 1914, triggered the chain of events leading to World War I."
+ },
+ {
+  "id": "his-033",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When was the First Opium War between Britain and China?",
+  "options": [
+   "1820–1824",
+   "1839–1842",
+   "1860–1862",
+   "1900–1901"
+  ],
+  "answer": "1839–1842",
+  "explanation": "It ended with the Treaty of Nanking, which gave Hong Kong Island to Britain."
+ },
+ {
+  "id": "his-034",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Who invented the printing press?",
+  "options": [
+   "Galileo",
+   "Johannes Gutenberg",
+   "Leonardo da Vinci",
+   "Isaac Newton"
+  ],
+  "answer": "Johannes Gutenberg",
+  "explanation": "Johannes Gutenberg invented the movable-type printing press around 1440, revolutionizing information distribution."
+ },
+ {
+  "id": "his-035",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Greek War of Independence begin?",
+  "options": [
+   "1815",
+   "1821",
+   "1830",
+   "1835"
+  ],
+  "answer": "1821",
+  "explanation": "Greece was recognized as independent in 1830."
+ },
+ {
+  "id": "his-036",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which treaty ended World War I?",
+  "options": [
+   "Treaty of Versailles",
+   "Treaty of Paris",
+   "Treaty of Brest-Litovsk",
+   "Treaty of Trentino"
+  ],
+  "answer": "Treaty of Versailles",
+  "explanation": "The Treaty of Versailles, signed in 1919, officially ended World War I and imposed harsh terms on Germany."
+ },
+ {
+  "id": "his-037",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Who was the first Prime Minister of India?",
+  "options": [
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru",
+   "Sardar Patel",
+   "Indira Gandhi"
+  ],
+  "answer": "Jawaharlal Nehru",
+  "explanation": "Jawaharlal Nehru was India's first Prime Minister after independence, serving from 1947-1964."
+ },
+ {
+  "id": "his-038",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "When did the Crusades begin?",
+  "options": [
+   "1000 AD",
+   "1096 AD",
+   "1150 AD",
+   "1200 AD"
+  ],
+  "answer": "1096 AD",
+  "explanation": "The First Crusade began in 1096 AD when Pope Urban II called for a military campaign to recover the Holy Land."
+ },
+ {
+  "id": "his-039",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What year did the Vietnam War effectively end for the United States?",
+  "options": [
+   "1970",
+   "1972",
+   "1973",
+   "1975"
+  ],
+  "answer": "1973",
+  "explanation": "The US signed the Paris Peace Accords on January 27, 1973, ending American involvement in the Vietnam War."
+ },
+ {
+  "id": "his-040",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which explorer was the first to reach the South Pole?",
+  "options": [
+   "Robert Falcon Scott",
+   "Roald Amundsen",
+   "Ernest Shackleton",
+   "Richard Byrd"
+  ],
+  "answer": "Roald Amundsen",
+  "explanation": "Norwegian explorer Roald Amundsen reached the South Pole on December 14, 1911, before Robert Falcon Scott."
+ },
+ {
+  "id": "his-041",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did the Cuban Missile Crisis occur?",
+  "options": [
+   "1960",
+   "1961",
+   "1962",
+   "1963"
+  ],
+  "answer": "1962",
+  "explanation": "The Cuban Missile Crisis occurred in October 1962, bringing the US and Soviet Union to the brink of nuclear war."
+ },
+ {
+  "id": "his-042",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which empire did Alexander the Great lead?",
+  "options": [
+   "Persian Empire",
+   "Greek Empire",
+   "Egyptian Empire",
+   "Macedonian Empire"
+  ],
+  "answer": "Macedonian Empire",
+  "explanation": "Alexander the Great was king of Macedonia and built one of the largest empires in history."
+ },
+ {
+  "id": "his-043",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Protestant Reformation begin?",
+  "options": [
+   "1500",
+   "1517",
+   "1520",
+   "1525"
+  ],
+  "answer": "1517",
+  "explanation": "Martin Luther initiated the Protestant Reformation in 1517 by posting his 95 Theses in Wittenberg."
+ },
+ {
+  "id": "his-044",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was Zimbabwe called before 1980?",
+  "options": [
+   "Rhodesia",
+   "Northern Rhodesia",
+   "Nyasaland",
+   "Bechuanaland"
+  ],
+  "answer": "Rhodesia",
+  "explanation": "The new name comes from the ruined stone city of Great Zimbabwe."
+ },
+ {
+  "id": "his-045",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Who was the first British Prime Minister?",
+  "options": [
+   "William Pitt",
+   "Edmund Burke",
+   "Robert Walpole",
+   "Lord North"
+  ],
+  "answer": "Robert Walpole",
+  "explanation": "Robert Walpole served as Prime Minister from 1721-1742, making him the first to hold the title."
+ },
+ {
+  "id": "his-046",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "When did the Renaissance begin?",
+  "options": [
+   "1300s",
+   "1400s",
+   "1500s",
+   "1600s"
+  ],
+  "answer": "1300s",
+  "explanation": "The Renaissance began in the 14th century in Italy and marked the transition from medieval to modern Europe."
+ },
+ {
+  "id": "his-047",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did Hong Kong revert to Chinese control?",
+  "options": [
+   "1995",
+   "1996",
+   "1997",
+   "1998"
+  ],
+  "answer": "1997",
+  "explanation": "Hong Kong returned to Chinese sovereignty on July 1, 1997, after 156 years of British rule."
+ },
+ {
+  "id": "his-048",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which revolution overthrew the Romanov dynasty in Russia?",
+  "options": [
+   "1905 Revolution",
+   "October Revolution",
+   "February Revolution",
+   "Decembrist Revolt"
+  ],
+  "answer": "February Revolution",
+  "explanation": "Tsar Nicholas II gave up the throne in March 1917. The October Revolution then brought the Bolsheviks to power."
+ },
+ {
+  "id": "his-049",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which empire did the Republic of Turkey replace?",
+  "options": [
+   "Safavid Empire",
+   "Ottoman Empire",
+   "Russian Empire",
+   "Byzantine Empire"
+  ],
+  "answer": "Ottoman Empire",
+  "explanation": "The republic was declared in 1923 under Mustafa Kemal Atatürk."
+ },
+ {
+  "id": "his-050",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Spanish Armada attack England?",
+  "options": [
+   "1585",
+   "1586",
+   "1587",
+   "1588"
+  ],
+  "answer": "1588",
+  "explanation": "The Spanish Armada attempted to invade England in 1588 but was defeated by the English navy."
+ },
+ {
+  "id": "his-051",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which country did Napoleon invade to begin his downfall?",
+  "options": [
+   "Russia",
+   "Austria",
+   "Prussia",
+   "Spain"
+  ],
+  "answer": "Russia",
+  "explanation": "Napoleon's 1812 invasion of Russia was disastrous and began his military decline."
+ },
+ {
+  "id": "his-052",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What year did Pakistan gain independence from Britain?",
+  "options": [
+   "1945",
+   "1946",
+   "1947",
+   "1948"
+  ],
+  "answer": "1947",
+  "explanation": "Pakistan gained independence on August 14, 1947, the same year as India."
+ },
+ {
+  "id": "his-053",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Industrial Revolution begin?",
+  "options": [
+   "1700s",
+   "1760s",
+   "1800s",
+   "1850s"
+  ],
+  "answer": "1760s",
+  "explanation": "The Industrial Revolution began in the 1760s in Britain, transforming production and society."
+ },
+ {
+  "id": "his-054",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was the former capital of Brazil before Brasília?",
+  "options": [
+   "São Paulo",
+   "Rio de Janeiro",
+   "Salvador",
+   "Belo Horizonte"
+  ],
+  "answer": "Rio de Janeiro",
+  "explanation": "Rio de Janeiro was Brazil's capital until 1960, when the purpose-built city of Brasília became the capital."
+ },
+ {
+  "id": "his-055",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which country was formerly called Persia?",
+  "options": [
+   "Iraq",
+   "Saudi Arabia",
+   "Iran",
+   "Afghanistan"
+  ],
+  "answer": "Iran",
+  "explanation": "Iran was known as Persia in English until 1935 when the country requested it be called Iran officially."
+ },
+ {
+  "id": "his-056",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Berlin Blockade occur?",
+  "options": [
+   "1947",
+   "1948-1949",
+   "1950",
+   "1961"
+  ],
+  "answer": "1948-1949",
+  "explanation": "The Soviet Union blockaded West Berlin from 1948-1949, which the US and UK countered with an airlift."
+ },
+ {
+  "id": "his-057",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was the former name of Istanbul?",
+  "options": [
+   "Ankara",
+   "Smyrna",
+   "Constantinople",
+   "Ephesus"
+  ],
+  "answer": "Constantinople",
+  "explanation": "Constantinople (modern Istanbul) was the capital of the Byzantine Empire until 1453 and was renamed in 1930."
+ },
+ {
+  "id": "his-058",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the United Nations form?",
+  "options": [
+   "1943",
+   "1944",
+   "1945",
+   "1946"
+  ],
+  "answer": "1945",
+  "explanation": "The United Nations was founded on October 24, 1945, after World War II."
+ },
+ {
+  "id": "his-059",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was the former name of Myanmar?",
+  "options": [
+   "Siam",
+   "Indochina",
+   "Burma",
+   "Cochinchina"
+  ],
+  "answer": "Burma",
+  "explanation": "Myanmar was called Burma until 1989 when the military government changed the name to Myanmar."
+ },
+ {
+  "id": "his-060",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "When did the US moon landing occur?",
+  "options": [
+   "1967",
+   "1968",
+   "1969",
+   "1970"
+  ],
+  "answer": "1969",
+  "explanation": "Apollo 11 successfully landed humans on the moon on July 20, 1969."
+ },
+ {
+  "id": "his-061",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which historical period is also called the Dark Ages?",
+  "options": [
+   "Medieval Period",
+   "Early Medieval Period",
+   "Late Antiquity",
+   "Renaissance"
+  ],
+  "answer": "Early Medieval Period",
+  "explanation": "The Early Medieval Period (5th-10th centuries) is sometimes called the Dark Ages due to limited recorded history."
+ },
+ {
+  "id": "his-062",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did Poland gain independence after World War I?",
+  "options": [
+   "1916",
+   "1917",
+   "1918",
+   "1919"
+  ],
+  "answer": "1918",
+  "explanation": "Poland regained independence on November 11, 1918, after 123 years of partition among empires."
+ },
+ {
+  "id": "his-063",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which ancient civilization built Machu Picchu?",
+  "options": [
+   "Aztec",
+   "Maya",
+   "Inca",
+   "Olmec"
+  ],
+  "answer": "Inca",
+  "explanation": "The Inca built Machu Picchu in the 15th century in what is now Peru."
+ },
+ {
+  "id": "his-064",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "When did the Suez Crisis occur?",
+  "options": [
+   "1952",
+   "1954",
+   "1956",
+   "1958"
+  ],
+  "answer": "1956",
+  "explanation": "The Suez Crisis erupted in 1956 when Egypt nationalized the Suez Canal, prompting British and French intervention."
+ },
+ {
+  "id": "his-065",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What year did Ireland gain independence?",
+  "options": [
+   "1916",
+   "1920",
+   "1922",
+   "1926"
+  ],
+  "answer": "1922",
+  "explanation": "The Irish Free State was established in 1922, with most of Ireland gaining independence from Britain."
+ },
+ {
+  "id": "his-066",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Hundred Years' War end?",
+  "options": [
+   "1350",
+   "1400",
+   "1453",
+   "1500"
+  ],
+  "answer": "1453",
+  "explanation": "The Hundred Years' War between England and France ended in 1453 with French victory."
+ },
+ {
+  "id": "his-067",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which country was founded by a successful slave revolution?",
+  "options": [
+   "Haiti",
+   "Cuba",
+   "Jamaica",
+   "Liberia"
+  ],
+  "answer": "Haiti",
+  "explanation": "Haiti won its independence from France in 1804."
+ },
+ {
+  "id": "his-068",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which battle is considered the turning point of World War II in Europe?",
+  "options": [
+   "Battle of Britain",
+   "Battle of Stalingrad",
+   "Battle of Normandy",
+   "Battle of Kursk"
+  ],
+  "answer": "Battle of Stalingrad",
+  "explanation": "The Battle of Stalingrad (1942-1943) marked the beginning of Soviet military ascendancy in World War II."
+ },
+ {
+  "id": "his-069",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which peninsula did Israel hand back to Egypt by 1982?",
+  "options": [
+   "Sinai",
+   "Crimea",
+   "Anatolia",
+   "Qatar"
+  ],
+  "answer": "Sinai",
+  "explanation": "Israel captured the Sinai in 1967 and returned it under a 1979 peace treaty."
+ },
+ {
+  "id": "his-070",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was the former name of Burkina Faso?",
+  "options": [
+   "French Sudan",
+   "French Guinea",
+   "Upper Volta",
+   "Ivory Coast"
+  ],
+  "answer": "Upper Volta",
+  "explanation": "Burkina Faso was known as Upper Volta until 1984 when the name was changed."
+ },
+ {
+  "id": "his-071",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did Morocco gain independence from France?",
+  "options": [
+   "1952",
+   "1954",
+   "1956",
+   "1958"
+  ],
+  "answer": "1956",
+  "explanation": "Morocco gained independence from France on March 2, 1956."
+ },
+ {
+  "id": "his-072",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was the capital of West Germany?",
+  "options": [
+   "Munich",
+   "Frankfurt",
+   "Bonn",
+   "Hamburg"
+  ],
+  "answer": "Bonn",
+  "explanation": "Parliament moved from Bonn to Berlin in 1999."
+ },
+ {
+  "id": "his-073",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "When did Nelson Mandela become President of South Africa?",
+  "options": [
+   "1991",
+   "1992",
+   "1993",
+   "1994"
+  ],
+  "answer": "1994",
+  "explanation": "Nelson Mandela was elected president in 1994, ending apartheid rule in South Africa."
+ },
+ {
+  "id": "his-074",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was the former capital of Nigeria?",
+  "options": [
+   "Lagos",
+   "Kano",
+   "Ibadan",
+   "Aba"
+  ],
+  "answer": "Lagos",
+  "explanation": "Lagos was Nigeria's capital until 1991 when the capital moved to Abuja in the interior."
+ },
+ {
+  "id": "his-075",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Chinese Civil War end?",
+  "options": [
+   "1947",
+   "1948",
+   "1949",
+   "1950"
+  ],
+  "answer": "1949",
+  "explanation": "The Chinese Civil War ended in 1949 with communist victory and the establishment of the People's Republic."
+ },
+ {
+  "id": "his-076",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "What was the former name of Lesotho?",
+  "options": [
+   "Bechuanaland",
+   "Basutoland",
+   "Swaziland",
+   "Transvaal"
+  ],
+  "answer": "Basutoland",
+  "explanation": "Lesotho was known as Basutoland during British colonial rule until 1966."
+ },
+ {
+  "id": "his-077",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "When did the Netherlands recognize Indonesia's independence?",
+  "options": [
+   "1945",
+   "1947",
+   "1948",
+   "1949"
+  ],
+  "answer": "1949",
+  "explanation": "Indonesia had declared independence in August 1945 and fought four years for it."
+ },
+ {
+  "id": "his-078",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Who was the first President of Mexico?",
+  "options": [
+   "Benito Juárez",
+   "Guadalupe Victoria",
+   "Miguel Hidalgo",
+   "Pancho Villa"
+  ],
+  "answer": "Guadalupe Victoria",
+  "explanation": "Guadalupe Victoria served as Mexico's first president from 1824-1829."
+ },
+ {
+  "id": "his-079",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "When did the Partition of India occur?",
+  "options": [
+   "1945",
+   "1946",
+   "1947",
+   "1948"
+  ],
+  "answer": "1947",
+  "explanation": "India was partitioned into India and Pakistan on August 15-14, 1947."
+ },
+ {
+  "id": "his-080",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which ancient civilization is famous for its pyramids and pharaohs?",
+  "options": [
+   "Mesopotamia",
+   "Egypt",
+   "Minoan",
+   "Hittite"
+  ],
+  "answer": "Egypt",
+  "explanation": "Ancient Egypt is renowned for its pharaohs and monumental pyramid structures built as tombs."
+ }
 ]

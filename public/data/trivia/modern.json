@@ -1,542 +1,842 @@
 [
-  {
-    "id": "mod-001",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country has the largest population?",
-    "options": ["India", "China", "Indonesia", "United States"],
-    "answer": "India",
-    "explanation": "India's population exceeded China's in 2023, making it the most populous country."
-  },
-  {
-    "id": "mod-002",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country has the largest economy by GDP?",
-    "options": ["China", "Japan", "Germany", "United States"],
-    "answer": "United States",
-    "explanation": "The United States has the world's largest economy with a GDP exceeding $27 trillion."
-  },
-  {
-    "id": "mod-003",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country is the largest oil producer?",
-    "options": ["Saudi Arabia", "Russia", "Iraq", "United States"],
-    "answer": "United States",
-    "explanation": "The United States became the world's largest oil producer in recent years."
-  },
-  {
-    "id": "mod-004",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "What is the most spoken language in the world?",
-    "options": ["Spanish", "English", "Mandarin Chinese", "Hindi"],
-    "answer": "Mandarin Chinese",
-    "explanation": "Mandarin Chinese is the most spoken native language with over 900 million speakers."
-  },
-  {
-    "id": "mod-005",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country produces the most electric vehicles?",
-    "options": ["Germany", "Tesla (USA)", "China", "Japan"],
-    "answer": "China",
-    "explanation": "China manufactures more electric vehicles than any other country."
-  },
-  {
-    "id": "mod-006",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "What is the fastest-growing economy in recent years?",
-    "options": ["India", "Vietnam", "Indonesia", "Nigeria"],
-    "answer": "India",
-    "explanation": "India's economy has been growing at approximately 7% annually in recent years."
-  },
-  {
-    "id": "mod-007",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the lowest carbon footprint per capita?",
-    "options": ["Sweden", "Costa Rica", "Bangladesh", "Solomon Islands"],
-    "answer": "Solomon Islands",
-    "explanation": "Some small island nations have minimal carbon footprints, though some developing nations also rank low."
-  },
-  {
-    "id": "mod-008",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which city is the largest by population?",
-    "options": ["Shanghai", "Delhi", "Tokyo", "São Paulo"],
-    "answer": "Tokyo",
-    "explanation": "Tokyo metropolitan area has over 37 million people, the world's largest."
-  },
-  {
-    "id": "mod-009",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country produces the most renewable energy?",
-    "options": ["Germany", "China", "Norway", "Brazil"],
-    "answer": "China",
-    "explanation": "China leads in renewable energy production with massive solar and wind capacity."
-  },
-  {
-    "id": "mod-010",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country has the highest life expectancy?",
-    "options": ["Japan", "Switzerland", "Hong Kong", "Monaco"],
-    "answer": "Hong Kong",
-    "explanation": "Hong Kong has the highest life expectancy at over 85 years."
-  },
-  {
-    "id": "mod-011",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "What is the most visited country by tourists?",
-    "options": ["Spain", "France", "United States", "China"],
-    "answer": "France",
-    "explanation": "France receives over 89 million international tourists annually."
-  },
-  {
-    "id": "mod-012",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country has the highest GDP per capita?",
-    "options": ["Switzerland", "Norway", "Luxembourg", "Qatar"],
-    "answer": "Luxembourg",
-    "explanation": "Luxembourg has one of the world's highest GDP per capita figures."
-  },
-  {
-    "id": "mod-013",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which company is the largest by market capitalization?",
-    "options": ["Apple", "Saudi Aramco", "Berkshire Hathaway", "NVIDIA"],
-    "answer": "NVIDIA",
-    "explanation": "As of 2024, NVIDIA briefly held the largest market cap due to AI boom."
-  },
-  {
-    "id": "mod-014",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country produces the most wheat?",
-    "options": ["United States", "India", "China", "Russia"],
-    "answer": "China",
-    "explanation": "China is the world's largest wheat producer."
-  },
-  {
-    "id": "mod-015",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the largest military by active personnel?",
-    "options": ["United States", "Russia", "China", "India"],
-    "answer": "India",
-    "explanation": "India has the second-largest military by active personnel after China."
-  },
-  {
-    "id": "mod-016",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which African country has the largest economy?",
-    "options": ["South Africa", "Egypt", "Nigeria", "Kenya"],
-    "answer": "Nigeria",
-    "explanation": "Nigeria has Africa's largest economy, driven by oil and a large population."
-  },
-  {
-    "id": "mod-017",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country produces the most rice?",
-    "options": ["Vietnam", "Thailand", "India", "Indonesia"],
-    "answer": "India",
-    "explanation": "India is the world's largest rice producer and exporter."
-  },
-  {
-    "id": "mod-018",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "What is the fastest internet speed available globally?",
-    "options": ["5G", "Gigabit fiber", "100 Mbps", "Satellite internet"],
-    "answer": "Gigabit fiber",
-    "explanation": "Fiber optic networks can deliver speeds exceeding 1 Gbps."
-  },
-  {
-    "id": "mod-019",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the lowest infant mortality rate?",
-    "options": ["Iceland", "Luxembourg", "Singapore", "Monaco"],
-    "answer": "Luxembourg",
-    "explanation": "Luxembourg has one of the world's lowest infant mortality rates."
-  },
-  {
-    "id": "mod-020",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which Asian country is the fastest-growing economy?",
-    "options": ["Vietnam", "Philippines", "Bangladesh", "Myanmar"],
-    "answer": "Philippines",
-    "explanation": "The Philippines has been among the fastest-growing Asian economies recently."
-  },
-  {
-    "id": "mod-021",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "What percentage of the world's population lives in cities?",
-    "options": ["40%", "50%", "60%", "70%"],
-    "answer": "60%",
-    "explanation": "Approximately 60% of humanity now lives in urban areas."
-  },
-  {
-    "id": "mod-022",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country produces the most chocolate?",
-    "options": ["Belgium", "Switzerland", "Germany", "Ivory Coast"],
-    "answer": "Germany",
-    "explanation": "Germany is the world's largest chocolate producer."
-  },
-  {
-    "id": "mod-023",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the most billionaires?",
-    "options": ["China", "Japan", "Germany", "United States"],
-    "answer": "United States",
-    "explanation": "The United States has more billionaires than any other country."
-  },
-  {
-    "id": "mod-024",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country uses the most water for agriculture?",
-    "options": ["United States", "China", "India", "Indonesia"],
-    "answer": "India",
-    "explanation": "India uses the most water globally, primarily for agricultural irrigation."
-  },
-  {
-    "id": "mod-025",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country is leading in AI research and development?",
-    "options": ["China", "United States", "Singapore", "Canada"],
-    "answer": "United States",
-    "explanation": "The United States leads in AI development, hosting major tech companies."
-  },
-  {
-    "id": "mod-026",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "What is the most downloaded app globally?",
-    "options": ["Facebook", "WhatsApp", "WeChat", "TikTok"],
-    "answer": "WhatsApp",
-    "explanation": "WhatsApp is among the most downloaded apps with billions of users."
-  },
-  {
-    "id": "mod-027",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country produces the most solar panels?",
-    "options": ["Germany", "United States", "China", "Japan"],
-    "answer": "China",
-    "explanation": "China manufactures more solar panels than any other country."
-  },
-  {
-    "id": "mod-028",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country has the most internet users by percentage?",
-    "options": ["Finland", "Singapore", "Iceland", "South Korea"],
-    "answer": "Iceland",
-    "explanation": "Iceland has the highest percentage of population with internet access."
-  },
-  {
-    "id": "mod-029",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country produces the most fish?",
-    "options": ["Japan", "Norway", "China", "Iceland"],
-    "answer": "China",
-    "explanation": "China is the world's largest fish producer through both wild catch and aquaculture."
-  },
-  {
-    "id": "mod-030",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the highest minimum wage?",
-    "options": ["Australia", "Luxembourg", "Denmark", "Switzerland"],
-    "answer": "Luxembourg",
-    "explanation": "Luxembourg has one of the world's highest minimum wages."
-  },
-  {
-    "id": "mod-031",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country has the largest startup ecosystem?",
-    "options": ["China", "United Kingdom", "Israel", "United States"],
-    "answer": "United States",
-    "explanation": "Silicon Valley and the US host the world's largest startup ecosystem."
-  },
-  {
-    "id": "mod-032",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "What is the world's most valuable sports franchise?",
-    "options": ["Dallas Cowboys", "New York Yankees", "Manchester United", "Golden State Warriors"],
-    "answer": "Dallas Cowboys",
-    "explanation": "The Dallas Cowboys are valued at over $8 billion, making them the world's most valuable sports team."
-  },
-  {
-    "id": "mod-033",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country produces the most cars?",
-    "options": ["Japan", "Germany", "China", "South Korea"],
-    "answer": "China",
-    "explanation": "China manufactures more vehicles than any other country."
-  },
-  {
-    "id": "mod-034",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the most natural disasters?",
-    "options": ["Indonesia", "Philippines", "Japan", "Mexico"],
-    "answer": "Philippines",
-    "explanation": "The Philippines experiences frequent typhoons, earthquakes, and volcanic eruptions."
-  },
-  {
-    "id": "mod-035",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country leads in quantum computing research?",
-    "options": ["Canada", "United States", "China", "Netherlands"],
-    "answer": "United States",
-    "explanation": "The United States leads in quantum computing through companies like IBM and Google."
-  },
-  {
-    "id": "mod-036",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "What is the world's busiest airport by passenger traffic?",
-    "options": ["Dubai International", "Atlanta Hartsfield-Jackson", "London Heathrow", "Tokyo Haneda"],
-    "answer": "Atlanta Hartsfield-Jackson",
-    "explanation": "Atlanta's airport handles over 110 million passengers annually."
-  },
-  {
-    "id": "mod-037",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country produces the most natural gas?",
-    "options": ["Russia", "United States", "Qatar", "Australia"],
-    "answer": "United States",
-    "explanation": "The United States is the world's largest natural gas producer."
-  },
-  {
-    "id": "mod-038",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the highest rate of smartphone adoption?",
-    "options": ["Japan", "South Korea", "Singapore", "Denmark"],
-    "answer": "South Korea",
-    "explanation": "South Korea has one of the world's highest smartphone adoption rates."
-  },
-  {
-    "id": "mod-039",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which African country has the most developed infrastructure?",
-    "options": ["South Africa", "Nigeria", "Kenya", "Egypt"],
-    "answer": "South Africa",
-    "explanation": "South Africa has the most developed infrastructure on the African continent."
-  },
-  {
-    "id": "mod-040",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "What is the most-spoken second language in the world?",
-    "options": ["French", "Spanish", "English", "German"],
-    "answer": "English",
-    "explanation": "English is the most common second language globally."
-  },
-  {
-    "id": "mod-041",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country produces the most livestock?",
-    "options": ["India", "Brazil", "China", "United States"],
-    "answer": "China",
-    "explanation": "China has the world's largest livestock population."
-  },
-  {
-    "id": "mod-042",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country is the world's largest exporter of goods?",
-    "options": ["Germany", "Japan", "China", "United States"],
-    "answer": "China",
-    "explanation": "China is the world's largest exporter by value."
-  },
-  {
-    "id": "mod-043",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which city is the world's largest financial center?",
-    "options": ["London", "Shanghai", "Hong Kong", "New York"],
-    "answer": "New York",
-    "explanation": "New York City remains the world's largest financial center."
-  },
-  {
-    "id": "mod-044",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the largest proven oil reserves?",
-    "options": ["Saudi Arabia", "Russia", "Iran", "Venezuela"],
-    "answer": "Venezuela",
-    "explanation": "Venezuela has the world's largest proven oil reserves, though extraction is limited."
-  },
-  {
-    "id": "mod-045",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "What is the world's most valuable resource currently?",
-    "options": ["Oil", "Data", "Lithium", "Gold"],
-    "answer": "Data",
-    "explanation": "Data has become more valuable than traditional resources in the digital economy."
-  },
-  {
-    "id": "mod-046",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country leads in blockchain and cryptocurrency adoption?",
-    "options": ["Japan", "United States", "El Salvador", "Switzerland"],
-    "answer": "El Salvador",
-    "explanation": "El Salvador is the first country to adopt Bitcoin as legal tender."
-  },
-  {
-    "id": "mod-047",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country has the lowest unemployment rate?",
-    "options": ["Japan", "South Korea", "Switzerland", "Iceland"],
-    "answer": "Iceland",
-    "explanation": "Iceland consistently maintains one of the world's lowest unemployment rates."
-  },
-  {
-    "id": "mod-048",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country produces the most smartphones?",
-    "options": ["South Korea", "Taiwan", "China", "Japan"],
-    "answer": "China",
-    "explanation": "China manufactures the vast majority of the world's smartphones."
-  },
-  {
-    "id": "mod-049",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country has the most UNESCO World Heritage Sites?",
-    "options": ["Italy", "Spain", "Germany", "China"],
-    "answer": "China",
-    "explanation": "China has 57 UNESCO World Heritage Sites, the most of any country."
-  },
-  {
-    "id": "mod-050",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "What percentage of global trade is conducted in US dollars?",
-    "options": ["40%", "60%", "80%", "90%"],
-    "answer": "80%",
-    "explanation": "Approximately 80% of global trade involves the US dollar."
-  },
-  {
-    "id": "mod-051",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country is leading in space exploration currently?",
-    "options": ["Russia", "China", "United States", "ESA"],
-    "answer": "United States",
-    "explanation": "The United States leads through NASA and private companies like SpaceX."
-  },
-  {
-    "id": "mod-052",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country produces the most coal?",
-    "options": ["United States", "Russia", "China", "India"],
-    "answer": "China",
-    "explanation": "China produces and consumes more coal than any other country."
-  },
-  {
-    "id": "mod-053",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "What is the most-spoken language by number of speakers?",
-    "options": ["English", "Spanish", "Mandarin Chinese", "Hindi"],
-    "answer": "Mandarin Chinese",
-    "explanation": "Mandarin Chinese has the most native speakers globally."
-  },
-  {
-    "id": "mod-054",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country uses the most plastic annually?",
-    "options": ["United States", "China", "India", "Indonesia"],
-    "answer": "China",
-    "explanation": "China produces and consumes the most plastic globally."
-  },
-  {
-    "id": "mod-055",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country has the most green patents filed?",
-    "options": ["Germany", "China", "United States", "Japan"],
-    "answer": "China",
-    "explanation": "China files more green technology patents than any other country."
-  },
-  {
-    "id": "mod-056",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country has the largest sovereign wealth fund?",
-    "options": ["Singapore", "China", "Norway", "United Arab Emirates"],
-    "answer": "Norway",
-    "explanation": "Norway's sovereign wealth fund is the world's largest at over $1 trillion."
-  },
-  {
-    "id": "mod-057",
-    "category": "modern",
-    "difficulty": "easy",
-    "prompt": "Which country produces the most beef?",
-    "options": ["Brazil", "Australia", "Argentina", "United States"],
-    "answer": "United States",
-    "explanation": "The United States is the world's largest beef producer."
-  },
-  {
-    "id": "mod-058",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "What is the fastest-growing cryptocurrency by adoption?",
-    "options": ["Bitcoin", "Ethereum", "Dogecoin", "Stablecoin"],
-    "answer": "Stablecoin",
-    "explanation": "Stablecoins are growing rapidly in adoption due to reduced volatility."
-  },
-  {
-    "id": "mod-059",
-    "category": "modern",
-    "difficulty": "hard",
-    "prompt": "Which country has the best quality of life index?",
-    "options": ["Denmark", "Finland", "Norway", "Switzerland"],
-    "answer": "Finland",
-    "explanation": "Finland consistently ranks highest in global quality of life indices."
-  },
-  {
-    "id": "mod-060",
-    "category": "modern",
-    "difficulty": "medium",
-    "prompt": "Which country produces the most renewable electricity?",
-    "options": ["Germany", "Brazil", "Norway", "China"],
-    "answer": "Norway",
-    "explanation": "Norway generates nearly 100% of its electricity from renewable sources (hydropower)."
-  }
+ {
+  "id": "mod-001",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country has the largest population?",
+  "options": [
+   "India",
+   "China",
+   "Indonesia",
+   "United States"
+  ],
+  "answer": "India",
+  "explanation": "India's population exceeded China's in 2023, making it the most populous country."
+ },
+ {
+  "id": "mod-002",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country has the largest economy by GDP?",
+  "options": [
+   "China",
+   "Japan",
+   "Germany",
+   "United States"
+  ],
+  "answer": "United States",
+  "explanation": "The United States has the world's largest economy with a GDP exceeding $27 trillion."
+ },
+ {
+  "id": "mod-003",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country has the longest high-speed rail network?",
+  "options": [
+   "Japan",
+   "France",
+   "Spain",
+   "China"
+  ],
+  "answer": "China",
+  "explanation": "China has more high-speed track than the rest of the world put together."
+ },
+ {
+  "id": "mod-004",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which language has the most native speakers?",
+  "options": [
+   "Spanish",
+   "English",
+   "Mandarin Chinese",
+   "Hindi"
+  ],
+  "answer": "Mandarin Chinese",
+  "explanation": "Close to a billion people speak Mandarin as their first language."
+ },
+ {
+  "id": "mod-005",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country produces the most electric vehicles?",
+  "options": [
+   "Germany",
+   "United States",
+   "China",
+   "Japan"
+  ],
+  "answer": "China",
+  "explanation": "China builds more than half of the world's electric cars."
+ },
+ {
+  "id": "mod-006",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which major economy has grown the fastest in recent years?",
+  "options": [
+   "India",
+   "Japan",
+   "Germany",
+   "Brazil"
+  ],
+  "answer": "India",
+  "explanation": "India's economy has been growing at more than 6% a year."
+ },
+ {
+  "id": "mod-007",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country gets nearly all its electricity from hydropower and geothermal heat?",
+  "options": [
+   "Iceland",
+   "Germany",
+   "Japan",
+   "Egypt"
+  ],
+  "answer": "Iceland",
+  "explanation": "Volcanic heat also warms most homes in Iceland."
+ },
+ {
+  "id": "mod-008",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "What is the largest city in South America?",
+  "options": [
+   "Buenos Aires",
+   "Lima",
+   "São Paulo",
+   "Bogotá"
+  ],
+  "answer": "São Paulo",
+  "explanation": "More than 20 million people live in and around São Paulo."
+ },
+ {
+  "id": "mod-009",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country produces the most renewable energy?",
+  "options": [
+   "Germany",
+   "China",
+   "Norway",
+   "Brazil"
+  ],
+  "answer": "China",
+  "explanation": "China leads in renewable energy production with massive solar and wind capacity."
+ },
+ {
+  "id": "mod-010",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country has the oldest population, leaving Monaco aside?",
+  "options": [
+   "Japan",
+   "Italy",
+   "Germany",
+   "Finland"
+  ],
+  "answer": "Japan",
+  "explanation": "Half of the people in Japan are over 49."
+ },
+ {
+  "id": "mod-011",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "What is the most visited country by tourists?",
+  "options": [
+   "Spain",
+   "France",
+   "United States",
+   "China"
+  ],
+  "answer": "France",
+  "explanation": "France receives over 89 million international tourists annually."
+ },
+ {
+  "id": "mod-012",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country has the highest GDP per capita?",
+  "options": [
+   "Switzerland",
+   "Norway",
+   "Luxembourg",
+   "Qatar"
+  ],
+  "answer": "Luxembourg",
+  "explanation": "Luxembourg has one of the world's highest GDP per capita figures."
+ },
+ {
+  "id": "mod-013",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Where is the chipmaker TSMC based?",
+  "options": [
+   "South Korea",
+   "Taiwan",
+   "Japan",
+   "United States"
+  ],
+  "answer": "Taiwan",
+  "explanation": "TSMC makes most of the world's most advanced chips."
+ },
+ {
+  "id": "mod-014",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country produces the most wheat?",
+  "options": [
+   "United States",
+   "India",
+   "China",
+   "Russia"
+  ],
+  "answer": "China",
+  "explanation": "China is the world's largest wheat producer."
+ },
+ {
+  "id": "mod-015",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country has the largest military by active personnel?",
+  "options": [
+   "United States",
+   "Russia",
+   "China",
+   "India"
+  ],
+  "answer": "China",
+  "explanation": "China has about two million active personnel, followed by India."
+ },
+ {
+  "id": "mod-016",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "What is Nigeria's currency?",
+  "options": [
+   "Naira",
+   "Cedi",
+   "Rand",
+   "Shilling"
+  ],
+  "answer": "Naira",
+  "explanation": "The name comes from 'Nigeria'. One naira is divided into 100 kobo."
+ },
+ {
+  "id": "mod-017",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country produces the most rice?",
+  "options": [
+   "Vietnam",
+   "Thailand",
+   "India",
+   "Indonesia"
+  ],
+  "answer": "India",
+  "explanation": "India is the world's largest rice producer and exporter."
+ },
+ {
+  "id": "mod-018",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "What carries almost all internet traffic between continents?",
+  "options": [
+   "Undersea cables",
+   "Satellites",
+   "Radio towers",
+   "High-altitude balloons"
+  ],
+  "answer": "Undersea cables",
+  "explanation": "More than a million kilometers of cable lie on the ocean floor."
+ },
+ {
+  "id": "mod-019",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country was briefly part of Malaysia, until 1965?",
+  "options": [
+   "Singapore",
+   "Brunei",
+   "Indonesia",
+   "Thailand"
+  ],
+  "answer": "Singapore",
+  "explanation": "Singapore joined in 1963 and became independent two years later."
+ },
+ {
+  "id": "mod-020",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country's currency is the dong?",
+  "options": [
+   "Vietnam",
+   "Laos",
+   "Thailand",
+   "Cambodia"
+  ],
+  "answer": "Vietnam",
+  "explanation": "A bowl of noodles costs tens of thousands of dong."
+ },
+ {
+  "id": "mod-021",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "What percentage of the world's population lives in cities?",
+  "options": [
+   "40%",
+   "50%",
+   "60%",
+   "70%"
+  ],
+  "answer": "60%",
+  "explanation": "Approximately 60% of humanity now lives in urban areas."
+ },
+ {
+  "id": "mod-022",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country grows the most cocoa?",
+  "options": [
+   "Ghana",
+   "Ivory Coast",
+   "Ecuador",
+   "Indonesia"
+  ],
+  "answer": "Ivory Coast",
+  "explanation": "Ivory Coast and Ghana together grow more than half of the world's cocoa."
+ },
+ {
+  "id": "mod-023",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country has the most billionaires?",
+  "options": [
+   "China",
+   "Japan",
+   "Germany",
+   "United States"
+  ],
+  "answer": "United States",
+  "explanation": "The United States has more billionaires than any other country."
+ },
+ {
+  "id": "mod-024",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country uses the most water for agriculture?",
+  "options": [
+   "United States",
+   "China",
+   "India",
+   "Indonesia"
+  ],
+  "answer": "India",
+  "explanation": "India uses the most water globally, primarily for agricultural irrigation."
+ },
+ {
+  "id": "mod-025",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which US state is Silicon Valley in?",
+  "options": [
+   "Washington",
+   "Texas",
+   "California",
+   "New York"
+  ],
+  "answer": "California",
+  "explanation": "It is the southern end of the San Francisco Bay Area."
+ },
+ {
+  "id": "mod-026",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country is the app WeChat from?",
+  "options": [
+   "China",
+   "Japan",
+   "South Korea",
+   "Singapore"
+  ],
+  "answer": "China",
+  "explanation": "More than a billion people use WeChat to message, pay and shop."
+ },
+ {
+  "id": "mod-027",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country produces the most solar panels?",
+  "options": [
+   "Germany",
+   "United States",
+   "China",
+   "Japan"
+  ],
+  "answer": "China",
+  "explanation": "China manufactures more solar panels than any other country."
+ },
+ {
+  "id": "mod-028",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country offers e-Residency to people anywhere in the world?",
+  "options": [
+   "Finland",
+   "Singapore",
+   "Iceland",
+   "Estonia"
+  ],
+  "answer": "Estonia",
+  "explanation": "E-residents can open and run an Estonian company online."
+ },
+ {
+  "id": "mod-029",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country produces the most fish?",
+  "options": [
+   "Japan",
+   "Norway",
+   "China",
+   "Iceland"
+  ],
+  "answer": "China",
+  "explanation": "China is the world's largest fish producer through both wild catch and aquaculture."
+ },
+ {
+  "id": "mod-030",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country uses the euro without being in the European Union?",
+  "options": [
+   "Montenegro",
+   "Slovenia",
+   "Croatia",
+   "Estonia"
+  ],
+  "answer": "Montenegro",
+  "explanation": "Montenegro adopted it on its own. Kosovo did the same."
+ },
+ {
+  "id": "mod-031",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country has the largest startup ecosystem?",
+  "options": [
+   "China",
+   "United Kingdom",
+   "Israel",
+   "United States"
+  ],
+  "answer": "United States",
+  "explanation": "Silicon Valley and the US host the world's largest startup ecosystem."
+ },
+ {
+  "id": "mod-032",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "What is the world's most valuable sports franchise?",
+  "options": [
+   "Dallas Cowboys",
+   "New York Yankees",
+   "Manchester United",
+   "Golden State Warriors"
+  ],
+  "answer": "Dallas Cowboys",
+  "explanation": "The Dallas Cowboys are valued at over $8 billion, making them the world's most valuable sports team."
+ },
+ {
+  "id": "mod-033",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country produces the most cars?",
+  "options": [
+   "Japan",
+   "Germany",
+   "China",
+   "South Korea"
+  ],
+  "answer": "China",
+  "explanation": "China manufactures more vehicles than any other country."
+ },
+ {
+  "id": "mod-034",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country tops the World Risk Index for natural disasters?",
+  "options": [
+   "Indonesia",
+   "Philippines",
+   "Japan",
+   "Mexico"
+  ],
+  "answer": "Philippines",
+  "explanation": "It sits in the path of typhoons and on the Ring of Fire."
+ },
+ {
+  "id": "mod-035",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "In which country are CERN's headquarters?",
+  "options": [
+   "Switzerland",
+   "Germany",
+   "Belgium",
+   "Austria"
+  ],
+  "answer": "Switzerland",
+  "explanation": "CERN is near Geneva, and its giant collider crosses under the French border."
+ },
+ {
+  "id": "mod-036",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "What is the world's busiest airport by passenger traffic?",
+  "options": [
+   "Dubai International",
+   "Atlanta Hartsfield-Jackson",
+   "London Heathrow",
+   "Tokyo Haneda"
+  ],
+  "answer": "Atlanta Hartsfield-Jackson",
+  "explanation": "Atlanta's airport handles over 110 million passengers annually."
+ },
+ {
+  "id": "mod-037",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country produces the most natural gas?",
+  "options": [
+   "Russia",
+   "United States",
+   "Qatar",
+   "Australia"
+  ],
+  "answer": "United States",
+  "explanation": "The United States is the world's largest natural gas producer."
+ },
+ {
+  "id": "mod-038",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country is Samsung from?",
+  "options": [
+   "Japan",
+   "South Korea",
+   "Taiwan",
+   "China"
+  ],
+  "answer": "South Korea",
+  "explanation": "Samsung started in 1938 as a trading company that sold dried fish and noodles."
+ },
+ {
+  "id": "mod-039",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which river is the Grand Ethiopian Renaissance Dam on?",
+  "options": [
+   "Blue Nile",
+   "White Nile",
+   "Congo",
+   "Niger"
+  ],
+  "answer": "Blue Nile",
+  "explanation": "It is the largest hydroelectric dam in Africa."
+ },
+ {
+  "id": "mod-040",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "What is the most-spoken second language in the world?",
+  "options": [
+   "French",
+   "Spanish",
+   "English",
+   "German"
+  ],
+  "answer": "English",
+  "explanation": "English is the most common second language globally."
+ },
+ {
+  "id": "mod-041",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country has more than four sheep for every person?",
+  "options": [
+   "New Zealand",
+   "Ireland",
+   "France",
+   "Japan"
+  ],
+  "answer": "New Zealand",
+  "explanation": "In 1982 there were more than twenty sheep per person."
+ },
+ {
+  "id": "mod-042",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country is the world's largest exporter of goods?",
+  "options": [
+   "Germany",
+   "Japan",
+   "China",
+   "United States"
+  ],
+  "answer": "China",
+  "explanation": "China is the world's largest exporter by value."
+ },
+ {
+  "id": "mod-043",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which city is the world's largest financial center?",
+  "options": [
+   "London",
+   "Shanghai",
+   "Hong Kong",
+   "New York"
+  ],
+  "answer": "New York",
+  "explanation": "New York City remains the world's largest financial center."
+ },
+ {
+  "id": "mod-044",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country has the largest proven oil reserves?",
+  "options": [
+   "Saudi Arabia",
+   "Russia",
+   "Iran",
+   "Venezuela"
+  ],
+  "answer": "Venezuela",
+  "explanation": "Venezuela has the world's largest proven oil reserves, though extraction is limited."
+ },
+ {
+  "id": "mod-045",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which battery metal comes mostly from DR Congo?",
+  "options": [
+   "Cobalt",
+   "Lithium",
+   "Iron",
+   "Zinc"
+  ],
+  "answer": "Cobalt",
+  "explanation": "DR Congo mines about 70% of the world's cobalt."
+ },
+ {
+  "id": "mod-046",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country made Bitcoin legal tender in 2021?",
+  "options": [
+   "Japan",
+   "Panama",
+   "El Salvador",
+   "Switzerland"
+  ],
+  "answer": "El Salvador",
+  "explanation": "It was the first country in the world to do so. It scaled the law back in 2025."
+ },
+ {
+  "id": "mod-047",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which city has the world's tallest building?",
+  "options": [
+   "Shanghai",
+   "Dubai",
+   "Kuala Lumpur",
+   "New York"
+  ],
+  "answer": "Dubai",
+  "explanation": "The Burj Khalifa is 828 m tall, with more than 160 floors."
+ },
+ {
+  "id": "mod-048",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country produces the most smartphones?",
+  "options": [
+   "South Korea",
+   "Taiwan",
+   "China",
+   "Japan"
+  ],
+  "answer": "China",
+  "explanation": "China manufactures the vast majority of the world's smartphones."
+ },
+ {
+  "id": "mod-049",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country has the most UNESCO World Heritage Sites?",
+  "options": [
+   "Italy",
+   "Spain",
+   "Germany",
+   "France"
+  ],
+  "answer": "Italy",
+  "explanation": "Italy has around 60, just ahead of China."
+ },
+ {
+  "id": "mod-050",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "About what share of currency trades involve the US dollar?",
+  "options": [
+   "30%",
+   "50%",
+   "70%",
+   "90%"
+  ],
+  "answer": "90%",
+  "explanation": "The dollar is on one side of almost nine in ten trades."
+ },
+ {
+  "id": "mod-051",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country landed a craft near the Moon's south pole in 2023?",
+  "options": [
+   "Russia",
+   "India",
+   "Japan",
+   "Israel"
+  ],
+  "answer": "India",
+  "explanation": "Chandrayaan-3 made India the fourth country to land on the Moon."
+ },
+ {
+  "id": "mod-052",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country produces the most coal?",
+  "options": [
+   "United States",
+   "Russia",
+   "China",
+   "India"
+  ],
+  "answer": "China",
+  "explanation": "China produces and consumes more coal than any other country."
+ },
+ {
+  "id": "mod-053",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which language is official in the most countries?",
+  "options": [
+   "English",
+   "Spanish",
+   "French",
+   "Arabic"
+  ],
+  "answer": "English",
+  "explanation": "English is an official language in more than 50 countries."
+ },
+ {
+  "id": "mod-054",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country uses the most plastic annually?",
+  "options": [
+   "United States",
+   "China",
+   "India",
+   "Indonesia"
+  ],
+  "answer": "China",
+  "explanation": "China produces and consumes the most plastic globally."
+ },
+ {
+  "id": "mod-055",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country has the most green patents filed?",
+  "options": [
+   "Germany",
+   "China",
+   "United States",
+   "Japan"
+  ],
+  "answer": "China",
+  "explanation": "China files more green technology patents than any other country."
+ },
+ {
+  "id": "mod-056",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country has the largest sovereign wealth fund?",
+  "options": [
+   "Singapore",
+   "China",
+   "Norway",
+   "United Arab Emirates"
+  ],
+  "answer": "Norway",
+  "explanation": "Norway's sovereign wealth fund is the world's largest at over $1 trillion."
+ },
+ {
+  "id": "mod-057",
+  "category": "modern",
+  "difficulty": "easy",
+  "prompt": "Which country exports the most beef?",
+  "options": [
+   "Brazil",
+   "Australia",
+   "Argentina",
+   "New Zealand"
+  ],
+  "answer": "Brazil",
+  "explanation": "Brazil has more cattle than people."
+ },
+ {
+  "id": "mod-058",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "What is the most traded currency in the world?",
+  "options": [
+   "Euro",
+   "US dollar",
+   "Japanese yen",
+   "British pound"
+  ],
+  "answer": "US dollar",
+  "explanation": "The euro is a distant second."
+ },
+ {
+  "id": "mod-059",
+  "category": "modern",
+  "difficulty": "hard",
+  "prompt": "Which country has topped the World Happiness Report every year since 2018?",
+  "options": [
+   "Denmark",
+   "Finland",
+   "Norway",
+   "Switzerland"
+  ],
+  "answer": "Finland",
+  "explanation": "Finland has more than three million saunas for 5.6 million people."
+ },
+ {
+  "id": "mod-060",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which country gets around 90% of its electricity from hydropower?",
+  "options": [
+   "Germany",
+   "Netherlands",
+   "Norway",
+   "Poland"
+  ],
+  "answer": "Norway",
+  "explanation": "Norway's mountains and rain make it Europe's largest hydropower producer."
+ }
 ]

@@ -1,53 +1,33 @@
-/** Optimised single-row Levenshtein distance */
-function levenshtein(a, b) {
-  const m = a.length, n = b.length
-  if (m === 0) return n
-  if (n === 0) return m
-  const row = Array.from({ length: n + 1 }, (_, i) => i)
-  for (let i = 1; i <= m; i++) {
-    let prev = row[0]
-    row[0] = i
-    for (let j = 1; j <= n; j++) {
-      const temp = row[j]
-      row[j] = a[i - 1] === b[j - 1] ? prev : 1 + Math.min(prev, row[j], row[j - 1])
-      prev = temp
-    }
-  }
-  return row[n]
+/** Forgiving comparison for typed answers: spelling may slip, but another country's name is never close enough. */
+export function normalize(s) {
+  return String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/[ʻʼ’'`.]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ')
+    .replace(/\bst\b/g, 'saint').trim().replace(/^the /, '')
 }
 
-/** Strip diacritics, lowercase, remove non-alphanum (keeps spaces & hyphens) */
-function normalize(s) {
-  return s
-    .trim()
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')   // strip combining diacritics
-    .replace(/[''ʻ]/g, "'")
-    .replace(/[^a-z0-9 '-]/g, '')
-    .replace(/\s+/g, ' ')
+/** Edit distance where swapping two neighboring letters counts as one slip. */
+export function distance(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)])
+  for (let j = 0; j <= b.length; j++) d[0][j] = j
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1)
+  }
+  return d[a.length][b.length]
 }
+const slack = n => (n <= 4 ? 0 : n <= 7 ? 1 : n <= 12 ? 2 : 3)
 
 /**
- * Returns true if `input` is a close-enough match for `target` or any alias.
- * Threshold: 1 error per 6 chars (min 1, max 3 to avoid false positives).
+ * @param {string}   input    what was typed
+ * @param {string}   answer   the right answer
+ * @param {string[]} aliases  other accepted names
+ * @param {string[]} others   wrong answers it must not be mistaken for (e.g. every other country)
  */
-export function fuzzyMatch(input, target, aliases = []) {
-  if (!input || !input.trim()) return false
-  const inp = normalize(input)
-  const candidates = [target, ...aliases].map(normalize)
-
-  for (const t of candidates) {
-    if (inp === t) return true
-    // Substring match for "United States" → "usa" type shortcuts won't pass, but
-    // "united states of america" → "united states" will:
-    if (inp.length >= 4 && t.length >= 4) {
-      if (t.startsWith(inp) || inp.startsWith(t)) return true
-    }
-    const dist = levenshtein(inp, t)
-    const base = Math.min(inp.length, t.length)
-    const threshold = Math.min(3, Math.max(1, Math.floor(base / 6)))
-    if (dist <= threshold) return true
-  }
-  return false
+export function fuzzyMatch(input, answer, aliases = [], others = []) {
+  const typed = normalize(input); if (!typed) return false
+  const right = [answer, ...aliases].map(normalize).filter(Boolean)
+  if (right.includes(typed)) return true
+  const best = Math.min(...right.map(t => { const d = distance(typed, t); return d <= slack(t.length) ? d : Infinity }))
+  if (best === Infinity) return false
+  return others.map(normalize).every(o => !o || right.includes(o) || distance(typed, o) > best)
 }

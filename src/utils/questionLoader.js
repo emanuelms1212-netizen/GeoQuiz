@@ -2,18 +2,19 @@
  * questionLoader.js
  * All async data loading with memory caching.
  * Supports offline play once service worker has cached assets.
+ * A failed load is not cached, so trying again really tries again.
  */
+import { makeData } from '../game/questions.js'
+import { buildModel } from '../map/model.js'
 
 const _cache = {
   countries: null,
   trivia: {},      // keyed by filename (e.g. 'geography')
   allTrivia: null, // merged pool
   landmarks: null,
-  map: null,
 }
 
 const TRIVIA_FILES = ['geography','history','culture','flags','science','modern','capitals']
-const MAP_CDN = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json'
 
 // ─── Countries ────────────────────────────────────────────────────────────────
 
@@ -60,8 +61,9 @@ async function loadTriviaFile(name) {
 async function loadAllTrivia() {
   if (_cache.allTrivia) return _cache.allTrivia
   const results = await Promise.all(TRIVIA_FILES.map(f => loadTriviaFile(f)))
-  _cache.allTrivia = results.flat()
-  return _cache.allTrivia
+  const all = results.flat()
+  if (results.every(r => r.length)) _cache.allTrivia = all
+  return all
 }
 
 export async function getTriviaByDifficulty(difficulty = 'easy') {
@@ -103,36 +105,23 @@ export async function loadLandmarks(difficulty = 'easy') {
 
 // ─── Map ──────────────────────────────────────────────────────────────────────
 
-export async function loadMap() {
-  if (_cache.map) return _cache.map
-  // 1. Try local file
-  try {
-    const res = await fetch('/data/maps/countries-110m.json')
-    if (res.ok) {
-      const data = await res.json()
-      if (data && data.objects) { _cache.map = data; return _cache.map }
-    }
-  } catch {}
-  // 2. CDN fallback
-  try {
-    console.info('[Loader] map: fetching from CDN...')
-    const res = await fetch(MAP_CDN)
-    if (!res.ok) throw new Error(`CDN HTTP ${res.status}`)
-    _cache.map = await res.json()
-    return _cache.map
-  } catch (err) {
-    console.error('[Loader] map CDN also failed:', err)
-    return null
-  }
+/** The world map, ready to draw and to tap. Built by scripts/build-map.mjs. */
+let mapJob = null
+export function loadMap() {
+  mapJob ||= fetch('/data/map.json')
+    .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json() })
+    .then(buildModel)
+    .catch(err => { mapJob = null; console.error('[Loader] map.json failed:', err); throw err })
+  return mapJob
 }
 
-// ─── Preload everything ───────────────────────────────────────────────────────
+// ─── Everything a game needs, in one object ───────────────────────────────────
 
-export async function preloadAll() {
-  await Promise.allSettled([
-    loadCountries(),
-    loadAllTrivia(),
-    loadAllLandmarks(),
-    loadMap(),
-  ])
+let dataJob = null
+export function loadGame() {
+  dataJob ||= Promise.all([loadCountries(), loadAllLandmarks(), loadAllTrivia()]).then(([countries, landmarks, trivia]) => {
+    if (!countries.length || !landmarks.length || trivia.length < 400) throw new Error('Some questions could not be loaded.')
+    return makeData(countries, landmarks, trivia)
+  }).catch(err => { dataJob = null; throw err })
+  return dataJob
 }

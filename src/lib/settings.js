@@ -1,0 +1,27 @@
+import { useSyncExternalStore } from 'react'
+import { isObject, read, write } from './store.js'
+
+const KEY = 'geoQuizSettings'
+export const DIFFICULTIES = ['easy', 'medium', 'hard']
+export const FORMATS = [
+  { id: 'ten', name: '10 questions', short: '10' },
+  { id: 'lives', name: '3 lives', short: 'Lives' },
+  { id: 'rush', name: '60 seconds', short: 'Rush' },
+  { id: 'endless', name: 'Endless', short: 'Endless' },
+]
+const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true }
+
+const load = () => {
+  const s = { ...DEFAULTS, ...(isObject(read(KEY, null)) ? read(KEY, null) : {}) }
+  if (!DIFFICULTIES.includes(s.difficulty)) s.difficulty = DEFAULTS.difficulty
+  if (!FORMATS.some(f => f.id === s.format)) s.format = DEFAULTS.format
+  return s
+}
+let now = null
+const ears = new Set()
+export const getSettings = () => (now ||= load())
+export function setSettings(patch) { now = { ...getSettings(), ...patch }; write(KEY, now); ears.forEach(f => f()) }
+export const useSettings = () => useSyncExternalStore(f => { ears.add(f); return () => ears.delete(f) }, getSettings)
+
+const query = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : null
+export const calmMotion = () => !!query?.matches

@@ -1,722 +1,1122 @@
 [
-  {
-    "id": "cap-001",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of France?",
-    "options": ["Lyon", "Marseille", "Paris", "Nice"],
-    "answer": "Paris",
-    "explanation": "Paris is the capital and largest city of France."
-  },
-  {
-    "id": "cap-002",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Japan?",
-    "options": ["Osaka", "Kyoto", "Tokyo", "Yokohama"],
-    "answer": "Tokyo",
-    "explanation": "Tokyo has been the capital since 1868."
-  },
-  {
-    "id": "cap-003",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Australia?",
-    "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
-    "answer": "Canberra",
-    "explanation": "Canberra was built as a compromise capital between Sydney and Melbourne."
-  },
-  {
-    "id": "cap-004",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Brazil?",
-    "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
-    "answer": "Brasília",
-    "explanation": "Brasília became the capital in 1960, replacing Rio de Janeiro."
-  },
-  {
-    "id": "cap-005",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Canada?",
-    "options": ["Toronto", "Vancouver", "Montreal", "Ottawa"],
-    "answer": "Ottawa",
-    "explanation": "Ottawa has been Canada's capital since Confederation in 1867."
-  },
-  {
-    "id": "cap-006",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of India?",
-    "options": ["Mumbai", "Bangalore", "New Delhi", "Kolkata"],
-    "answer": "New Delhi",
-    "explanation": "New Delhi replaced Kolkata as India's capital in 1947."
-  },
-  {
-    "id": "cap-007",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Egypt?",
-    "options": ["Alexandria", "Giza", "Cairo", "Luxor"],
-    "answer": "Cairo",
-    "explanation": "Cairo has been Egypt's capital for centuries and is Africa's largest city."
-  },
-  {
-    "id": "cap-008",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Mexico?",
-    "options": ["Cancún", "Guadalajara", "Mexico City", "Monterrey"],
-    "answer": "Mexico City",
-    "explanation": "Mexico City is built on the site of the ancient Aztec capital Tenochtitlan."
-  },
-  {
-    "id": "cap-009",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Germany?",
-    "options": ["Munich", "Hamburg", "Berlin", "Frankfurt"],
-    "answer": "Berlin",
-    "explanation": "Berlin became capital again after German reunification in 1990."
-  },
-  {
-    "id": "cap-010",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Italy?",
-    "options": ["Milan", "Venice", "Rome", "Florence"],
-    "answer": "Rome",
-    "explanation": "Rome has been Italy's capital since Italian unification in 1871."
-  },
-  {
-    "id": "cap-011",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Kazakhstan?",
-    "options": ["Almaty", "Karaganda", "Astana", "Shymkent"],
-    "answer": "Astana",
-    "explanation": "Astana became the capital in 1997, replacing Almaty, making it one of the world's newest capitals."
-  },
-  {
-    "id": "cap-012",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Thailand?",
-    "options": ["Chiang Mai", "Phuket", "Bangkok", "Pattaya"],
-    "answer": "Bangkok",
-    "explanation": "Bangkok has been Thailand's capital since 1782."
-  },
-  {
-    "id": "cap-013",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Russia?",
-    "options": ["St. Petersburg", "Volgograd", "Moscow", "Yekaterinburg"],
-    "answer": "Moscow",
-    "explanation": "Moscow has been Russia's capital since 1918."
-  },
-  {
-    "id": "cap-014",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Spain?",
-    "options": ["Barcelona", "Valencia", "Madrid", "Seville"],
-    "answer": "Madrid",
-    "explanation": "Madrid has been Spain's capital since 1561."
-  },
-  {
-    "id": "cap-015",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Malaysia?",
-    "options": ["Penang", "Selangor", "Kuala Lumpur", "Johor Bahru"],
-    "answer": "Kuala Lumpur",
-    "explanation": "Kuala Lumpur has been Malaysia's federal capital since independence in 1957."
-  },
-  {
-    "id": "cap-016",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of South Korea?",
-    "options": ["Busan", "Daegu", "Seoul", "Incheon"],
-    "answer": "Seoul",
-    "explanation": "Seoul is South Korea's capital and one of the world's largest metropolitan areas."
-  },
-  {
-    "id": "cap-017",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Vietnam?",
-    "options": ["Ho Chi Minh City", "Da Nang", "Hanoi", "Can Tho"],
-    "answer": "Hanoi",
-    "explanation": "Hanoi is the capital of Vietnam, located in the north."
-  },
-  {
-    "id": "cap-018",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Myanmar?",
-    "options": ["Yangon", "Mandalay", "Naypyidaw", "Mawlamyine"],
-    "answer": "Naypyidaw",
-    "explanation": "Naypyidaw became the capital in 2006, replacing Yangon."
-  },
-  {
-    "id": "cap-019",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Turkey?",
-    "options": ["Istanbul", "İzmir", "Ankara", "Antalya"],
-    "answer": "Ankara",
-    "explanation": "Ankara became the capital in 1923, replacing Istanbul."
-  },
-  {
-    "id": "cap-020",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Indonesia?",
-    "options": ["Surabaya", "Bandung", "Jakarta", "Medan"],
-    "answer": "Jakarta",
-    "explanation": "Jakarta is the capital and largest city of Indonesia."
-  },
-  {
-    "id": "cap-021",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of South Africa?",
-    "options": ["Johannesburg", "Cape Town", "Pretoria", "All of the above"],
-    "answer": "All of the above",
-    "explanation": "South Africa has three capitals: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)."
-  },
-  {
-    "id": "cap-022",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Sweden?",
-    "options": ["Gothenburg", "Stockholm", "Malmö", "Uppsala"],
-    "answer": "Stockholm",
-    "explanation": "Stockholm is Sweden's capital, built on 14 islands."
-  },
-  {
-    "id": "cap-023",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Greece?",
-    "options": ["Thessaloniki", "Athens", "Patras", "Larissa"],
-    "answer": "Athens",
-    "explanation": "Athens is the capital and largest city of Greece."
-  },
-  {
-    "id": "cap-024",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Sri Lanka?",
-    "options": ["Colombo", "Kandy", "Colombo and Sri Jayawardanapura Kotte", "Galle"],
-    "answer": "Colombo and Sri Jayawardanapura Kotte",
-    "explanation": "Sri Lanka has two capitals: Colombo (commercial) and Sri Jayawardanapura Kotte (administrative)."
-  },
-  {
-    "id": "cap-025",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Switzerland?",
-    "options": ["Zurich", "Geneva", "Bern", "Basel"],
-    "answer": "Bern",
-    "explanation": "Bern is the capital of Switzerland, though Zurich is larger."
-  },
-  {
-    "id": "cap-026",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Netherlands?",
-    "options": ["Rotterdam", "The Hague", "Amsterdam", "Utrecht"],
-    "answer": "Amsterdam",
-    "explanation": "Amsterdam is the capital and largest city of the Netherlands."
-  },
-  {
-    "id": "cap-027",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Pakistan?",
-    "options": ["Karachi", "Lahore", "Islamabad", "Peshawar"],
-    "answer": "Islamabad",
-    "explanation": "Islamabad has been Pakistan's capital since 1967, built as a planned city."
-  },
-  {
-    "id": "cap-028",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Argentina?",
-    "options": ["Córdoba", "Rosario", "Buenos Aires", "Mendoza"],
-    "answer": "Buenos Aires",
-    "explanation": "Buenos Aires is Argentina's capital and largest city."
-  },
-  {
-    "id": "cap-029",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Chile?",
-    "options": ["Valparaíso", "Santiago", "Concepción", "Valdivia"],
-    "answer": "Santiago",
-    "explanation": "Santiago is the capital and largest city of Chile."
-  },
-  {
-    "id": "cap-030",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Peru?",
-    "options": ["Arequipa", "Cusco", "Lima", "Trujillo"],
-    "answer": "Lima",
-    "explanation": "Lima is the capital and largest city of Peru."
-  },
-  {
-    "id": "cap-031",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Colombia?",
-    "options": ["Medellín", "Cali", "Bogotá", "Barranquilla"],
-    "answer": "Bogotá",
-    "explanation": "Bogotá is the capital of Colombia, located in the Andes."
-  },
-  {
-    "id": "cap-032",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Venezuela?",
-    "options": ["Maracaibo", "Valencia", "Caracas", "Mérida"],
-    "answer": "Caracas",
-    "explanation": "Caracas is the capital and largest city of Venezuela."
-  },
-  {
-    "id": "cap-033",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Portugal?",
-    "options": ["Porto", "Covilhã", "Lisbon", "Braga"],
-    "answer": "Lisbon",
-    "explanation": "Lisbon has been Portugal's capital since the 12th century."
-  },
-  {
-    "id": "cap-034",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Poland?",
-    "options": ["Kraków", "Gdańsk", "Warsaw", "Wrocław"],
-    "answer": "Warsaw",
-    "explanation": "Warsaw is Poland's capital and largest city."
-  },
-  {
-    "id": "cap-035",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Czech Republic?",
-    "options": ["Brno", "Plzeň", "Prague", "Ostrava"],
-    "answer": "Prague",
-    "explanation": "Prague is the capital and largest city of the Czech Republic."
-  },
-  {
-    "id": "cap-036",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Hungary?",
-    "options": ["Debrecen", "Szeged", "Budapest", "Pécs"],
-    "answer": "Budapest",
-    "explanation": "Budapest is the capital of Hungary, formed by merging Buda and Pest."
-  },
-  {
-    "id": "cap-037",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Romania?",
-    "options": ["Constanța", "Brașov", "Bucharest", "Cluj-Napoca"],
-    "answer": "Bucharest",
-    "explanation": "Bucharest is the capital and largest city of Romania."
-  },
-  {
-    "id": "cap-038",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Ireland?",
-    "options": ["Cork", "Galway", "Dublin", "Limerick"],
-    "answer": "Dublin",
-    "explanation": "Dublin is the capital and largest city of Ireland."
-  },
-  {
-    "id": "cap-039",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Serbia?",
-    "options": ["Novi Sad", "Niš", "Belgrade", "Leskovac"],
-    "answer": "Belgrade",
-    "explanation": "Belgrade is the capital of Serbia, located on the Danube."
-  },
-  {
-    "id": "cap-040",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Ukraine?",
-    "options": ["Kharkiv", "Lviv", "Kyiv", "Odesa"],
-    "answer": "Kyiv",
-    "explanation": "Kyiv is the capital and largest city of Ukraine."
-  },
-  {
-    "id": "cap-041",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of United Kingdom?",
-    "options": ["Edinburgh", "Belfast", "London", "Cardiff"],
-    "answer": "London",
-    "explanation": "London is the capital of the United Kingdom."
-  },
-  {
-    "id": "cap-042",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Bangladesh?",
-    "options": ["Chittagong", "Khulna", "Dhaka", "Sylhet"],
-    "answer": "Dhaka",
-    "explanation": "Dhaka is the capital and largest city of Bangladesh."
-  },
-  {
-    "id": "cap-043",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Nepal?",
-    "options": ["Pokhara", "Kathmandu", "Panauti", "Lalitpur"],
-    "answer": "Kathmandu",
-    "explanation": "Kathmandu is the capital and largest city of Nepal."
-  },
-  {
-    "id": "cap-044",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Ecuador?",
-    "options": ["Guayaquil", "Cuenca", "Quito", "Ambato"],
-    "answer": "Quito",
-    "explanation": "Quito is the capital of Ecuador, located high in the Andes."
-  },
-  {
-    "id": "cap-045",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Norway?",
-    "options": ["Bergen", "Stavanger", "Oslo", "Trondheim"],
-    "answer": "Oslo",
-    "explanation": "Oslo is the capital and largest city of Norway."
-  },
-  {
-    "id": "cap-046",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Cambodia?",
-    "options": ["Siem Reap", "Battambang", "Phnom Penh", "Kampong Cham"],
-    "answer": "Phnom Penh",
-    "explanation": "Phnom Penh is the capital of Cambodia."
-  },
-  {
-    "id": "cap-047",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Laos?",
-    "options": ["Vientiane", "Luang Prabang", "Pakse", "Thakhek"],
-    "answer": "Vientiane",
-    "explanation": "Vientiane is the capital and largest city of Laos."
-  },
-  {
-    "id": "cap-048",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Bahrain?",
-    "options": ["Manama", "Muharraq", "Riffa", "A'ali"],
-    "answer": "Manama",
-    "explanation": "Manama is the capital of Bahrain."
-  },
-  {
-    "id": "cap-049",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Saudi Arabia?",
-    "options": ["Jeddah", "Medina", "Riyadh", "Dammam"],
-    "answer": "Riyadh",
-    "explanation": "Riyadh is the capital of Saudi Arabia."
-  },
-  {
-    "id": "cap-050",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Iran?",
-    "options": ["Isfahan", "Shiraz", "Tehran", "Tabriz"],
-    "answer": "Tehran",
-    "explanation": "Tehran is the capital and largest city of Iran."
-  },
-  {
-    "id": "cap-051",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Jordan?",
-    "options": ["Zarqa", "Irbid", "Amman", "Aqaba"],
-    "answer": "Amman",
-    "explanation": "Amman is the capital of Jordan, built on seven hills."
-  },
-  {
-    "id": "cap-052",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Israel?",
-    "options": ["Tel Aviv", "Jaffa", "Jerusalem", "Haifa"],
-    "answer": "Jerusalem",
-    "explanation": "Jerusalem is declared as Israel's capital, though this is internationally disputed."
-  },
-  {
-    "id": "cap-053",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Lebanon?",
-    "options": ["Tripoli", "Sidon", "Beirut", "Tyre"],
-    "answer": "Beirut",
-    "explanation": "Beirut is the capital and largest city of Lebanon."
-  },
-  {
-    "id": "cap-054",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Qatar?",
-    "options": ["Al Rayyan", "Umm Salal", "Doha", "Al Wakrah"],
-    "answer": "Doha",
-    "explanation": "Doha is the capital of Qatar."
-  },
-  {
-    "id": "cap-055",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of United Arab Emirates?",
-    "options": ["Dubai", "Sharjah", "Abu Dhabi", "Ajman"],
-    "answer": "Abu Dhabi",
-    "explanation": "Abu Dhabi is the capital of the United Arab Emirates."
-  },
-  {
-    "id": "cap-056",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Oman?",
-    "options": ["Salalah", "Sohar", "Muscat", "Nizwa"],
-    "answer": "Muscat",
-    "explanation": "Muscat is the capital of Oman."
-  },
-  {
-    "id": "cap-057",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Kuwait?",
-    "options": ["Ahmadi", "Jahra", "Kuwait City", "Farwaniyah"],
-    "answer": "Kuwait City",
-    "explanation": "Kuwait City is the capital of Kuwait."
-  },
-  {
-    "id": "cap-058",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Belgium?",
-    "options": ["Antwerp", "Ghent", "Brussels", "Liège"],
-    "answer": "Brussels",
-    "explanation": "Brussels is the capital of Belgium and a major European political center."
-  },
-  {
-    "id": "cap-059",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Austria?",
-    "options": ["Salzburg", "Innsbruck", "Vienna", "Graz"],
-    "answer": "Vienna",
-    "explanation": "Vienna is the capital of Austria, located on the Danube."
-  },
-  {
-    "id": "cap-060",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Denmark?",
-    "options": ["Aarhus", "Odense", "Copenhagen", "Aalborg"],
-    "answer": "Copenhagen",
-    "explanation": "Copenhagen is the capital of Denmark."
-  },
-  {
-    "id": "cap-061",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Finland?",
-    "options": ["Tampere", "Turku", "Helsinki", "Espoo"],
-    "answer": "Helsinki",
-    "explanation": "Helsinki is the capital of Finland."
-  },
-  {
-    "id": "cap-062",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of New Zealand?",
-    "options": ["Auckland", "Christchurch", "Wellington", "Dunedin"],
-    "answer": "Wellington",
-    "explanation": "Wellington is the capital of New Zealand, located at the southern tip of the North Island."
-  },
-  {
-    "id": "cap-063",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Philippines?",
-    "options": ["Cebu", "Davao", "Manila", "Quezon City"],
-    "answer": "Manila",
-    "explanation": "Manila is the capital of the Philippines, located on Luzon."
-  },
-  {
-    "id": "cap-064",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Kenya?",
-    "options": ["Mombasa", "Kisumu", "Nairobi", "Nakuru"],
-    "answer": "Nairobi",
-    "explanation": "Nairobi is the capital and largest city of Kenya."
-  },
-  {
-    "id": "cap-065",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Nigeria?",
-    "options": ["Lagos", "Kano", "Abuja", "Ibadan"],
-    "answer": "Abuja",
-    "explanation": "Abuja became Nigeria's capital in 1991, replacing Lagos."
-  },
-  {
-    "id": "cap-066",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Uganda?",
-    "options": ["Kampala", "Jinja", "Gulu", "Mbarara"],
-    "answer": "Kampala",
-    "explanation": "Kampala is the capital and largest city of Uganda."
-  },
-  {
-    "id": "cap-067",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Tanzania?",
-    "options": ["Dar es Salaam", "Zanzibar", "Dodoma", "Arusha"],
-    "answer": "Dodoma",
-    "explanation": "Dodoma is the political capital of Tanzania, though Dar es Salaam is the largest city."
-  },
-  {
-    "id": "cap-068",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Ghana?",
-    "options": ["Kumasi", "Tamale", "Accra", "Cape Coast"],
-    "answer": "Accra",
-    "explanation": "Accra is the capital and largest city of Ghana."
-  },
-  {
-    "id": "cap-069",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Mexico?",
-    "options": ["Guadalajara", "Monterrey", "Mexico City", "Cancún"],
-    "answer": "Mexico City",
-    "explanation": "Mexico City is the capital and largest city of Mexico."
-  },
-  {
-    "id": "cap-070",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of United States?",
-    "options": ["New York", "Los Angeles", "Washington D.C.", "Chicago"],
-    "answer": "Washington D.C.",
-    "explanation": "Washington D.C. is the capital of the United States."
-  },
-  {
-    "id": "cap-071",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Kyrgyzstan?",
-    "options": ["Osh", "Issyk-Kul", "Bishkek", "Kara-Balta"],
-    "answer": "Bishkek",
-    "explanation": "Bishkek is the capital and largest city of Kyrgyzstan."
-  },
-  {
-    "id": "cap-072",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Tajikistan?",
-    "options": ["Khujand", "Kulob", "Dushanbe", "Khorog"],
-    "answer": "Dushanbe",
-    "explanation": "Dushanbe is the capital and largest city of Tajikistan."
-  },
-  {
-    "id": "cap-073",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Turkmenistan?",
-    "options": ["Balkanabat", "Turkmenbashi", "Ashgabat", "Bukhara"],
-    "answer": "Ashgabat",
-    "explanation": "Ashgabat is the capital of Turkmenistan."
-  },
-  {
-    "id": "cap-074",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Uzbekistan?",
-    "options": ["Samarkand", "Bukhara", "Tashkent", "Nukus"],
-    "answer": "Tashkent",
-    "explanation": "Tashkent is the capital and largest city of Uzbekistan."
-  },
-  {
-    "id": "cap-075",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Belarus?",
-    "options": ["Brest", "Vitebsk", "Minsk", "Gomel"],
-    "answer": "Minsk",
-    "explanation": "Minsk is the capital of Belarus."
-  },
-  {
-    "id": "cap-076",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Croatia?",
-    "options": ["Split", "Rijeka", "Zagreb", "Osijek"],
-    "answer": "Zagreb",
-    "explanation": "Zagreb is the capital and largest city of Croatia."
-  },
-  {
-    "id": "cap-077",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Kosovo?",
-    "options": ["Prizren", "Gjakovë", "Pristina", "Mitrovica"],
-    "answer": "Pristina",
-    "explanation": "Pristina is the capital of Kosovo."
-  },
-  {
-    "id": "cap-078",
-    "category": "capitals",
-    "difficulty": "medium",
-    "prompt": "What is the capital of Albania?",
-    "options": ["Durrës", "Vlorë", "Tirana", "Shkodër"],
-    "answer": "Tirana",
-    "explanation": "Tirana is the capital and largest city of Albania."
-  },
-  {
-    "id": "cap-079",
-    "category": "capitals",
-    "difficulty": "easy",
-    "prompt": "What is the capital of Bulgaria?",
-    "options": ["Plovdiv", "Varna", "Sofia", "Burgas"],
-    "answer": "Sofia",
-    "explanation": "Sofia is the capital and largest city of Bulgaria."
-  },
-  {
-    "id": "cap-080",
-    "category": "capitals",
-    "difficulty": "hard",
-    "prompt": "What is the capital of Montenegro?",
-    "options": ["Kotor", "Budva", "Podgorica", "Bar"],
-    "answer": "Podgorica",
-    "explanation": "Podgorica is the capital of Montenegro."
-  }
+ {
+  "id": "cap-001",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of France?",
+  "options": [
+   "Lyon",
+   "Marseille",
+   "Paris",
+   "Nice"
+  ],
+  "answer": "Paris",
+  "explanation": "Paris is the capital and largest city of France."
+ },
+ {
+  "id": "cap-002",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Japan?",
+  "options": [
+   "Osaka",
+   "Kyoto",
+   "Tokyo",
+   "Yokohama"
+  ],
+  "answer": "Tokyo",
+  "explanation": "Tokyo has been the capital since 1868."
+ },
+ {
+  "id": "cap-003",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Australia?",
+  "options": [
+   "Sydney",
+   "Melbourne",
+   "Canberra",
+   "Brisbane"
+  ],
+  "answer": "Canberra",
+  "explanation": "Canberra was built as a compromise capital between Sydney and Melbourne."
+ },
+ {
+  "id": "cap-004",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Brazil?",
+  "options": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Brasília",
+   "Salvador"
+  ],
+  "answer": "Brasília",
+  "explanation": "Brasília became the capital in 1960, replacing Rio de Janeiro."
+ },
+ {
+  "id": "cap-005",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Canada?",
+  "options": [
+   "Toronto",
+   "Vancouver",
+   "Montreal",
+   "Ottawa"
+  ],
+  "answer": "Ottawa",
+  "explanation": "Ottawa has been Canada's capital since Confederation in 1867."
+ },
+ {
+  "id": "cap-006",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of India?",
+  "options": [
+   "Mumbai",
+   "Bangalore",
+   "New Delhi",
+   "Kolkata"
+  ],
+  "answer": "New Delhi",
+  "explanation": "New Delhi replaced Kolkata as India's capital in 1947."
+ },
+ {
+  "id": "cap-007",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Egypt?",
+  "options": [
+   "Alexandria",
+   "Giza",
+   "Cairo",
+   "Luxor"
+  ],
+  "answer": "Cairo",
+  "explanation": "Cairo has been Egypt's capital for centuries and is Africa's largest city."
+ },
+ {
+  "id": "cap-008",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Mexico?",
+  "options": [
+   "Cancún",
+   "Guadalajara",
+   "Mexico City",
+   "Monterrey"
+  ],
+  "answer": "Mexico City",
+  "explanation": "Mexico City is built on the site of the ancient Aztec capital Tenochtitlan."
+ },
+ {
+  "id": "cap-009",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Germany?",
+  "options": [
+   "Munich",
+   "Hamburg",
+   "Berlin",
+   "Frankfurt"
+  ],
+  "answer": "Berlin",
+  "explanation": "Berlin became capital again after German reunification in 1990."
+ },
+ {
+  "id": "cap-010",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Italy?",
+  "options": [
+   "Milan",
+   "Venice",
+   "Rome",
+   "Florence"
+  ],
+  "answer": "Rome",
+  "explanation": "Rome has been Italy's capital since Italian unification in 1871."
+ },
+ {
+  "id": "cap-011",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Kazakhstan?",
+  "options": [
+   "Almaty",
+   "Karaganda",
+   "Astana",
+   "Shymkent"
+  ],
+  "answer": "Astana",
+  "explanation": "Astana became the capital in 1997, replacing Almaty, making it one of the world's newest capitals."
+ },
+ {
+  "id": "cap-012",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Thailand?",
+  "options": [
+   "Chiang Mai",
+   "Phuket",
+   "Bangkok",
+   "Pattaya"
+  ],
+  "answer": "Bangkok",
+  "explanation": "Bangkok has been Thailand's capital since 1782."
+ },
+ {
+  "id": "cap-013",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Russia?",
+  "options": [
+   "St. Petersburg",
+   "Volgograd",
+   "Moscow",
+   "Yekaterinburg"
+  ],
+  "answer": "Moscow",
+  "explanation": "Moscow has been Russia's capital since 1918."
+ },
+ {
+  "id": "cap-014",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Spain?",
+  "options": [
+   "Barcelona",
+   "Valencia",
+   "Madrid",
+   "Seville"
+  ],
+  "answer": "Madrid",
+  "explanation": "Madrid has been Spain's capital since 1561."
+ },
+ {
+  "id": "cap-015",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Malaysia?",
+  "options": [
+   "Penang",
+   "Selangor",
+   "Kuala Lumpur",
+   "Johor Bahru"
+  ],
+  "answer": "Kuala Lumpur",
+  "explanation": "Kuala Lumpur has been Malaysia's federal capital since independence in 1957."
+ },
+ {
+  "id": "cap-016",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of South Korea?",
+  "options": [
+   "Busan",
+   "Daegu",
+   "Seoul",
+   "Incheon"
+  ],
+  "answer": "Seoul",
+  "explanation": "Seoul is South Korea's capital and one of the world's largest metropolitan areas."
+ },
+ {
+  "id": "cap-017",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Vietnam?",
+  "options": [
+   "Ho Chi Minh City",
+   "Da Nang",
+   "Hanoi",
+   "Can Tho"
+  ],
+  "answer": "Hanoi",
+  "explanation": "Hanoi is the capital of Vietnam, located in the north."
+ },
+ {
+  "id": "cap-018",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Myanmar?",
+  "options": [
+   "Yangon",
+   "Mandalay",
+   "Naypyidaw",
+   "Mawlamyine"
+  ],
+  "answer": "Naypyidaw",
+  "explanation": "Naypyidaw became the capital in 2006, replacing Yangon."
+ },
+ {
+  "id": "cap-019",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Turkey?",
+  "options": [
+   "Istanbul",
+   "İzmir",
+   "Ankara",
+   "Antalya"
+  ],
+  "answer": "Ankara",
+  "explanation": "Ankara became the capital in 1923, replacing Istanbul."
+ },
+ {
+  "id": "cap-020",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Indonesia?",
+  "options": [
+   "Surabaya",
+   "Bandung",
+   "Jakarta",
+   "Medan"
+  ],
+  "answer": "Jakarta",
+  "explanation": "Jakarta is the capital and largest city of Indonesia."
+ },
+ {
+  "id": "cap-021",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "Which of these is a capital of South Africa?",
+  "options": [
+   "Pretoria",
+   "Cape Town",
+   "Bloemfontein",
+   "All of the above"
+  ],
+  "answer": "All of the above",
+  "explanation": "The government sits in Pretoria, parliament in Cape Town, and the appeal court in Bloemfontein."
+ },
+ {
+  "id": "cap-022",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Sweden?",
+  "options": [
+   "Gothenburg",
+   "Stockholm",
+   "Malmö",
+   "Uppsala"
+  ],
+  "answer": "Stockholm",
+  "explanation": "Stockholm is Sweden's capital, built on 14 islands."
+ },
+ {
+  "id": "cap-023",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Greece?",
+  "options": [
+   "Thessaloniki",
+   "Athens",
+   "Patras",
+   "Larissa"
+  ],
+  "answer": "Athens",
+  "explanation": "Athens is the capital and largest city of Greece."
+ },
+ {
+  "id": "cap-024",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Sri Lanka?",
+  "options": [
+   "Kandy",
+   "Sri Jayawardenepura Kotte",
+   "Galle",
+   "Jaffna"
+  ],
+  "answer": "Sri Jayawardenepura Kotte",
+  "explanation": "Parliament sits in Kotte, a suburb of Colombo, which is the largest city."
+ },
+ {
+  "id": "cap-025",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Switzerland?",
+  "options": [
+   "Zurich",
+   "Geneva",
+   "Bern",
+   "Basel"
+  ],
+  "answer": "Bern",
+  "explanation": "Bern is the capital of Switzerland, though Zurich is larger."
+ },
+ {
+  "id": "cap-026",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of the Netherlands?",
+  "options": [
+   "Rotterdam",
+   "The Hague",
+   "Amsterdam",
+   "Utrecht"
+  ],
+  "answer": "Amsterdam",
+  "explanation": "Amsterdam is the capital and largest city of the Netherlands."
+ },
+ {
+  "id": "cap-027",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Pakistan?",
+  "options": [
+   "Karachi",
+   "Lahore",
+   "Islamabad",
+   "Peshawar"
+  ],
+  "answer": "Islamabad",
+  "explanation": "Islamabad has been Pakistan's capital since 1967, built as a planned city."
+ },
+ {
+  "id": "cap-028",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Argentina?",
+  "options": [
+   "Córdoba",
+   "Rosario",
+   "Buenos Aires",
+   "Mendoza"
+  ],
+  "answer": "Buenos Aires",
+  "explanation": "Buenos Aires is Argentina's capital and largest city."
+ },
+ {
+  "id": "cap-029",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Chile?",
+  "options": [
+   "Valparaíso",
+   "Santiago",
+   "Concepción",
+   "Valdivia"
+  ],
+  "answer": "Santiago",
+  "explanation": "Santiago is the capital and largest city of Chile."
+ },
+ {
+  "id": "cap-030",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Peru?",
+  "options": [
+   "Arequipa",
+   "Cusco",
+   "Lima",
+   "Trujillo"
+  ],
+  "answer": "Lima",
+  "explanation": "Lima is the capital and largest city of Peru."
+ },
+ {
+  "id": "cap-031",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Colombia?",
+  "options": [
+   "Medellín",
+   "Cali",
+   "Bogotá",
+   "Barranquilla"
+  ],
+  "answer": "Bogotá",
+  "explanation": "Bogotá is the capital of Colombia, located in the Andes."
+ },
+ {
+  "id": "cap-032",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Venezuela?",
+  "options": [
+   "Maracaibo",
+   "Valencia",
+   "Caracas",
+   "Mérida"
+  ],
+  "answer": "Caracas",
+  "explanation": "Caracas is the capital and largest city of Venezuela."
+ },
+ {
+  "id": "cap-033",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Portugal?",
+  "options": [
+   "Porto",
+   "Covilhã",
+   "Lisbon",
+   "Braga"
+  ],
+  "answer": "Lisbon",
+  "explanation": "Lisbon has been Portugal's capital since the 12th century."
+ },
+ {
+  "id": "cap-034",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Poland?",
+  "options": [
+   "Kraków",
+   "Gdańsk",
+   "Warsaw",
+   "Wrocław"
+  ],
+  "answer": "Warsaw",
+  "explanation": "Warsaw is Poland's capital and largest city."
+ },
+ {
+  "id": "cap-035",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of the Czech Republic?",
+  "options": [
+   "Brno",
+   "Plzeň",
+   "Prague",
+   "Ostrava"
+  ],
+  "answer": "Prague",
+  "explanation": "Prague is the capital and largest city of the Czech Republic."
+ },
+ {
+  "id": "cap-036",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Hungary?",
+  "options": [
+   "Debrecen",
+   "Szeged",
+   "Budapest",
+   "Pécs"
+  ],
+  "answer": "Budapest",
+  "explanation": "Budapest is the capital of Hungary, formed by merging Buda and Pest."
+ },
+ {
+  "id": "cap-037",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Romania?",
+  "options": [
+   "Constanța",
+   "Brașov",
+   "Bucharest",
+   "Cluj-Napoca"
+  ],
+  "answer": "Bucharest",
+  "explanation": "Bucharest is the capital and largest city of Romania."
+ },
+ {
+  "id": "cap-038",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Ireland?",
+  "options": [
+   "Cork",
+   "Galway",
+   "Dublin",
+   "Limerick"
+  ],
+  "answer": "Dublin",
+  "explanation": "Dublin is the capital and largest city of Ireland."
+ },
+ {
+  "id": "cap-039",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Serbia?",
+  "options": [
+   "Novi Sad",
+   "Niš",
+   "Belgrade",
+   "Leskovac"
+  ],
+  "answer": "Belgrade",
+  "explanation": "Belgrade is the capital of Serbia, located on the Danube."
+ },
+ {
+  "id": "cap-040",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Ukraine?",
+  "options": [
+   "Kharkiv",
+   "Lviv",
+   "Kyiv",
+   "Odesa"
+  ],
+  "answer": "Kyiv",
+  "explanation": "Kyiv is the capital and largest city of Ukraine."
+ },
+ {
+  "id": "cap-041",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of the United Kingdom?",
+  "options": [
+   "Edinburgh",
+   "Belfast",
+   "London",
+   "Cardiff"
+  ],
+  "answer": "London",
+  "explanation": "London is the capital of the United Kingdom."
+ },
+ {
+  "id": "cap-042",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Bangladesh?",
+  "options": [
+   "Chittagong",
+   "Khulna",
+   "Dhaka",
+   "Sylhet"
+  ],
+  "answer": "Dhaka",
+  "explanation": "Dhaka is the capital and largest city of Bangladesh."
+ },
+ {
+  "id": "cap-043",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Nepal?",
+  "options": [
+   "Pokhara",
+   "Kathmandu",
+   "Panauti",
+   "Lalitpur"
+  ],
+  "answer": "Kathmandu",
+  "explanation": "Kathmandu is the capital and largest city of Nepal."
+ },
+ {
+  "id": "cap-044",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Ecuador?",
+  "options": [
+   "Guayaquil",
+   "Cuenca",
+   "Quito",
+   "Ambato"
+  ],
+  "answer": "Quito",
+  "explanation": "Quito is the capital of Ecuador, located high in the Andes."
+ },
+ {
+  "id": "cap-045",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Norway?",
+  "options": [
+   "Bergen",
+   "Stavanger",
+   "Oslo",
+   "Trondheim"
+  ],
+  "answer": "Oslo",
+  "explanation": "Oslo is the capital and largest city of Norway."
+ },
+ {
+  "id": "cap-046",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Cambodia?",
+  "options": [
+   "Siem Reap",
+   "Battambang",
+   "Phnom Penh",
+   "Kampong Cham"
+  ],
+  "answer": "Phnom Penh",
+  "explanation": "Phnom Penh is the capital of Cambodia."
+ },
+ {
+  "id": "cap-047",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Laos?",
+  "options": [
+   "Vientiane",
+   "Luang Prabang",
+   "Pakse",
+   "Thakhek"
+  ],
+  "answer": "Vientiane",
+  "explanation": "Vientiane is the capital and largest city of Laos."
+ },
+ {
+  "id": "cap-048",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Bahrain?",
+  "options": [
+   "Manama",
+   "Muharraq",
+   "Riffa",
+   "A'ali"
+  ],
+  "answer": "Manama",
+  "explanation": "Manama is the capital of Bahrain."
+ },
+ {
+  "id": "cap-049",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Saudi Arabia?",
+  "options": [
+   "Jeddah",
+   "Medina",
+   "Riyadh",
+   "Dammam"
+  ],
+  "answer": "Riyadh",
+  "explanation": "Riyadh is the capital of Saudi Arabia."
+ },
+ {
+  "id": "cap-050",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Iran?",
+  "options": [
+   "Isfahan",
+   "Shiraz",
+   "Tehran",
+   "Tabriz"
+  ],
+  "answer": "Tehran",
+  "explanation": "Tehran is the capital and largest city of Iran."
+ },
+ {
+  "id": "cap-051",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Jordan?",
+  "options": [
+   "Zarqa",
+   "Irbid",
+   "Amman",
+   "Aqaba"
+  ],
+  "answer": "Amman",
+  "explanation": "Amman is the capital of Jordan, built on seven hills."
+ },
+ {
+  "id": "cap-052",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Israel?",
+  "options": [
+   "Tel Aviv",
+   "Jaffa",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "answer": "Jerusalem",
+  "explanation": "Jerusalem is declared as Israel's capital, though this is internationally disputed."
+ },
+ {
+  "id": "cap-053",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Lebanon?",
+  "options": [
+   "Tripoli",
+   "Sidon",
+   "Beirut",
+   "Tyre"
+  ],
+  "answer": "Beirut",
+  "explanation": "Beirut is the capital and largest city of Lebanon."
+ },
+ {
+  "id": "cap-054",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Qatar?",
+  "options": [
+   "Al Rayyan",
+   "Umm Salal",
+   "Doha",
+   "Al Wakrah"
+  ],
+  "answer": "Doha",
+  "explanation": "Doha is the capital of Qatar."
+ },
+ {
+  "id": "cap-055",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of the United Arab Emirates?",
+  "options": [
+   "Dubai",
+   "Sharjah",
+   "Abu Dhabi",
+   "Ajman"
+  ],
+  "answer": "Abu Dhabi",
+  "explanation": "Abu Dhabi is the capital of the United Arab Emirates."
+ },
+ {
+  "id": "cap-056",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Oman?",
+  "options": [
+   "Salalah",
+   "Sohar",
+   "Muscat",
+   "Nizwa"
+  ],
+  "answer": "Muscat",
+  "explanation": "Muscat is the capital of Oman."
+ },
+ {
+  "id": "cap-057",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Kuwait?",
+  "options": [
+   "Ahmadi",
+   "Jahra",
+   "Kuwait City",
+   "Farwaniyah"
+  ],
+  "answer": "Kuwait City",
+  "explanation": "Kuwait City is the capital of Kuwait."
+ },
+ {
+  "id": "cap-058",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Belgium?",
+  "options": [
+   "Antwerp",
+   "Ghent",
+   "Brussels",
+   "Liège"
+  ],
+  "answer": "Brussels",
+  "explanation": "Brussels is the capital of Belgium and a major European political center."
+ },
+ {
+  "id": "cap-059",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Austria?",
+  "options": [
+   "Salzburg",
+   "Innsbruck",
+   "Vienna",
+   "Graz"
+  ],
+  "answer": "Vienna",
+  "explanation": "Vienna is the capital of Austria, located on the Danube."
+ },
+ {
+  "id": "cap-060",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Denmark?",
+  "options": [
+   "Aarhus",
+   "Odense",
+   "Copenhagen",
+   "Aalborg"
+  ],
+  "answer": "Copenhagen",
+  "explanation": "Copenhagen is the capital of Denmark."
+ },
+ {
+  "id": "cap-061",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Finland?",
+  "options": [
+   "Tampere",
+   "Turku",
+   "Helsinki",
+   "Espoo"
+  ],
+  "answer": "Helsinki",
+  "explanation": "Helsinki is the capital of Finland."
+ },
+ {
+  "id": "cap-062",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of New Zealand?",
+  "options": [
+   "Auckland",
+   "Christchurch",
+   "Wellington",
+   "Dunedin"
+  ],
+  "answer": "Wellington",
+  "explanation": "Wellington is the capital of New Zealand, located at the southern tip of the North Island."
+ },
+ {
+  "id": "cap-063",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of the Philippines?",
+  "options": [
+   "Cebu",
+   "Davao",
+   "Manila",
+   "Quezon City"
+  ],
+  "answer": "Manila",
+  "explanation": "Manila is the capital of the Philippines, located on Luzon."
+ },
+ {
+  "id": "cap-064",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Kenya?",
+  "options": [
+   "Mombasa",
+   "Kisumu",
+   "Nairobi",
+   "Nakuru"
+  ],
+  "answer": "Nairobi",
+  "explanation": "Nairobi is the capital and largest city of Kenya."
+ },
+ {
+  "id": "cap-065",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Nigeria?",
+  "options": [
+   "Lagos",
+   "Kano",
+   "Abuja",
+   "Ibadan"
+  ],
+  "answer": "Abuja",
+  "explanation": "Abuja became Nigeria's capital in 1991, replacing Lagos."
+ },
+ {
+  "id": "cap-066",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Uganda?",
+  "options": [
+   "Kampala",
+   "Jinja",
+   "Gulu",
+   "Mbarara"
+  ],
+  "answer": "Kampala",
+  "explanation": "Kampala is the capital and largest city of Uganda."
+ },
+ {
+  "id": "cap-067",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Tanzania?",
+  "options": [
+   "Dar es Salaam",
+   "Zanzibar",
+   "Dodoma",
+   "Arusha"
+  ],
+  "answer": "Dodoma",
+  "explanation": "Dodoma is the political capital of Tanzania, though Dar es Salaam is the largest city."
+ },
+ {
+  "id": "cap-068",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Ghana?",
+  "options": [
+   "Kumasi",
+   "Tamale",
+   "Accra",
+   "Cape Coast"
+  ],
+  "answer": "Accra",
+  "explanation": "Accra is the capital and largest city of Ghana."
+ },
+ {
+  "id": "cap-069",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Cuba?",
+  "options": [
+   "Santiago de Cuba",
+   "Camagüey",
+   "Havana",
+   "Holguín"
+  ],
+  "answer": "Havana",
+  "explanation": "Old Havana, founded in 1519, is a World Heritage Site."
+ },
+ {
+  "id": "cap-070",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of the United States?",
+  "options": [
+   "New York",
+   "Los Angeles",
+   "Washington D.C.",
+   "Chicago"
+  ],
+  "answer": "Washington D.C.",
+  "explanation": "Washington D.C. is the capital of the United States."
+ },
+ {
+  "id": "cap-071",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Kyrgyzstan?",
+  "options": [
+   "Osh",
+   "Issyk-Kul",
+   "Bishkek",
+   "Kara-Balta"
+  ],
+  "answer": "Bishkek",
+  "explanation": "Bishkek is the capital and largest city of Kyrgyzstan."
+ },
+ {
+  "id": "cap-072",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Tajikistan?",
+  "options": [
+   "Khujand",
+   "Kulob",
+   "Dushanbe",
+   "Khorog"
+  ],
+  "answer": "Dushanbe",
+  "explanation": "Dushanbe is the capital and largest city of Tajikistan."
+ },
+ {
+  "id": "cap-073",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Turkmenistan?",
+  "options": [
+   "Balkanabat",
+   "Turkmenbashi",
+   "Ashgabat",
+   "Bukhara"
+  ],
+  "answer": "Ashgabat",
+  "explanation": "Ashgabat is the capital of Turkmenistan."
+ },
+ {
+  "id": "cap-074",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Uzbekistan?",
+  "options": [
+   "Samarkand",
+   "Bukhara",
+   "Tashkent",
+   "Nukus"
+  ],
+  "answer": "Tashkent",
+  "explanation": "Tashkent is the capital and largest city of Uzbekistan."
+ },
+ {
+  "id": "cap-075",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Belarus?",
+  "options": [
+   "Brest",
+   "Vitebsk",
+   "Minsk",
+   "Gomel"
+  ],
+  "answer": "Minsk",
+  "explanation": "Minsk is the capital of Belarus."
+ },
+ {
+  "id": "cap-076",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Croatia?",
+  "options": [
+   "Split",
+   "Rijeka",
+   "Zagreb",
+   "Osijek"
+  ],
+  "answer": "Zagreb",
+  "explanation": "Zagreb is the capital and largest city of Croatia."
+ },
+ {
+  "id": "cap-077",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Kosovo?",
+  "options": [
+   "Prizren",
+   "Gjakovë",
+   "Pristina",
+   "Mitrovica"
+  ],
+  "answer": "Pristina",
+  "explanation": "Pristina is the capital of Kosovo."
+ },
+ {
+  "id": "cap-078",
+  "category": "capitals",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Albania?",
+  "options": [
+   "Durrës",
+   "Vlorë",
+   "Tirana",
+   "Shkodër"
+  ],
+  "answer": "Tirana",
+  "explanation": "Tirana is the capital and largest city of Albania."
+ },
+ {
+  "id": "cap-079",
+  "category": "capitals",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Bulgaria?",
+  "options": [
+   "Plovdiv",
+   "Varna",
+   "Sofia",
+   "Burgas"
+  ],
+  "answer": "Sofia",
+  "explanation": "Sofia is the capital and largest city of Bulgaria."
+ },
+ {
+  "id": "cap-080",
+  "category": "capitals",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Montenegro?",
+  "options": [
+   "Kotor",
+   "Budva",
+   "Podgorica",
+   "Bar"
+  ],
+  "answer": "Podgorica",
+  "explanation": "Podgorica is the capital of Montenegro."
+ }
 ]

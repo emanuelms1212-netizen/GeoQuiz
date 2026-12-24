@@ -6,76 +6,58 @@
  * - Persists to localStorage
  */
 
+import { isObject, read, remove, write } from '../lib/store.js'
+
 const RECENT_SIZE   = 12
 const STORAGE_KEY   = 'geoQuizSeen'
 const SCORE_KEY     = 'geoQuizMisses'
 
 // ── LocalStorage helpers ────────────────────────────────────────────────────
 
-function readSeen() {
-  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') } catch { return {} }
-}
-function readMisses() {
-  try { return JSON.parse(localStorage.getItem(SCORE_KEY) || '{}') } catch { return {} }
-}
-
-function saveSeen(data)   { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data))  } catch {} }
-function saveMisses(data) { try { localStorage.setItem(SCORE_KEY, JSON.stringify(data))    } catch {} }
+const obj = v => (isObject(v) ? v : {})
+const asList = v => (Array.isArray(v) ? v : [])
+const readSeen = () => obj(read(STORAGE_KEY, {}))
+export const readMisses = () => obj(read(SCORE_KEY, {}))
+const saveSeen = data => write(STORAGE_KEY, data)
+const saveMisses = data => write(SCORE_KEY, data)
 
 // ── Public API ──────────────────────────────────────────────────────────────
 
 /**
  * Pick one item from `pool` smartly:
- *   - Excludes recently seen IDs (last RECENT_SIZE per mode)
- *   - Weights missed items 3x
- *   - Balances by continent when items have a .continent field
+ *   - never one in `exclude` (already asked this round), unless nothing else is left
+ *   - skips the last RECENT_SIZE seen in this mode while there is enough choice
+ *   - weights missed items 3x, on top of the caller's `weight(item)`
+ *   - now and then prefers the continent seen least lately
  *
  * @param {Array}  pool    - Items that must each have an `.id` field
  * @param {string} mode    - e.g. 'capital', 'flag', 'trivia'
  * @returns one item from pool
  */
-export function smartPick(pool, mode) {
+export function smartPick(pool, mode, { exclude = new Set(), weight = () => 1, random = Math.random } = {}) {
   if (!pool || pool.length === 0) return null
 
-  const seen    = readSeen()
-  const misses  = readMisses()
-  const recentIds  = new Set((seen[mode]  || []))
-  const missedIds  = new Set((misses[mode] || []))
+  const recentIds = new Set(asList(readSeen()[mode]))
+  const missedIds = new Set(asList(readMisses()[mode]))
 
-  // Step 1: exclude recently seen (fall back to full pool if everything was recent)
-  let available = pool.filter(item => !recentIds.has(item.id))
-  if (available.length < 4) available = pool   // always have enough for answer options
+  const unasked = pool.filter(item => !exclude.has(item.id))
+  let available = unasked.length ? unasked : pool
+  const fresh = available.filter(item => !recentIds.has(item.id))
+  if (fresh.length >= Math.min(4, available.length)) available = fresh
 
-  // Step 2: continent balance — find underrepresented continents
-  if (available[0]?.continent) {
-    const recentItems = pool.filter(item => recentIds.has(item.id))
-    const recentContinents = recentItems.map(i => i.continent)
-    const allContinents    = [...new Set(pool.map(i => i.continent))]
-
-    // Count how many recent questions came from each continent
+  if (available[0]?.continent && random() < 0.3) {
     const counts = {}
-    allContinents.forEach(c => { counts[c] = recentContinents.filter(r => r === c).length })
-    const minCount = Math.min(...Object.values(counts))
-    const underrep = allContinents.filter(c => counts[c] === minCount)
-
-    // Prefer items from underrepresented continents if possible (30% chance)
-    if (Math.random() < 0.3) {
-      const balanced = available.filter(i => underrep.includes(i.continent))
-      if (balanced.length >= 4) available = balanced
-    }
+    for (const i of pool) counts[i.continent] ??= 0
+    for (const i of pool) if (recentIds.has(i.id) || exclude.has(i.id)) counts[i.continent]++
+    const min = Math.min(...Object.values(counts))
+    const balanced = available.filter(i => counts[i.continent] === min)
+    if (balanced.length >= 4) available = balanced
   }
 
-  // Step 3: weighted sampling — missed items appear 3x as often
-  const weighted = []
-  for (const item of available) {
-    weighted.push(item)
-    if (missedIds.has(item.id)) {
-      weighted.push(item)
-      weighted.push(item) // ×3 total weight
-    }
-  }
-
-  return weighted[Math.floor(Math.random() * weighted.length)]
+  const weights = available.map(i => Math.max(0.01, weight(i)) * (missedIds.has(i.id) ? 3 : 1))
+  let roll = random() * weights.reduce((a, b) => a + b, 0)
+  for (let i = 0; i < available.length; i++) { roll -= weights[i]; if (roll <= 0) return available[i] }
+  return available[available.length - 1]
 }
 
 /**
@@ -91,13 +73,13 @@ export function recordResult(id, correct, mode) {
 
   // Update seen list
   const seen = readSeen()
-  if (!seen[mode]) seen[mode] = []
+  seen[mode] = asList(seen[mode])
   seen[mode] = [id, ...seen[mode].filter(x => x !== id)].slice(0, RECENT_SIZE)
   saveSeen(seen)
 
   // Update misses list
   const misses = readMisses()
-  if (!misses[mode]) misses[mode] = []
+  misses[mode] = asList(misses[mode])
   if (correct) {
     // Remove from misses on correct answer
     misses[mode] = misses[mode].filter(x => x !== id)
@@ -114,8 +96,5 @@ export function recordResult(id, correct, mode) {
  * Clear all smart-selection state (call from History reset)
  */
 export function clearSelectionHistory() {
-  try {
-    localStorage.removeItem(STORAGE_KEY)
-    localStorage.removeItem(SCORE_KEY)
-  } catch {}
+  remove(STORAGE_KEY, SCORE_KEY)
 }
