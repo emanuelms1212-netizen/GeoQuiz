@@ -32,6 +32,19 @@ t('Territories and open sea get a hint, not a penalty', async () => {
   const at = (x, y) => p.evaluate(([x, y]) => { const el = document.querySelector('.map canvas'), { vp } = el.geo, r = el.getBoundingClientRect(); return [r.left + (x - vp.view.x) * vp.view.s + vp.size[0] / 2, r.top + (y - vp.view.y) * vp.view.s + vp.size[1] / 2] }, [x, y])
   const c = await p.evaluate(() => { const b = document.querySelector('.map canvas').geo.model.byId.get('~Greenland').box; return [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2] }); await g.at(...await at(...c)); await p.getByText('Greenland belongs to Denmark.').waitFor(); await g.at(...await at(350, 180)); await p.waitForTimeout(150); await nothing(g); await g.done()
 })
+t('Tiny countries: the enlarged outline is drawn, in the color of the answer', async () => {
+  const g = await game('webkit', IPHONE, { store: { geoQuizReview: ['VA', 'MC', 'SM', 'LI', 'SG', 'NR', 'TV', 'MT'].map(id => ({ k: `map:${id}`, mode: 'map', id, q: 'q', c: 'c', n: 1, ok: 0, at: 1 })) } }), { p } = g; await g.go('review'); await g.hit(p.getByText('Review all 8'))
+  const look = () => p.locator('.lens path').evaluate(e => { const b = e.getBoundingClientRect(), c = e.closest('.lens').getBoundingClientRect(); return { fill: getComputedStyle(e).fill, size: Math.max(b.width, b.height) / c.width } })
+  for (let i = 0; i < 8; i++) { await p.waitForSelector('.lens path'); await g.settle(); const a = await look(); same(a.fill, 'rgb(255, 191, 63)', 'inset color'); ok(a.size > 0.45 && a.size < 1.01, `inset size ${a.size}`); await g.hit(p.locator('.option').first()); await p.waitForSelector('.foot strong'); await g.next() } await g.done()
+})
+t('The on-screen keyboard never covers the question or the input', async () => {
+  for (const [ctx, h] of [[IPHONE, 330], [SE, 260]]) for (const m of ['map', 'capital', 'flag', 'identify', 'landmark']) {
+    const g = await game('chrome', ctx, { settings: { difficulty: 'hard' } }), { p } = g; await p.addInitScript(() => { const v = new EventTarget(); Object.assign(v, { height: innerHeight, scale: 1, offsetTop: 0 }); Object.defineProperty(window, 'visualViewport', { value: v }) })
+    await g.go('play/' + m); await p.waitForSelector('#answer'); await g.hit(p.locator('#answer')); await p.evaluate(h => { visualViewport.height = h; visualViewport.offsetTop = 40; visualViewport.dispatchEvent(new Event('resize')) }, h); await p.waitForTimeout(120)
+    const r = await p.evaluate(() => Object.fromEntries(['.play-stage', '.type', '.play-top', '.big, .flag, .sign, .map, .st-landmark'].map(s => { const b = document.querySelector(s).getBoundingClientRect(); return [s, [b.top, b.bottom]] })))
+    ok(r['.type'][1] <= 40 + h + 1 && r['.type'][0] >= r['.play-stage'][1] - 1, `${m}: input at ${r['.type']} of ${h}`); ok(r['.play-stage'][1] - r['.play-stage'][0] > 90, `${m}: only ${r['.play-stage'][1] - r['.play-stage'][0]}px for the question`); const q = r['.big, .flag, .sign, .map, .st-landmark']; ok(q[0] >= r['.play-stage'][0] - 1 && q[1] <= r['.play-stage'][1] + 1, `${m} ${h}: question cut off ${q} in ${r['.play-stage']}`); await g.done()
+  }
+})
 t('Keyboard only: map, options and Next', async () => {
   const g = await game('chrome', DESK), { p } = g; await g.go('play/capital'); await p.waitForSelector('.option'); const q = (await g.round()).q; await g.settle(); await p.keyboard.press(String(q.options.indexOf(q.answer) + 1)); await p.waitForSelector('.foot.is-correct'); await p.keyboard.press('Enter'); await p.waitForFunction(() => JSON.parse(localStorage.geoQuizRound).n === 1); same((await g.round()).marks.length, 1, 'answers')
   await p.keyboard.press('Escape'); await p.waitForSelector('.games'); await g.go('play/find'); await p.locator('.map canvas').focus(); const a = await view(p); await p.keyboard.press('+'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(100); const b = await view(p); ok(b.s > a.s && b.x > a.x, 'keys do not move the map'); await g.done()

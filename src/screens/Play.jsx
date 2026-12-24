@@ -34,6 +34,14 @@ export default function Play({ first, data, model, onExit, onAgain, onReview }) 
   const running = !over && (!waits || ready === r.n)
   useEffect(() => clock(running), [clock, running])
 
+  // iPhones lay the keyboard over the page instead of shrinking it, so follow the part that can be seen.
+  useEffect(() => {
+    const v = window.visualViewport, root = document.documentElement; if (!v) return
+    const fit = () => { const up = v.scale < 1.05 && window.innerHeight - v.height > 140 && document.activeElement?.id === 'answer'; root.classList.toggle('kb', up); root.style.setProperty('--seen', up ? `${v.height}px` : '100dvh'); root.style.setProperty('--slid', up ? `${v.offsetTop}px` : '0px') }
+    v.addEventListener('resize', fit); v.addEventListener('scroll', fit); document.addEventListener('focusout', fit)
+    return () => { v.removeEventListener('resize', fit); v.removeEventListener('scroll', fit); document.removeEventListener('focusout', fit); root.classList.remove('kb'); root.style.removeProperty('--seen'); root.style.removeProperty('--slid') }
+  }, [])
+
   // Right answers move on by themselves; a wrong one waits until you have read it (not in a 60-second round).
   const [held, setHeld] = useState(false)
   useEffect(() => setHeld(false), [r.n])

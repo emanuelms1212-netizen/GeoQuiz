@@ -103,9 +103,11 @@ export default WorldMap
 /** A magnified outline of a country that is too small to see at map scale. */
 export function Lens({ model, id, tone = 'target' }) {
   const l = model.lens[id]; if (!l) return null
+  // atolls are rims of land a few hundred meters wide: draw them bolder or there is nothing to see
+  const area = l.rings.reduce((sum, r) => { let a = 0; for (let i = 0, j = r.length - 2; i < r.length; j = i, i += 2) a += r[j] * r[i + 1] - r[i] * r[j + 1]; return sum + Math.abs(a / 2) }, 0), thin = area < l.w * l.h * 0.04
   const d = l.rings.map(r => { let s = `M${r[0]} ${r[1]}`; for (let i = 2; i < r.length; i += 2) s += `L${r[i]} ${r[i + 1]}`; return s + 'Z' }).join('')
   return (
-    <figure className={`lens is-${tone}`}>
+    <figure className={`lens is-${tone}${thin ? ' is-thin' : ''}`}>
       <svg viewBox={`-8 -8 ${l.w + 16} ${l.h + 16}`} aria-hidden="true"><path d={d} /></svg>
       <figcaption>Enlarged</figcaption>
     </figure>

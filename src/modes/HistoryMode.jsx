@@ -28,7 +28,7 @@ export default function HistoryMode({ data, model, onAtlas, onReset }) {
       <header className="page-head"><div><h1>Your progress</h1><p>{total ? `${right.toLocaleString('en-US')} right out of ${total.toLocaleString('en-US')}.` : 'Play a round and it will show up here.'}{change !== null && change !== 0 && <> You are {Math.abs(change)} points {change > 0 ? 'more' : 'less'} accurate than the week before.</>}</p></div></header>
       <div className="tally t4">
         <div><b>{total ? Math.round(right / total * 100) + '%' : '–'}</b><span>Accuracy</span></div><div><b>{getBestRun() || '–'}</b><span>Longest run</span></div>
-        <div><b>{streak.current || '–'}</b><span>Days in a row</span></div><div><b>{streak.best || '–'}</b><span>Best days</span></div>
+        <div><b>{streak.current || '–'}</b><span>Days in a row now</span></div><div><b>{streak.best || '–'}</b><span>Most days in a row</span></div>
       </div>
       <section className="you-map"><button type="button" onClick={onAtlas} aria-label="Open your map"><KnownMap data={data} model={model} /><span className="btn">Open your map</span></button>
         <ul className="continents">{CONTINENTS.map(c => { const all = data.countries.filter(x => x.continent === c), n = all.filter(x => known(x.id)).length; return <li key={c}><span>{c}</span><i><u style={{ width: `${n / all.length * 100}%` }} /></i><b>{n}/{all.length}</b></li> })}</ul></section>

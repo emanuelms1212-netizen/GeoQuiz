@@ -6,9 +6,10 @@ import * as Review from '../lib/review.js'
 import { bestKey, checkStamps, getAtlas, getStreak, knowledge, recordRound } from '../lib/progress.js'
 import { calmMotion, FORMATS } from '../lib/settings.js'
 import { play } from '../lib/sound.js'
+import Flag from '../parts/Flag.jsx'
 import { CountUp, Pips, Stamp } from '../parts/bits.jsx'
 
-const time = ms => { const s = Math.round(ms / 1000); return s < 60 ? `${s} s` : `${Math.floor(s / 60)} min ${s % 60} s` }
+const time = ms => { const s = Math.round(ms / 1000); return s < 10 ? `${(ms / 1000).toFixed(1)} s` : s < 60 ? `${s} s` : `${Math.floor(s / 60)} min ${s % 60} s` }
 
 export default function Results({ round: r, data, model, notes, onAgain, onExit, onReview }) {
   // Saved once per round, even if React renders this twice.
@@ -40,7 +41,7 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
   return (
     <main className="results">
       <section className="res-main">
-        <p className="ask">{name}{!r.review && <> · {r.difficulty} · {FORMATS.find(f => f.id === r.format).name}</>}</p>
+        <p className="ask">{name}{!r.review && `, ${r.difficulty}, ${FORMATS.find(f => f.id === r.format).name}`}</p>
         <div className="res-score"><CountUp to={r.correct} calm={calmMotion()} />{totalOf(r) && <small>/{totalOf(r)}</small>}</div>
         <h1>{title}</h1><p className="res-line">{line}</p>
         {n > 0 && n <= 20 && <Pips marks={r.marks} total={n} at={-1} />}
@@ -66,7 +67,7 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
             <div className="map-still"><WorldMap model={model} continentOf={id => data.byId.get(id)?.continent} states={states} controls={false} describe="Your map, with the newest countries lit" /></div>
             <p className="dim">{found.map(id => data.byId.get(id).name).join(', ')}. That makes {known} of 197.</p></div>
         )}
-        {missed.length > 0 && <div><h2>{r.review ? 'Still to learn' : 'Worth another look'}</h2><ul className="missed">{missed.map(m => <li key={m.k}><span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li>)}</ul></div>}
+        {missed.length > 0 && <div><h2>{r.review ? 'Still to learn' : 'Worth another look'}</h2><ul className="missed">{missed.map(m => <li key={m.k}>{m.mode === 'flag' && <Flag id={m.country} size="xs" />}<span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li>)}</ul></div>}
       </section>
     </main>
   )
