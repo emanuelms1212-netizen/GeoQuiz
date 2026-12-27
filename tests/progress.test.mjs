@@ -16,7 +16,9 @@ test('Review: a miss joins the list once; two right answers and it is learned; a
 })
 test('Review: sessions of ten, least known and most missed first, by topic or by round', () => {
   fresh(); add(30); add(5, 'capital'); const hard = Review.list()[20].k; for (let i = 0; i < 3; i++) Review.answer(hard, false); Review.answer(Review.list()[0].k, true)
-  const s = Review.session(); assert.equal(s.length, 10); assert.ok(s.some(m => m.k === hard)); assert.ok(!s.some(m => m.ok)); assert.equal(Review.session({ topic: 'capital' }).length, 5); assert.equal(Review.session({ only: [hard] }).length, 1); assert.equal(Review.session({ topic: 'trivia' }).length, 0)
+  const s = Review.session(); assert.equal(s.length, 10); assert.ok(s.some(m => m.k === hard)); assert.ok(!s.some(m => m.ok)); assert.equal(Review.session({ topics: ['capital'] }).length, 5); assert.equal(Review.session({ only: [hard] }).length, 1); assert.equal(Review.session({ topics: ['trivia'] }).length, 0)
+  assert.equal(Review.session({ size: 20 }).length, 20); assert.equal(Review.session({ size: 'all' }).length, 35); assert.equal(Review.session({ topics: ['capital', 'flag'], size: 50 }).length, 35); assert.equal(Review.session({ topics: [] }).length, 10)
+  assert.ok(Review.session({ topics: ['flag'], size: 'all' }).every(m => m.mode === 'flag'))
 })
 test('Review: keeps the latest 400, ignores damaged saves, and imports misses from the old version once', () => {
   fresh(); for (let i = 0; i < 450; i++) Review.add({ mode: 'trivia', id: 'x' + i, q: 'q', c: 'c' }); assert.equal(Review.list().length, 400); assert.equal(Review.list()[0].id, 'x50')

@@ -1,15 +1,18 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { countries, data, fakeStorage, landmarks, seeded, trivia } from './helpers.mjs'
-import { isRight, make, pick, poolFor, TWINS } from '../src/game/questions.js'
+import fs from 'node:fs'
+import { countries, data, model, fakeStorage, landmarks, seeded, trivia } from './helpers.mjs'
+import { countryMeant, isRight, make, pick, poolFor, TWINS } from '../src/game/questions.js'
+import { TERRITORIES, TERRITORY_QUESTIONS } from '../src/game/territories.js'
 import { MODES } from '../src/game/modes.js'
 import { fuzzyMatch, normalize } from '../src/utils/fuzzy.js'
 fakeStorage()
-const LEVELS = ['easy', 'medium', 'hard', 'extreme'], ids = { landmark: landmarks, trivia }
+const LEVELS = ['easy', 'medium', 'hard', 'extreme'], ids = { landmark: landmarks, trivia, borders: data.borders, territory: TERRITORY_QUESTIONS }
 const check = (q, mode, level) => {
   const at = `${mode} ${q.id} ${level}`
   assert.ok(q.answer && q.q && q.c, at)
   if (!q.options) { assert.equal(mode, 'find'); return }
+  if (mode === 'borders') for (const o of q.options) assert.equal(data.byId.get(q.country).near.includes(data.byName.get(o).id), o === q.answer, `${at}: ${o}`)
   assert.equal(new Set(q.options.map(normalize)).size, q.options.length, `${at}: same option twice ${q.options}`)
   assert.equal(q.options.filter(o => o === q.answer).length, 1, `${at}: answer not among options`)
   assert.equal(q.options.length, mode === 'population' ? 2 : 4, at)
@@ -73,4 +76,21 @@ test('easy asks about well-known countries only, and later questions get harder 
   assert.ok(poolFor('map', data, 'easy').every(c => c.tier === 1)); assert.equal(poolFor('map', data, 'medium').length, 197)
   const share = heat => { const r = seeded(4); let n = 0; for (let i = 0; i < 1500; i++) n += data.byId.get(pick('capital', data, { difficulty: 'medium', heat, random: r }).id).tier !== 1; return n / 1500 }
   assert.ok(share(1) > share(0) + 0.15, `${share(0)} → ${share(1)}`)
+})
+test('Borders typed: any neighbor counts, nobody else does, and the full list is shown', () => {
+  for (const c of countries.filter(c => c.near.length)) {
+    const q = make('borders', `${c.id}|${c.near[0]}`, data, { difficulty: 'extreme' }); assert.ok(q.typed)
+    for (const o of countries) assert.equal(isRight(q, o.name, data), c.near.includes(o.id), `${o.name} for ${c.name}`)
+    for (const n of c.near) assert.ok(q.fact.includes(data.byId.get(n).name)); assert.equal(countryMeant(q, data.byId.get(c.near.at(-1)).name.toLowerCase(), data).id, c.near.at(-1))
+  }
+  assert.equal(countryMeant(make('borders', 'FR|DE', data, { difficulty: 'extreme' }), 'Belguim', data).id, 'BE'); assert.equal(make('borders', 'FR|JP', data), null)
+  const r = seeded(6); for (let i = 0; i < 200; i++) assert.ok(!make('borders', 'ES|FR', data, { difficulty: 'hard', random: r }).options.includes('United Kingdom'), 'Gibraltar makes that arguable')
+})
+test('Territories: the 17 on the UN list, with real powers, map shapes and flags', () => {
+  assert.equal(TERRITORIES.length, 17); assert.equal(new Set(TERRITORIES.map(t => t.id)).size, 17)
+  const by = Object.groupBy(TERRITORIES, t => t.by); assert.deepEqual([by.GB.length, by.US.length, by.FR.length, by.NZ.length, by.null.length], [10, 3, 2, 1, 1])
+  for (const t of TERRITORIES) { if (t.shape) { const s = model.byId.get(t.shape); assert.ok(s && !s.playable, t.name); assert.ok(s.at[0] >= s.box[0] && s.at[0] <= s.box[2]) } if (t.flag) assert.ok(fs.existsSync(new URL(`../public/flags/${t.id.toLowerCase()}.svg`, import.meta.url)), t.name); assert.ok(!data.byId.has(t.id)) }
+  assert.ok(!TERRITORY_QUESTIONS.some(q => ['EH|who', 'EH|flag', 'TK|map'].includes(q.id)))
+  for (const x of TERRITORY_QUESTIONS) { const q = make('territory', x.id, data, { difficulty: 'extreme' }); assert.ok(q.typed && !q.country); for (const n of [q.answer, ...q.accept]) assert.ok(isRight(q, n.toLowerCase(), data), `${x.id} ${n}`); for (const o of q.options) if (o !== q.answer) assert.ok(!isRight(q, o, data), `${x.id} ${o}`) }
+  assert.ok(!isRight(make('territory', 'AS|map', data, { difficulty: 'extreme' }), 'Samoa', data))
 })

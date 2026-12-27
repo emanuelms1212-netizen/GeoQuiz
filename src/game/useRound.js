@@ -7,12 +7,14 @@ import { play } from '../lib/sound.js'
 import { remove, write } from '../lib/store.js'
 import { flagUrl } from '../parts/flagUrl.js'
 
-export const SAVED = 'geoQuizRound'
+export const SAVED = 'geoQuizRound', SAVED_MATCH = 'geoQuizMatch'
+const slotOf = r => (r.review ? null : r.match ? SAVED_MATCH : SAVED)
+const keep = r => { const k = slotOf(r); if (k) r.phase === 'over' ? remove(k) : write(k, r) }
 const GUARD_MS = 220      // ignore a tap that was meant for the previous screen
 
 const warm = q => {
   if (!q) return
-  const urls = q.mode === 'landmark' ? [q.img] : q.mode === 'population' ? q.sides.map(s => flagUrl(s.id)) : ['flag', 'capital'].includes(q.mode) ? [flagUrl(q.country)] : []
+  const urls = q.mode === 'landmark' ? [q.img] : q.mode === 'population' ? q.sides.map(s => flagUrl(s.id)) : ['flag', 'capital'].includes(q.mode) ? [flagUrl(q.country)] : ['flag', 'capital'].includes(q.kind) ? [flagUrl(q.place)] : []
   for (const u of urls) if (u) new Image().src = u
 }
 
@@ -20,17 +22,19 @@ const warm = q => {
 export function useRound(data, first) {
   const [round, setRound] = useState(first)
   const ref = useRef(round), after = useRef(null), shown = useRef(performance.now()), notes = useRef({})
-  const commit = useCallback(r => { ref.current = r; setRound(r); if (!r.review) r.phase === 'over' ? remove(SAVED) : write(SAVED, r) }, [])
+  const commit = useCallback(r => { ref.current = r; setRound(r); keep(r) }, [])
 
   const submit = useCallback(given => {
     const r = ref.current
     if (r.phase !== 'ask' || performance.now() - shown.current < GUARD_MS) return false
     const n = R.answer(r, given, data), q = r.q, right = n.right
-    const { first: isNew } = recordAnswer({ mode: q.mode, right, country: q.country, run: n.streak })
-    recordResult(q.id, right, q.mode)
-    if (r.review) notes.current.review = Review.answer(Review.keyOf(q.mode, q.id), right)
+    // two people sharing one device: neither one's answers belong in the owner's progress
+    const shared = r.match?.kind === 'pass'
+    const { first: isNew } = shared ? { first: false } : recordAnswer({ mode: q.mode, right, country: q.country, run: n.streak })
+    if (!shared) recordResult(q.id, right, q.mode)
+    if (shared) { /* nothing to review */ } else if (r.review) notes.current.review = Review.answer(Review.keyOf(q.mode, q.id), right)
     else if (!right) Review.add({ mode: q.mode, id: q.id, q: q.q, c: q.c })
-    play(right ? 'right' : 'wrong', { run: n.streak })
+    play(right ? 'right' : 'wrong', { run: shared ? 1 : n.streak })
     try { navigator.vibrate?.(right ? 12 : [22, 40, 22]) } catch { /* not allowed here */ }
     commit(isNew ? { ...n, found: [...n.found, q.country] } : n)
     after.current = R.next(ref.current, data); warm(after.current.q)
@@ -57,10 +61,10 @@ export function useRound(data, first) {
     return () => clearInterval(id)
   }, [commit])
   useEffect(() => {
-    if (!ref.current.review && ref.current.phase !== 'over') write(SAVED, ref.current)     // so a refresh on question one keeps question one
-    const keep = () => { const r = ref.current; if (!r.review && r.phase !== 'over') write(SAVED, r) }
-    document.addEventListener('visibilitychange', keep); window.addEventListener('pagehide', keep)
-    return () => { document.removeEventListener('visibilitychange', keep); window.removeEventListener('pagehide', keep) }
+    if (ref.current.phase !== 'over') keep(ref.current)     // so a refresh on question one keeps question one
+    const hold = () => { if (ref.current.phase !== 'over') keep(ref.current) }
+    document.addEventListener('visibilitychange', hold); window.addEventListener('pagehide', hold)
+    return () => { document.removeEventListener('visibilitychange', hold); window.removeEventListener('pagehide', hold) }
   }, [])
 
   return { round, submit, advance, finish, clock, notes: notes.current, live: ref }

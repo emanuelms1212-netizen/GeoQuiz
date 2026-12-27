@@ -7,24 +7,34 @@
 import { formatPop, sample, shuffle, shuffleOptions } from '../utils/quiz.js'
 import { smartPick } from '../utils/questionSelector.js'
 import { fuzzyMatch, normalize } from '../utils/fuzzy.js'
+import { POWERS, TERRITORIES, territoryById, TERRITORY_QUESTIONS } from './territories.js'
 
 export function makeData(countries, landmarks, trivia) {
   const byId = new Map(countries.map(c => [c.id, c])), byName = new Map(countries.map(c => [c.name, c]))
-  return { countries, landmarks, trivia, byId, byName, landmarkById: new Map(landmarks.map(l => [l.id, l])), triviaById: new Map(trivia.map(t => [t.id, t])) }
+  // one entry per side of a border; a country's neighbors share its weight, so Russia is not asked more than Portugal
+  const borders = countries.flatMap(c => (c.near || []).map(n => ({ id: `${c.id}|${n}`, continent: c.continent, tier: SURPRISE.has(`${c.id}|${n}`) ? 2 : Math.max(c.tier, byId.get(n).tier), share: 1 / c.near.length })))
+  return { countries, landmarks, trivia, borders, byId, byName, landmarkById: new Map(landmarks.map(l => [l.id, l])), triviaById: new Map(trivia.map(t => [t.id, t])) }
 }
 
 // Flags no one could tell apart at this size: never offered side by side, and both accepted when typed.
 export const TWINS = { RO: 'TD', TD: 'RO', ID: 'MC', MC: 'ID' }
+// Neither a right nor a wrong answer: these touch only through a territory, a base or a claim, or nearly touch.
+const UNCLEAR = ['MA|MR', 'ES|GB', 'CY|GB', 'CU|US', 'FR|NL', 'CA|DK', 'AF|IN', 'NA|ZW', 'BH|SA', 'MY|SG']
+// True, but only through French Guiana or Ceuta and Melilla: not for Easy.
+const SURPRISE = new Set(['FR|BR', 'BR|FR', 'FR|SR', 'SR|FR', 'ES|MA', 'MA|ES'])
+const BORDER_NOTE = { FR: ' French Guiana, in South America, is part of France.', ES: ' It meets Morocco at Ceuta and Melilla.' }
+const unclear = id => UNCLEAR.filter(p => p.split('|').includes(id)).map(p => p.split('|').find(x => x !== id))
 const LEVEL = { easy: 1, medium: 2, hard: 3, extreme: 3 }
 const GAP = { easy: [2.5, 40], medium: [1.35, 6], hard: [1.08, 2.2], extreme: [1.04, 1.45] }   // how far apart two populations may be
 
 const names = (list, not) => list.filter(c => !not.includes(c.id))
-/** Three wrong answers. `close` (0–1) is how often they come from the same part of the world. */
-function wrongs(country, pool, field, { close, random, not = [] }) {
+/** Three wrong answers. `close` (0–1) is how often they come from the same part of the world, or from `nearby`. */
+function wrongs(country, pool, field, { close, random, not = [], nearby = c => c.continent === country.continent }) {
   const out = [], used = new Set([normalize(country[field])])
-  const all = names(pool, [country.id, ...not]), near = all.filter(c => c.continent === country.continent)
+  const all = names(pool, [country.id, ...not]), near = all.filter(nearby)
   for (let guard = 0; out.length < 3 && guard < 200; guard++) {
-    const from = near.length && random() < close ? near : all, c = from[Math.floor(random() * from.length)]
+    const from = near.length && guard < 60 && random() < close ? near : all     // too few close by: fill up from anywhere
+    const c = from[Math.floor(random() * from.length)]
     if (used.has(normalize(c[field]))) continue
     used.add(normalize(c[field])); out.push(c[field])
   }
@@ -34,6 +44,7 @@ function wrongs(country, pool, field, { close, random, not = [] }) {
 export function poolFor(mode, data, difficulty) {
   if (mode === 'landmark') return difficulty === 'easy' ? data.landmarks.filter(l => l.difficulty === 1) : data.landmarks
   if (mode === 'trivia') return data.trivia.filter(q => LEVEL[q.difficulty] <= LEVEL[difficulty])
+  if (mode === 'borders' || mode === 'territory') { const all = mode === 'borders' ? data.borders : TERRITORY_QUESTIONS; return difficulty === 'easy' ? all.filter(x => x.tier === 1) : all }
   const all = difficulty === 'easy' ? data.countries.filter(c => c.tier === 1) : data.countries
   // "Which country's capital is Singapore?" is not a question
   return mode === 'identify' ? all.filter(c => c.capital !== c.name) : all
@@ -50,8 +61,14 @@ const weightFor = (difficulty, heat) => item => {
 }
 const closeness = (difficulty, heat) => ({ easy: 0.15, medium: 0.5, hard: 1, extreme: 1 }[difficulty] + 0.2 * heat)
 
+const about = id => id.split('|')[0]
 export function pick(mode, data, { difficulty = 'easy', heat = 0, exclude = new Set(), random = Math.random } = {}) {
-  const pool = poolFor(mode, data, difficulty)
+  let pool = poolFor(mode, data, difficulty)
+  if (mode === 'borders' || mode === 'territory') {      // a new place each time, while there are any left
+    const been = new Set([...exclude].map(about)), left = pool.filter(x => !been.has(about(x.id))), w = weightFor(difficulty, heat)
+    if (left.length) pool = left
+    return make(mode, smartPick(pool, mode, { exclude, weight: x => w(x) * (x.share || 1), random }).id, data, { difficulty, heat, random })
+  }
   if (mode !== 'population') return make(mode, smartPick(pool, mode, { exclude, weight: weightFor(difficulty, heat), random }).id, data, { difficulty, heat, random })
   // two countries far enough apart to be fair, close enough to be interesting
   const [lo, hi] = GAP[difficulty], cap = hi - (hi - lo) * 0.5 * heat
@@ -90,6 +107,25 @@ export function make(mode, id, data, { difficulty = 'easy', heat = 0, random = M
       fact: times >= 1.95 ? `${big.name} has about ${times >= 10 ? Math.round(times).toLocaleString('en-US') : +times.toFixed(1)} times as many people as ${small.name}.` : `${big.name} has about ${Math.max(1, Math.round((times - 1) * 100))}% more people than ${small.name}.`,
       q: `${a.name} or ${b.name}: more people?`, c: `${big.name} (${formatPop(big.population)})` }
   }
+  if (mode === 'borders') {
+    const [c, n] = String(id).split('|').map(i => data.byId.get(i)); if (!n || !c?.near.includes(n.id)) return null
+    const near = c.near.map(i => data.byId.get(i)), not = [c.id, ...c.near, ...unclear(c.id)]
+    // the tricky ones are one border further on
+    const ring = new Set(near.flatMap(x => x.near).filter(i => !not.includes(i)))
+    const pool = data.countries.filter(x => x.tier === 1 || difficulty !== 'easy'), home = pool.filter(x => ring.has(x.id) && [c.continent, n.continent].includes(x.continent))
+    const nearby = home.length >= 4 ? x => home.includes(x) : x => ring.has(x.id) || x.continent === n.continent
+    const list = near.map(x => x.name).sort(), all = list.length > 1 ? `${list.slice(0, -1).join(', ')} and ${list.at(-1)}` : `only ${list[0]}`
+    return { mode, id, country: c.id, name: c.name, answer: n.name, options: shuffle([n.name, ...wrongs(n, pool, 'name', { close, random, not, nearby })], random), accept: near.flatMap(x => [x.name, ...x.aliases]), any: c.near, typed: type,
+      fact: `${c.name} borders ${all}.${BORDER_NOTE[c.id] || ''}`, q: `Which country borders ${c.name}?`, c: type && near.length > 1 ? `${n.name}, among others` : n.name }
+  }
+  if (mode === 'territory') {
+    const [tid, kind] = String(id).split('|'), t = TERRITORY_QUESTIONS.some(x => x.id === id) && territoryById.get(tid); if (!t) return null
+    const power = data.byId.get(t.by), nearby = x => x.region === t.region
+    const shared = { mode, id, kind, place: t.id, shape: t.shape, name: t.name, typed: type, fact: kind === 'who' || !power ? t.fact : `${t.fact} Administered by ${/^United/.test(power.name) ? 'the ' : ''}${power.name}.` }
+    if (kind === 'who') return { ...shared, answer: power.name, options: shuffle(POWERS.map(p => data.byId.get(p).name), random), accept: power.aliases, q: `Who administers ${t.name}?`, c: power.name }
+    if (kind === 'capital') return { ...shared, answer: t.capital, options: shuffle([t.capital, ...wrongs(t, TERRITORIES.filter(x => x.capital), 'capital', { close, random, nearby })], random), accept: t.capitalAliases, q: `Capital of ${t.name}`, c: t.capital }
+    return { ...shared, answer: t.name, options: shuffle([t.name, ...wrongs(t, TERRITORIES, 'name', { close, random, nearby })], random), accept: t.aliases, q: kind === 'flag' ? 'Whose flag is this?' : 'The highlighted territory', c: t.name }
+  }
   const c = data.byId.get(id); if (!c) return null
   const pool = data.countries.filter(x => x.tier === 1 || difficulty !== 'easy')
   const shared = { mode, id, country: c.id, continent: c.continent, fact: c.fact }
@@ -111,9 +147,18 @@ function capitalNames(t, data) {
 /** Is `given` (an option, a country id on the map, or typed text) right? */
 export function isRight(q, given, data) {
   if (!q.typed) return given === q.answer
-  const isCapital = q.mode === 'capital' || (q.mode === 'trivia' && /capital/i.test(q.q))
-  const others = data.countries.filter(c => (isCapital ? c.capital : c.name) !== q.answer && !q.accept.includes(c.name)).map(c => (isCapital ? c.capital : c.name))
+  const isCapital = q.mode === 'capital' || q.kind === 'capital' || (q.mode === 'trivia' && /capital/i.test(q.q))
+  const from = q.mode === 'territory' ? [...data.countries, ...TERRITORIES.filter(t => t.id !== q.place)] : data.countries, word = c => (isCapital ? c.capital : c.name)
+  const others = from.filter(c => word(c) && word(c) !== q.answer && !q.accept.includes(word(c))).map(word)
   return fuzzyMatch(given, q.answer, q.accept, q.mode === 'trivia' ? [...others, ...q.options.filter(o => o !== q.answer)] : others)
 }
+/** The neighbor someone meant, when any neighbor counts; otherwise the country they chose or typed. */
+export function countryMeant(q, given, data) {
+  if (given === null) return null
+  const exact = data.byName.get(given) || data.countries.find(c => [c.name, ...c.aliases].some(n => normalize(n) === normalize(given)))
+  return exact || (q.any || []).map(i => data.byId.get(i)).find(c => fuzzyMatch(given, c.name, c.aliases)) || null
+}
+/** The flag a question is about, if it is about a flag. */
+export const flagIn = ({ mode, id }) => (mode === 'flag' ? id : mode === 'territory' && id.endsWith('|flag') ? about(id) : null)
 /** For Review: what a saved mode and id is about, in words. */
 export const describe = data => (mode, id) => { const q = make(mode, id, data, { choices: true }); return q && { q: q.q, c: q.c } }

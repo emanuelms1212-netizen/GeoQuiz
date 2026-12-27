@@ -101,12 +101,13 @@ export function createPainter(canvas, model, continentOf, { calm }) {
     }
 
     screen()
-    for (const q of model.pinned) {
+    const small = model.shapes.filter(q => !q.playable && LOUD.has(states[q.id]) && q.span * s < PIN_FADE)     // a territory being asked about
+    for (const q of [...model.pinned, ...small]) {
       const st = states[q.id], loud = LOUD.has(st), fade = loud ? 1 : Math.max(0, 1 - q.span * s / PIN_FADE)
       if (fade <= 0) continue
       const c = colorOf(q.id, now), hot = loud || hover === q.id
-      const main = q.pins[0]
-      for (const p of q.pins) {
+      const pins = q.pins || [q.at], main = pins[0]
+      for (const p of pins) {
         const X = sx(p[0]), Y = sy(p[1]); if (X < -20 || Y < -20 || X > w + 20 || Y > h + 20) continue
         const big = p === main, r = loud ? (big ? 5 : 3.2) : hot ? 4 : Math.min(3.1, 1.5 + s * 0.35)
         if (loud && widest(q) * s > 22) continue     // its land is plain to see

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import WorldMap from '../map/WorldMap.jsx'
-import { MODES, modeById } from '../game/modes.js'
+import { levelName, MODES, modeById } from '../game/modes.js'
+import { flagIn } from '../game/questions.js'
 import { totalOf } from '../game/round.js'
 import * as Review from '../lib/review.js'
 import { bestKey, checkStamps, getAtlas, getStreak, knowledge, recordRound } from '../lib/progress.js'
@@ -23,7 +24,7 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
   const good = r.lives !== null || r.left !== null || r.format === 'endless' ? sum.best?.better || sum.best?.first : share >= 0.7
   useEffect(() => { play(sum.best?.better || (n >= 10 && share === 1) ? 'best' : good ? 'finish' : 'over'); window.scrollTo(0, 0) }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const keys = [...new Set(r.missed.map(m => m.k))], missed = keys.map(k => r.missed.find(m => m.k === k))
+  const keys = [...new Set(r.missed.map(m => m.k))]
   const known = useMemo(() => { const a = getAtlas(); return Object.keys(a).filter(k => knowledge(a[k])).length }, [])
   const found = r.found
   const states = useMemo(() => { const a = getAtlas(); return Object.fromEntries(data.countries.map(c => [c.id, found.includes(c.id) ? 'correct' : knowledge(a[c.id]) ? 'known1' : 'unknown'])) }, [data, found])
@@ -41,7 +42,7 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
   return (
     <main className="results">
       <section className="res-main">
-        <p className="ask">{name}{!r.review && `, ${r.difficulty}, ${FORMATS.find(f => f.id === r.format).name}`}</p>
+        <p className="ask">{name}{!r.review && `, ${levelName(r.difficulty)}, ${FORMATS.find(f => f.id === r.format).name}`}</p>
         <div className="res-score"><CountUp to={r.correct} calm={calmMotion()} />{totalOf(r) && <small>/{totalOf(r)}</small>}</div>
         <h1>{title}</h1><p className="res-line">{line}</p>
         {n > 0 && n <= 20 && <Pips marks={r.marks} total={n} at={-1} />}
@@ -67,8 +68,14 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
             <div className="map-still"><WorldMap model={model} continentOf={id => data.byId.get(id)?.continent} states={states} controls={false} describe="Your map, with the newest countries lit" /></div>
             <p className="dim">{found.map(id => data.byId.get(id).name).join(', ')}. That makes {known} of 197.</p></div>
         )}
-        {missed.length > 0 && <div><h2>{r.review ? 'Still to learn' : 'Worth another look'}</h2><ul className="missed">{missed.map(m => <li key={m.k}>{m.mode === 'flag' && <Flag id={m.country} size="xs" />}<span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li>)}</ul></div>}
+        <Missed round={r} title={r.review ? 'Still to learn' : 'Worth another look'} />
       </section>
     </main>
   )
+}
+
+/** The questions that went wrong in this round, with their answers. */
+export function Missed({ round: r, title }) {
+  const missed = [...new Map(r.missed.map(m => [m.k, m])).values()]; if (!missed.length) return null
+  return <div><h2>{title}</h2><ul className="missed">{missed.map(m => { const flag = flagIn({ mode: m.mode, id: m.id || m.country || '' }); return <li key={m.k}>{flag && <Flag id={flag} size="xs" />}<span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li> })}</ul></div>
 }

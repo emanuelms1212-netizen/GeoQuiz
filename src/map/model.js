@@ -15,6 +15,8 @@ const CRAMPED = 44
 
 const flat = ring => { const out = new Float64Array(ring.length * 2); ring.forEach((p, i) => { out[i * 2] = p[0]; out[i * 2 + 1] = p[1] }); return out }
 const boxOf = r => { let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity; for (let i = 0; i < r.length; i += 2) { const x = r[i], y = r[i + 1]; if (x < a) a = x; if (x > c) c = x; if (y < b) b = y; if (y > d) d = y } return [a, b, c, d] }
+const areaOf = r => { let a = 0; for (let i = 0, j = r.length - 2; i < r.length; j = i, i += 2) a += r[j] * r[i + 1] - r[i] * r[j + 1]; return Math.abs(a / 2) }
+const spanOf = b => Math.max(b[2] - b[0], b[3] - b[1])
 const join = (a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]
 
 export function buildModel(data) {
@@ -22,11 +24,13 @@ export function buildModel(data) {
     const polys = f.geometry.coordinates.map(rings => { const r = rings.map(flat); return { rings: r, box: boxOf(r[0]) } })
     const p = f.properties, playable = !f.id.startsWith('~')
     const box = polys.map(q => q.box).reduce(join)
+    // a territory is "at" its largest island; countries bring their own spot along
+    const main = p.at ? null : polys.reduce((a, q) => (areaOf(q.rings[0]) > areaOf(a.rings[0]) ? q : a)).box
     return {
       id: f.id, playable, name: p.name, of: p.of, polys, box, km2: p.km2 || 0,
-      at: p.at || [(box[0] + box[2]) / 2, (box[1] + box[3]) / 2],
-      frame: p.frame || box, pins: p.pins || null, near: p.near || [],
-      span: p.frame ? Math.max(p.frame[2] - p.frame[0], p.frame[3] - p.frame[1]) : 0,
+      at: p.at || [(main[0] + main[2]) / 2, (main[1] + main[3]) / 2],
+      frame: p.frame || main, pins: p.pins || null, 
+      span: spanOf(p.frame || main),
     }
   })
   const borders = mesh(data.topo, data.topo.objects.land, (a, b) => a !== b).coordinates.map(l => { const r = flat(l); return { rings: [r], box: boxOf(r) } })
@@ -137,10 +141,14 @@ export function viewFor(model, box, w, h, { pad = 0.62, max = 26 } = {}) {
   const s = Math.min(w * pad / bw, h * pad / bh, max)
   return limitView(model, { x: (box[0] + box[2]) / 2, y: (box[1] + box[3]) / 2, s }, w, h)
 }
+/** How far to look around a territory before there is land anyone would recognize (plane units). */
+export function roomFor(model, c) {
+  return (c.room ||= Math.max(7, Math.min(90, 4 + 1.1 * Math.min(...model.shapes.filter(s => s.playable && s.span > 8).map(s => distanceTo(s, ...c.at, 90)).map(d => (d === Infinity ? 90 : d))))))
+}
 /** Framing for a country: close enough to read its outline, wide enough to see its neighbors. */
 export function viewForCountry(model, id, w, h) {
   const c = model.byId.get(id)
-  const f = c.frame, m = c.pins ? 10 : Math.max(7, c.span * 0.45)
+  const f = c.frame, m = !c.playable ? roomFor(model, c) : c.pins ? 10 : Math.max(7, c.span * 0.45)
   return viewFor(model, [f[0] - m, f[1] - m, f[2] + m, f[3] + m], w, h, { pad: 0.86, max: 15 })
 }
 export const homeView = (model, w, h) => limitView(model, { x: model.width / 2, y: model.height / 2, s: 0 }, w, h)

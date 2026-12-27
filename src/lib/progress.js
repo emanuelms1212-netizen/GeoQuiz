@@ -71,13 +71,13 @@ export const STAMPS_LIST = [
   { id: 'days3', name: 'Regular', text: 'Play 3 days in a row', mark: '3 D' },
   { id: 'days7', name: 'Week at sea', text: 'Play 7 days in a row', mark: '7 D' },
   { id: 'learn10', name: 'Second look', text: 'Learn 10 questions in Review', mark: 'R10' },
-  { id: 'modes', name: 'All-rounder', text: 'Play all eight games', mark: 'ALL' },
+  { id: 'modes', name: 'All-rounder', text: 'Play all ten games', mark: 'ALL' },
   { id: 'half', name: 'Half the world', text: 'Get 99 different countries right', mark: '99' },
   ...CONTINENTS.map(c => ({ id: 'c-' + c, name: c, text: `Get every country in ${c} right`, mark: { Africa: 'AF', Asia: 'AS', Europe: 'EU', 'North America': 'NA', 'South America': 'SA', Oceania: 'OC' }[c], continent: c })),
   { id: 'world', name: 'Whole world', text: 'Get all 197 countries right', mark: '197' },
 ]
 /** Awards anything newly earned and returns it. */
-export function checkStamps({ countries = [], learned = 0, modes = 8, round = null } = {}) {
+export function checkStamps({ countries = [], learned = 0, modes = 10, round = null } = {}) {
   const have = getStamps(), atlas = getAtlas(), known = new Set(Object.keys(atlas).filter(k => knowledge(atlas[k])))
   const run = getBestRun(), days = getStreak().best, h = getHistory()
   const full = c => { const all = countries.filter(x => !c || x.continent === c); return all.length > 0 && all.every(x => known.has(x.id)) }
@@ -92,5 +92,5 @@ export function checkStamps({ countries = [], learned = 0, modes = 8, round = nu
 }
 
 export function resetProgress() {
-  remove(HISTORY, STREAK, DAYS, BESTS, ATLAS, STAMPS, RUN, 'geoQuizReview', 'geoQuizMistakes', 'geoQuizSeen', 'geoQuizMisses', 'geoQuizLandmarkImgs', 'geoQuizRound')
+  remove(HISTORY, STREAK, DAYS, BESTS, ATLAS, STAMPS, RUN, 'geoQuizReview', 'geoQuizMistakes', 'geoQuizSeen', 'geoQuizMisses', 'geoQuizLandmarkImgs', 'geoQuizRound', 'geoQuizMatch', 'geoQuizVersus')
 }

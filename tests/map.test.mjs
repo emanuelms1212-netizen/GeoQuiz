@@ -2,6 +2,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { geoNaturalEarth1 } from 'd3-geo'
+import { TERRITORIES } from '../src/game/territories.js'
 import { countries, J, mapFile, model } from './helpers.mjs'
 import { distanceTo, maxScale, minScale, resolveTap, shapeAt, viewForCountry } from '../src/map/model.js'
 
@@ -77,8 +78,16 @@ test('every country too small to see has a pin and an enlarged outline', () => {
   for (const id of ['VA', 'MC', 'SM', 'LI', 'AD', 'SG', 'MT', 'NR', 'TV', 'MV', 'BH', 'KI']) assert.ok(model.byId.get(id).pins && model.lens[id], id)
   for (const s of model.shapes) if (s.playable && s.km2 < 4200) assert.ok(s.pins && model.lens[s.id]?.rings.length, s.id)
 })
-test('land borders match well-known neighbors', () => {
-  const near = id => model.byId.get(id).near
+test('land borders match well-known neighbors, both ways, and no country borders itself', () => {
+  const near = id => countries.find(c => c.id === id).near
+  for (const c of countries) for (const n of c.near) { assert.notEqual(n, c.id, `${c.name} borders itself`); assert.ok(near(n).includes(c.id), `${n} ${c.id}`) }
+  assert.ok(near('BW').includes('ZM')); assert.equal(near('CN').length, 14); assert.equal(near('RU').length, 14); assert.deepEqual(near('CU'), [])
   assert.deepEqual(near('LS'), ['ZA']); assert.deepEqual(near('VA'), ['IT']); assert.deepEqual(near('PT'), ['ES']); assert.ok(near('UA').includes('RU')); assert.deepEqual(near('JP'), [])
 })
 test('the map file stays small enough for a phone', () => assert.ok(JSON.stringify(mapFile).length < 900_000))
+test('a territory question always shows recognizable land around it', () => {
+  for (const t of TERRITORIES.filter(t => t.shape)) for (const [w, h] of [[800, 700], [390, 360]]) {
+    const v = viewForCountry(model, t.shape, w, h), seen = model.shapes.filter(s => s.playable && s.span > 8 && s.polys.some(p => p.box[2] > v.x - w / 2 / v.s && p.box[0] < v.x + w / 2 / v.s && p.box[3] > v.y - h / 2 / v.s && p.box[1] < v.y + h / 2 / v.s))
+    if (!['PF', 'PN'].includes(t.id)) assert.ok(seen.length, `${t.name} ${w}`); assert.ok(v.s < 16)
+  }
+})

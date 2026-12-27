@@ -2,19 +2,21 @@ import { useSyncExternalStore } from 'react'
 import { isObject, read, write } from './store.js'
 
 const KEY = 'geoQuizSettings'
-export const DIFFICULTIES = ['easy', 'medium', 'hard', 'extreme']
+export const DIFFICULTIES = ['easy', 'medium', 'hard', 'extreme', 'rising']
 export const FORMATS = [
   { id: 'ten', name: '10 questions', short: '10' },
   { id: 'lives', name: '3 lives', short: 'Lives' },
   { id: 'rush', name: '60 seconds', short: 'Rush' },
   { id: 'endless', name: 'Endless', short: 'Endless' },
 ]
-const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true }
+const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true, reviewSize: 10, reviewTopics: [] }
 
 const load = () => {
   const s = { ...DEFAULTS, ...(isObject(read(KEY, null)) ? read(KEY, null) : {}) }
   if (!DIFFICULTIES.includes(s.difficulty)) s.difficulty = DEFAULTS.difficulty
   if (!FORMATS.some(f => f.id === s.format)) s.format = DEFAULTS.format
+  if (![10, 20, 50, 'all'].includes(s.reviewSize)) s.reviewSize = 10
+  if (!Array.isArray(s.reviewTopics)) s.reviewTopics = []
   return s
 }
 let now = null

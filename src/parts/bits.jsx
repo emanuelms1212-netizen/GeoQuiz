@@ -2,6 +2,8 @@ import { useEffect, useRef } from 'react'
 /** How far through the round you are: the bar from Road to Ruin. */
 export function Pips({ marks, total, at }) {
   if (!total) return null
+  // too many for separate marks: one bar
+  if (total > 24) return <div className="pips is-bar" role="img" aria-label={`Question ${Math.min(at + 1, total)} of ${total}`}><i><u style={{ width: `${marks.length / total * 100}%` }} /></i></div>
   return <div className="pips" role="img" aria-label={`Question ${Math.min(at + 1, total)} of ${total}`}>{Array.from({ length: total }, (_, i) => <i key={i} className={marks[i] || (i === at ? 'cur' : '')} />)}</div>
 }
 export function Segmented({ label, options, value, onChange }) {

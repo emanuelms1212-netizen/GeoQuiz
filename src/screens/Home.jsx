@@ -1,14 +1,13 @@
 import { useMemo } from 'react'
 import WorldMap from '../map/WorldMap.jsx'
-import { MODES, modeById } from '../game/modes.js'
+import { LEVELS, levelName, MODES, modeById } from '../game/modes.js'
 import { totalOf } from '../game/round.js'
 import { bestKey, getAtlas, getBest, getStreak, knowledge } from '../lib/progress.js'
 import { FORMATS, setSettings, useSettings } from '../lib/settings.js'
 import { Segmented } from '../parts/bits.jsx'
 import Vignette from '../parts/Vignette.jsx'
 
-const LEVELS = [{ id: 'easy', name: 'Easy' }, { id: 'medium', name: 'Medium' }, { id: 'hard', name: 'Hard' }, { id: 'extreme', name: 'Extreme' }]
-const LEVEL_NOTE = { easy: 'Well-known countries, four choices.', medium: 'All 197 countries, trickier choices.', hard: 'Lesser-known countries, choices from the same region.', extreme: 'You type the answer. Find It and Population get tougher picks.' }
+const LEVEL_NOTE = { easy: 'Well-known countries, four choices.', medium: 'All 197 countries, trickier choices.', hard: 'Lesser-known countries, choices from the same region.', extreme: 'You type the answer. Find It and Population get tougher picks.', rising: 'Starts easy and climbs to Extreme as you go.' }
 const FORMAT_NOTE = { ten: 'Ten questions.', lives: 'Three misses and it’s over.', rush: 'As many as you can in a minute.', endless: 'Keep going until you stop.' }
 
 export function KnownMap({ data, model, children }) {
@@ -16,7 +15,7 @@ export function KnownMap({ data, model, children }) {
   return <div className="map-still">{model && <WorldMap model={model} continentOf={id => data.byId.get(id)?.continent} states={states} controls={false} describe="Your map: the countries you know are lit" />}{children}</div>
 }
 
-export default function Home({ data, model, saved, onPlay, onResume, onDrop, onAtlas }) {
+export default function Home({ data, model, saved, onPlay, onVersus, onResume, onDrop, onAtlas }) {
   const { difficulty, format } = useSettings()
   const atlas = getAtlas(), known = Object.keys(atlas).filter(k => data.byId.has(k) && knowledge(atlas[k])).length, streak = getStreak()
   return (
@@ -30,7 +29,7 @@ export default function Home({ data, model, saved, onPlay, onResume, onDrop, onA
       </section>
       {saved && (
         <section className="resume">
-          <div><b>{modeById[saved.mode].name}, {saved.difficulty}</b><span>{totalOf(saved) ? `Question ${Math.min(saved.marks.length + 1, totalOf(saved))} of ${totalOf(saved)}` : `${saved.correct} right so far`}</span></div>
+          <div><b>{modeById[saved.mode].name}, {levelName(saved.difficulty)}</b><span>{totalOf(saved) ? `Question ${Math.min(saved.marks.length + 1, totalOf(saved))} of ${totalOf(saved)}` : `${saved.correct} right so far`}</span></div>
           <button type="button" className="btn btn-main" onClick={onResume}>Continue</button><button type="button" className="btn btn-quiet" onClick={onDrop}>Discard</button>
         </section>
       )}
@@ -38,6 +37,7 @@ export default function Home({ data, model, saved, onPlay, onResume, onDrop, onA
         <div><Segmented label="Difficulty" options={LEVELS} value={difficulty} onChange={difficulty => setSettings({ difficulty })} /><p>{LEVEL_NOTE[difficulty]}</p></div>
         <div><Segmented label="Round" options={FORMATS.map(f => ({ id: f.id, name: f.name }))} value={format} onChange={format => setSettings({ format })} /><p>{FORMAT_NOTE[format]}</p></div>
       </section>
+      <button type="button" className="friend" onClick={onVersus}><i aria-hidden="true"><u /><u /></i><span><b>Play a friend</b><small>Take turns on one device, or send a challenge link.</small></span></button>
       <section className="games" aria-label="Games">
         {MODES.map(m => {
           const best = getBest(bestKey(m.id, difficulty, format))

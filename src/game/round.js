@@ -4,18 +4,24 @@
  */
 import { keyOf } from '../lib/review.js'
 import { isRight, make, pick } from './questions.js'
+import { seeded } from '../utils/quiz.js'
 
 export const LIVES = 3, RUSH_MS = 60000, TEN = 10
 
+const STEPS = ['easy', 'medium', 'hard', 'extreme'], STEP = 5
+/** The level of question `i`. Rising climbs through all of them: over the round if it has an end, otherwise every five questions. */
+export const levelAt = (difficulty, i, total) => (difficulty !== 'rising' ? difficulty : STEPS[Math.min(3, Math.floor(total ? i * 10 / (total * 3) : i / STEP))])
 const heatOf = r => (r.format === 'ten' ? r.marks.length / TEN : Math.min(1, r.streak / 12))
 function draw(r, data, random) {
   if (r.review) { const t = r.queue[r.marks.length]; return t ? make(t.mode, t.id, data, { difficulty: 'medium', choices: true, random }) : null }
-  return pick(r.mode, data, { difficulty: r.difficulty, heat: heatOf(r), exclude: new Set(r.asked), random })
+  if (r.match) { const i = r.marks.length, t = r.queue[i], q = t && make(t.mode, t.id, data, { difficulty: t.level, heat: 0.5, random: seeded(r.match.seed + i) }); return q ? { ...q, level: t.level } : null }
+  const level = levelAt(r.difficulty, r.marks.length, totalOf(r))
+  return { ...pick(r.mode, data, { difficulty: level, heat: r.difficulty === 'rising' ? 0.5 : heatOf(r), exclude: new Set(r.asked), random }), level }
 }
-export const totalOf = r => (r.review ? r.queue.length : r.format === 'ten' ? TEN : null)
+export const totalOf = r => (r.review || r.match ? r.queue.length : r.format === 'ten' ? TEN : null)
 
-export function start({ mode, difficulty, format, review = false, queue = [] }, data, random = Math.random, now = Date.now()) {
-  const r = { v: 1, mode, difficulty, format, review, queue, n: 0, phase: 'ask', given: null, right: null, marks: [], correct: 0, streak: 0, bestStreak: 0, lives: format === 'lives' ? LIVES : null, left: format === 'rush' ? RUSH_MS : null, asked: [], missed: [], found: [], at: now, ms: 0 }
+export function start({ mode, difficulty, format, review = false, queue = [], match = null }, data, random = Math.random, now = Date.now()) {
+  const r = { v: 1, mode, difficulty, format, review, queue, match, n: 0, phase: 'ask', given: null, right: null, marks: [], correct: 0, streak: 0, bestStreak: 0, lives: format === 'lives' ? LIVES : null, left: format === 'rush' ? RUSH_MS : null, asked: [], missed: [], found: [], at: now, ms: 0 }
   r.q = draw(r, data, random)
   return r.q ? { ...r, asked: [r.q.id] } : { ...r, phase: 'over' }
 }
@@ -26,7 +32,7 @@ export function answer(r, given, data) {
   return {
     ...r, phase: 'told', given, right, marks: [...r.marks, right ? 'ok' : 'no'], correct: r.correct + (right ? 1 : 0),
     streak, bestStreak: Math.max(r.bestStreak, streak), lives: r.lives === null || right ? r.lives : r.lives - 1,
-    missed: right ? r.missed : [...r.missed, { k: keyOf(r.q.mode, r.q.id), q: r.q.q, c: r.q.c, mode: r.q.mode, country: r.q.country || null }],
+    missed: right ? r.missed : [...r.missed, { k: keyOf(r.q.mode, r.q.id), id: r.q.id, q: r.q.q, c: r.q.c, mode: r.q.mode, country: r.q.country || null }],
   }
 }
 const spent = r => (totalOf(r) !== null && r.marks.length >= totalOf(r)) || r.lives === 0 || (r.left !== null && r.left <= 0)
@@ -37,7 +43,7 @@ export function next(r, data, random = Math.random) {
   let q = draw(r, data, random)
   if (!q) return { ...r, phase: 'over' }
   // everything has been asked: begin again, just not with the one that was only now on screen
-  if (!r.review && r.asked.includes(q.id)) q = draw({ ...r, asked: [r.q.id] }, data, random)
+  if (!r.review && !r.match && r.asked.includes(q.id)) q = draw({ ...r, asked: [r.q.id] }, data, random)
   const asked = r.asked.includes(q.id) ? [q.id] : [...r.asked, q.id]
   return { ...r, phase: 'ask', given: null, right: null, q, n: r.n + 1, asked }
 }

@@ -1,6 +1,6 @@
 // Every game from the menu to the results, again, and back to the menu, in every kind of round.
 import { DESK, game, IPHONE, ok, same, SE } from './kit.mjs'
-const MODES = [['map', 'Map Quiz'], ['find', 'Find It'], ['capital', 'Capitals'], ['flag', 'Flags'], ['population', 'Population'], ['identify', 'Identify'], ['landmark', 'Landmarks'], ['trivia', 'Trivia']]
+const MODES = [['map', 'Map Quiz'], ['find', 'Find It'], ['capital', 'Capitals'], ['flag', 'Flags'], ['population', 'Population'], ['identify', 'Identify'], ['landmark', 'Landmarks'], ['trivia', 'Trivia'], ['borders', 'Borders'], ['territory', 'Territories']]
 const tests = [], score = g => g.p.locator('.res-score').evaluate(async e => { let a; do { a = e.textContent; await new Promise(r => setTimeout(r, 60)) } while (a !== e.textContent); return parseInt(a) })
 for (const [id, name] of MODES) for (const [kind, ctx, where] of [['chrome', DESK, 'desktop'], ['webkit', IPHONE, 'iPhone']]) {
   tests.push([`${name}, ${where}: ten questions, results, again, menu`, async () => {

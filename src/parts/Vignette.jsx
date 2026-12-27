@@ -1,5 +1,6 @@
 /** The little picture on each game's card, drawn from the game's own map, flags and symbols. */
 import { flagUrl } from './flagUrl.js'
+import { roomFor } from '../map/model.js'
 const cache = new Map()
 function shapes(model, box, lit) {
   const key = box.join() + lit; if (cache.has(key)) return cache.get(key)
@@ -19,8 +20,8 @@ const Piece = ({ model, box, lit, children }) => (
 /** Where a country is, among its neighbors. Shown once a question has been answered. */
 export function Locator({ model, id }) {
   const c = model?.byId.get(id); if (!c) return null
-  const [x0, y0, x1, y1] = c.frame, r = Math.max(9, Math.max(x1 - x0, y1 - y0) * 0.95), x = (x0 + x1) / 2, y = (y0 + y1) / 2
-  return <span className="locator" aria-hidden="true"><Piece model={model} box={[x - r, y - r, x + r, y + r]} lit={id}>{c.span < r * 0.14 && <circle cx={c.at[0]} cy={c.at[1]} r={r * 0.13} className="v-ring" />}</Piece></span>
+  const [x0, y0, x1, y1] = c.frame, r = c.playable ? Math.max(9, Math.max(x1 - x0, y1 - y0) * 0.95) : roomFor(model, c) * 1.5, x = (x0 + x1) / 2, y = (y0 + y1) / 2
+  return <span className="locator" aria-hidden="true"><Piece model={model} box={[x - r, y - r, x + r, y + r]} lit={id}>{c.span < r * 0.14 && <circle cx={c.at[0]} cy={c.at[1]} r={r * 0.13} className="v-ring" style={{ strokeWidth: r / 18 }} />}</Piece></span>
 }
 export default function Vignette({ mode, model }) {
   switch (mode) {
@@ -30,6 +31,8 @@ export default function Vignette({ mode, model }) {
     case 'flag': return <div className="v-flags">{['JM', 'BT', 'SE'].map(f => <img key={f} src={flagUrl(f)} alt="" />)}</div>
     case 'population': return <div className="v-people"><i style={{ height: '34%' }} /><i style={{ height: '88%' }} /></div>
     case 'identify': return <div className="v-sign"><b>Ulaanbaatar</b><small>Country?</small></div>
+    case 'borders': return <Piece model={model} box={[250, 285, 334, 335]} lit="BO" />
+    case 'territory': return <Piece model={model} box={[903, 310, 940, 331]} lit="~New Caledonia" />
     case 'landmark': return <svg viewBox="0 0 120 64" className="v-place" preserveAspectRatio="xMidYMax meet"><circle cx="92" cy="18" r="8" /><path d="M8 58h104M22 58V34h76v24M18 34h84L60 14zM32 58V38M46 58V38M60 58V38M74 58V38M88 58V38" /></svg>
     default: return <div className="v-ask"><b>?</b><span>A</span><span>B</span><span>C</span><span>D</span></div>
   }

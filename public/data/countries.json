@@ -14,7 +14,15 @@
    "Casbah of Algiers",
    "Timgad Roman Ruins"
   ],
-  "fact": "Algeria is the largest country in Africa, and more than four-fifths of it is Sahara."
+  "fact": "Algeria is the largest country in Africa, and more than four-fifths of it is Sahara.",
+  "near": [
+   "LY",
+   "MA",
+   "ML",
+   "MR",
+   "NE",
+   "TN"
+  ]
  },
  {
   "id": "AO",
@@ -30,7 +38,13 @@
    "Kalandula Falls",
    "Tunda-Vala Fissure"
   ],
-  "fact": "Angola has a separate piece, Cabinda, cut off from the rest by DR Congo."
+  "fact": "Angola has a separate piece, Cabinda, cut off from the rest by DR Congo.",
+  "near": [
+   "CD",
+   "CG",
+   "NA",
+   "ZM"
+  ]
  },
  {
   "id": "BJ",
@@ -46,7 +60,13 @@
    "Royal Palaces of Abomey",
    "Ganvié Lake Village"
   ],
-  "fact": "Benin's lake village of Ganvié stands on stilts and is home to about 20,000 people."
+  "fact": "Benin's lake village of Ganvié stands on stilts and is home to about 20,000 people.",
+  "near": [
+   "BF",
+   "NE",
+   "NG",
+   "TG"
+  ]
  },
  {
   "id": "BW",
@@ -62,7 +82,13 @@
    "Okavango Delta",
    "Chobe National Park"
   ],
-  "fact": "Botswana has more elephants than any other country."
+  "fact": "Botswana has more elephants than any other country.",
+  "near": [
+   "NA",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
  },
  {
   "id": "BF",
@@ -78,7 +104,15 @@
    "Ruins of Loropéni",
    "Sindou Peaks"
   ],
-  "fact": "Burkina Faso means 'land of upright people'."
+  "fact": "Burkina Faso means 'land of upright people'.",
+  "near": [
+   "BJ",
+   "CI",
+   "GH",
+   "ML",
+   "NE",
+   "TG"
+  ]
  },
  {
   "id": "BI",
@@ -94,7 +128,12 @@
    "Kibira National Park",
    "Source of the Nile"
   ],
-  "fact": "Burundi's royal drummers carry their huge drums on their heads."
+  "fact": "Burundi's royal drummers carry their huge drums on their heads.",
+  "near": [
+   "CD",
+   "RW",
+   "TZ"
+  ]
  },
  {
   "id": "CV",
@@ -112,7 +151,8 @@
    "Fogo Volcano",
    "Santa Maria Beach"
   ],
-  "fact": "Cabo Verde is ten volcanic islands, and more of its people live abroad than at home."
+  "fact": "Cabo Verde is ten volcanic islands, and more of its people live abroad than at home.",
+  "near": []
  },
  {
   "id": "CM",
@@ -128,7 +168,15 @@
    "Mount Cameroon",
    "Waza National Park"
   ],
-  "fact": "Cameroon is called 'Africa in miniature' for its beaches, desert, mountains and rainforest."
+  "fact": "Cameroon is called 'Africa in miniature' for its beaches, desert, mountains and rainforest.",
+  "near": [
+   "CF",
+   "CG",
+   "GA",
+   "GQ",
+   "NG",
+   "TD"
+  ]
  },
  {
   "id": "CF",
@@ -146,7 +194,15 @@
    "Dzanga-Sangha Forest",
    "Chinko Nature Reserve"
   ],
-  "fact": "Dzanga-Sangha, in the far southwest, is one of the best places to see forest elephants."
+  "fact": "Dzanga-Sangha, in the far southwest, is one of the best places to see forest elephants.",
+  "near": [
+   "CD",
+   "CG",
+   "CM",
+   "SD",
+   "SS",
+   "TD"
+  ]
  },
  {
   "id": "TD",
@@ -165,7 +221,15 @@
   "capitalAliases": [
    "Ndjamena"
   ],
-  "fact": "Lake Chad has shrunk by about 90% since the 1960s."
+  "fact": "Lake Chad has shrunk by about 90% since the 1960s.",
+  "near": [
+   "CF",
+   "CM",
+   "LY",
+   "NE",
+   "NG",
+   "SD"
+  ]
  },
  {
   "id": "KM",
@@ -181,7 +245,8 @@
    "Mount Karthala",
    "Itsandra Palace"
   ],
-  "fact": "The coelacanth, a fish thought extinct for 66 million years, lives off the Comoros."
+  "fact": "The coelacanth, a fish thought extinct for 66 million years, lives off the Comoros.",
+  "near": []
  },
  {
   "id": "CI",
@@ -200,7 +265,14 @@
    "Basilica of Our Lady of Peace",
    "Comoe National Park"
   ],
-  "fact": "Ivory Coast grows more cocoa than any other country."
+  "fact": "Ivory Coast grows more cocoa than any other country.",
+  "near": [
+   "BF",
+   "GH",
+   "GN",
+   "LR",
+   "ML"
+  ]
  },
  {
   "id": "CD",
@@ -223,7 +295,18 @@
    "Virunga National Park",
    "Kahuzi-Biéga National Park"
   ],
-  "fact": "DR Congo's river is the deepest in the world, at more than 220 m."
+  "fact": "DR Congo's river is the deepest in the world, at more than 220 m.",
+  "near": [
+   "AO",
+   "BI",
+   "CF",
+   "CG",
+   "RW",
+   "SS",
+   "TZ",
+   "UG",
+   "ZM"
+  ]
  },
  {
   "id": "DJ",
@@ -242,7 +325,12 @@
   "capitalAliases": [
    "Djibouti"
   ],
-  "fact": "Lake Assal is the lowest point in Africa, 155 m below sea level."
+  "fact": "Lake Assal is the lowest point in Africa, 155 m below sea level.",
+  "near": [
+   "ER",
+   "ET",
+   "SO"
+  ]
  },
  {
   "id": "EG",
@@ -259,7 +347,13 @@
    "Great Sphinx",
    "Valley of the Kings"
   ],
-  "fact": "About 95% of Egyptians live along the Nile, on around 5% of the land."
+  "fact": "About 95% of Egyptians live along the Nile, on around 5% of the land.",
+  "near": [
+   "IL",
+   "LY",
+   "PS",
+   "SD"
+  ]
  },
  {
   "id": "GQ",
@@ -275,7 +369,11 @@
    "Monte Alén National Park",
    "Pico Basile"
   ],
-  "fact": "Equatorial Guinea is the only African country where Spanish is an official language."
+  "fact": "Equatorial Guinea is the only African country where Spanish is an official language.",
+  "near": [
+   "CM",
+   "GA"
+  ]
  },
  {
   "id": "ER",
@@ -291,7 +389,12 @@
    "Dahlak Archipelago",
    "Asmara Art Deco Buildings"
   ],
-  "fact": "Asmara is famous for its Art Deco buildings, including a gas station shaped like an airplane."
+  "fact": "Asmara is famous for its Art Deco buildings, including a gas station shaped like an airplane.",
+  "near": [
+   "DJ",
+   "ET",
+   "SD"
+  ]
  },
  {
   "id": "SZ",
@@ -312,7 +415,11 @@
   "capitalAliases": [
    "Lobamba"
   ],
-  "fact": "Eswatini was called Swaziland until 2018 and is Africa's last absolute monarchy."
+  "fact": "Eswatini was called Swaziland until 2018 and is Africa's last absolute monarchy.",
+  "near": [
+   "MZ",
+   "ZA"
+  ]
  },
  {
   "id": "ET",
@@ -329,7 +436,15 @@
    "Simien Mountains",
    "Danakil Depression"
   ],
-  "fact": "Ethiopia's calendar has 13 months and runs seven to eight years behind."
+  "fact": "Ethiopia's calendar has 13 months and runs seven to eight years behind.",
+  "near": [
+   "DJ",
+   "ER",
+   "KE",
+   "SD",
+   "SO",
+   "SS"
+  ]
  },
  {
   "id": "GA",
@@ -345,7 +460,12 @@
    "Lopé National Park",
    "Crystal Mountains"
   ],
-  "fact": "Forest covers almost nine-tenths of Gabon."
+  "fact": "Forest covers almost nine-tenths of Gabon.",
+  "near": [
+   "CG",
+   "CM",
+   "GQ"
+  ]
  },
  {
   "id": "GM",
@@ -363,7 +483,10 @@
    "Kunta Kinteh Island",
    "Abuko Nature Reserve"
   ],
-  "fact": "The Gambia follows its river and is less than 50 km wide at its widest point."
+  "fact": "The Gambia follows its river and is less than 50 km wide at its widest point.",
+  "near": [
+   "SN"
+  ]
  },
  {
   "id": "GH",
@@ -380,7 +503,12 @@
    "Lake Volta",
    "Mole National Park"
   ],
-  "fact": "Ghana's Lake Volta is one of the largest artificial lakes on Earth."
+  "fact": "Ghana's Lake Volta is one of the largest artificial lakes on Earth.",
+  "near": [
+   "BF",
+   "CI",
+   "TG"
+  ]
  },
  {
   "id": "GN",
@@ -396,7 +524,15 @@
    "Fouta Djallon Highlands",
    "Mount Nimba"
   ],
-  "fact": "Guinea has about a quarter of the world's bauxite, the ore used to make aluminum."
+  "fact": "Guinea has about a quarter of the world's bauxite, the ore used to make aluminum.",
+  "near": [
+   "CI",
+   "GW",
+   "LR",
+   "ML",
+   "SL",
+   "SN"
+  ]
  },
  {
   "id": "GW",
@@ -414,7 +550,11 @@
    "Bijagós Archipelago",
    "Cacheu Mangroves"
   ],
-  "fact": "Guinea-Bissau includes the Bijagós, an archipelago where hippos swim in the sea."
+  "fact": "Guinea-Bissau includes the Bijagós, an archipelago where hippos swim in the sea.",
+  "near": [
+   "GN",
+   "SN"
+  ]
  },
  {
   "id": "KE",
@@ -431,7 +571,14 @@
    "Mount Kenya",
    "Amboseli National Park"
   ],
-  "fact": "Kenya's Great Rift Valley is slowly pulling Africa apart."
+  "fact": "Kenya's Great Rift Valley is slowly pulling Africa apart.",
+  "near": [
+   "ET",
+   "SO",
+   "SS",
+   "TZ",
+   "UG"
+  ]
  },
  {
   "id": "LS",
@@ -447,7 +594,10 @@
    "Maletsunyane Falls",
    "Semonkong Lodge"
   ],
-  "fact": "All of Lesotho lies above 1,400 m, the highest low point of any country."
+  "fact": "All of Lesotho lies above 1,400 m, the highest low point of any country.",
+  "near": [
+   "ZA"
+  ]
  },
  {
   "id": "LR",
@@ -463,7 +613,12 @@
    "Sapo National Park",
    "Kpatawee Waterfall"
   ],
-  "fact": "Liberia was founded by freed people from the United States. Its capital is named after President Monroe."
+  "fact": "Liberia was founded by freed people from the United States. Its capital is named after President Monroe.",
+  "near": [
+   "CI",
+   "GN",
+   "SL"
+  ]
  },
  {
   "id": "LY",
@@ -480,7 +635,15 @@
    "Sabratha Ruins",
    "Sahara Desert Dunes"
   ],
-  "fact": "More than 90% of Libya is desert."
+  "fact": "More than 90% of Libya is desert.",
+  "near": [
+   "DZ",
+   "EG",
+   "NE",
+   "SD",
+   "TD",
+   "TN"
+  ]
  },
  {
   "id": "MG",
@@ -497,7 +660,8 @@
    "Tsingy de Bemaraha",
    "Isalo National Park"
   ],
-  "fact": "About nine in ten of Madagascar's plants and animals live nowhere else."
+  "fact": "About nine in ten of Madagascar's plants and animals live nowhere else.",
+  "near": []
  },
  {
   "id": "MW",
@@ -513,7 +677,12 @@
    "Lake Malawi",
    "Liwonde National Park"
   ],
-  "fact": "Lake Malawi has more species of fish than any other lake."
+  "fact": "Lake Malawi has more species of fish than any other lake.",
+  "near": [
+   "MZ",
+   "TZ",
+   "ZM"
+  ]
  },
  {
   "id": "ML",
@@ -530,7 +699,16 @@
    "Timbuktu",
    "Cliff of Bandiagara"
   ],
-  "fact": "Timbuktu was a center of learning with tens of thousands of manuscripts."
+  "fact": "Timbuktu was a center of learning with tens of thousands of manuscripts.",
+  "near": [
+   "BF",
+   "CI",
+   "DZ",
+   "GN",
+   "MR",
+   "NE",
+   "SN"
+  ]
  },
  {
   "id": "MR",
@@ -546,7 +724,12 @@
    "Ancient Ksour of Ouadane",
    "Banc d'Arguin National Park"
   ],
-  "fact": "Mauritania's iron-ore trains can be more than 2 km long."
+  "fact": "Mauritania's iron-ore trains can be more than 2 km long.",
+  "near": [
+   "DZ",
+   "ML",
+   "SN"
+  ]
  },
  {
   "id": "MU",
@@ -562,7 +745,8 @@
    "Black River Gorges National Park",
    "Le Morne Brabant"
   ],
-  "fact": "Mauritius was the only home of the dodo."
+  "fact": "Mauritius was the only home of the dodo.",
+  "near": []
  },
  {
   "id": "MA",
@@ -580,7 +764,11 @@
    "Sahara Desert",
    "Ait Benhaddou"
   ],
-  "fact": "The University of al-Qarawiyyin in Fez has been teaching since 859."
+  "fact": "The University of al-Qarawiyyin in Fez has been teaching since 859.",
+  "near": [
+   "DZ",
+   "ES"
+  ]
  },
  {
   "id": "MZ",
@@ -596,7 +784,15 @@
    "Bazaruto Archipelago",
    "Gorongosa National Park"
   ],
-  "fact": "Mozambique's flag is the only national flag that shows a modern rifle."
+  "fact": "Mozambique's flag is the only national flag that shows a modern rifle.",
+  "near": [
+   "MW",
+   "SZ",
+   "TZ",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
  },
  {
   "id": "NA",
@@ -613,7 +809,13 @@
    "Fish River Canyon",
    "Etosha National Park"
   ],
-  "fact": "The Namib is the oldest desert in the world and runs straight into the Atlantic."
+  "fact": "The Namib is the oldest desert in the world and runs straight into the Atlantic.",
+  "near": [
+   "AO",
+   "BW",
+   "ZA",
+   "ZM"
+  ]
  },
  {
   "id": "NE",
@@ -629,7 +831,16 @@
    "Agadez Grand Mosque",
    "Aïr and Ténéré Natural Reserve"
   ],
-  "fact": "Niger is named after the river that crosses its southwest corner."
+  "fact": "Niger is named after the river that crosses its southwest corner.",
+  "near": [
+   "BF",
+   "BJ",
+   "DZ",
+   "LY",
+   "ML",
+   "NG",
+   "TD"
+  ]
  },
  {
   "id": "NG",
@@ -646,7 +857,13 @@
    "Olumo Rock",
    "Yankari Game Reserve"
   ],
-  "fact": "One in every six Africans is Nigerian."
+  "fact": "One in every six Africans is Nigerian.",
+  "near": [
+   "BJ",
+   "CM",
+   "NE",
+   "TD"
+  ]
  },
  {
   "id": "CG",
@@ -667,7 +884,14 @@
    "Nouabalé-Ndoki National Park",
    "Congo River"
   ],
-  "fact": "Brazzaville and Kinshasa face each other across the Congo River, closer than any other two capitals except Rome and Vatican City."
+  "fact": "Brazzaville and Kinshasa face each other across the Congo River, closer than any other two capitals except Rome and Vatican City.",
+  "near": [
+   "AO",
+   "CD",
+   "CF",
+   "CM",
+   "GA"
+  ]
  },
  {
   "id": "RW",
@@ -684,7 +908,13 @@
    "Nyungwe Forest",
    "Kigali Genocide Memorial"
   ],
-  "fact": "Rwanda has a higher share of women in parliament than any other country."
+  "fact": "Rwanda has a higher share of women in parliament than any other country.",
+  "near": [
+   "BI",
+   "CD",
+   "TZ",
+   "UG"
+  ]
  },
  {
   "id": "ST",
@@ -702,7 +932,8 @@
    "Pico de São Tomé",
    "Obo National Park"
   ],
-  "fact": "São Tomé and Príncipe was once the world's largest cocoa producer."
+  "fact": "São Tomé and Príncipe was once the world's largest cocoa producer.",
+  "near": []
  },
  {
   "id": "SN",
@@ -719,7 +950,14 @@
    "Pink Lake (Lac Rose)",
    "Casamance River"
   ],
-  "fact": "Dakar is the westernmost city on the African mainland."
+  "fact": "Dakar is the westernmost city on the African mainland.",
+  "near": [
+   "GM",
+   "GN",
+   "GW",
+   "ML",
+   "MR"
+  ]
  },
  {
   "id": "SC",
@@ -735,7 +973,8 @@
    "Vallée de Mai",
    "Anse Source d'Argent Beach"
   ],
-  "fact": "The Seychelles grows the coco de mer, the largest seed in the plant kingdom."
+  "fact": "The Seychelles grows the coco de mer, the largest seed in the plant kingdom.",
+  "near": []
  },
  {
   "id": "SL",
@@ -751,7 +990,11 @@
    "Bunce Island",
    "Tiwai Island Wildlife Sanctuary"
   ],
-  "fact": "Freetown was founded in 1792 as a home for formerly enslaved people."
+  "fact": "Freetown was founded in 1792 as a home for formerly enslaved people.",
+  "near": [
+   "GN",
+   "LR"
+  ]
  },
  {
   "id": "SO",
@@ -767,7 +1010,12 @@
    "Laas Geel Cave Paintings",
    "Mogadishu Cathedral Ruins"
   ],
-  "fact": "Somalia has the longest coastline in mainland Africa."
+  "fact": "Somalia has the longest coastline in mainland Africa.",
+  "near": [
+   "DJ",
+   "ET",
+   "KE"
+  ]
  },
  {
   "id": "ZA",
@@ -788,7 +1036,15 @@
    "Cape Town",
    "Bloemfontein"
   ],
-  "fact": "South Africa has three capitals and twelve official languages."
+  "fact": "South Africa has three capitals and twelve official languages.",
+  "near": [
+   "BW",
+   "LS",
+   "MZ",
+   "NA",
+   "SZ",
+   "ZW"
+  ]
  },
  {
   "id": "SS",
@@ -804,7 +1060,15 @@
    "Boma National Park",
    "Sudd Wetlands"
   ],
-  "fact": "South Sudan is the world's newest country, independent since 2011."
+  "fact": "South Sudan is the world's newest country, independent since 2011.",
+  "near": [
+   "CD",
+   "CF",
+   "ET",
+   "KE",
+   "SD",
+   "UG"
+  ]
  },
  {
   "id": "SD",
@@ -820,7 +1084,16 @@
    "Meroe Pyramids",
    "Nile River"
   ],
-  "fact": "Sudan has more pyramids than Egypt."
+  "fact": "Sudan has more pyramids than Egypt.",
+  "near": [
+   "CF",
+   "EG",
+   "ER",
+   "ET",
+   "LY",
+   "SS",
+   "TD"
+  ]
  },
  {
   "id": "TZ",
@@ -837,7 +1110,17 @@
    "Serengeti National Park",
    "Zanzibar"
   ],
-  "fact": "Tanzania has Africa's highest mountain, Kilimanjaro, and its largest lake, Victoria."
+  "fact": "Tanzania has Africa's highest mountain, Kilimanjaro, and its largest lake, Victoria.",
+  "near": [
+   "BI",
+   "CD",
+   "KE",
+   "MW",
+   "MZ",
+   "RW",
+   "UG",
+   "ZM"
+  ]
  },
  {
   "id": "TG",
@@ -853,7 +1136,12 @@
    "Koutammakou (Land of the Batammariba)",
    "Fazao-Malfakassa National Park"
   ],
-  "fact": "Togo is only about 56 km wide at the coast."
+  "fact": "Togo is only about 56 km wide at the coast.",
+  "near": [
+   "BF",
+   "BJ",
+   "GH"
+  ]
  },
  {
   "id": "TN",
@@ -870,7 +1158,11 @@
    "Medina of Tunis",
    "El Djem Amphitheatre"
   ],
-  "fact": "Tunisia's desert town of Tataouine gave its name to a planet in Star Wars."
+  "fact": "Tunisia's desert town of Tataouine gave its name to a planet in Star Wars.",
+  "near": [
+   "DZ",
+   "LY"
+  ]
  },
  {
   "id": "UG",
@@ -886,7 +1178,14 @@
    "Bwindi Impenetrable Forest",
    "Murchison Falls"
   ],
-  "fact": "About half of the world's mountain gorillas live in Uganda."
+  "fact": "About half of the world's mountain gorillas live in Uganda.",
+  "near": [
+   "CD",
+   "KE",
+   "RW",
+   "SS",
+   "TZ"
+  ]
  },
  {
   "id": "ZM",
@@ -902,7 +1201,17 @@
    "Victoria Falls",
    "South Luangwa National Park"
   ],
-  "fact": "The spray of Victoria Falls can be seen from 50 km away."
+  "fact": "The spray of Victoria Falls can be seen from 50 km away.",
+  "near": [
+   "AO",
+   "BW",
+   "CD",
+   "MW",
+   "MZ",
+   "NA",
+   "TZ",
+   "ZW"
+  ]
  },
  {
   "id": "ZW",
@@ -919,7 +1228,13 @@
    "Great Zimbabwe Ruins",
    "Hwange National Park"
   ],
-  "fact": "Zimbabwe is named after a stone city built between the 11th and 15th centuries."
+  "fact": "Zimbabwe is named after a stone city built between the 11th and 15th centuries.",
+  "near": [
+   "BW",
+   "MZ",
+   "ZA",
+   "ZM"
+  ]
  },
  {
   "id": "AF",
@@ -936,7 +1251,15 @@
    "Minaret of Jam",
    "Buddhas of Bamiyan (ruins)"
   ],
-  "fact": "Lapis lazuli has been mined in Afghanistan for more than 6,000 years."
+  "fact": "Lapis lazuli has been mined in Afghanistan for more than 6,000 years.",
+  "near": [
+   "CN",
+   "IR",
+   "PK",
+   "TJ",
+   "TM",
+   "UZ"
+  ]
  },
  {
   "id": "AM",
@@ -953,7 +1276,13 @@
    "Tatev Monastery",
    "Mount Ararat (view)"
   ],
-  "fact": "In 301 Armenia became the first state to adopt Christianity."
+  "fact": "In 301 Armenia became the first state to adopt Christianity.",
+  "near": [
+   "AZ",
+   "GE",
+   "IR",
+   "TR"
+  ]
  },
  {
   "id": "AZ",
@@ -970,7 +1299,14 @@
    "Walled City of Baku",
    "Gobustan Rock Art"
   ],
-  "fact": "Fires fed by natural gas have burned on Azerbaijan's hillsides for centuries."
+  "fact": "Fires fed by natural gas have burned on Azerbaijan's hillsides for centuries.",
+  "near": [
+   "AM",
+   "GE",
+   "IR",
+   "RU",
+   "TR"
+  ]
  },
  {
   "id": "BH",
@@ -987,7 +1323,8 @@
    "Tree of Life",
    "Al-Fatih Mosque"
   ],
-  "fact": "Bahrain means 'two seas'."
+  "fact": "Bahrain means 'two seas'.",
+  "near": []
  },
  {
   "id": "BD",
@@ -1004,7 +1341,11 @@
    "Sixty Dome Mosque",
    "Lalbagh Fort"
   ],
-  "fact": "Bangladesh has the longest natural sea beach in the world, at Cox's Bazar."
+  "fact": "Bangladesh has the longest natural sea beach in the world, at Cox's Bazar.",
+  "near": [
+   "IN",
+   "MM"
+  ]
  },
  {
   "id": "BT",
@@ -1020,7 +1361,11 @@
    "Tiger's Nest Monastery (Paro Taktsang)",
    "Punakha Dzong"
   ],
-  "fact": "Bhutan measures its success with Gross National Happiness."
+  "fact": "Bhutan measures its success with Gross National Happiness.",
+  "near": [
+   "CN",
+   "IN"
+  ]
  },
  {
   "id": "BN",
@@ -1039,7 +1384,10 @@
   "capitalAliases": [
    "BSB"
   ],
-  "fact": "Brunei's water village, Kampong Ayer, has stood on stilts for centuries."
+  "fact": "Brunei's water village, Kampong Ayer, has stood on stilts for centuries.",
+  "near": [
+   "MY"
+  ]
  },
  {
   "id": "KH",
@@ -1056,7 +1404,12 @@
    "Bayon Temple",
    "Royal Palace Phnom Penh"
   ],
-  "fact": "Angkor Wat, on Cambodia's flag, is the largest religious monument in the world."
+  "fact": "Angkor Wat, on Cambodia's flag, is the largest religious monument in the world.",
+  "near": [
+   "LA",
+   "TH",
+   "VN"
+  ]
  },
  {
   "id": "CN",
@@ -1076,7 +1429,23 @@
    "Forbidden City",
    "Terracotta Warriors"
   ],
-  "fact": "All of China uses a single time zone, although it spans five."
+  "fact": "All of China uses a single time zone, although it spans five.",
+  "near": [
+   "AF",
+   "BT",
+   "IN",
+   "KG",
+   "KP",
+   "KZ",
+   "LA",
+   "MM",
+   "MN",
+   "NP",
+   "PK",
+   "RU",
+   "TJ",
+   "VN"
+  ]
  },
  {
   "id": "CY",
@@ -1093,7 +1462,8 @@
    "Kolossi Castle",
    "Troodos Mountains"
   ],
-  "fact": "In myth, Aphrodite rose from the sea off Cyprus."
+  "fact": "In myth, Aphrodite rose from the sea off Cyprus.",
+  "near": []
  },
  {
   "id": "GE",
@@ -1110,7 +1480,13 @@
    "Svetitskhoveli Cathedral",
    "Gergeti Trinity Church"
   ],
-  "fact": "Georgia has made wine for about 8,000 years, longer than anywhere else."
+  "fact": "Georgia has made wine for about 8,000 years, longer than anywhere else.",
+  "near": [
+   "AM",
+   "AZ",
+   "RU",
+   "TR"
+  ]
  },
  {
   "id": "IN",
@@ -1131,7 +1507,15 @@
   "capitalAliases": [
    "Delhi"
   ],
-  "fact": "India has more people than any other country."
+  "fact": "India has more people than any other country.",
+  "near": [
+   "BD",
+   "BT",
+   "CN",
+   "MM",
+   "NP",
+   "PK"
+  ]
  },
  {
   "id": "ID",
@@ -1149,7 +1533,12 @@
    "Komodo Island",
    "Bali Beaches"
   ],
-  "fact": "Indonesia is the largest country made up entirely of islands, with more than 17,000."
+  "fact": "Indonesia is the largest country made up entirely of islands, with more than 17,000.",
+  "near": [
+   "MY",
+   "PG",
+   "TL"
+  ]
  },
  {
   "id": "IR",
@@ -1168,7 +1557,16 @@
    "Naqsh-e Jahan Square",
    "Golestan Palace"
   ],
-  "fact": "Iran grows most of the world's saffron."
+  "fact": "Iran grows most of the world's saffron.",
+  "near": [
+   "AF",
+   "AM",
+   "AZ",
+   "IQ",
+   "PK",
+   "TM",
+   "TR"
+  ]
  },
  {
   "id": "IQ",
@@ -1185,7 +1583,15 @@
    "Ziggurat of Ur",
    "Erbil Citadel"
   ],
-  "fact": "Writing was invented in what is now Iraq more than 5,000 years ago."
+  "fact": "Writing was invented in what is now Iraq more than 5,000 years ago.",
+  "near": [
+   "IR",
+   "JO",
+   "KW",
+   "SA",
+   "SY",
+   "TR"
+  ]
  },
  {
   "id": "IL",
@@ -1203,7 +1609,14 @@
    "Masada Fortress",
    "Church of the Holy Sepulchre"
   ],
-  "fact": "The shore of the Dead Sea, on Israel's border, is the lowest place on dry land."
+  "fact": "The shore of the Dead Sea, on Israel's border, is the lowest place on dry land.",
+  "near": [
+   "EG",
+   "JO",
+   "LB",
+   "PS",
+   "SY"
+  ]
  },
  {
   "id": "JP",
@@ -1221,7 +1634,8 @@
    "Senso-ji Temple",
    "Hiroshima Peace Memorial"
   ],
-  "fact": "Japan has around 14,000 islands, according to a 2023 recount."
+  "fact": "Japan has around 14,000 islands, according to a 2023 recount.",
+  "near": []
  },
  {
   "id": "JO",
@@ -1238,7 +1652,14 @@
    "Wadi Rum",
    "Dead Sea"
   ],
-  "fact": "The city of Petra in Jordan was carved out of rose-red cliffs."
+  "fact": "The city of Petra in Jordan was carved out of rose-red cliffs.",
+  "near": [
+   "IL",
+   "IQ",
+   "PS",
+   "SA",
+   "SY"
+  ]
  },
  {
   "id": "KZ",
@@ -1258,7 +1679,14 @@
   "capitalAliases": [
    "Nur-Sultan"
   ],
-  "fact": "Apples come from the mountains of Kazakhstan."
+  "fact": "Apples come from the mountains of Kazakhstan.",
+  "near": [
+   "CN",
+   "KG",
+   "RU",
+   "TM",
+   "UZ"
+  ]
  },
  {
   "id": "KW",
@@ -1278,7 +1706,11 @@
   "capitalAliases": [
    "Kuwait"
   ],
-  "fact": "Kuwait has no permanent rivers, so nearly all its drinking water comes from the sea."
+  "fact": "Kuwait has no permanent rivers, so nearly all its drinking water comes from the sea.",
+  "near": [
+   "IQ",
+   "SA"
+  ]
  },
  {
   "id": "KG",
@@ -1297,7 +1729,13 @@
    "Son Kul Lake",
    "Tash Rabat Caravanserai"
   ],
-  "fact": "The Epic of Manas, from Kyrgyzstan, is one of the longest poems in the world."
+  "fact": "The Epic of Manas, from Kyrgyzstan, is one of the longest poems in the world.",
+  "near": [
+   "CN",
+   "KZ",
+   "TJ",
+   "UZ"
+  ]
  },
  {
   "id": "LA",
@@ -1314,7 +1752,14 @@
    "Pha That Luang",
    "Kuang Si Falls"
   ],
-  "fact": "Laos is the only landlocked country in Southeast Asia."
+  "fact": "Laos is the only landlocked country in Southeast Asia.",
+  "near": [
+   "CN",
+   "KH",
+   "MM",
+   "TH",
+   "VN"
+  ]
  },
  {
   "id": "LB",
@@ -1331,7 +1776,11 @@
    "Byblos Ancient City",
    "Cedars of God"
   ],
-  "fact": "Byblos in Lebanon has been lived in for about 7,000 years."
+  "fact": "Byblos in Lebanon has been lived in for about 7,000 years.",
+  "near": [
+   "IL",
+   "SY"
+  ]
  },
  {
   "id": "MY",
@@ -1348,7 +1797,12 @@
    "Batu Caves",
    "Mount Kinabalu"
   ],
-  "fact": "Malaysia's king is elected: nine royal rulers take turns, five years at a time."
+  "fact": "Malaysia's king is elected: nine royal rulers take turns, five years at a time.",
+  "near": [
+   "BN",
+   "ID",
+   "TH"
+  ]
  },
  {
   "id": "MV",
@@ -1367,7 +1821,8 @@
   "capitalAliases": [
    "Male"
   ],
-  "fact": "The Maldives is the lowest country on Earth, with an average height of about 1.5 m."
+  "fact": "The Maldives is the lowest country on Earth, with an average height of about 1.5 m.",
+  "near": []
  },
  {
   "id": "MN",
@@ -1387,7 +1842,11 @@
   "capitalAliases": [
    "Ulan Bator"
   ],
-  "fact": "Mongolia is the most sparsely populated independent country."
+  "fact": "Mongolia is the most sparsely populated independent country.",
+  "near": [
+   "CN",
+   "RU"
+  ]
  },
  {
   "id": "MM",
@@ -1409,7 +1868,14 @@
   "capitalAliases": [
    "Naypyitaw"
   ],
-  "fact": "More than 2,000 temples still stand on the plain at Bagan."
+  "fact": "More than 2,000 temples still stand on the plain at Bagan.",
+  "near": [
+   "BD",
+   "CN",
+   "IN",
+   "LA",
+   "TH"
+  ]
  },
  {
   "id": "NP",
@@ -1426,7 +1892,11 @@
    "Pashupatinath Temple",
    "Boudhanath Stupa"
   ],
-  "fact": "Eight of the world's ten highest mountains are in Nepal or on its border."
+  "fact": "Eight of the world's ten highest mountains are in Nepal or on its border.",
+  "near": [
+   "CN",
+   "IN"
+  ]
  },
  {
   "id": "KP",
@@ -1445,7 +1915,12 @@
    "Ryugyong Hotel",
    "Paektu Mountain"
   ],
-  "fact": "Pyongyang's metro is among the deepest in the world."
+  "fact": "Pyongyang's metro is among the deepest in the world.",
+  "near": [
+   "CN",
+   "KR",
+   "RU"
+  ]
  },
  {
   "id": "OM",
@@ -1462,7 +1937,12 @@
    "Wahiba Sands",
    "Wadi Shab"
   ],
-  "fact": "Oman is home to frankincense trees, whose resin once was worth as much as gold."
+  "fact": "Oman is home to frankincense trees, whose resin once was worth as much as gold.",
+  "near": [
+   "AE",
+   "SA",
+   "YE"
+  ]
  },
  {
   "id": "PK",
@@ -1480,7 +1960,13 @@
    "K2 Mountain",
    "Mohenjo-daro"
   ],
-  "fact": "Pakistan has K2, the second-highest mountain in the world."
+  "fact": "Pakistan has K2, the second-highest mountain in the world.",
+  "near": [
+   "AF",
+   "CN",
+   "IN",
+   "IR"
+  ]
  },
  {
   "id": "PS",
@@ -1498,7 +1984,12 @@
    "Church of the Nativity",
    "Al-Aqsa Mosque"
   ],
-  "fact": "Jericho is one of the oldest cities in the world, settled about 11,000 years ago."
+  "fact": "Jericho is one of the oldest cities in the world, settled about 11,000 years ago.",
+  "near": [
+   "EG",
+   "IL",
+   "JO"
+  ]
  },
  {
   "id": "PH",
@@ -1516,7 +2007,8 @@
    "Intramuros",
    "Tubbataha Reef"
   ],
-  "fact": "The Philippines has more than 7,600 islands."
+  "fact": "The Philippines has more than 7,600 islands.",
+  "near": []
  },
  {
   "id": "QA",
@@ -1533,7 +2025,10 @@
    "Souq Waqif",
    "The Pearl-Qatar"
   ],
-  "fact": "Citizens are only about one in ten of the people living in Qatar."
+  "fact": "Citizens are only about one in ten of the people living in Qatar.",
+  "near": [
+   "SA"
+  ]
  },
  {
   "id": "SA",
@@ -1550,7 +2045,16 @@
    "Hegra (Al-Hijr)",
    "Edge of the World"
   ],
-  "fact": "Saudi Arabia is the largest country without a permanent river."
+  "fact": "Saudi Arabia is the largest country without a permanent river.",
+  "near": [
+   "AE",
+   "IQ",
+   "JO",
+   "KW",
+   "OM",
+   "QA",
+   "YE"
+  ]
  },
  {
   "id": "SG",
@@ -1567,7 +2071,8 @@
    "Gardens by the Bay",
    "Sentosa Island"
   ],
-  "fact": "Singapore has grown by about a quarter since independence, by reclaiming land from the sea."
+  "fact": "Singapore has grown by about a quarter since independence, by reclaiming land from the sea.",
+  "near": []
  },
  {
   "id": "KR",
@@ -1587,7 +2092,10 @@
    "Jeju Island",
    "Bulguksa Temple"
   ],
-  "fact": "Koreans make kimchi in hundreds of varieties."
+  "fact": "Koreans make kimchi in hundreds of varieties.",
+  "near": [
+   "KP"
+  ]
  },
  {
   "id": "LK",
@@ -1611,7 +2119,8 @@
    "Sri Jayawardenepura",
    "Colombo"
   ],
-  "fact": "Sri Lanka is where cinnamon first came from."
+  "fact": "Sri Lanka is where cinnamon first came from.",
+  "near": []
  },
  {
   "id": "SY",
@@ -1630,7 +2139,14 @@
    "Krak des Chevaliers",
    "Palmyra (ruins)"
   ],
-  "fact": "Damascus is one of the oldest continuously inhabited cities."
+  "fact": "Damascus is one of the oldest continuously inhabited cities.",
+  "near": [
+   "IL",
+   "IQ",
+   "JO",
+   "LB",
+   "TR"
+  ]
  },
  {
   "id": "TW",
@@ -1649,7 +2165,8 @@
    "Taroko Gorge",
    "Sun Moon Lake"
   ],
-  "fact": "Taiwan has more than 260 peaks over 3,000 m."
+  "fact": "Taiwan has more than 260 peaks over 3,000 m.",
+  "near": []
  },
  {
   "id": "TJ",
@@ -1666,7 +2183,13 @@
    "Iskanderkul Lake",
    "Hissar Fortress"
   ],
-  "fact": "More than 90% of Tajikistan is mountains."
+  "fact": "More than 90% of Tajikistan is mountains.",
+  "near": [
+   "AF",
+   "CN",
+   "KG",
+   "UZ"
+  ]
  },
  {
   "id": "TH",
@@ -1686,7 +2209,13 @@
    "Phi Phi Islands",
    "Chiang Mai Old City"
   ],
-  "fact": "Thailand is the only country in Southeast Asia that was never colonized by Europeans."
+  "fact": "Thailand is the only country in Southeast Asia that was never colonized by Europeans.",
+  "near": [
+   "KH",
+   "LA",
+   "MM",
+   "MY"
+  ]
  },
  {
   "id": "TL",
@@ -1704,7 +2233,10 @@
    "Cristo Rei of Dili",
    "Atauro Island"
   ],
-  "fact": "Timor-Leste became the first new country of the 21st century, in 2002."
+  "fact": "Timor-Leste became the first new country of the 21st century, in 2002.",
+  "near": [
+   "ID"
+  ]
  },
  {
   "id": "TR",
@@ -1725,7 +2257,17 @@
    "Ephesus Ancient City",
    "Pamukkale"
   ],
-  "fact": "Istanbul in Turkey is the largest city that lies on two continents."
+  "fact": "Istanbul in Turkey is the largest city that lies on two continents.",
+  "near": [
+   "AM",
+   "AZ",
+   "BG",
+   "GE",
+   "GR",
+   "IQ",
+   "IR",
+   "SY"
+  ]
  },
  {
   "id": "TM",
@@ -1741,7 +2283,13 @@
    "Door to Hell (Darvaza Gas Crater)",
    "Ancient Merv"
   ],
-  "fact": "A gas crater in Turkmenistan has been burning since the Soviet era."
+  "fact": "A gas crater in Turkmenistan has been burning since the Soviet era.",
+  "near": [
+   "AF",
+   "IR",
+   "KZ",
+   "UZ"
+  ]
  },
  {
   "id": "AE",
@@ -1762,7 +2310,11 @@
    "Sheikh Zayed Grand Mosque",
    "Palm Jumeirah"
   ],
-  "fact": "The Burj Khalifa in Dubai is the tallest building in the world."
+  "fact": "The Burj Khalifa in Dubai is the tallest building in the world.",
+  "near": [
+   "OM",
+   "SA"
+  ]
  },
  {
   "id": "UZ",
@@ -1779,7 +2331,14 @@
    "Samarkand Old City",
    "Khiva Old Town"
   ],
-  "fact": "Uzbekistan is one of two countries surrounded only by landlocked countries."
+  "fact": "Uzbekistan is one of two countries surrounded only by landlocked countries.",
+  "near": [
+   "AF",
+   "KG",
+   "KZ",
+   "TJ",
+   "TM"
+  ]
  },
  {
   "id": "VN",
@@ -1796,7 +2355,12 @@
    "Hoi An Ancient Town",
    "Phong Nha-Ke Bang Caves"
   ],
-  "fact": "Son Doong in Vietnam is the largest known cave passage in the world."
+  "fact": "Son Doong in Vietnam is the largest known cave passage in the world.",
+  "near": [
+   "CN",
+   "KH",
+   "LA"
+  ]
  },
  {
   "id": "YE",
@@ -1816,7 +2380,11 @@
   "capitalAliases": [
    "Sanaa"
   ],
-  "fact": "Mocha coffee is named after a port in Yemen."
+  "fact": "Mocha coffee is named after a port in Yemen.",
+  "near": [
+   "OM",
+   "SA"
+  ]
  },
  {
   "id": "AL",
@@ -1833,7 +2401,13 @@
    "Albanian Riviera",
    "Butrint"
   ],
-  "fact": "Albania built more than 170,000 concrete bunkers during the Cold War."
+  "fact": "Albania built more than 170,000 concrete bunkers during the Cold War.",
+  "near": [
+   "GR",
+   "ME",
+   "MK",
+   "XK"
+  ]
  },
  {
   "id": "AD",
@@ -1849,7 +2423,11 @@
    "Madriu-Perafita-Claror Valley",
    "Casa de la Vall"
   ],
-  "fact": "Andorra has two heads of state: a Spanish bishop and the president of France."
+  "fact": "Andorra has two heads of state: a Spanish bishop and the president of France.",
+  "near": [
+   "ES",
+   "FR"
+  ]
  },
  {
   "id": "AT",
@@ -1866,7 +2444,17 @@
    "Vienna State Opera",
    "Hallstatt Village"
   ],
-  "fact": "Vienna has the oldest zoo in the world, opened in 1752."
+  "fact": "Vienna has the oldest zoo in the world, opened in 1752.",
+  "near": [
+   "CH",
+   "CZ",
+   "DE",
+   "HU",
+   "IT",
+   "LI",
+   "SI",
+   "SK"
+  ]
  },
  {
   "id": "BY",
@@ -1883,7 +2471,14 @@
    "Brest Fortress",
    "Belavezhskaya Pushcha Forest"
   ],
-  "fact": "Belarus shares Białowieża, one of Europe's last primeval forests, with Poland."
+  "fact": "Belarus shares Białowieża, one of Europe's last primeval forests, with Poland.",
+  "near": [
+   "LT",
+   "LV",
+   "PL",
+   "RU",
+   "UA"
+  ]
  },
  {
   "id": "BE",
@@ -1901,7 +2496,13 @@
    "Bruges Historic Centre",
    "Ghent Gravensteen"
   ],
-  "fact": "The saxophone was invented by a Belgian, Adolphe Sax."
+  "fact": "The saxophone was invented by a Belgian, Adolphe Sax.",
+  "near": [
+   "DE",
+   "FR",
+   "LU",
+   "NL"
+  ]
  },
  {
   "id": "BA",
@@ -1921,7 +2522,12 @@
    "Sarajevo Old Bazaar",
    "Kravica Waterfall"
   ],
-  "fact": "Bosnia and Herzegovina has only about 20 km of coastline."
+  "fact": "Bosnia and Herzegovina has only about 20 km of coastline.",
+  "near": [
+   "HR",
+   "ME",
+   "RS"
+  ]
  },
  {
   "id": "BG",
@@ -1938,7 +2544,14 @@
    "Plovdiv Old Town",
    "Boyana Church"
   ],
-  "fact": "Bulgaria produces much of the world's rose oil."
+  "fact": "Bulgaria produces much of the world's rose oil.",
+  "near": [
+   "GR",
+   "MK",
+   "RO",
+   "RS",
+   "TR"
+  ]
  },
  {
   "id": "HR",
@@ -1955,7 +2568,14 @@
    "Dubrovnik Old City",
    "Diocletian's Palace"
   ],
-  "fact": "Croatia has more than 1,000 islands. The necktie was born there too."
+  "fact": "Croatia has more than 1,000 islands. The necktie was born there too.",
+  "near": [
+   "BA",
+   "HU",
+   "ME",
+   "RS",
+   "SI"
+  ]
  },
  {
   "id": "CZ",
@@ -1974,7 +2594,13 @@
    "Charles Bridge",
    "Old Town Square Clock"
   ],
-  "fact": "Czechs drink more beer per person than anyone else."
+  "fact": "Czechs drink more beer per person than anyone else.",
+  "near": [
+   "AT",
+   "DE",
+   "PL",
+   "SK"
+  ]
  },
  {
   "id": "DK",
@@ -1991,7 +2617,10 @@
    "Nyhavn Harbour",
    "The Little Mermaid"
   ],
-  "fact": "Nowhere in mainland Denmark is more than about 50 km from the sea."
+  "fact": "Nowhere in mainland Denmark is more than about 50 km from the sea.",
+  "near": [
+   "DE"
+  ]
  },
  {
   "id": "EE",
@@ -2007,7 +2636,11 @@
    "Tallinn Old Town",
    "Lahemaa National Park"
   ],
-  "fact": "Estonia held the world's first national election with internet voting."
+  "fact": "Estonia held the world's first national election with internet voting.",
+  "near": [
+   "LV",
+   "RU"
+  ]
  },
  {
   "id": "FI",
@@ -2024,7 +2657,12 @@
    "Northern Lights",
    "Santa Claus Village (Rovaniemi)"
   ],
-  "fact": "Finland has about 188,000 lakes."
+  "fact": "Finland has about 188,000 lakes.",
+  "near": [
+   "NO",
+   "RU",
+   "SE"
+  ]
  },
  {
   "id": "FR",
@@ -2042,7 +2680,19 @@
    "Mont Saint-Michel",
    "Palace of Versailles"
   ],
-  "fact": "France spans 12 time zones, more than any other country."
+  "fact": "France spans 12 time zones, more than any other country.",
+  "near": [
+   "AD",
+   "BE",
+   "BR",
+   "CH",
+   "DE",
+   "ES",
+   "IT",
+   "LU",
+   "MC",
+   "SR"
+  ]
  },
  {
   "id": "DE",
@@ -2060,7 +2710,18 @@
    "Cologne Cathedral",
    "Berlin Wall Memorial"
   ],
-  "fact": "Germany has more than 3,000 kinds of bread."
+  "fact": "Germany has more than 3,000 kinds of bread.",
+  "near": [
+   "AT",
+   "BE",
+   "CH",
+   "CZ",
+   "DK",
+   "FR",
+   "LU",
+   "NL",
+   "PL"
+  ]
  },
  {
   "id": "GR",
@@ -2078,7 +2739,13 @@
    "Meteora Monasteries",
    "Delphi"
   ],
-  "fact": "No point in mainland Greece is more than about 140 km from the sea."
+  "fact": "No point in mainland Greece is more than about 140 km from the sea.",
+  "near": [
+   "AL",
+   "BG",
+   "MK",
+   "TR"
+  ]
  },
  {
   "id": "HU",
@@ -2096,7 +2763,16 @@
    "Fisherman's Bastion",
    "Lake Balaton"
   ],
-  "fact": "The Rubik's Cube was invented in Hungary in 1974."
+  "fact": "The Rubik's Cube was invented in Hungary in 1974.",
+  "near": [
+   "AT",
+   "HR",
+   "RO",
+   "RS",
+   "SI",
+   "SK",
+   "UA"
+  ]
  },
  {
   "id": "IS",
@@ -2117,7 +2793,8 @@
   "capitalAliases": [
    "Reykjavík"
   ],
-  "fact": "Iceland's parliament, the Althing, first met in 930."
+  "fact": "Iceland's parliament, the Althing, first met in 930.",
+  "near": []
  },
  {
   "id": "IE",
@@ -2138,7 +2815,10 @@
    "Giant's Causeway",
    "Trinity College"
   ],
-  "fact": "Halloween grew out of the Irish festival of Samhain."
+  "fact": "Halloween grew out of the Irish festival of Samhain.",
+  "near": [
+   "GB"
+  ]
  },
  {
   "id": "IT",
@@ -2156,7 +2836,15 @@
    "Vatican City",
    "Venice Canals"
   ],
-  "fact": "Italy has more World Heritage Sites than any other country."
+  "fact": "Italy has more World Heritage Sites than any other country.",
+  "near": [
+   "AT",
+   "CH",
+   "FR",
+   "SI",
+   "SM",
+   "VA"
+  ]
  },
  {
   "id": "XK",
@@ -2176,7 +2864,13 @@
   "capitalAliases": [
    "Prishtina"
   ],
-  "fact": "Kosovo, independent since 2008, has one of the youngest populations in Europe."
+  "fact": "Kosovo, independent since 2008, has one of the youngest populations in Europe.",
+  "near": [
+   "AL",
+   "ME",
+   "MK",
+   "RS"
+  ]
  },
  {
   "id": "LV",
@@ -2193,7 +2887,13 @@
    "Jūrmala Beach",
    "Gauja National Park"
   ],
-  "fact": "Latvia has one of the widest waterfalls in Europe, Venta Rapid, though it is only about 2 m high."
+  "fact": "Latvia has one of the widest waterfalls in Europe, Venta Rapid, though it is only about 2 m high.",
+  "near": [
+   "BY",
+   "EE",
+   "LT",
+   "RU"
+  ]
  },
  {
   "id": "LI",
@@ -2209,7 +2909,11 @@
    "Vaduz Castle",
    "Gutenberg Castle"
   ],
-  "fact": "All of Liechtenstein is only about 25 km long."
+  "fact": "All of Liechtenstein is only about 25 km long.",
+  "near": [
+   "AT",
+   "CH"
+  ]
  },
  {
   "id": "LT",
@@ -2226,7 +2930,13 @@
    "Hill of Crosses",
    "Trakai Castle"
   ],
-  "fact": "Lithuanian is one of the oldest living Indo-European languages."
+  "fact": "Lithuanian is one of the oldest living Indo-European languages.",
+  "near": [
+   "BY",
+   "LV",
+   "PL",
+   "RU"
+  ]
  },
  {
   "id": "LU",
@@ -2245,7 +2955,12 @@
   "capitalAliases": [
    "Luxembourg"
   ],
-  "fact": "Luxembourg was the first country to make all public transport free."
+  "fact": "Luxembourg was the first country to make all public transport free.",
+  "near": [
+   "BE",
+   "DE",
+   "FR"
+  ]
  },
  {
   "id": "MT",
@@ -2262,7 +2977,8 @@
    "Valletta Baroque Architecture",
    "Blue Lagoon"
   ],
-  "fact": "Malta's temples are older than the pyramids."
+  "fact": "Malta's temples are older than the pyramids.",
+  "near": []
  },
  {
   "id": "MD",
@@ -2278,7 +2994,11 @@
    "Orheiul Vechi Monastery",
    "Cricova Wine Cellars"
   ],
-  "fact": "Moldova's Mileștii Mici is the largest wine cellar in the world."
+  "fact": "Moldova's Mileștii Mici is the largest wine cellar in the world.",
+  "near": [
+   "RO",
+   "UA"
+  ]
  },
  {
   "id": "MC",
@@ -2299,7 +3019,10 @@
    "Monte Carlo",
    "Monaco City"
   ],
-  "fact": "Monaco is smaller than New York's Central Park."
+  "fact": "Monaco is smaller than New York's Central Park.",
+  "near": [
+   "FR"
+  ]
  },
  {
   "id": "ME",
@@ -2316,7 +3039,14 @@
    "Durmitor National Park",
    "Old Town Budva"
   ],
-  "fact": "The Bay of Kotor in Montenegro looks like a fjord but is a drowned river valley."
+  "fact": "The Bay of Kotor in Montenegro looks like a fjord but is a drowned river valley.",
+  "near": [
+   "AL",
+   "BA",
+   "HR",
+   "RS",
+   "XK"
+  ]
  },
  {
   "id": "NL",
@@ -2337,7 +3067,11 @@
    "Rijksmuseum",
    "Keukenhof Gardens"
   ],
-  "fact": "About a quarter of the Netherlands lies below sea level."
+  "fact": "About a quarter of the Netherlands lies below sea level.",
+  "near": [
+   "BE",
+   "DE"
+  ]
  },
  {
   "id": "MK",
@@ -2356,7 +3090,14 @@
    "Matka Canyon",
    "Skopje Fortress"
   ],
-  "fact": "Mother Teresa was born in Skopje."
+  "fact": "Mother Teresa was born in Skopje.",
+  "near": [
+   "AL",
+   "BG",
+   "GR",
+   "RS",
+   "XK"
+  ]
  },
  {
   "id": "NO",
@@ -2374,7 +3115,12 @@
    "Viking Ship Museum",
    "Northern Lights"
   ],
-  "fact": "In northern Norway the sun does not set for weeks in summer."
+  "fact": "In northern Norway the sun does not set for weeks in summer.",
+  "near": [
+   "FI",
+   "RU",
+   "SE"
+  ]
  },
  {
   "id": "PL",
@@ -2392,7 +3138,16 @@
    "Auschwitz-Birkenau",
    "Kraków Old Town"
   ],
-  "fact": "Marie Curie, born in Poland, named the element polonium after it."
+  "fact": "Marie Curie, born in Poland, named the element polonium after it.",
+  "near": [
+   "BY",
+   "CZ",
+   "DE",
+   "LT",
+   "RU",
+   "SK",
+   "UA"
+  ]
  },
  {
   "id": "PT",
@@ -2410,7 +3165,10 @@
    "Sintra Palaces",
    "Douro Valley"
   ],
-  "fact": "Portugal grows about half of the world's cork."
+  "fact": "Portugal grows about half of the world's cork.",
+  "near": [
+   "ES"
+  ]
  },
  {
   "id": "RO",
@@ -2428,7 +3186,14 @@
    "Peles Castle",
    "Transylvania"
   ],
-  "fact": "Romania has more brown bears than any other country in the European Union."
+  "fact": "Romania has more brown bears than any other country in the European Union.",
+  "near": [
+   "BG",
+   "HU",
+   "MD",
+   "RS",
+   "UA"
+  ]
  },
  {
   "id": "RU",
@@ -2449,7 +3214,23 @@
    "Lake Baikal",
    "Trans-Siberian Railway"
   ],
-  "fact": "Russia spans 11 time zones."
+  "fact": "Russia spans 11 time zones.",
+  "near": [
+   "AZ",
+   "BY",
+   "CN",
+   "EE",
+   "FI",
+   "GE",
+   "KP",
+   "KZ",
+   "LT",
+   "LV",
+   "MN",
+   "NO",
+   "PL",
+   "UA"
+  ]
  },
  {
   "id": "SM",
@@ -2468,7 +3249,10 @@
   "capitalAliases": [
    "City of San Marino"
   ],
-  "fact": "San Marino says it was founded in 301, which makes it the world's oldest republic."
+  "fact": "San Marino says it was founded in 301, which makes it the world's oldest republic.",
+  "near": [
+   "IT"
+  ]
  },
  {
   "id": "RS",
@@ -2485,7 +3269,17 @@
    "Đavolja Varoš",
    "Exit Festival Novi Sad"
   ],
-  "fact": "Belgrade stands where the Sava meets the Danube."
+  "fact": "Belgrade stands where the Sava meets the Danube.",
+  "near": [
+   "BA",
+   "BG",
+   "HR",
+   "HU",
+   "ME",
+   "MK",
+   "RO",
+   "XK"
+  ]
  },
  {
   "id": "SK",
@@ -2504,7 +3298,14 @@
    "Spiš Castle",
    "Slovak Paradise National Park"
   ],
-  "fact": "Slovakia has more castles per person than almost anywhere else."
+  "fact": "Slovakia has more castles per person than almost anywhere else.",
+  "near": [
+   "AT",
+   "CZ",
+   "HU",
+   "PL",
+   "UA"
+  ]
  },
  {
   "id": "SI",
@@ -2521,7 +3322,13 @@
    "Predjama Castle",
    "Postojna Cave"
   ],
-  "fact": "More than half of Slovenia is covered by forest."
+  "fact": "More than half of Slovenia is covered by forest.",
+  "near": [
+   "AT",
+   "HR",
+   "HU",
+   "IT"
+  ]
  },
  {
   "id": "ES",
@@ -2539,7 +3346,13 @@
    "Park Güell",
    "Prado Museum"
   ],
-  "fact": "Spain's national anthem has no words."
+  "fact": "Spain's national anthem has no words.",
+  "near": [
+   "AD",
+   "FR",
+   "MA",
+   "PT"
+  ]
  },
  {
   "id": "SE",
@@ -2557,7 +3370,11 @@
    "Gamla Stan",
    "ABBA Museum"
   ],
-  "fact": "Sweden has more islands than any other country, about 267,000."
+  "fact": "Sweden has more islands than any other country, about 267,000.",
+  "near": [
+   "FI",
+   "NO"
+  ]
  },
  {
   "id": "CH",
@@ -2575,7 +3392,14 @@
    "Rhine Falls",
    "Jungfraujoch"
   ],
-  "fact": "Switzerland has four national languages."
+  "fact": "Switzerland has four national languages.",
+  "near": [
+   "AT",
+   "DE",
+   "FR",
+   "IT",
+   "LI"
+  ]
  },
  {
   "id": "UA",
@@ -2595,7 +3419,16 @@
   "capitalAliases": [
    "Kiev"
   ],
-  "fact": "Ukraine is the largest country entirely in Europe."
+  "fact": "Ukraine is the largest country entirely in Europe.",
+  "near": [
+   "BY",
+   "HU",
+   "MD",
+   "PL",
+   "RO",
+   "RU",
+   "SK"
+  ]
  },
  {
   "id": "GB",
@@ -2619,7 +3452,10 @@
    "Stonehenge",
    "Edinburgh Castle"
   ],
-  "fact": "No point in Britain is more than about 113 km from the sea."
+  "fact": "No point in Britain is more than about 113 km from the sea.",
+  "near": [
+   "IE"
+  ]
  },
  {
   "id": "VA",
@@ -2643,7 +3479,10 @@
   "capitalAliases": [
    "Vatican"
   ],
-  "fact": "Vatican City is the smallest country in the world. You can walk across it in 20 minutes."
+  "fact": "Vatican City is the smallest country in the world. You can walk across it in 20 minutes.",
+  "near": [
+   "IT"
+  ]
  },
  {
   "id": "AG",
@@ -2664,7 +3503,8 @@
   "capitalAliases": [
    "St Johns"
   ],
-  "fact": "Antigua is said to have 365 beaches, one for each day of the year."
+  "fact": "Antigua is said to have 365 beaches, one for each day of the year.",
+  "near": []
  },
  {
   "id": "AR",
@@ -2682,7 +3522,14 @@
    "Buenos Aires Obelisk",
    "Tierra del Fuego"
   ],
-  "fact": "Ushuaia in Argentina is often called the southernmost city in the world."
+  "fact": "Ushuaia in Argentina is often called the southernmost city in the world.",
+  "near": [
+   "BO",
+   "BR",
+   "CL",
+   "PY",
+   "UY"
+  ]
  },
  {
   "id": "BS",
@@ -2701,7 +3548,8 @@
    "Blue Holes National Park",
    "Dean's Blue Hole"
   ],
-  "fact": "Only about 30 of the Bahamas' 700 islands are inhabited."
+  "fact": "Only about 30 of the Bahamas' 700 islands are inhabited.",
+  "near": []
  },
  {
   "id": "BB",
@@ -2718,7 +3566,8 @@
    "Sandy Lane Beach",
    "Historic Bridgetown"
   ],
-  "fact": "Barbados is the birthplace of rum, first made there in the 1600s."
+  "fact": "Barbados is the birthplace of rum, first made there in the 1600s.",
+  "near": []
  },
  {
   "id": "BZ",
@@ -2735,7 +3584,11 @@
    "Caracol Maya Ruins",
    "Actun Tunichil Muknal"
   ],
-  "fact": "Belize is the only country in Central America where English is the official language."
+  "fact": "Belize is the only country in Central America where English is the official language.",
+  "near": [
+   "GT",
+   "MX"
+  ]
  },
  {
   "id": "BO",
@@ -2756,7 +3609,14 @@
   "capitalAliases": [
    "La Paz"
   ],
-  "fact": "Bolivia's Salar de Uyuni is the largest salt flat in the world."
+  "fact": "Bolivia's Salar de Uyuni is the largest salt flat in the world.",
+  "near": [
+   "AR",
+   "BR",
+   "CL",
+   "PE",
+   "PY"
+  ]
  },
  {
   "id": "BR",
@@ -2774,7 +3634,19 @@
    "Amazon Rainforest",
    "Rio Carnival"
   ],
-  "fact": "Brazil borders every country in South America except Chile and Ecuador."
+  "fact": "Brazil borders every country in South America except Chile and Ecuador.",
+  "near": [
+   "AR",
+   "BO",
+   "CO",
+   "FR",
+   "GY",
+   "PE",
+   "PY",
+   "SR",
+   "UY",
+   "VE"
+  ]
  },
  {
   "id": "CA",
@@ -2792,7 +3664,10 @@
    "Banff National Park",
    "Quebec City Walls"
   ],
-  "fact": "Canada has more lakes than the rest of the world combined."
+  "fact": "Canada has more lakes than the rest of the world combined.",
+  "near": [
+   "US"
+  ]
  },
  {
   "id": "CL",
@@ -2810,7 +3685,12 @@
    "Torres del Paine",
    "Marble Caves"
   ],
-  "fact": "Parts of Chile's Atacama have gone years without rain."
+  "fact": "Parts of Chile's Atacama have gone years without rain.",
+  "near": [
+   "AR",
+   "BO",
+   "PE"
+  ]
  },
  {
   "id": "CO",
@@ -2827,7 +3707,14 @@
    "Tatacoa Desert",
    "Caño Cristales River"
   ],
-  "fact": "Colombia has more species of birds than any other country."
+  "fact": "Colombia has more species of birds than any other country.",
+  "near": [
+   "BR",
+   "EC",
+   "PA",
+   "PE",
+   "VE"
+  ]
  },
  {
   "id": "CR",
@@ -2844,7 +3731,11 @@
    "Manuel Antonio National Park",
    "Monteverde Cloud Forest"
   ],
-  "fact": "Costa Rica has had no army since 1948."
+  "fact": "Costa Rica has had no army since 1948.",
+  "near": [
+   "NI",
+   "PA"
+  ]
  },
  {
   "id": "CU",
@@ -2862,7 +3753,8 @@
    "Malecón Seawall",
    "Trinidad Colonial Town"
   ],
-  "fact": "Cuba is the largest island in the Caribbean."
+  "fact": "Cuba is the largest island in the Caribbean.",
+  "near": []
  },
  {
   "id": "DM",
@@ -2879,7 +3771,8 @@
    "Trafalgar Falls",
    "Morne Trois Pitons National Park"
   ],
-  "fact": "Dominica's Boiling Lake bubbles at close to 90 °C."
+  "fact": "Dominica's Boiling Lake bubbles at close to 90 °C.",
+  "near": []
  },
  {
   "id": "DO",
@@ -2896,7 +3789,10 @@
    "Saona Island",
    "Los Tres Ojos"
   ],
-  "fact": "Santo Domingo is the oldest European-founded city in the Americas that is still lived in."
+  "fact": "Santo Domingo is the oldest European-founded city in the Americas that is still lived in.",
+  "near": [
+   "HT"
+  ]
  },
  {
   "id": "EC",
@@ -2913,7 +3809,11 @@
    "Quito Historic Centre",
    "Cotopaxi Volcano"
   ],
-  "fact": "Ecuador is named after the equator."
+  "fact": "Ecuador is named after the equator.",
+  "near": [
+   "CO",
+   "PE"
+  ]
  },
  {
   "id": "SV",
@@ -2930,7 +3830,11 @@
    "Ruta de Las Flores",
    "Lake Coatepeque"
   ],
-  "fact": "El Salvador is the smallest country on the American mainland."
+  "fact": "El Salvador is the smallest country on the American mainland.",
+  "near": [
+   "GT",
+   "HN"
+  ]
  },
  {
   "id": "GD",
@@ -2949,7 +3853,8 @@
   "capitalAliases": [
    "St Georges"
   ],
-  "fact": "Grenada is called the Island of Spice and has a nutmeg on its flag."
+  "fact": "Grenada is called the Island of Spice and has a nutmeg on its flag.",
+  "near": []
  },
  {
   "id": "GT",
@@ -2969,7 +3874,13 @@
   "capitalAliases": [
    "Guatemala"
   ],
-  "fact": "Guatemala's national bird, the quetzal, is also its currency."
+  "fact": "Guatemala's national bird, the quetzal, is also its currency.",
+  "near": [
+   "BZ",
+   "HN",
+   "MX",
+   "SV"
+  ]
  },
  {
   "id": "GY",
@@ -2986,7 +3897,12 @@
    "Iwokrama Rainforest",
    "Shell Beach"
   ],
-  "fact": "Guyana's Kaieteur Falls is about four times as high as Niagara."
+  "fact": "Guyana's Kaieteur Falls is about four times as high as Niagara.",
+  "near": [
+   "BR",
+   "SR",
+   "VE"
+  ]
  },
  {
   "id": "HT",
@@ -3003,7 +3919,10 @@
    "Sans-Souci Palace",
    "Bassin Bleu"
   ],
-  "fact": "Haiti won its independence through a revolution of enslaved people, in 1804."
+  "fact": "Haiti won its independence through a revolution of enslaved people, in 1804.",
+  "near": [
+   "DO"
+  ]
  },
  {
   "id": "HN",
@@ -3020,7 +3939,12 @@
    "Roatán Island",
    "Pico Bonito National Park"
   ],
-  "fact": "The Maya city of Copán in Honduras has the longest known Maya inscription."
+  "fact": "The Maya city of Copán in Honduras has the longest known Maya inscription.",
+  "near": [
+   "GT",
+   "NI",
+   "SV"
+  ]
  },
  {
   "id": "JM",
@@ -3037,7 +3961,8 @@
    "Blue Mountains",
    "Bob Marley Museum"
   ],
-  "fact": "Jamaica was the first British Caribbean colony to become independent, in 1962."
+  "fact": "Jamaica was the first British Caribbean colony to become independent, in 1962.",
+  "near": []
  },
  {
   "id": "MX",
@@ -3058,7 +3983,12 @@
   "capitalAliases": [
    "Mexico"
   ],
-  "fact": "Mexico City is built on the bed of a lake and sinks a little every year."
+  "fact": "Mexico City is built on the bed of a lake and sinks a little every year.",
+  "near": [
+   "BZ",
+   "GT",
+   "US"
+  ]
  },
  {
   "id": "NI",
@@ -3075,7 +4005,11 @@
    "Colonial León",
    "Ometepe Island"
   ],
-  "fact": "Lake Nicaragua is home to sharks that swim up from the Caribbean."
+  "fact": "Lake Nicaragua is home to sharks that swim up from the Caribbean.",
+  "near": [
+   "CR",
+   "HN"
+  ]
  },
  {
   "id": "PA",
@@ -3095,7 +4029,11 @@
   "capitalAliases": [
    "Panama"
   ],
-  "fact": "In Panama you can watch the sun rise over the Pacific and set over the Atlantic."
+  "fact": "In Panama you can watch the sun rise over the Pacific and set over the Atlantic.",
+  "near": [
+   "CO",
+   "CR"
+  ]
  },
  {
   "id": "PY",
@@ -3111,7 +4049,12 @@
    "Jesuit Missions of La Santísima Trinidad",
    "Pantanal"
   ],
-  "fact": "Paraguay's flag has a different emblem on each side."
+  "fact": "Paraguay's flag has a different emblem on each side.",
+  "near": [
+   "AR",
+   "BO",
+   "BR"
+  ]
  },
  {
   "id": "PE",
@@ -3129,7 +4072,14 @@
    "Sacred Valley of the Incas",
    "Lake Titicaca"
   ],
-  "fact": "Potatoes were first farmed in Peru, which grows thousands of varieties."
+  "fact": "Potatoes were first farmed in Peru, which grows thousands of varieties.",
+  "near": [
+   "BO",
+   "BR",
+   "CL",
+   "CO",
+   "EC"
+  ]
  },
  {
   "id": "KN",
@@ -3148,7 +4098,8 @@
    "Brimstone Hill Fortress",
    "Mount Liamuiga"
   ],
-  "fact": "Saint Kitts and Nevis is the smallest country in the Americas."
+  "fact": "Saint Kitts and Nevis is the smallest country in the Americas.",
+  "near": []
  },
  {
   "id": "LC",
@@ -3167,7 +4118,8 @@
    "Sulphur Springs",
    "Pigeon Island"
   ],
-  "fact": "Saint Lucia is the only country named after a historical woman, Saint Lucy."
+  "fact": "Saint Lucia is the only country named after a historical woman, Saint Lucy.",
+  "near": []
  },
  {
   "id": "VC",
@@ -3187,7 +4139,8 @@
    "La Soufrière Volcano",
    "Bequia Island"
   ],
-  "fact": "Much of Pirates of the Caribbean was filmed in Saint Vincent and the Grenadines."
+  "fact": "Much of Pirates of the Caribbean was filmed in Saint Vincent and the Grenadines.",
+  "near": []
  },
  {
   "id": "SR",
@@ -3203,7 +4156,12 @@
    "Historic Paramaribo",
    "Central Suriname Nature Reserve"
   ],
-  "fact": "Forest covers about 93% of Suriname, more than any other country."
+  "fact": "Forest covers about 93% of Suriname, more than any other country.",
+  "near": [
+   "BR",
+   "FR",
+   "GY"
+  ]
  },
  {
   "id": "TT",
@@ -3221,7 +4179,8 @@
    "Pitch Lake",
    "Caroni Bird Sanctuary"
   ],
-  "fact": "The steelpan was invented in Trinidad and Tobago."
+  "fact": "The steelpan was invented in Trinidad and Tobago.",
+  "near": []
  },
  {
   "id": "US",
@@ -3250,7 +4209,11 @@
    "Washington DC",
    "DC"
   ],
-  "fact": "Alaska is both the westernmost and the easternmost state, because it crosses the 180th meridian."
+  "fact": "Alaska is both the westernmost and the easternmost state, because it crosses the 180th meridian.",
+  "near": [
+   "CA",
+   "MX"
+  ]
  },
  {
   "id": "UY",
@@ -3267,7 +4230,11 @@
    "Punta del Este",
    "Casapueblo"
   ],
-  "fact": "Uruguay hosted and won the first World Cup, in 1930."
+  "fact": "Uruguay hosted and won the first World Cup, in 1930.",
+  "near": [
+   "AR",
+   "BR"
+  ]
  },
  {
   "id": "VE",
@@ -3284,7 +4251,12 @@
    "Los Roques Archipelago",
    "Canaima National Park"
   ],
-  "fact": "Angel Falls in Venezuela is the tallest waterfall in the world."
+  "fact": "Angel Falls in Venezuela is the tallest waterfall in the world.",
+  "near": [
+   "BR",
+   "CO",
+   "GY"
+  ]
  },
  {
   "id": "AU",
@@ -3302,7 +4274,8 @@
    "Uluru (Ayers Rock)",
    "Great Ocean Road"
   ],
-  "fact": "Australia is wider than the Moon."
+  "fact": "Australia is wider than the Moon.",
+  "near": []
  },
  {
   "id": "FJ",
@@ -3319,7 +4292,8 @@
    "Bouma National Heritage Park",
    "Garden of the Sleeping Giant"
   ],
-  "fact": "Fiji has more than 330 islands, and about 110 are inhabited."
+  "fact": "Fiji has more than 330 islands, and about 110 are inhabited.",
+  "near": []
  },
  {
   "id": "KI",
@@ -3338,7 +4312,8 @@
   "capitalAliases": [
    "Tarawa"
   ],
-  "fact": "Kiribati is the only country in all four hemispheres."
+  "fact": "Kiribati is the only country in all four hemispheres.",
+  "near": []
  },
  {
   "id": "MH",
@@ -3356,7 +4331,8 @@
    "Bikini Atoll",
    "Majuro Atoll"
   ],
-  "fact": "The Marshall Islands made navigation charts out of sticks and shells."
+  "fact": "The Marshall Islands made navigation charts out of sticks and shells.",
+  "near": []
  },
  {
   "id": "FM",
@@ -3375,7 +4351,8 @@
    "Nan Madol Ruins",
    "Chuuk Lagoon Shipwrecks"
   ],
-  "fact": "Nan Madol in Micronesia is a ruined city built on a coral reef."
+  "fact": "Nan Madol in Micronesia is a ruined city built on a coral reef.",
+  "near": []
  },
  {
   "id": "NR",
@@ -3394,7 +4371,8 @@
   "capitalAliases": [
    "Yaren District"
   ],
-  "fact": "Nauru is the smallest island country and has no official capital city."
+  "fact": "Nauru is the smallest island country and has no official capital city.",
+  "near": []
  },
  {
   "id": "NZ",
@@ -3412,7 +4390,8 @@
    "Waitomo Glowworm Caves",
    "Franz Josef Glacier"
   ],
-  "fact": "In 1893 New Zealand became the first country where women could vote."
+  "fact": "In 1893 New Zealand became the first country where women could vote.",
+  "near": []
  },
  {
   "id": "PW",
@@ -3429,7 +4408,8 @@
    "Blue Corner Dive Site",
    "Rock Islands"
   ],
-  "fact": "Palau created the world's first shark sanctuary."
+  "fact": "Palau created the world's first shark sanctuary.",
+  "near": []
  },
  {
   "id": "PG",
@@ -3448,7 +4428,10 @@
    "Tufi Fjords",
    "Sepik River"
   ],
-  "fact": "More than 800 languages are spoken in Papua New Guinea."
+  "fact": "More than 800 languages are spoken in Papua New Guinea.",
+  "near": [
+   "ID"
+  ]
  },
  {
   "id": "WS",
@@ -3466,7 +4449,8 @@
    "To Sua Ocean Trench",
    "Papapapaitai Falls"
   ],
-  "fact": "Samoa skipped December 30, 2011, when it moved across the date line."
+  "fact": "Samoa skipped December 30, 2011, when it moved across the date line.",
+  "near": []
  },
  {
   "id": "SB",
@@ -3485,7 +4469,8 @@
    "Skull Island",
    "Florida Islands"
   ],
-  "fact": "Some children in the Solomon Islands are born with dark skin and blond hair."
+  "fact": "Some children in the Solomon Islands are born with dark skin and blond hair.",
+  "near": []
  },
  {
   "id": "TO",
@@ -3504,7 +4489,8 @@
   "capitalAliases": [
    "Nukualofa"
   ],
-  "fact": "Tonga is the only Pacific island nation that was never formally colonized."
+  "fact": "Tonga is the only Pacific island nation that was never formally colonized.",
+  "near": []
  },
  {
   "id": "TV",
@@ -3520,7 +4506,8 @@
    "Funafuti Conservation Area",
    "Nanumea Atoll"
   ],
-  "fact": "Tuvalu earns part of its income from its web address, .tv."
+  "fact": "Tuvalu earns part of its income from its web address, .tv.",
+  "near": []
  },
  {
   "id": "VU",
@@ -3537,6 +4524,7 @@
    "Blue Hole",
    "Millennium Cave"
   ],
-  "fact": "The commercial bungee jump was inspired by land diving in Vanuatu."
+  "fact": "The commercial bungee jump was inspired by land diving in Vanuatu.",
+  "near": []
  }
 ]

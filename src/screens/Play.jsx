@@ -7,7 +7,11 @@ import PopulationQuiz from '../modes/PopulationQuiz.jsx'
 import IdentifyCountry from '../modes/IdentifyCountry.jsx'
 import LandmarkQuiz from '../modes/LandmarkQuiz.jsx'
 import TriviaQuiz from '../modes/TriviaQuiz.jsx'
-import { modeById } from '../game/modes.js'
+import BordersQuiz from '../modes/BordersQuiz.jsx'
+import TerritoryQuiz from '../modes/TerritoryQuiz.jsx'
+import { gameName, levelName } from '../game/modes.js'
+import { sidesOf, turnOf } from '../game/match.js'
+import { countryMeant } from '../game/questions.js'
 import { RUSH_MS, totalOf } from '../game/round.js'
 import { useRound } from '../game/useRound.js'
 import { GOAL } from '../lib/review.js'
@@ -15,16 +19,19 @@ import { calmMotion, setSettings, useSettings } from '../lib/settings.js'
 import { Pips } from '../parts/bits.jsx'
 import { Close, Cross, Heart, SoundOff, SoundOn, Tick } from '../parts/Icons.jsx'
 import Results from './Results.jsx'
+import MatchResults from './MatchResults.jsx'
 
-const STAGES = { map: MapQuiz, find: FindQuiz, capital: CapitalQuiz, flag: FlagQuiz, population: PopulationQuiz, identify: IdentifyCountry, landmark: LandmarkQuiz, trivia: TriviaQuiz }
+const STAGES = { map: MapQuiz, find: FindQuiz, capital: CapitalQuiz, flag: FlagQuiz, population: PopulationQuiz, identify: IdentifyCountry, landmark: LandmarkQuiz, trivia: TriviaQuiz, borders: BordersQuiz, territory: TerritoryQuiz }
+/** Map questions keep one map on screen, so the camera can travel from place to place. */
+const stageKey = (q, n) => (['map', 'find', 'borders'].includes(q.mode) || q.kind === 'map' ? q.mode : n)
 
-export default function Play({ first, data, model, onExit, onAgain, onReview }) {
+export default function Play({ first, data, model, onExit, onAgain, onReview, onSetup }) {
   const { round: r, submit, advance, finish, clock, notes, live } = useRound(data, first)
   const { sound, autoNext } = useSettings()
   const [ready, setReady] = useState(-1)
   const onReady = useCallback(() => setReady(live.current.n), [live])
   const history = useMemo(() => {     // countries already answered in this round, for the map
-    if (r.review || r.mode !== 'find') return []
+    if (r.review || r.match || r.mode !== 'find') return []
     const missed = new Set(r.missed.map(m => m.country)), upTo = r.phase === 'ask' ? r.marks.length : r.marks.length - 1
     return r.asked.slice(0, Math.max(0, upTo)).map(id => ({ id, right: !missed.has(id) }))
   }, [r.marks.length, r.phase, r.mode]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -46,7 +53,8 @@ export default function Play({ first, data, model, onExit, onAgain, onReview }) 
   const [held, setHeld] = useState(false)
   useEffect(() => setHeld(false), [r.n])
   const rush = r.format === 'rush' && !r.review
-  const delay = !told || held ? 0 : rush ? (r.right ? 650 : 1500) : r.right && autoNext && !r.review ? (q.mode === 'trivia' || q.fact.length > 90 ? 3600 : 2600) : 0
+  const pass = r.match?.kind === 'pass'     // the device changes hands, so nothing moves on by itself
+  const delay = !told || held || pass ? 0 : rush ? (r.right ? 650 : 1500) : r.right && autoNext && !r.review ? (q.mode === 'trivia' || q.fact.length > 90 ? 3600 : 2600) : 0
   useEffect(() => { if (!delay) return; const t = setTimeout(advance, delay); return () => clearTimeout(t) }, [delay, r.n, advance])
 
   useEffect(() => {
@@ -60,6 +68,7 @@ export default function Play({ first, data, model, onExit, onAgain, onReview }) 
     window.addEventListener('keydown', key); return () => window.removeEventListener('keydown', key)
   }, [told, over, q, advance, submit, onExit])
 
+  if (over && r.match) return <MatchResults round={r} onAgain={onAgain} onSetup={onSetup} onExit={onExit} />
   if (over) return <Results round={r} data={data} model={model} notes={notes} onAgain={onAgain} onExit={onExit} onReview={onReview} />
 
   const Stage = STAGES[q.mode], total = totalOf(r)
@@ -68,17 +77,17 @@ export default function Play({ first, data, model, onExit, onAgain, onReview }) 
       <header className="play-top">
         <button type="button" className="icon-btn" onClick={onExit} aria-label={r.review ? 'Stop reviewing' : 'Leave the game'}><Close /></button>
         <div className="play-mid">
-          <h1>{r.review ? 'Review' : modeById[r.mode].name}</h1>
+          <h1>{r.review ? 'Review' : gameName(r.match ? q.mode : r.mode)}{(r.difficulty === 'rising' && q.level) && <span className={`level lv-${q.level}`} key={q.level}>{levelName(q.level)}</span>}</h1>
           <Pips marks={r.marks} total={total} at={r.n} />
         </div>
-        <Score r={r} live={live} />
+        {pass ? <Sides r={r} told={told} /> : <Score r={r} live={live} />}
         <button type="button" className="icon-btn" onClick={() => setSettings({ sound: !sound })} aria-label={sound ? 'Turn sound off' : 'Turn sound on'} aria-pressed={sound}>{sound ? <SoundOn /> : <SoundOff />}</button>
       </header>
-      <main className="play-stage" key={q.mode === 'map' || q.mode === 'find' ? q.mode : r.n}>
-        <Stage q={q} n={r.n} told={told} given={r.given} right={r.right} data={data} model={model} difficulty={r.review ? 'easy' : r.difficulty} history={history} onAnswer={submit} onReady={onReady} />
+      <main className="play-stage" key={stageKey(q, r.n)}>
+        <Stage q={q} n={r.n} told={told} given={r.given} right={r.right} data={data} model={model} difficulty={r.review ? 'easy' : q.level || r.difficulty} history={history} onAnswer={submit} onReady={onReady} />
       </main>
       <section className="play-side">
-        {q.typed ? <TypeBox key={r.n} q={q} told={told} right={r.right} given={r.given} onAnswer={submit} /> : q.options && q.mode !== 'population' ? <Options q={q} told={told} given={r.given} onAnswer={submit} n={r.n} /> : null}
+        {q.typed ? <TypeBox key={r.n} q={q} data={data} told={told} right={r.right} given={r.given} onAnswer={submit} /> : q.options && q.mode !== 'population' ? <Options q={q} told={told} given={r.given} onAnswer={submit} n={r.n} /> : null}
         <Foot r={r} data={data} told={told} delay={delay} onNext={advance} onHold={() => setHeld(true)} onFinish={finish} review={notes.review} />
       </section>
     </div>
@@ -89,6 +98,11 @@ function Score({ r, live }) {
   if (r.lives !== null && !r.review) return <div className="score" aria-label={`${r.lives} lives left, ${r.correct} right`}><span className="hearts">{[0, 1, 2].map(i => <Heart key={i} on={i < r.lives} />)}</span><b>{r.correct}</b></div>
   if (r.left !== null && !r.review) return <div className="score"><Clock live={live} /><b>{r.correct}</b></div>
   return <div className="score" aria-label={`${r.correct} right out of ${r.marks.length}`}><b>{r.correct}</b><small>right</small></div>
+}
+/** Two players on one device: whose turn it is, and the score. */
+function Sides({ r, told }) {
+  const on = told ? (r.marks.length - 1) % 2 : turnOf(r)
+  return <div className="sides" role="status" aria-label={`${r.match.names[on]}’s turn`}>{sidesOf(r).map((s, i) => <span key={i} className={`p${i + 1}${i === on ? ' on' : ''}`}><em>{s.name}</em><b>{s.score}</b></span>)}</div>
 }
 function Clock({ live }) {
   const text = useRef(null), ring = useRef(null)
@@ -111,12 +125,12 @@ function Options({ q, told, given, onAnswer, n }) {
   )
 }
 
-function TypeBox({ q, told, right, given, onAnswer }) {
+function TypeBox({ q, data, told, right, given, onAnswer }) {
   const [value, setValue] = useState(''), box = useRef(null)
   const fine = useMemo(() => typeof matchMedia !== 'function' || matchMedia('(pointer: fine)').matches, [])
   useEffect(() => { if (fine || document.body.dataset.typed) box.current?.focus({ preventScroll: true }) }, [fine])
   const go = e => { e.preventDefault(); if (value.trim() && onAnswer(value)) { document.body.dataset.typed = '1'; if (!fine) box.current?.blur() } }
-  if (told) return <div className={`typed ${right ? 'is-correct' : 'is-wrong'}`}>{!right && given && <s>{given}</s>}<b>{q.answer}</b></div>
+  if (told) return <div className={`typed ${right ? 'is-correct' : 'is-wrong'}`}>{!right && given && <s>{given}</s>}<b>{right && q.any ? countryMeant(q, given, data)?.name || q.answer : q.answer}</b></div>
   return (
     <form className="type" onSubmit={go}>
       <label className="sr" htmlFor="answer">Your answer</label>
@@ -129,20 +143,20 @@ function TypeBox({ q, told, right, given, onAnswer }) {
 
 const PRAISE = ['Right.', 'Yes.', 'Correct.', 'That’s it.', 'Exactly.']
 function Foot({ r, data, told, delay, onNext, onHold, onFinish, review }) {
-  const q = r.q, last = totalOf(r) !== null && r.marks.length >= totalOf(r) || r.lives === 0
+  const q = r.q, pass = r.match?.kind === 'pass', last = totalOf(r) !== null && r.marks.length >= totalOf(r) || r.lives === 0
   const next = useRef(null)
   useLayoutEffect(() => { if (told && matchMedia('(pointer: fine)').matches) next.current?.focus({ preventScroll: true }) }, [told])
   const line = !told ? null
     : r.review ? (r.right ? (review?.ok >= GOAL ? 'Learned. It leaves the list.' : 'Right. Once more another time and it is yours.') : `It was ${q.c}.`)
-      : r.right ? (r.streak >= 3 ? `${r.streak} in a row` : PRAISE[r.n % PRAISE.length]) : r.given === null ? `It is ${q.c}.` : q.mode === 'find' ? `That was ${data.byId.get(r.given)?.name}.` : `It was ${q.c}.`
+      : r.right ? (r.streak >= 3 && !pass ? `${r.streak} in a row` : PRAISE[r.n % PRAISE.length]) : r.given === null ? `It is ${q.c}.` : q.mode === 'find' ? `That was ${data.byId.get(r.given)?.name}.` : `It was ${q.c}.`
   return (
     <div className={`foot${told ? (r.right ? ' is-correct' : ' is-wrong') : ''}`}>
       <div className="foot-text" role="status" aria-live="polite" onClick={told && delay ? onHold : undefined}>
-        {told ? <><strong className={r.right && r.streak >= 3 ? 'is-hot' : ''}>{line}</strong>{q.fact && <p>{q.fact}</p>}</>
+        {told ? <><strong className={r.right && r.streak >= 3 && !pass ? 'is-hot' : ''}>{line}</strong>{q.fact && <p>{q.fact}</p>}</>
           : r.format === 'endless' && !r.review && r.marks.length > 0 ? <button type="button" className="btn btn-quiet" onClick={onFinish}>Finish here</button>
             : q.mode === 'find' ? <p className="dim">Pinch or scroll to zoom. Only a clear tap counts.</p> : null}
       </div>
-      {told && <button type="button" ref={next} className="btn btn-main btn-next" onClick={onNext}>{last ? 'Finish' : 'Next'}{delay > 0 && !calmMotion() && <i style={{ animationDuration: `${delay}ms` }} />}</button>}
+      {told && <button type="button" ref={next} className="btn btn-main btn-next" onClick={onNext}>{last ? 'Finish' : pass ? `${r.match.names[turnOf(r)]}’s turn` : 'Next'}{delay > 0 && !calmMotion() && <i style={{ animationDuration: `${delay}ms` }} />}</button>}
     </div>
   )
 }

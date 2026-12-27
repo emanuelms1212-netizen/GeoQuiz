@@ -11,7 +11,7 @@ export default function Atlas({ data, model, onExit }) {
   const [id, setId] = useState(null), [atlas] = useState(getAtlas), [move, setMove] = useState(0)
   const states = useMemo(() => ({ ...Object.fromEntries(data.countries.map(c => [c.id, ['unknown', 'known1', 'known2', 'known3'][knowledge(atlas[c.id])]])), ...(id ? { [id]: 'selected' } : {}) }), [id, atlas, data])
   const c = id && data.byId.get(id), labels = useMemo(() => (c ? [{ id, text: c.name, tone: 'selected' }] : []), [c, id])
-  const near = c ? model.byId.get(id).near : []
+  const near = [...(c?.near || [])].sort((a, b) => data.byId.get(a).name.localeCompare(data.byId.get(b).name))
   const go = to => { setId(to); setMove(m => m + 1) }
   return (
     <div className="play atlas">
