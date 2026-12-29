@@ -5,15 +5,13 @@ import { totalOf } from '../game/round.js'
 import { bestKey, getAtlas, getBest, getStreak, knowledge } from '../lib/progress.js'
 import { PLACE_MODES, TERRITORIES, TERRITORY_IDS, territoriesIn } from '../game/territories.js'
 import { FORMATS, setSettings, useSettings } from '../lib/settings.js'
-import { Segmented } from '../parts/bits.jsx'
+import { More, Segmented } from '../parts/bits.jsx'
 import Vignette from '../parts/Vignette.jsx'
 
 const LEVEL_NOTE = { easy: 'Well-known countries, four choices.', medium: 'All 197 countries, trickier choices.', hard: 'Lesser-known countries, choices from the same region.', extreme: 'You type the answer. Find It and Population get tougher picks.', rising: 'Starts easy and climbs to Extreme as you go.' }
 const FORMAT_NOTE = { ten: 'Ten questions.', lives: 'Three misses and it’s over.', rush: 'As many as you can in a minute.', endless: 'Keep going until you stop.' }
 
-const PLACES = [{ id: 'countries', name: 'Countries' }, { id: 'both', name: 'Both' }, { id: 'only', name: 'Territories' }]
-const TERR = [{ id: 'all', name: `All ${TERRITORIES.length}` }, { id: 'un', name: `UN list (${territoriesIn('un').length})` }]
-const PLACE_NOTE = { countries: 'The 197 countries.', both: 'Countries, with territories like Greenland mixed in.', only: 'Only territories, such as Greenland and Guam.' }
+const PLACES = [{ id: 'countries', name: 'Off' }, { id: 'both', name: 'Mixed in' }, { id: 'only', name: 'Only these' }]
 const NONE = new Set()
 
 export function KnownMap({ data, model, children }) {
@@ -43,9 +41,12 @@ export default function Home({ data, model, saved, onPlay, onVersus, onResume, o
       <section className="setup">
         <div><Segmented label="Difficulty" options={LEVELS} value={difficulty} onChange={difficulty => setSettings({ difficulty })} /><p>{LEVEL_NOTE[difficulty]}</p></div>
         <div><Segmented label="Round" options={FORMATS.map(f => ({ id: f.id, name: f.name }))} value={format} onChange={format => setSettings({ format })} /><p>{FORMAT_NOTE[format]}</p></div>
-        <div><Segmented label="Places" options={PLACES} value={places} onChange={places => setSettings({ places })} /><p>{PLACE_NOTE[places]} For Map Quiz, Find It, Capitals, Flags and Identify.</p></div>
-        <div><Segmented label="Which territories" options={TERR} value={terr} onChange={terr => setSettings({ terr })} /><p>{terr === 'un' ? 'Territories means the UN’s non-self-governing list.' : 'Territories means that list plus Greenland, Puerto Rico and others.'}</p></div>
       </section>
+      <More title="Territories" value={PLACES.find(p => p.id === places).name}>
+        <p>Greenland, Guam and French Guiana are not countries, so most games leave them out. You can add them to Map Quiz, Find It, Capitals, Flags and Identify.</p>
+        <Segmented label="Territories" options={PLACES} value={places} onChange={places => setSettings({ places })} />
+        <label><input type="checkbox" checked={terr === 'un'} onChange={e => setSettings({ terr: e.target.checked ? 'un' : 'all' })} /><span>Only the {territoriesIn('un').length} on the UN’s list of non-self-governing territories<small>Otherwise you get all {TERRITORIES.length}. This also goes for the Territories game.</small></span></label>
+      </More>
       <button type="button" className="friend" onClick={onVersus}><i aria-hidden="true"><u /><u /></i><span><b>Play a friend</b><small>Take turns on one device, or send a challenge link.</small></span></button>
       <section className="games" aria-label="Games">
         {MODES.map(m => {

@@ -10,7 +10,7 @@ export default function TerritoryQuiz(props) {
   const where = told && q.shape && <Locator model={model} id={q.shape} />
   if (q.kind === 'flag') return (
     <div className="stage-card st-flag">
-      <p className="ask">Which territory’s flag is this?</p>
+      <p className="ask">Whose flag is this?</p>
       <div className="flag-hold"><Flag id={q.place} size="xl" alt={told ? `Flag of ${q.answer}` : 'The flag to identify'} />{where}</div>
     </div>
   )
@@ -31,7 +31,7 @@ function OnMap({ q, told, right, model, data, n }) {
   const focus = useMemo(() => ({ key: n, country: q.shape, ms: 900 }), [n, q.shape])
   return (
     <WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} labels={labels} focus={focus} describe="World map with one territory highlighted. Arrow keys move, plus and minus zoom.">
-      <div className="plate" key={n}><small>Which territory is this?</small></div>
+      <div className="plate" key={n}><small>Which place is this?</small></div>
       {model.lens[q.shape] && <Lens key={q.shape} model={model} id={q.shape} tone={told && right ? 'correct' : 'target'} />}
     </WorldMap>
   )

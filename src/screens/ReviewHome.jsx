@@ -2,7 +2,7 @@ import * as Review from '../lib/review.js'
 import { MODES, modeById } from '../game/modes.js'
 import { flagIn } from '../game/questions.js'
 import { setSettings, useSettings } from '../lib/settings.js'
-import { Segmented } from '../parts/bits.jsx'
+import { More, Segmented } from '../parts/bits.jsx'
 import Flag from '../parts/Flag.jsx'
 import { TERRITORY_IDS } from '../game/territories.js'
 
@@ -27,17 +27,17 @@ export default function ReviewHome({ only, onAll, onStart, onHome }) {
       </header>
       {spaced ? list.length > 0 && <div className="tally"><div><b>{all.length}</b><span>Due now</span></div><div><b>{later.length}</b><span>Coming up</span></div><div><b>{known}</b><span>Known well</span></div></div> : (learned > 0 || all.length > 0) && <div className="tally"><div><b>{all.length}</b><span>Waiting</span></div><div><b>{all.filter(m => m.ok).length}</b><span>Halfway there</span></div><div><b>{learned}</b><span>Learned</span></div></div>}
       {only && <button type="button" className="btn btn-quiet" onClick={onAll}>Show the whole list</button>}
-      <section className="rv-how" aria-label="How to review">
-        <Segmented label="How to review" options={[{ id: 'classic', name: 'Classic' }, { id: 'spaced', name: 'Spaced' }]} value={style} onChange={reviewStyle => setSettings({ reviewStyle })} />
-        <p className="dim">{spaced ? 'Spaced repetition: a day, then three, then longer and longer. The gaps adapt to how often and how quickly you get each one right.' : 'Right twice and a question is learned.'}</p>
-        <label><input type="checkbox" checked={recall} onChange={e => setSettings({ recall: e.target.checked })} /><span>Answer from memory<small>Active recall: no choices to pick from. You type the answer, or think of it and then check.</small></span></label>
-      </section>
       {(topics.length > 1 || all.length > Review.SESSION) && (
         <section className="rv-pick">
           {topics.length > 1 && <div><h2>Games</h2><div className="chips">{[null, ...topics].map(t => { const on = t ? at.includes(t.id) : !at.length; return <button type="button" key={t?.id || 'all'} className={on ? 'on' : ''} aria-pressed={on} onClick={() => toggle(t?.id || null)}>{t ? t.name : 'All games'}{t && <small>{all.filter(m => m.mode === t.id).length}</small>}</button> })}</div></div>}
           {all.length > Review.SESSION && <div><h2>How many</h2><Segmented label="How many questions" options={Review.SIZES.map(n => ({ id: n, name: n === 'all' ? 'All' : String(n) }))} value={size} onChange={reviewSize => setSettings({ reviewSize })} /></div>}
         </section>
       )}
+      <More title="How Review works" value={`${spaced ? 'Spaced' : 'Classic'}${recall ? ', from memory' : ''}`}>
+        <Segmented label="How Review works" options={[{ id: 'classic', name: 'Classic' }, { id: 'spaced', name: 'Spaced' }]} value={style} onChange={reviewStyle => setSettings({ reviewStyle })} />
+        <p>{spaced ? 'For remembering things for good. A question you get right comes back the next day, then after three days, then later and later. Ones you find hard come back sooner.' : 'Get a question right twice and it is done.'}</p>
+        <label><input type="checkbox" checked={recall} onChange={e => setSettings({ recall: e.target.checked })} /><span>Answer from memory<small>Hides the choices, so you have to come up with the answer yourself.</small></span></label>
+      </More>
       <div className="rv-list">
         {shown.slice(0, 60).map(m => (
           <details key={m.k}>

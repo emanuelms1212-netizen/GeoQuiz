@@ -13,6 +13,10 @@ export function Segmented({ label, options, value, onChange }) {
     </div>
   )
 }
+/** Something most people can leave alone: one quiet line that says how it is set, and opens to explain itself. */
+export function More({ title, value, children }) {
+  return <details className="more"><summary><span>{title}</span><b>{value}</b><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M5 7.500l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></summary><div>{children}</div></details>
+}
 export function Stamp({ stamp, earned, fresh }) {
   return <div className={`stamp${earned ? '' : ' is-blank'}${fresh ? ' is-fresh' : ''}`}><span className="stamp-ink" aria-hidden="true"><b>{stamp.mark}</b></span><strong>{stamp.name}</strong><small>{stamp.text}</small></div>
 }

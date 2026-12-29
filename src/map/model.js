@@ -7,6 +7,7 @@
  */
 import { feature, mesh } from 'topojson-client'
 
+const NONE = new Set()
 export const PIN_FADE = 26        // a pin disappears once its country is this many pixels across
 // screen pixels: dot = squarely on a pin, pin = near one, near = close to a coast, roomy = big enough to hit without doubt
 const TOUCH = { dot: 11, pin: 24, near: 17, roomy: 60 }
@@ -20,23 +21,27 @@ const spanOf = b => Math.max(b[2] - b[0], b[3] - b[1])
 const join = (a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]
 
 export function buildModel(data) {
-  const shapes = feature(data.topo, data.topo.objects.land).features.map(f => {
+  const shapeOf = f => {
     const polys = f.geometry.coordinates.map(rings => { const r = rings.map(flat); return { rings: r, box: boxOf(r[0]) } })
     const p = f.properties, playable = !p.name     // only what is not a country brings a name along
     const box = polys.map(q => q.box).reduce(join)
     // a territory is "at" its largest island; countries bring their own spot along
     const main = p.at ? null : polys.reduce((a, q) => (areaOf(q.rings[0]) > areaOf(a.rings[0]) ? q : a)).box
     return {
-      id: f.id, playable, name: p.name, of: p.of, polys, box, km2: p.km2 || 0,
+      id: f.id, playable, name: p.name, of: p.of, part: p.part || null, polys, box, km2: p.km2 || 0,
       at: p.at || [(main[0] + main[2]) / 2, (main[1] + main[3]) / 2],
       frame: p.frame || main, pins: p.pins || null, 
       span: spanOf(p.frame || main),
     }
-  })
+  }
+  const shapes = feature(data.topo, data.topo.objects.land).features.map(shapeOf)
+  // Regions such as French Guiana: land of their country that can also stand on its own. Its own copy of that land remembers which is which.
+  const parts = feature(data.topo, data.topo.objects.parts).features.map(shapeOf)
+  for (const part of parts) for (const q of part.polys) for (const p of shapes.find(s => s.id === part.part).polys) if (p.box.every((v, i) => Math.abs(v - q.box[i]) < 1e-6)) p.part = part.id
   const borders = mesh(data.topo, data.topo.objects.land, (a, b) => a !== b).coordinates.map(l => { const r = flat(l); return { rings: [r], box: boxOf(r) } })
   return {
     width: data.width, height: data.height, grid: data.grid, seas: data.seas, lens: data.lens,
-    shapes, borders, byId: new Map(shapes.map(s => [s.id, s])), pinned: shapes.filter(s => s.playable && s.pins), outposts: shapes.filter(s => !s.playable && s.pins),
+    shapes, parts, borders, byId: new Map([...shapes, ...parts].map(s => [s.id, s])), pinned: shapes.filter(s => s.playable && s.pins), outposts: [...shapes, ...parts].filter(s => !s.playable && s.pins),
   }
 }
 
@@ -60,9 +65,10 @@ function ringDist(r, x, y, best) {
   return best
 }
 
-/** The shape whose land is under a plane point, or null for open sea. */
-export function shapeAt(model, x, y) {
-  let hit = null
+/** The shape whose land is under a plane point, or null for open sea. also: see resolveTap. */
+export function shapeAt(model, x, y, also = NONE) {
+  let hit = also.size ? model.parts.find(s => also.has(s.id) && boxDist(s.box, x, y) === 0 && s.polys.some(p => inPoly(p, x, y))) || null : null
+  if (hit) return hit
   for (const s of model.shapes) {
     if (boxDist(s.box, x, y) > 0) continue
     for (const p of s.polys) if (boxDist(p.box, x, y) === 0 && inPoly(p, x, y) && (!hit || s.km2 < hit.km2)) { hit = s; break }
@@ -71,11 +77,11 @@ export function shapeAt(model, x, y) {
 }
 
 /** How far (plane units) a point is from a shape's land; 0 inside, Infinity beyond `max`. */
-export function distanceTo(shape, x, y, max) {
+export function distanceTo(shape, x, y, max, also = NONE) {
   let best = max
   if (boxDist(shape.box, x, y) > max) return Infinity
   for (const p of shape.polys) {
-    if (boxDist(p.box, x, y) > best) continue
+    if (boxDist(p.box, x, y) > best || also.has(p.part)) continue
     if (inPoly(p, x, y)) return 0
     best = ringDist(p.rings[0], x, y, best)
   }
@@ -89,10 +95,9 @@ export function distanceTo(shape, x, y, max) {
  *   { type: 'land', shape }     a territory, when those are not being asked about
  *   { type: 'sea' }             nothing nearby
  */
-const NONE = new Set()
 /** also: ids of the territories that count as answers this time. */
 export function resolveTap(model, x, y, s, { touch = true, canZoom = true, also = NONE } = {}) {
-  const R = touch ? TOUCH : MOUSE, under = shapeAt(model, x, y)
+  const R = touch ? TOUCH : MOUSE, under = shapeAt(model, x, y, also)
   const pick = c => ({ type: 'pick', id: c.id }), unsure = c => (canZoom ? { type: 'closer' } : pick(c))
 
   // tiny countries, measured to their pins while those are showing
@@ -112,9 +117,9 @@ export function resolveTap(model, x, y, s, { touch = true, canZoom = true, also 
 
   if (under && !counts(under)) return { type: 'land', shape: under }
   if (under && Math.min(under.frame[2] - under.frame[0], under.frame[3] - under.frame[1]) * s >= R.roomy) return pick(under)
-  for (const c of model.shapes) {
+  for (const c of also.size ? [...model.shapes, ...model.parts] : model.shapes) {
     if (!counts(c) || c === under) continue
-    const d = distanceTo(c, x, y, R.near / s) * s
+    const d = distanceTo(c, x, y, R.near / s, also) * s
     if (d === Infinity) continue
     const same = near.find(n => n.c === c); if (same) same.d = Math.min(same.d, d); else near.push({ c, d })
   }
@@ -145,7 +150,7 @@ export function viewFor(model, box, w, h, { pad = 0.62, max = 26 } = {}) {
 }
 /** How far to look around a territory before there is land anyone would recognize (plane units). */
 export function roomFor(model, c) {
-  return (c.room ||= Math.max(7, Math.min(90, 4 + 1.1 * Math.min(...model.shapes.filter(s => s.playable && s.span > 8).map(s => distanceTo(s, ...c.at, 90)).map(d => (d === Infinity ? 90 : d))))))
+  return (c.room ||= Math.max(7, Math.min(90, 4 + 1.1 * Math.min(...model.shapes.filter(s => s.playable && s.span > 8 && s.id !== c.part).map(s => distanceTo(s, ...c.at, 90)).map(d => (d === Infinity ? 90 : d))))))
 }
 /** Framing for a country: close enough to read its outline, wide enough to see its neighbors. */
 export function viewForCountry(model, id, w, h) {

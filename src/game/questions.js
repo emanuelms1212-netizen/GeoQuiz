@@ -170,7 +170,8 @@ function capitalNames(t, data) {
 
 /** Is `given` (an option, a country id on the map, or typed text) right? */
 export function isRight(q, given, data) {
-  if (!q.typed) return given === q.answer
+  // French Guiana is France, so tapping it finds France even while it can also be asked about by itself
+  if (!q.typed) return given === q.answer || (q.mode === 'find' && !!given && territoryById.get(given)?.part === q.answer)
   const isCapital = q.mode === 'capital' || q.kind === 'capital' || (q.mode === 'trivia' && /capital/i.test(q.q))
   const from = q.mode === 'territory' || q.territory ? [...data.countries, ...TERRITORIES.filter(t => t.id !== (q.place || q.country))] : data.countries, word = c => (isCapital ? c.capital : c.name)
   const others = from.filter(c => word(c) && word(c) !== q.answer && !q.accept.includes(word(c))).map(word)

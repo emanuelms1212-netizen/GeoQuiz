@@ -6,7 +6,7 @@ function shapes(model, box, lit) {
   const key = box.join() + lit; if (cache.has(key)) return cache.get(key)
   if (cache.size > 12) cache.delete(cache.keys().next().value)
   const out = [], tol = (box[2] - box[0]) / 260
-  for (const s of model.shapes) for (const p of s.polys) {
+  for (const s of [...model.shapes, ...model.parts.filter(s => s.id === lit)]) for (const p of s.polys) {
     const b = p.box; if (b[2] < box[0] || b[0] > box[2] || b[3] < box[1] || b[1] > box[3] || (b[2] - b[0] < tol * 3 && s.id !== lit)) continue
     const r = p.rings[0]; let d = '', lx = 1e9, ly = 1e9
     for (let i = 0; i < r.length; i += 2) if (Math.abs(r[i] - lx) + Math.abs(r[i + 1] - ly) > tol) { lx = r[i]; ly = r[i + 1]; d += `${d ? 'L' : 'M'}${lx.toFixed(1)} ${ly.toFixed(1)}` }

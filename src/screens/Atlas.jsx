@@ -26,7 +26,7 @@ export default function Atlas({ data, model, onExit }) {
       <section className="play-side atlas-card" aria-live="polite">
         {!c ? <p className="dim">Tap a country{mapTerr && ' or territory'} to read about it.</p> : (
           <>
-            <div className="ac-head">{id !== 'EH' && <Flag id={id} size="sm" />}<div><h2>{c.name}</h2><p>{t ? <>{t.capital && `Capital: ${t.capital}. `}{t.un ? 'On the UN list of non-self-governing territories.' : 'Territory.'}</> : <>Capital: {c.capital}. {formatPop(c.population)} people.</>}</p></div></div>
+            <div className="ac-head">{id !== 'EH' && <Flag id={id} size="sm" />}<div><h2>{c.name}</h2><p>{t ? <>{t.capital && `Capital: ${t.capital}. `}{t.un ? 'On the UN list of non-self-governing territories.' : t.part ? `Part of ${data.byId.get(t.part).name}.` : 'Territory.'}</> : <>Capital: {c.capital}. {formatPop(c.population)} people.</>}</p></div></div>
             <p>{c.fact}</p>
             {!t && <p className="dim">{near.length ? <>Borders {near.map((i, k) => <span key={i}>{k > 0 && ', '}<button type="button" className="link" onClick={() => go(i)}>{data.byId.get(i).name}</button></span>)}.</> : 'No land borders.'}</p>}
             <p className="dim">{atlas[id]?.length ? `Right in ${atlas[id].map(m => modeById[m]?.name).filter(Boolean).join(', ')}.` : 'Not right yet in any game.'}</p>

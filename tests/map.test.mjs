@@ -100,9 +100,14 @@ test('a territory question always shows recognizable land around it', () => {
     if (!['PF', 'PN'].includes(t.id)) assert.ok(seen.length, `${t.name} ${w}`); assert.ok(v.s < 16)
   }
 })
-test('all 34 territories are on the map, once, and small ones have a pin and an enlarged outline', () => {
-  assert.equal(TERRITORIES.length, 34)
-  for (const t of TERRITORIES) { const hit = model.shapes.filter(s => s.id === t.id); assert.equal(hit.length, 1, t.name); const [c] = hit; assert.equal(c.playable, false); assert.equal(c.name, t.name); assert.equal(shapeAt(model, ...c.at)?.id, t.id, t.name); if (c.km2 < 4200) assert.ok(c.pins && model.lens[t.id], t.name) }
+test('all 39 territories are on the map, once, and small ones have a pin and an enlarged outline', () => {
+  assert.equal(TERRITORIES.length, 39); const also = new Set(TERRITORIES.map(t => t.id))
+  for (const t of TERRITORIES) { const hit = [...model.shapes, ...model.parts].filter(s => s.id === t.id); assert.equal(hit.length, 1, t.name); const [c] = hit; assert.equal(c.playable, false); assert.equal(c.name, t.name); assert.equal(shapeAt(model, ...c.at, also)?.id, t.id, t.name); if (c.km2 < 4200) assert.ok(c.pins && model.lens[t.id], t.name) }
   assert.ok(model.byId.get('GL').km2 > 2e6)
 })
 test('the Easy hint never points the camera away from the answer', () => { assert.equal(hintBox(model, 'CK', 'Oceania'), null); assert.equal(hintBox(model, 'GU', 'Oceania'), 'Oceania'); for (const c of countries) assert.equal(hintBox(model, c.id, c.continent), c.continent, c.name) })
+test('French Guiana and the other overseas regions are France until territories are switched on', () => {
+  const regions = TERRITORIES.filter(t => t.part); assert.deepEqual(regions.map(t => t.id), ['GF', 'GP', 'MQ', 'RE', 'YT'])
+  for (const t of regions) { const c = model.byId.get(t.id), [x, y] = c.at; assert.equal(t.part, 'FR'); assert.equal(shapeAt(model, x, y).id, 'FR', t.name); assert.equal(resolveTap(model, x, y, 40).id, 'FR'); assert.equal(resolveTap(model, x, y, 40, { also: new Set([t.id]) }).id, t.id); assert.ok(model.byId.get('FR').polys.some(p => p.part === t.id), t.name) }
+  const [x, y] = model.byId.get('FR').at; assert.equal(resolveTap(model, x, y, 10, { also: new Set(regions.map(t => t.id)) }).id, 'FR')
+})

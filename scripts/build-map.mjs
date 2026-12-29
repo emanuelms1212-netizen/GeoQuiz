@@ -42,6 +42,9 @@ const DISPUTED = new Set(['Siachen Glacier', 'Bir Tawil', 'Southern Patagonian I
 const MOVE = [{ from: 'RU', at: [34.1, 45.3], to: 'UA' }]
 // The source files Tokelau's atolls under New Zealand: everything of it inside this box (west, south, east, north).
 const SPLIT = [{ from: 'NZ', box: [-173, -10, -171, -8], to: 'TK' }]
+// Regions of France overseas. France keeps them, and they also get a shape of their own, laid over France when territories are switched on.
+const PARTS = [{ of: 'FR', box: [-55, 2, -51, 6.2], id: 'GF' }, { of: 'FR', box: [-62, 15.7, -60.8, 16.7], id: 'GP' }, { of: 'FR', box: [-61.4, 14.3, -60.7, 15], id: 'MQ' },
+  { of: 'FR', box: [55, -21.6, 56, -20.7], id: 'RE' }, { of: 'FR', box: [44.9, -13.2, 45.5, -12.5], id: 'YT' }]
 // Where a scattered island nation is "at": its capital's island, not its largest reef.
 const HOME = { KI: [173.03, 1.35], FM: [158.21, 6.88], MH: [171.2, 7.1], TV: [179.2, -8.52], MV: [73.5, 4.18], SC: [55.46, -4.68], PW: [134.56, 7.45],
   PF: [-149.45, -17.65], SH: [-5.7, -15.96], CK: [-159.78, -21.23], MP: [145.75, 15.19] }
@@ -94,9 +97,14 @@ for (const f of source) {
     if (!polys.some(inBox)) throw new Error(`SPLIT ${m.from}→${m.to}: nothing there`)
     add(m.to, polys.filter(inBox), { name: t.name, of: countries.find(c => c.id === t.by).name }); polys = polys.filter(c => !inBox(c))
   }
+  for (const m of PARTS) if (m.of === id) {
+    const mine = polys.filter(c => { const [x, y] = c[0][0]; return x > m.box[0] && x < m.box[2] && y > m.box[1] && y < m.box[3] })
+    if (mine.length) add(m.id, mine, { name: TERRITORIES.find(t => t.id === m.id).name, of: p.ADMIN, part: m.of })
+  }
   if (id) add(id, polys)
   else add(terr.get(name)?.id || '~' + name, polys, { name: terr.get(name)?.name || name.replace(/ S\.A\.R\.?/, ''), of: DISPUTED.has(name) ? null : p.SOVEREIGNT.replace('United States of America', 'United States') })
 }
+for (const m of PARTS) if (!groups.has(m.id)) throw new Error(`PARTS ${m.id}: nothing there`)
 
 // ── 2. onto the plane ───────────────────────────────────────
 const ringArea = r => { let a = 0; for (let i = 0, j = r.length - 1; i < r.length; j = i++) a += (r[j][0] - r[i][0]) * (r[j][1] + r[i][1]); return Math.abs(a / 2) }
@@ -127,7 +135,7 @@ for (const [key, g] of groups) {
   let polys = g.polys.map(c => c.map(r => oneSide(r).map(project))).map(p => ({ p, a: ringArea(p[0]), b: bbox([p]) })).sort((a, b) => b.a - a.a)
   if (!tiny) polys = polys.filter((q, i) => i === 0 || q.a > MIN_ISLET * Math.min(1, Math.max(0.1, km2 / 3e6)))
   const props = {}
-  if (!known.has(key)) { props.name = g.name; if (g.of) props.of = g.of }
+  if (!known.has(key)) { props.name = g.name; if (g.of) props.of = g.of; if (g.part) props.part = g.part }
   if (placed.has(key)) {
     const home = HOME[key] && project(HOME[key])
     const first = home ? polys.reduce((m, q) => { const d = gap(q.b, [...home, ...home]); return !m || d < m.d - 1e-9 ? { q, d } : m }, null).q : polys[0]
@@ -155,9 +163,10 @@ for (const [key, g] of groups) {
 
 // ── 3. shared borders, simplified once ──────────────────────
 const careful = new Map(features.map(f => [f.id, f._care]))
-let topo = presimplify(topology({ land: { type: 'FeatureCollection', features } }), planarTriangleArea)
+const layer = part => ({ type: 'FeatureCollection', features: features.filter(f => !!f.properties.part === part) })
+let topo = presimplify(topology({ land: layer(false), parts: layer(true) }), planarTriangleArea)
 const care = topo.arcs.map(() => 1), closed = new Set()
-for (const g of topo.objects.land.geometries) for (const poly of g.arcs) for (const ring of poly) {
+for (const g of [...topo.objects.land.geometries, ...topo.objects.parts.geometries]) for (const poly of g.arcs) for (const ring of poly) {
   if (ring.length === 1) closed.add(ring[0] < 0 ? ~ring[0] : ring[0])
   for (const a of ring) { const i = a < 0 ? ~a : a; care[i] = Math.min(care[i], careful.get(g.id)) }
 }

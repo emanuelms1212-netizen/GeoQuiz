@@ -18,7 +18,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
   const ctx = canvas.getContext('2d', { alpha: false })
   const cache = new Map()      // detail level → [shape paths], [border paths]
   const paint = new Map()      // id → { from, to, t0 } color change in progress
-  const base = new Map(model.shapes.map(s => {
+  const base = new Map([...model.shapes, ...model.parts].map(s => {
     const c = LAND[continentOf(s.id)]
     return [s.id, c ? mix(c, hash(s.id) > 0.5 ? [255, 255, 255] : [12, 30, 42], 0.03 + 0.11 * Math.abs(hash(s.id) - 0.5) * 2) : PLAIN]
   }))
@@ -74,9 +74,11 @@ export function createPainter(canvas, model, continentOf, { calm }) {
       plane()
     }
 
-    const seen = model.shapes.filter(q => on(q.box))
+    // regions such as French Guiana are painted as their country, unless they are being shown on their own
+    const alone = id => extra.has(id) || LOUD.has(states[id]), shapes = [...model.shapes, ...model.parts.filter(q => alone(q.id))]
+    const seen = shapes.filter(q => on(q.box))
     const polys = []
-    for (const q of seen) for (const p of q.polys) if (on(p.box) && (p.box[2] - p.box[0] + p.box[3] - p.box[1]) * s > 0.7) polys.push([q, pathOf(L.land, p, L.level, true)])
+    for (const q of seen) for (const p of q.polys) if (on(p.box) && !(p.part && alone(p.part)) && (p.box[2] - p.box[0] + p.box[3] - p.box[1]) * s > 0.7) polys.push([q, pathOf(L.land, p, L.level, true)])
     // shallow water: two soft bands along every coast
     for (const [wide, tone] of [[Math.min(9, 1.5 + s * 2), 'rgba(94,170,196,.10)'], [Math.min(4, 0.8 + s * 0.9), 'rgba(120,196,216,.14)']]) { ctx.lineWidth = wide * px; ctx.strokeStyle = tone; for (const [, p] of polys) ctx.stroke(p) }
     for (const [q, p] of polys) {
@@ -93,7 +95,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
       const st = states[q.id]; if (!LOUD.has(st)) continue
       const c = colorOf(q.id, now); ctx.strokeStyle = rgb(mix(c, [255, 255, 255], 0.55)); ctx.lineWidth = 1.6 * px; ctx.fillStyle = rgb(c)
       const specks = []
-      for (const p of q.polys) if (on(p.box)) {
+      for (const p of q.polys) if (on(p.box) && !(p.part && alone(p.part))) {
         if ((p.box[2] - p.box[0] + p.box[3] - p.box[1]) * s > 6) { const path = pathOf(L.land, p, L.level, true); ctx.fill(path); ctx.stroke(path) }
         else specks.push(p.box)
       }
@@ -118,7 +120,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
 
     // a couple of rings to lead the eye, then stillness
     let busy = paint.size > 0
-    for (const q of model.shapes) {
+    for (const q of shapes) {
       const st = states[q.id]; if (st !== 'target' && st !== 'correct') continue
       const T = st === 'target' ? 1900 : 650; if (calm() || age >= T) continue
       busy = true

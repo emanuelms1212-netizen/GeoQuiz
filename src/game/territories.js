@@ -1,13 +1,16 @@
 /**
  * Places that are not among the game's 197 countries: the 17 on the United Nations list of
- * Non-Self-Governing Territories, and 17 more inhabited ones such as Greenland and Puerto Rico.
+ * Non-Self-Governing Territories, 17 more inhabited ones such as Greenland and Puerto Rico, and the
+ * five regions of France that lie overseas.
  *   un      on the UN list
  *   by      the country that administers it or that it belongs to (a country id); null where that is in dispute or not that simple
+ *   part    the country it is fully part of. On the map it is drawn, and counts, as that country unless territories are switched on
  *   source  its name in the map's source, if different
  *   capital null where there is none, where it is in dispute, or where the question would be ambiguous
+ *   who     false where its name gives away the country
  *   flag    false where the flag is in dispute, or is simply the French flag
  */
-const T = (id, name, by, continent, region, tier, capital, fact, more = {}) => ({ id, name, by, continent, region, tier, capital, fact, aliases: [], capitalAliases: [], source: name, flag: true, un: false, ...more })
+const T = (id, name, by, continent, region, tier, capital, fact, more = {}) => ({ id, name, by, continent, region, tier, capital, fact, aliases: [], capitalAliases: [], source: name, flag: true, who: true, un: false, part: null, ...more })
 const UN = (...a) => ({ ...T(...a), un: true })
 const NA = 'North America', SA = 'South America', OC = 'Oceania', EU = 'Europe', AF = 'Africa'
 export const TERRITORIES = [
@@ -46,13 +49,19 @@ export const TERRITORIES = [
   T('NU', 'Niue', null, OC, 'Pacific', 2, 'Alofi', 'Niue governs itself in free association with New Zealand.'),
   T('WF', 'Wallis and Futuna', 'FR', OC, 'Pacific', 2, 'Mata-Utu', 'Wallis and Futuna is French, and still has three traditional kingdoms.', { capitalAliases: ['Matautu'], flag: false }),
   T('MP', 'Northern Mariana Islands', 'US', OC, 'Pacific', 2, 'Saipan', 'These islands north of Guam chose to join the United States in the 1970s.', { aliases: ['Northern Marianas', 'Northern Mariana'], capitalAliases: ['Capitol Hill'] }),
+
+  T('GF', 'French Guiana', 'FR', SA, 'far', 1, 'Cayenne', 'French Guiana is part of France, in South America. Europe launches its space rockets there.', { aliases: ['French Guyana', 'Guyane', 'Guiana'], flag: false, who: false, part: 'FR' }),
+  T('GP', 'Guadeloupe', 'FR', NA, 'Caribbean', 1, 'Basse-Terre', 'Guadeloupe is part of France. Its two main islands together look like a butterfly.', { flag: false, part: 'FR' }),
+  T('MQ', 'Martinique', 'FR', NA, 'Caribbean', 1, 'Fort-de-France', 'Martinique is part of France. In 1902 its volcano, Mount Pelée, destroyed the town of Saint-Pierre.', { flag: false, part: 'FR' }),
+  T('RE', 'Réunion', 'FR', AF, 'far', 1, 'Saint-Denis', 'Réunion is part of France, in the Indian Ocean. It has one of the most active volcanoes in the world.', { aliases: ['La Réunion', 'Reunion Island'], flag: false, part: 'FR' }),
+  T('YT', 'Mayotte', 'FR', AF, 'far', 2, 'Mamoudzou', 'Mayotte is part of France. It chose to stay when the other Comoro islands became independent in 1975, and the Comoros still claim it.', { flag: false, part: 'FR' }),
 ]
 export const territoryById = new Map(TERRITORIES.map(t => [t.id, t]))
 export const TERRITORY_IDS = new Set(TERRITORIES.map(t => t.id))
 /** terr: 'un' for the UN list, 'all' for every one of them. */
 export const territoriesIn = terr => (terr === 'un' ? TERRITORIES.filter(t => t.un) : TERRITORIES)
 export const POWERS = ['GB', 'US', 'FR', 'NZ', 'DK', 'NL', 'AU']
-const KINDS = { map: () => true, flag: t => t.flag, who: t => !!t.by, capital: t => !!t.capital }
+const KINDS = { map: () => true, flag: t => t.flag, who: t => t.who && !!t.by, capital: t => !!t.capital }
 /** Every question the Territories game has: { id: 'GU|flag', tier, un }. */
 export const TERRITORY_QUESTIONS = TERRITORIES.flatMap(t => Object.keys(KINDS).filter(k => KINDS[k](t)).map(k => ({ id: `${t.id}|${k}`, tier: t.tier, un: t.un })))
 
