@@ -9,6 +9,8 @@ import { buildModel } from '../map/model.js'
 
 /** The address of a data file, with the version this game was built with (see vite.config.js). */
 const at = file => `/data/${file}.json?v=${__DATA_VERSION__}`
+/** Fetches a data file, or takes over the download index.html already began. Each of those is used once, so trying again really tries again. */
+const get = file => { const u = at(file), early = window.early?.[u]; if (early) delete window.early[u]; return early || fetch(u) }
 
 const _cache = {
   countries: null,
@@ -24,7 +26,7 @@ const TRIVIA_FILES = ['geography','history','culture','flags','science','modern'
 export async function loadCountries() {
   if (_cache.countries) return _cache.countries
   try {
-    const res = await fetch(at('countries'))
+    const res = await get('countries')
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     _cache.countries = await res.json()
     return _cache.countries
@@ -51,7 +53,7 @@ export async function getLandmarksByDifficulty(difficulty = 'easy') {
 async function loadTriviaFile(name) {
   if (_cache.trivia[name]) return _cache.trivia[name]
   try {
-    const res = await fetch(at(`trivia/${name}`))
+    const res = await get(`trivia/${name}`)
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     _cache.trivia[name] = await res.json()
     return _cache.trivia[name]
@@ -84,7 +86,7 @@ export async function loadTrivia() { return loadAllTrivia() }
 async function loadAllLandmarks() {
   if (_cache.landmarks) return _cache.landmarks
   try {
-    const res = await fetch(at('landmarks'))
+    const res = await get('landmarks')
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     _cache.landmarks = await res.json()
     return _cache.landmarks
@@ -111,7 +113,7 @@ export async function loadLandmarks(difficulty = 'easy') {
 /** The world map, ready to draw and to tap. Built by scripts/build-map.mjs. */
 let mapJob = null
 export function loadMap() {
-  mapJob ||= fetch(at('map'))
+  mapJob ||= get('map')
     .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json() })
     .then(buildModel)
     .catch(err => { mapJob = null; console.error('[Loader] map.json failed:', err); throw err })

@@ -34,7 +34,7 @@ export async function game(kind, ctx, { store = {}, settings = {}, sw = false, p
       const q = (await g.round()).q; await g.settle()
       if (q.mode === 'find') { const id = right ? q.country : q.country === 'BR' ? 'CN' : 'BR'; if (!right) { await g.hit(p.getByLabel('Show the whole world')); await p.waitForTimeout(60) } await g.pickOnMap(id) }
       else if (q.typed) { if (right) { await p.fill('#answer', q.answer.toLowerCase()); await g.hit(p.locator('.type .btn-main')) } else await g.hit(p.getByText('I don’t know')) }
-      else { const want = right ? q.answer : q.options.find(o => o !== q.answer); await g.hit(p.locator(q.mode === 'population' ? '.pop' : '.option').filter({ has: p.getByText(want, { exact: true }) })) }
+      else { const want = right ? q.answer : q.options.find(o => o !== q.answer); await g.hit(p.locator(q.mode === 'population' ? '.pop' : '.option').filter({ has: p.getByText(want, { exact: true }).and(p.locator(':not(kbd)')) })) }
       await p.waitForSelector(right ? '.foot.is-correct' : '.foot.is-wrong')
       return q
     },

@@ -23,4 +23,7 @@ const serviceWorker = () => ({
   },
 })
 
-export default defineConfig({ define: { __DATA_VERSION__: JSON.stringify(dataVersion) }, plugins: [react(), serviceWorker()] })
+/** The early downloads in index.html must use the same address as the game. */
+const earlyData = () => ({ name: 'early-data', transformIndexHtml: html => html.replaceAll('__DATA_VERSION__', dataVersion) })
+
+export default defineConfig({ define: { __DATA_VERSION__: JSON.stringify(dataVersion) }, plugins: [react(), earlyData(), serviceWorker()] })

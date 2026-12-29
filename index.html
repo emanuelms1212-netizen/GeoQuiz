@@ -13,8 +13,11 @@
     <link rel="manifest" href="/manifest.json" />
     <link rel="icon" href="/icons/icon-192.png" type="image/png" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
-    <link rel="preload" href="/data/map.json" as="fetch" crossorigin />
-    <link rel="preload" href="/data/countries.json" as="fetch" crossorigin />
+    <script>
+      // The two big files start now, before the game itself arrives, which then picks them up (questionLoader.js). Safari fetches twice if these are preload links.
+      window.early = {}
+      for (const f of ['map', 'countries']) { const u = '/data/' + f + '.json?v=__DATA_VERSION__'; (window.early[u] = fetch(u)).catch(() => {}) }
+    </script>
     <style>html,body{background:#0d1c27;margin:0}</style>
   </head>
   <body>
