@@ -63,7 +63,7 @@ export default function Play({ first, data, model, onExit, onAgain, onReview, on
       if (e.key === 'Escape') { onExit(); return }
       if (over || e.target.closest?.('input')) { return }
       if (told && (e.key === 'Enter' || e.key === ' ')) { if (!e.target.closest?.('a')) { e.preventDefault(); advance() } return }
-      const o = !told && !q.typed && q.options?.[+e.key - 1]; if (o) submit(o)
+      const o = !told && !q.typed && !q.reveal && q.options?.[+e.key - 1]; if (o) submit(o)
     }
     window.addEventListener('keydown', key); return () => window.removeEventListener('keydown', key)
   }, [told, over, q, advance, submit, onExit])
@@ -84,10 +84,10 @@ export default function Play({ first, data, model, onExit, onAgain, onReview, on
         <button type="button" className="icon-btn" onClick={() => setSettings({ sound: !sound })} aria-label={sound ? 'Turn sound off' : 'Turn sound on'} aria-pressed={sound}>{sound ? <SoundOn /> : <SoundOff />}</button>
       </header>
       <main className="play-stage" key={stageKey(q, r.n)}>
-        <Stage q={q} n={r.n} told={told} given={r.given} right={r.right} data={data} model={model} difficulty={r.review ? 'easy' : q.level || r.difficulty} history={history} onAnswer={submit} onReady={onReady} />
+        <Stage q={q} n={r.n} told={told} given={r.given} right={r.right} data={data} model={model} difficulty={r.review ? (r.recall ? 'medium' : 'easy') : q.level || r.difficulty} places={r.places} terr={r.terr} history={history} onAnswer={submit} onReady={onReady} />
       </main>
       <section className="play-side">
-        {q.typed ? <TypeBox key={r.n} q={q} data={data} told={told} right={r.right} given={r.given} onAnswer={submit} /> : q.options && q.mode !== 'population' ? <Options q={q} told={told} given={r.given} onAnswer={submit} n={r.n} /> : null}
+        {q.reveal ? <Reveal key={r.n} q={q} told={told} right={r.right} onAnswer={submit} /> : q.typed ? <TypeBox key={r.n} q={q} data={data} told={told} right={r.right} given={r.given} onAnswer={submit} /> : q.options && q.mode !== 'population' ? <Options q={q} told={told} given={r.given} onAnswer={submit} n={r.n} /> : null}
         <Foot r={r} data={data} told={told} delay={delay} onNext={advance} onHold={() => setHeld(true)} onFinish={finish} review={notes.review} />
       </section>
     </div>
@@ -125,6 +125,16 @@ function Options({ q, told, given, onAnswer, n }) {
   )
 }
 
+/** Answering from memory when the answer cannot fairly be typed: think of it, look, and say honestly whether you had it. */
+function Reveal({ q, told, right, onAnswer }) {
+  const [open, setOpen] = useState(false), main = useRef(null)
+  useEffect(() => { if (matchMedia('(pointer: fine)').matches) main.current?.focus({ preventScroll: true }) }, [open])
+  if (told) return <div className={`typed ${right ? 'is-correct' : 'is-wrong'}`}><b>{q.answer}</b></div>
+  if (!open) return <div className="reveal"><p>Say the answer to yourself first.</p><button type="button" ref={main} className="btn btn-main" onClick={() => setOpen(true)}>Show the answer</button></div>
+  return <div className="reveal"><p><b>{q.answer}</b></p><div><button type="button" ref={main} className="btn" onClick={() => onAnswer(q.answer)}>I knew it</button><button type="button" className="btn" onClick={() => onAnswer(null)}>I didn’t</button></div></div>
+}
+const again = days => (days <= 0 ? 'It is still due today.' : days === 1 ? 'Back tomorrow.' : `Back in ${days} days.`)
+
 function TypeBox({ q, data, told, right, given, onAnswer }) {
   const [value, setValue] = useState(''), box = useRef(null)
   const fine = useMemo(() => typeof matchMedia !== 'function' || matchMedia('(pointer: fine)').matches, [])
@@ -147,8 +157,9 @@ function Foot({ r, data, told, delay, onNext, onHold, onFinish, review }) {
   const next = useRef(null)
   useLayoutEffect(() => { if (told && matchMedia('(pointer: fine)').matches) next.current?.focus({ preventScroll: true }) }, [told])
   const line = !told ? null
+    : r.review && r.style === 'spaced' ? (r.right ? `Right. ${again(review?.days ?? 1)}` : `It was ${q.c}. It comes back soon.`)
     : r.review ? (r.right ? (review?.ok >= GOAL ? 'Learned. It leaves the list.' : 'Right. Once more another time and it is yours.') : `It was ${q.c}.`)
-      : r.right ? (r.streak >= 3 && !pass ? `${r.streak} in a row` : PRAISE[r.n % PRAISE.length]) : r.given === null ? `It is ${q.c}.` : q.mode === 'find' ? `That was ${data.byId.get(r.given)?.name}.` : `It was ${q.c}.`
+      : r.right ? (r.streak >= 3 && !pass ? `${r.streak} in a row` : PRAISE[r.n % PRAISE.length]) : r.given === null ? `It is ${q.c}.` : q.mode === 'find' ? `That was ${data.placeById.get(r.given)?.name}.` : `It was ${q.c}.`
   return (
     <div className={`foot${told ? (r.right ? ' is-correct' : ' is-wrong') : ''}`}>
       <div className="foot-text" role="status" aria-live="polite" onClick={told && delay ? onHold : undefined}>

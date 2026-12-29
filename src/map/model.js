@@ -22,7 +22,7 @@ const join = (a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2
 export function buildModel(data) {
   const shapes = feature(data.topo, data.topo.objects.land).features.map(f => {
     const polys = f.geometry.coordinates.map(rings => { const r = rings.map(flat); return { rings: r, box: boxOf(r[0]) } })
-    const p = f.properties, playable = !f.id.startsWith('~')
+    const p = f.properties, playable = !p.name     // only what is not a country brings a name along
     const box = polys.map(q => q.box).reduce(join)
     // a territory is "at" its largest island; countries bring their own spot along
     const main = p.at ? null : polys.reduce((a, q) => (areaOf(q.rings[0]) > areaOf(a.rings[0]) ? q : a)).box
@@ -36,7 +36,7 @@ export function buildModel(data) {
   const borders = mesh(data.topo, data.topo.objects.land, (a, b) => a !== b).coordinates.map(l => { const r = flat(l); return { rings: [r], box: boxOf(r) } })
   return {
     width: data.width, height: data.height, grid: data.grid, seas: data.seas, lens: data.lens,
-    shapes, borders, byId: new Map(shapes.map(s => [s.id, s])), pinned: shapes.filter(s => s.pins),
+    shapes, borders, byId: new Map(shapes.map(s => [s.id, s])), pinned: shapes.filter(s => s.playable && s.pins), outposts: shapes.filter(s => !s.playable && s.pins),
   }
 }
 
@@ -86,16 +86,18 @@ export function distanceTo(shape, x, y, max) {
  * What a tap means. Returns one of
  *   { type: 'pick', id }        a country, without doubt
  *   { type: 'closer' }          several countries under the finger: zoom in instead of guessing
- *   { type: 'land', shape }     a territory that is not one of the game's countries
+ *   { type: 'land', shape }     a territory, when those are not being asked about
  *   { type: 'sea' }             nothing nearby
  */
-export function resolveTap(model, x, y, s, { touch = true, canZoom = true } = {}) {
+const NONE = new Set()
+/** also: ids of the territories that count as answers this time. */
+export function resolveTap(model, x, y, s, { touch = true, canZoom = true, also = NONE } = {}) {
   const R = touch ? TOUCH : MOUSE, under = shapeAt(model, x, y)
   const pick = c => ({ type: 'pick', id: c.id }), unsure = c => (canZoom ? { type: 'closer' } : pick(c))
 
   // tiny countries, measured to their pins while those are showing
-  const near = []
-  for (const c of model.pinned) {
+  const near = [], counts = c => c.playable || also.has(c.id)
+  for (const c of also.size ? [...model.pinned, ...model.outposts.filter(counts)] : model.pinned) {
     if (c.span * s >= PIN_FADE * 2) continue
     const d = Math.min(...c.pins.map(p => Math.hypot(p[0] - x, p[1] - y))) * s
     if (d <= R.pin) near.push({ c, d })
@@ -105,13 +107,13 @@ export function resolveTap(model, x, y, s, { touch = true, canZoom = true } = {}
   if (pin && pin.d <= R.dot) {
     if (second && second.d < Math.max(R.dot * 1.6, pin.d * 2.2)) return unsure(pin.c)
     // the pin covers a neighbor that is barely bigger: look closer before deciding
-    return under && under !== pin.c && under.playable && under.span * s < CRAMPED ? unsure(under) : pick(pin.c)
+    return under && under !== pin.c && counts(under) && under.span * s < CRAMPED ? unsure(under) : pick(pin.c)
   }
 
-  if (under && !under.playable) return { type: 'land', shape: under }
+  if (under && !counts(under)) return { type: 'land', shape: under }
   if (under && Math.min(under.frame[2] - under.frame[0], under.frame[3] - under.frame[1]) * s >= R.roomy) return pick(under)
   for (const c of model.shapes) {
-    if (!c.playable || c === under) continue
+    if (!counts(c) || c === under) continue
     const d = distanceTo(c, x, y, R.near / s) * s
     if (d === Infinity) continue
     const same = near.find(n => n.c === c); if (same) same.d = Math.min(same.d, d); else near.push({ c, d })
@@ -158,3 +160,5 @@ export const CONTINENT_BOX = {
   'Africa': [420, 130, 610, 345], 'Europe': [425, 25, 600, 142], 'Asia': [545, 40, 870, 290],
   'North America': [60, 20, 370, 240], 'South America': [225, 205, 400, 425], 'Oceania': [745, 200, 1000, 405],
 }
+/** Where to start looking when the continent is given away: its part of the map, or the whole world for islands on the far side of the cut. */
+export const hintBox = (model, id, continent) => { const b = CONTINENT_BOX[continent], { playable, at: [x, y] } = model.byId.get(id); return playable || (b && x > b[0] && x < b[2] && y > b[1] && y < b[3]) ? continent : null }

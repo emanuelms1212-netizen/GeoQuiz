@@ -66,17 +66,18 @@ function Game() {
   useEffect(() => { const wake = () => wakeSound(); window.addEventListener('pointerdown', wake, { passive: true }); window.addEventListener('keydown', wake); return () => { window.removeEventListener('pointerdown', wake); window.removeEventListener('keydown', wake) } }, [])
 
   const begin = useCallback(first => setSession({ id: ++serial.current, first }), [])
-  const newRound = useCallback(mode => { const { difficulty, format } = getSettings(); begin(start({ mode, difficulty, format }, data)) }, [begin, data])
-  const startReview = useCallback(filter => { lastReview.current = filter; const queue = Review.session(filter).map(m => ({ mode: m.mode, id: m.id })).filter(m => describe(data)(m.mode, m.id)); if (queue.length) { begin(start({ mode: 'review', difficulty: 'medium', format: 'ten', review: true, queue }, data)); return true } return false }, [begin, data])
+  const newRound = useCallback(mode => { const { difficulty, format, places, terr } = getSettings(); begin(start({ mode, difficulty, format, places, terr }, data)) }, [begin, data])
+  const startReview = useCallback(filter => { lastReview.current = filter; const queue = Review.session(filter).map(m => ({ mode: m.mode, id: m.id })).filter(m => describe(data)(m.mode, m.id)); if (queue.length) { begin(start({ mode: 'review', difficulty: 'medium', format: 'ten', review: true, queue, recall: !!filter.recall, style: filter.style }, data)); return true } return false }, [begin, data])
 
   // Arriving at a game without a round (a refresh, or the forward button): pick up where it stopped.
   useEffect(() => {
     if (!data) return
     const fits = session && (page === 'play' ? !session.first.review && !session.first.match && session.first.mode === arg : page === 'match' ? !!session.first.match : page === 'practice' && session.first.review)
     if (page === 'play' && !fits) { const saved = revive(read(SAVED, null), data); if (saved?.mode === arg) begin(saved); else newRound(arg) }
-    else if (page === 'practice' && !fits) { const { reviewSize: size, reviewTopics: topics } = getSettings(); if (!startReview({ only: reviewOnly.current, topics, size }) && !startReview({ only: reviewOnly.current, size })) swap('review') }
+    else if (page === 'practice' && !fits) { const { reviewSize: size, reviewTopics: topics, reviewStyle: style, recall } = getSettings(), f = { only: reviewOnly.current, size, style, recall }; if (!startReview({ ...f, topics }) && !startReview(f)) swap('review') }
     else if (page === 'match' && !fits) { const saved = savedMatch(data); if (saved) begin(saved); else swap('versus') }
-    else if (!inGame(page) && session) setSession(null)
+    // a round begins a moment before the address changes: do not take it for one that was left
+    else if (!inGame(page) && !inGame(parse().page) && session) setSession(null)
     if (page === '') settle()
     if (!inGame(page)) window.scrollTo(0, 0)
     document.body.dataset.page = page || 'home'
@@ -92,14 +93,14 @@ function Game() {
   const needsMap = page === 'atlas' || (session && inGame(page) && (ON_MAP.includes(session.first.mode) || session.first.queue.some(q => ON_MAP.includes(q.mode))))
   if (needsMap && !model) return mapFault ? <Trouble title="The map did not load" text="Every other game still works. After one successful visit the map works offline too." onRetry={load} onHome={() => swap('')} /> : <Splash />
 
-  const toReview = (only, again) => { reviewOnly.current = only; if (again) { if (startReview({ ...lastReview.current, only }) || startReview({ only })) return } setSession(null); swap('review') }
+  const toReview = (only, again) => { reviewOnly.current = only; if (again) { const last = { ...lastReview.current, only, ahead: false }; if (startReview(last) || startReview({ ...last, topics: [] })) return } setSession(null); swap('review') }
   if (page === 'play' || page === 'practice') return session && <Play key={session.id} first={session.first} data={data} model={model} onExit={leave} onAgain={() => { play('tap'); newRound(session.first.mode) }} onReview={toReview} />
-  if (page === 'match') return session && <Play key={session.id} first={session.first} data={data} model={model} onExit={() => { deep = 0; location.hash = '#/' }} onSetup={() => swap('versus')} onAgain={() => { play('tap'); begin(startMatch(getSetup(), data)) }} />
+  if (page === 'match') return session && <Play key={session.id} first={session.first} data={data} model={model} onExit={() => { deep = 0; location.hash = '#/' }} onSetup={() => swap('versus')} onAgain={() => { play('tap'); begin(startMatch(matchSetup(), data)) }} />
   if (page === 'duel') return challenge ? <div className="shell"><Duel challenge={challenge} data={data} onStart={r => { play('tap'); begin(r); swap('match') }} onHome={() => swap('')} /></div>
     : <Trouble title="This challenge link does not work" text="Part of it may be missing. Ask your friend to send it again." onHome={() => swap('')} />
   if (page === 'atlas') return <Atlas data={data} model={model} onExit={leave} />
 
-  const waiting = Review.due().length
+  const waiting = Review.pool({ style: getSettings().reviewStyle }).length
   const tab = (to, name, Icon, n) => <button type="button" className={page === to ? 'on' : ''} aria-current={page === to ? 'page' : undefined} onClick={() => { if (to === 'review') reviewOnly.current = null; if (page === to) { redraw(x => x + 1); window.scrollTo(0, 0) } else if (to === '') { deep = 0; location.hash = '#/' } else page ? swap(to) : open(to) }}><Icon /><span>{name}</span>{n > 0 && <i>{n > 99 ? '99+' : n}</i>}</button>
   return (
     <div className="shell">
@@ -110,11 +111,12 @@ function Game() {
       </header>
       {page === 'review' ? <ReviewHome key={String(reviewOnly.current)} only={reviewOnly.current} onAll={() => { reviewOnly.current = null; redraw(x => x + 1) }} onHome={() => swap('')} onStart={f => { if (startReview(f)) open('practice') }} />
         : page === 'you' ? <HistoryMode data={data} model={model} onAtlas={() => open('atlas')} onReset={() => redraw(x => x + 1)} />
-          : page === 'versus' ? <Versus saved={savedMatch(data)} onStart={s => { play('tap'); begin(startMatch(s, data)); open('match') }} onResume={() => { begin(savedMatch(data)); open('match') }} />
+          : page === 'versus' ? <Versus saved={savedMatch(data)} onStart={s => { play('tap'); begin(startMatch(matchSetup(s), data)); open('match') }} onResume={() => { begin(savedMatch(data)); open('match') }} />
           : <Home data={data} model={model} saved={saved} onVersus={() => open('versus')} onAtlas={() => open('atlas')}
               onPlay={mode => { play('tap'); newRound(mode); open(`play/${mode}`) }} onResume={() => { begin(saved); open(`play/${saved.mode}`) }} onDrop={() => { remove(SAVED); redraw(x => x + 1); serial.current++ }} />}
     </div>
   )
 }
+const matchSetup = (s = getSetup()) => { const { places, terr } = getSettings(); return { ...s, places, terr } }
 const savedMatch = data => { const r = revive(read(SAVED_MATCH, null), data); return r?.match && Array.isArray(r.queue) ? r : null }
 const Splash = () => <div className="splash" role="status"><span className="brand">Geo<b>Quiz</b></span><span className="loader" /><span className="sr">Loading</span></div>

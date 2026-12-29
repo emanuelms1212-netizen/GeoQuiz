@@ -10,7 +10,7 @@ export default function BordersQuiz({ q, told, given, right, model, data, n }) {
   const labels = useMemo(() => (told ? [{ id: shown, text: data.byId.get(shown).name, tone: 'correct' }, ...(wrong ? [{ id: wrong, text: data.byId.get(wrong).name, tone: 'wrong', below: true }] : [])] : []), [told, shown, wrong, data])
   const focus = useMemo(() => ({ key: n, country: q.country, ms: 900 }), [n, q.country])
   return (
-    <WorldMap model={model} continentOf={id => data.byId.get(id)?.continent} states={states} labels={labels} focus={focus} describe={`Map with ${q.name} highlighted. Arrow keys move, plus and minus zoom.`}>
+    <WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} labels={labels} focus={focus} describe={`Map with ${q.name} highlighted. Arrow keys move, plus and minus zoom.`}>
       <div className="plate" key={n}><small>Which country borders</small><b>{q.name}</b></div>
       {model.lens[q.country] && <Lens key={q.country} model={model} id={q.country} />}
     </WorldMap>

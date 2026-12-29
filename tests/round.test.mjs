@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { data, fakeStorage, seeded } from './helpers.mjs'
+import { make } from '../src/game/questions.js'
 import { MODES } from '../src/game/modes.js'
 import { acceptChallenge, decode, linkFor, sidesOf, startMatch, turnOf } from '../src/game/match.js'
 import { answer, finish, levelAt, next, revive, start, tick } from '../src/game/round.js'
@@ -48,3 +49,6 @@ test('Friend: broken or tampered links are refused', () => {
   const pack = x => btoa(JSON.stringify(x)), five = Array(5).fill(['flag', 'FR', 0]); assert.ok(decode(pack([1, 'flag', 'easy', 5, five, [['A', '11111']]]), data))
   for (const x of ['', '%%%', 'abc', pack(null), pack([2]), pack([1, 'nope', 'easy', 5, five, [['A', '11111']]]), pack([1, 'flag', 'easy', 5, Array(5).fill(['flag', 'QQ', 0]), [['A', '11111']]]), pack([1, 'flag', 'easy', 5, five, [['A', '1']]]), pack([1, 'flag', 'easy', 5, five, []]), pack([1, 'flag', 'easy', 5, five, 7])]) assert.equal(decode(x, data), null, x)
 })
+for (const mode of ['map', 'find', 'flag', 'capital', 'identify']) for (const places of ['both', 'only']) for (const terr of ['un', 'all']) test(`${mode} with ${places}, ${terr}: ten different questions on Easy and Rising`, () => { for (const difficulty of ['easy', 'rising']) { let r = start({ mode, difficulty, format: 'ten', places, terr }, data, seeded(4)); const seen = new Set(); while (r.phase !== 'over') { seen.add(r.q.id); if (places === 'only') assert.ok(!data.byId.has(r.q.country)); r = next(answer(r, good(r), data), data) } assert.equal(seen.size, 10); assert.equal(r.correct, 10) } })
+test('a friend match with only territories never repeats a question, even a long one', () => { for (const mode of ['capital', 'find', 'mixed']) { const r = startMatch({ kind: 'pass', names: ['', ''], mode, difficulty: 'easy', count: 20, places: 'only', terr: 'un' }, data); assert.equal(new Set(r.queue.map(q => q.mode + q.id)).size, 40, mode) } })
+test('a round saved before territories got their own codes still opens', () => { const r = start({ mode: 'territory', difficulty: 'easy', format: 'ten' }, data), old = { ...r, q: make('territory', 'GU|map', data) }; delete old.places; old.q.shape = '~Guam'; const back = revive(old, data); assert.equal(back.q.shape, 'GU'); assert.ok(next(answer(back, 'Guam', data), data).q) })

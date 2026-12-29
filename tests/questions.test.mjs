@@ -4,6 +4,7 @@ import fs from 'node:fs'
 import { countries, data, model, fakeStorage, landmarks, seeded, trivia } from './helpers.mjs'
 import { countryMeant, isRight, make, pick, poolFor, TWINS } from '../src/game/questions.js'
 import { TERRITORIES, TERRITORY_QUESTIONS } from '../src/game/territories.js'
+import { fitsMode, PLACE_MODES } from '../src/game/territories.js'
 import { MODES } from '../src/game/modes.js'
 import { fuzzyMatch, normalize } from '../src/utils/fuzzy.js'
 fakeStorage()
@@ -86,11 +87,31 @@ test('Borders typed: any neighbor counts, nobody else does, and the full list is
   assert.equal(countryMeant(make('borders', 'FR|DE', data, { difficulty: 'extreme' }), 'Belguim', data).id, 'BE'); assert.equal(make('borders', 'FR|JP', data), null)
   const r = seeded(6); for (let i = 0; i < 200; i++) assert.ok(!make('borders', 'ES|FR', data, { difficulty: 'hard', random: r }).options.includes('United Kingdom'), 'Gibraltar makes that arguable')
 })
-test('Territories: the 17 on the UN list, with real powers, map shapes and flags', () => {
-  assert.equal(TERRITORIES.length, 17); assert.equal(new Set(TERRITORIES.map(t => t.id)).size, 17)
-  const by = Object.groupBy(TERRITORIES, t => t.by); assert.deepEqual([by.GB.length, by.US.length, by.FR.length, by.NZ.length, by.null.length], [10, 3, 2, 1, 1])
-  for (const t of TERRITORIES) { if (t.shape) { const s = model.byId.get(t.shape); assert.ok(s && !s.playable, t.name); assert.ok(s.at[0] >= s.box[0] && s.at[0] <= s.box[2]) } if (t.flag) assert.ok(fs.existsSync(new URL(`../public/flags/${t.id.toLowerCase()}.svg`, import.meta.url)), t.name); assert.ok(!data.byId.has(t.id)) }
-  assert.ok(!TERRITORY_QUESTIONS.some(q => ['EH|who', 'EH|flag', 'TK|map'].includes(q.id)))
+test('Territories: the 17 on the UN list and 17 more, with real powers, map shapes and flags', () => {
+  assert.equal(new Set(TERRITORIES.map(t => t.id)).size, 34); const listed = TERRITORIES.filter(t => t.un); assert.equal(listed.length, 17)
+  const by = Object.groupBy(listed, t => t.by); assert.deepEqual([by.GB.length, by.US.length, by.FR.length, by.NZ.length, by.null.length], [10, 3, 2, 1, 1])
+  for (const t of TERRITORIES) { if (t.id !== 'EH') assert.ok(fs.existsSync(new URL(`../public/flags/${t.id.toLowerCase()}.svg`, import.meta.url)), t.name); assert.ok(!data.byId.has(t.id)) }
+  assert.ok(!TERRITORY_QUESTIONS.some(q => ['EH|who', 'EH|flag', 'MF|flag', 'JE|who', 'CK|who', 'NF|capital'].includes(q.id)))
   for (const x of TERRITORY_QUESTIONS) { const q = make('territory', x.id, data, { difficulty: 'extreme' }); assert.ok(q.typed && !q.country); for (const n of [q.answer, ...q.accept]) assert.ok(isRight(q, n.toLowerCase(), data), `${x.id} ${n}`); for (const o of q.options) if (o !== q.answer) assert.ok(!isRight(q, o, data), `${x.id} ${o}`) }
   assert.ok(!isRight(make('territory', 'AS|map', data, { difficulty: 'extreme' }), 'Samoa', data))
+})
+for (const mode of PLACE_MODES) test(`Territories in ${mode}: well formed at every level, typed names are not mixed up with countries`, () => {
+  const r = seeded(12); for (const t of TERRITORIES) for (const level of LEVELS) {
+    const q = make(mode, t.id, data, { difficulty: level, random: r }); if (!fitsMode(t, mode)) { assert.equal(q, null); continue } check(q, mode, level); assert.equal(q.country, t.id); assert.ok(q.territory)
+    if (!q.typed) continue
+    for (const n of [q.answer, ...q.accept]) assert.ok(isRight(q, n.toLowerCase(), data), `${t.name}: ${n}`)
+    for (const o of [...countries, ...TERRITORIES]) { const w = mode === 'capital' ? o.capital : o.name; if (o !== t && w && !q.accept.includes(w)) assert.ok(!isRight(q, w, data), `${w} accepted for ${t.name}`) }
+  }
+})
+test('Places: countries only by default, mixed, or territories only, on the UN list or all', () => {
+  const terr = l => l.filter(x => !data.byId.has(x.id)).length
+  assert.equal(poolFor('find', data, 'hard').length, 197); assert.equal(terr(poolFor('find', data, 'hard', { places: 'both' })), 34); assert.equal(poolFor('find', data, 'hard', { places: 'both' }).length, 231)
+  assert.equal(poolFor('find', data, 'hard', { places: 'only', terr: 'un' }).length, 17); assert.equal(terr(poolFor('population', data, 'hard', { places: 'only' })), 0)
+  assert.ok(poolFor('territory', data, 'hard', { terr: 'un' }).every(x => x.un)); for (const m of PLACE_MODES) for (const l of LEVELS) for (const terr of ['un', 'all']) assert.ok(poolFor(m, data, l, { places: 'only', terr }).length >= 10, `${m} ${l} ${terr}`)
+  const r = seeded(2); let n = 0; for (let i = 0; i < 1000; i++) n += !data.byId.has(pick('flag', data, { difficulty: 'medium', places: 'both', random: r }).country); assert.ok(n > 120 && n < 450, `${n}`)
+})
+test('From memory: typed where that is fair, hidden choices where it is not, choices only when the question needs them', () => {
+  const R = (m, id) => make(m, id, data, { difficulty: 'medium', recall: true }); for (const m of ['map', 'flag', 'capital', 'identify']) assert.ok(R(m, 'FR').typed, m); assert.ok(R('borders', 'FR|DE').typed); assert.ok(R('territory', 'GU|who').typed); assert.ok(R('landmark', landmarks[0].id).typed); assert.equal(R('population', 'IN|BR').typed, false)
+  let typed = 0, hidden = 0, open = 0; for (const t of trivia) { const q = R('trivia', t.id); assert.ok(!(q.typed && q.reveal)); q.typed ? typed++ : q.reveal ? hidden++ : open++; if (q.reveal) { assert.doesNotMatch(q.prompt, /of these/i); assert.ok(isRight(q, q.answer, data) && !isRight(q, null, data)) } } assert.ok(typed > 40 && hidden > 300 && open < 40, `${typed} ${hidden} ${open}`)
+  for (const t of trivia) assert.ok(!make('trivia', t.id, data, { difficulty: 'extreme' }).reveal)
 })

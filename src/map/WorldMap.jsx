@@ -4,20 +4,21 @@ import { createViewport } from './viewport'
 import { CONTINENT_BOX, homeView, maxScale, resolveTap, viewFor, viewForCountry } from './model'
 import { calmMotion } from '../lib/settings'
 
-const NOTHING = []
+const NOTHING = [], NONE = new Set()
 
 /**
  * The world map.
  *   states  { FR: 'target' | 'selected' | 'correct' | 'wrong' | 'done' | 'missed' | … }
  *   labels  [{ id, text, tone, below }]
  *   focus   { key, country | continent | null }: the camera moves when `key` changes
+ *   also    ids of territories that are colored and can be chosen like countries
  *   onPick  (id) a country was chosen, never called for a pan, a pinch or an unclear tap
  *   onOther ('closer' | 'land' | 'sea', shape)
  */
-const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, labels = NOTHING, focus, onPick, onOther, controls = true, describe, children }, ref) {
+const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, also = NONE, labels = NOTHING, focus, onPick, onOther, controls = true, describe, children }, ref) {
   const box = useRef(null), canvas = useRef(null), live = useRef({}), api = useRef(null)
   const [cross, setCross] = useState(false)
-  live.current = { onPick, onOther }
+  live.current = { onPick, onOther, also }
 
   function aim(f, ms) {
     const { vp } = api.current, [w, h] = vp.size
@@ -26,7 +27,7 @@ const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, labe
   function choose(x, y, touch) {
     const { vp } = api.current, { onPick, onOther } = live.current
     if (!onPick) return
-    const s = vp.view.s, r = resolveTap(model, x, y, s, { touch, canZoom: s < maxScale() * 0.98 })
+    const s = vp.view.s, r = resolveTap(model, x, y, s, { touch, canZoom: s < maxScale() * 0.98, also: live.current.also })
     if (r.type === 'pick') return onPick(r.id)
     if (r.type === 'closer') vp.flyTo({ x, y, s: Math.max(s * 3, 1.6) }, 380)
     onOther?.(r.type, r.shape)
@@ -39,7 +40,7 @@ const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, labe
       onTap: (x, y, touch) => choose(x, y, touch),
       onHover: (x, y) => {
         if (!live.current.onPick || x == null) { painter.setHover(null); el.style.cursor = ''; return }
-        const r = resolveTap(model, x, y, vp.view.s, { touch: false, canZoom: false })
+        const r = resolveTap(model, x, y, vp.view.s, { touch: false, canZoom: false, also: live.current.also })
         painter.setHover(r.type === 'pick' ? r.id : null); el.style.cursor = r.type === 'pick' ? 'pointer' : ''
       },
     })
@@ -59,6 +60,7 @@ const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, labe
   }, [model]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => { api.current.painter.setStates(states || {}) }, [states, model])
+  useEffect(() => { api.current.painter.setExtra(also) }, [also, model])
   useEffect(() => { api.current.painter.setLabels(labels) }, [labels, model])
   const seen = useRef(focus?.key)
   useEffect(() => {

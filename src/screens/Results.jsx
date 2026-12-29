@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import WorldMap from '../map/WorldMap.jsx'
 import { levelName, MODES, modeById } from '../game/modes.js'
 import { flagIn } from '../game/questions.js'
+import { PLACE_MODES } from '../game/territories.js'
 import { totalOf } from '../game/round.js'
 import * as Review from '../lib/review.js'
 import { bestKey, checkStamps, getAtlas, getStreak, knowledge, recordRound } from '../lib/progress.js'
@@ -16,22 +17,22 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
   // Saved once per round, even if React renders this twice.
   const [sum] = useState(() => {
     if (notes.sum) return notes.sum
-    const best = r.review || !r.marks.length ? null : recordRound(bestKey(r.mode, r.difficulty, r.format), r.correct, r.bestStreak)
+    const best = r.review || !r.marks.length ? null : recordRound(bestKey(r.mode, r.difficulty, r.format, PLACE_MODES.includes(r.mode) ? r.places : undefined), r.correct, r.bestStreak)
     const stamps = checkStamps({ countries: data.countries, learned: Review.learned(), modes: MODES.length, round: r.review || !r.marks.length ? null : { format: r.format, right: r.correct } })
     return (notes.sum = { best, stamps })
   })
-  const n = r.marks.length, left = Review.pool().length, share = n ? r.correct / n : 0
+  const n = r.marks.length, left = Review.pool({ style: r.style }).length, share = n ? r.correct / n : 0
   const good = r.lives !== null || r.left !== null || r.format === 'endless' ? sum.best?.better || sum.best?.first : share >= 0.7
   useEffect(() => { play(sum.best?.better || (n >= 10 && share === 1) ? 'best' : good ? 'finish' : 'over'); window.scrollTo(0, 0) }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   const keys = [...new Set(r.missed.map(m => m.k))]
-  const known = useMemo(() => { const a = getAtlas(); return Object.keys(a).filter(k => knowledge(a[k])).length }, [])
-  const found = r.found
-  const states = useMemo(() => { const a = getAtlas(); return Object.fromEntries(data.countries.map(c => [c.id, found.includes(c.id) ? 'correct' : knowledge(a[c.id]) ? 'known1' : 'unknown'])) }, [data, found])
+  const known = useMemo(() => { const a = getAtlas(); return Object.keys(a).filter(k => data.byId.has(k) && knowledge(a[k])).length }, [data])
+  const found = r.found, lit = useMemo(() => new Set(found.filter(id => !data.byId.has(id))), [found, data])
+  const states = useMemo(() => { const a = getAtlas(); return Object.fromEntries([...data.countries.map(c => [c.id, found.includes(c.id) ? 'correct' : knowledge(a[c.id]) ? 'known1' : 'unknown']), ...[...lit].map(id => [id, 'correct'])]) }, [data, found, lit])
   const streak = getStreak()
 
   let title, line
-  if (r.review) { title = `${r.correct} of ${n} right`; line = left ? `${left} still on the list.` : 'Nothing left to review.' }
+  if (r.review) { title = `${r.correct} of ${n} right`; line = r.style === 'spaced' ? (left ? `${left} still due today.` : 'Nothing else is due. The rest will come back when it is time.') : left ? `${left} still on the list.` : 'Nothing left to review.' }
   else if (!n) { title = 'No answers yet'; line = 'That round ended before the first answer.' }
   else if (r.lives === 0) { title = 'Out of lives'; line = `You got ${r.correct} right before the third miss.` }
   else if (r.left === 0) { title = 'Time’s up'; line = `${r.correct} right in 60 seconds.` }
@@ -64,9 +65,9 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
       <section className="res-more">
         {sum.stamps.length > 0 && <div className="res-stamps"><h2>{sum.stamps.length === 1 ? 'New stamp' : 'New stamps'}</h2><div className="stamps">{sum.stamps.map(s => <Stamp key={s.id} stamp={s} earned fresh />)}</div></div>}
         {found.length > 0 && model && (
-          <div className="res-map"><h2>{found.length === 1 ? '1 new country on your map' : `${found.length} new countries on your map`}</h2>
-            <div className="map-still"><WorldMap model={model} continentOf={id => data.byId.get(id)?.continent} states={states} controls={false} describe="Your map, with the newest countries lit" /></div>
-            <p className="dim">{found.map(id => data.byId.get(id).name).join(', ')}. That makes {known} of 197.</p></div>
+          <div className="res-map"><h2>{found.length === 1 ? `1 new ${lit.size ? 'territory' : 'country'} on your map` : `${found.length} new ${!lit.size ? 'countries' : lit.size === found.length ? 'territories' : 'places'} on your map`}</h2>
+            <div className="map-still"><WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} also={lit} controls={false} describe="Your map, with the newest countries lit" /></div>
+            <p className="dim">{found.map(id => data.placeById.get(id).name).join(', ')}.{lit.size < found.length && ` That makes ${known} of 197.`}</p></div>
         )}
         <Missed round={r} title={r.review ? 'Still to learn' : 'Worth another look'} />
       </section>
@@ -77,5 +78,5 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
 /** The questions that went wrong in this round, with their answers. */
 export function Missed({ round: r, title }) {
   const missed = [...new Map(r.missed.map(m => [m.k, m])).values()]; if (!missed.length) return null
-  return <div><h2>{title}</h2><ul className="missed">{missed.map(m => { const flag = flagIn({ mode: m.mode, id: m.id || m.country || '' }); return <li key={m.k}>{flag && <Flag id={flag} size="xs" />}<span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li> })}</ul></div>
+  return <div><h2>{title}</h2><ul className="missed">{missed.map(m => { const flag = flagIn({ mode: m.mode, id: m.id || m.country || '' }); return <li key={m.k}>{flag && <Flag id={flag} size="xs" />}<span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' || m.q === 'The highlighted territory' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li> })}</ul></div>
 }

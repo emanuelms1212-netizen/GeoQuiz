@@ -10,8 +10,8 @@ const store = fakeStorage(), fresh = () => store.clear()
 const add = (n, mode = 'flag') => { for (const c of countries.slice(0, n)) Review.add({ mode, id: c.id, q: c.name, c: c.name }) }
 test('Review: a miss joins the list once; two right answers and it is learned; a miss starts over', () => {
   fresh(); add(1); add(1); const [m] = Review.list(); assert.equal(Review.list().length, 1); assert.equal(m.n, 2)
-  assert.deepEqual(Review.answer(m.k, true), { ok: 1, learned: false }); Review.answer(m.k, false); assert.equal(Review.list()[0].ok, 0)
-  Review.answer(m.k, true); assert.deepEqual(Review.answer(m.k, true), { ok: 2, learned: true }); assert.equal(Review.due().length, 0); assert.equal(Review.learned(), 1)
+  assert.equal(Review.answer(m.k, true).learned, false); assert.equal(Review.list()[0].ok, 1); Review.answer(m.k, false); assert.equal(Review.list()[0].ok, 0)
+  Review.answer(m.k, true); assert.equal(Review.answer(m.k, true).learned, true); assert.equal(Review.due().length, 0); assert.equal(Review.learned(), 1)
   add(1); assert.equal(Review.due().length, 1, 'missed again after being learned')
 })
 test('Review: sessions of ten, least known and most missed first, by topic or by round', () => {
@@ -43,3 +43,24 @@ test('stamps: earned once, continents and the whole world count real countries',
 })
 test('damaged saves never break the game', () => { for (const junk of ['', '{', 'null', '[]', '7', '"x"', '{"capital":5}', '{"FR":3}']) { fresh(); for (const k of ['geoQuizHistory', 'geoQuizStreak', 'geoQuizDays', 'geoQuizBests', 'geoQuizAtlas', 'geoQuizStamps', 'geoQuizSeen', 'geoQuizMisses', 'geoQuizReview']) store.set(k, junk); P.recordAnswer({ mode: 'capital', right: true, country: 'FR', run: 2 }); P.recordRound('a|b|c', 3, 1); P.checkStamps({ countries, round: { format: 'ten', right: 3 } }); recordResult('FR', false, 'capital'); assert.ok(pick('capital', data).id); assert.ok(P.getHistory().capital.total >= 1) } })
 test('questions missed before come up more often', () => { fresh(); for (const id of ['FR', 'JP', 'BR']) recordResult(id, false, 'capital'); store.delete('geoQuizSeen'); const r = seeded(2); let n = 0; for (let i = 0; i < 3000; i++) n += ['FR', 'JP', 'BR'].includes(pick('capital', data, { difficulty: 'medium', random: r }).id); assert.ok(n / 3000 > 3 / 197 * 1.8, `${n}`) })
+
+const T0 = new Date(2026, 11, 29, 21, 30).getTime(), DAY = 864e5
+test('Spaced: known questions wait 1 day, 3 days, then longer and longer, and start at midnight', () => {
+  let s, now = T0; const gaps = []; for (let i = 0; i < 7; i++) { s = Review.plan(s, { right: true }, now); gaps.push(s.gap); assert.equal(new Date(s.due).getHours(), 0); now = s.due + 36e5 }
+  assert.deepEqual(gaps.slice(0, 3), [1, 3, 8]); for (let i = 1; i < gaps.length; i++) assert.ok(gaps[i] > gaps[i - 1] || gaps[i] === 365); assert.equal(Review.daysUntil(Review.plan(null, { right: true }, T0).due, T0), 1)
+})
+test('Spaced: the schedule adapts to misses, speed and how well you do in that game', () => {
+  const run = pace => { let s, now = T0; for (let i = 0; i < 5; i++) { s = Review.plan(s, { right: true, pace }, now); now = s.due } return s.gap }; assert.ok(run('quick') > run('normal') && run('normal') > run('slow'), `${run('quick')} ${run('normal')} ${run('slow')}`)
+  const old = { gap: 20, ease: 2.5, due: T0 - DAY }, miss = Review.plan(old, { right: false }, T0); assert.deepEqual(miss, { gap: 0, ease: 2.3, due: T0 }); assert.equal(Review.plan(miss, { right: true }, T0).gap, 1)
+  let s = old; for (let i = 0; i < 20; i++) s = Review.plan(s, { right: false }, T0); assert.equal(s.ease, 1.3); for (let i = 0; i < 40; i++) s = Review.plan(s, { right: true, pace: 'quick' }, s.due); assert.ok(s.gap <= 365 && s.ease <= 3.2)
+  const early = { gap: 8, ease: 2.5, due: T0 + 4 * DAY }; assert.deepEqual(Review.plan(early, { right: true }, T0), early, 'practising early changes nothing'); assert.ok(Review.startEase({ correct: 19, total: 20 }) > 2.5 && Review.startEase({ correct: 8, total: 20 }) < 2.5); assert.equal(Review.startEase({ correct: 1, total: 1 }), 2.5)
+})
+test('Spaced: only what is due is asked, nothing leaves the list, and Classic keeps its own rules', () => {
+  fresh(); add(12); const k = i => Review.list()[i].k, now = Date.now(); for (let i = 0; i < 3; i++) Review.answer(k(i), true, now); const f = { style: 'spaced' }
+  assert.equal(Review.pool(f, undefined, now).length, 9); assert.equal(Review.pool({ ...f, ahead: true }, undefined, now).length, 3); assert.equal(Review.pool(f, undefined, now + 2 * DAY).length, 12); assert.equal(Review.pool().length, 12)
+  Review.answer(k(0), true, now); assert.equal(Review.pool().length, 11, 'learned in Classic'); assert.equal(Review.pool(f, undefined, now + 40 * DAY).length, 12, 'still scheduled')
+  assert.equal(Review.session({ ...f, size: 'all' }, Math.random, now).length, 9); assert.equal(Review.session({ ...f, size: 'all', ahead: true }, Math.random, now).length, 3)
+  const [m] = Review.list(); Review.add({ mode: m.mode, id: m.id, q: 'q', c: 'c' }, now); assert.ok(Review.isDue(Review.list().find(x => x.k === m.k), now), 'missed in a game: due again')
+  store.set(Review.KEY, JSON.stringify([{ ...m, s: 'junk' }, { ...m, k: 'flag:XX', s: { due: 'x' } }])); assert.equal(Review.pool(f).length, 2); Review.answer(m.k, true); assert.equal(Review.list()[0].s.gap, 1)
+})
+test('territories light up your map but never count toward the 197', () => { fresh(); for (const c of countries.slice(0, 98)) P.recordAnswer({ mode: 'map', right: true, country: c.id }); P.recordAnswer({ mode: 'find', right: true, country: 'GL' }); assert.deepEqual(P.getAtlas().GL, ['find']); assert.ok(!P.checkStamps({ countries }).some(s => s.id === 'half')); assert.notEqual(P.bestKey('find', 'easy', 'ten', 'both'), P.bestKey('find', 'easy', 'ten')); assert.equal(P.bestKey('find', 'easy', 'ten', 'countries'), 'find|easy|ten') })

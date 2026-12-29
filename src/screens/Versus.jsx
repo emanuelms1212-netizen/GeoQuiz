@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { acceptChallenge, count, COUNTS, getSetup, NAME_MAX, saveSetup } from '../game/match.js'
 import { gameName, LEVELS, levelName, MODES } from '../game/modes.js'
+import { useSettings } from '../lib/settings.js'
 import { Pips, Segmented } from '../parts/bits.jsx'
 
 const KINDS = [{ id: 'pass', name: 'One device' }, { id: 'link', name: 'Send a link' }]
@@ -9,7 +10,7 @@ const Name = ({ label, value, onChange, hint }) => <label className="name"><span
 
 /** Setting up a game against a friend. */
 export default function Versus({ saved, onStart, onResume }) {
-  const [s, setS] = useState(getSetup)
+  const [s, setS] = useState(getSetup), { places } = useSettings()
   const set = patch => setS(old => { const next = { ...old, ...patch }; saveSetup(next); return next }), pass = s.kind === 'pass'
   const name = i => v => set({ names: s.names.map((n, k) => (k === i ? v : n)) })
   return (
@@ -22,6 +23,7 @@ export default function Versus({ saved, onStart, onResume }) {
         <div><h2>Game</h2><div className="chips">{[{ id: 'mixed', name: 'Mixed' }, ...MODES].map(m => <button type="button" key={m.id} className={s.mode === m.id ? 'on' : ''} aria-pressed={s.mode === m.id} onClick={() => set({ mode: m.id })}>{m.name}</button>)}</div></div>
         <div><h2>Difficulty</h2><Segmented label="Difficulty" options={LEVELS} value={s.difficulty} onChange={difficulty => set({ difficulty })} /></div>
         <div><h2>{pass ? 'Questions each' : 'Questions'}</h2><Segmented label="Questions" options={COUNTS.map(n => ({ id: n, name: String(n) }))} value={s.count} onChange={n => set({ count: n })} /></div>
+        {places !== 'countries' && <p className="dim">Territories are included, as you chose on the Play page.</p>}
         <button type="button" className="btn btn-main btn-start" onClick={() => onStart(s)}>Start</button>
       </div>
     </main>

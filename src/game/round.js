@@ -13,15 +13,15 @@ const STEPS = ['easy', 'medium', 'hard', 'extreme'], STEP = 5
 export const levelAt = (difficulty, i, total) => (difficulty !== 'rising' ? difficulty : STEPS[Math.min(3, Math.floor(total ? i * 10 / (total * 3) : i / STEP))])
 const heatOf = r => (r.format === 'ten' ? r.marks.length / TEN : Math.min(1, r.streak / 12))
 function draw(r, data, random) {
-  if (r.review) { const t = r.queue[r.marks.length]; return t ? make(t.mode, t.id, data, { difficulty: 'medium', choices: true, random }) : null }
+  if (r.review) { const t = r.queue[r.marks.length]; return t ? make(t.mode, t.id, data, { difficulty: 'medium', choices: !r.recall, recall: r.recall, random }) : null }
   if (r.match) { const i = r.marks.length, t = r.queue[i], q = t && make(t.mode, t.id, data, { difficulty: t.level, heat: 0.5, random: seeded(r.match.seed + i) }); return q ? { ...q, level: t.level } : null }
   const level = levelAt(r.difficulty, r.marks.length, totalOf(r))
-  return { ...pick(r.mode, data, { difficulty: level, heat: r.difficulty === 'rising' ? 0.5 : heatOf(r), exclude: new Set(r.asked), random }), level }
+  return { ...pick(r.mode, data, { difficulty: level, heat: r.difficulty === 'rising' ? 0.5 : heatOf(r), exclude: new Set(r.asked), random, places: r.places, terr: r.terr }), level }
 }
 export const totalOf = r => (r.review || r.match ? r.queue.length : r.format === 'ten' ? TEN : null)
 
-export function start({ mode, difficulty, format, review = false, queue = [], match = null }, data, random = Math.random, now = Date.now()) {
-  const r = { v: 1, mode, difficulty, format, review, queue, match, n: 0, phase: 'ask', given: null, right: null, marks: [], correct: 0, streak: 0, bestStreak: 0, lives: format === 'lives' ? LIVES : null, left: format === 'rush' ? RUSH_MS : null, asked: [], missed: [], found: [], at: now, ms: 0 }
+export function start({ mode, difficulty, format, review = false, queue = [], match = null, places = 'countries', terr = 'all', recall = false, style = 'classic' }, data, random = Math.random, now = Date.now()) {
+  const r = { v: 1, mode, difficulty, format, review, queue, match, places, terr, recall, style, n: 0, phase: 'ask', given: null, right: null, marks: [], correct: 0, streak: 0, bestStreak: 0, lives: format === 'lives' ? LIVES : null, left: format === 'rush' ? RUSH_MS : null, asked: [], missed: [], found: [], at: now, ms: 0 }
   r.q = draw(r, data, random)
   return r.q ? { ...r, asked: [r.q.id] } : { ...r, phase: 'over' }
 }
@@ -59,6 +59,8 @@ export const finish = r => (r.phase === 'over' ? r : { ...r, phase: 'over' })
 export function revive(saved, data, now = Date.now()) {
   if (!saved || saved.v !== 1 || saved.review || saved.phase === 'over' || now - saved.at > 864e5 || !Array.isArray(saved.marks) || !saved.q) return null
   if (!make(saved.q.mode, saved.q.id, data) || !saved.q.answer) return null
+  // the map used to call territories by name
+  if (saved.q.shape?.startsWith?.('~')) saved = { ...saved, q: { ...saved.q, shape: saved.q.place } }
   // typing used to be part of Hard; it is Extreme now
   return saved.q.typed && saved.difficulty === 'hard' ? { ...saved, difficulty: 'extreme' } : saved
 }

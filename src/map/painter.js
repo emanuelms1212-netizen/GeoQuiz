@@ -22,7 +22,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
     const c = LAND[continentOf(s.id)]
     return [s.id, c ? mix(c, hash(s.id) > 0.5 ? [255, 255, 255] : [12, 30, 42], 0.03 + 0.11 * Math.abs(hash(s.id) - 0.5) * 2) : PLAIN]
   }))
-  let states = {}, labels = [], hover = null, since = 0, w = 1, h = 1, dpr = 1, view = null, raf = 0, dead = false
+  let states = {}, extra = new Set(), labels = [], hover = null, since = 0, w = 1, h = 1, dpr = 1, view = null, raf = 0, dead = false
 
   // Points closer together than about half a pixel are skipped, so zoomed-out drawing stays cheap.
   function paths(s) {
@@ -81,7 +81,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
     for (const [wide, tone] of [[Math.min(9, 1.5 + s * 2), 'rgba(94,170,196,.10)'], [Math.min(4, 0.8 + s * 0.9), 'rgba(120,196,216,.14)']]) { ctx.lineWidth = wide * px; ctx.strokeStyle = tone; for (const [, p] of polys) ctx.stroke(p) }
     for (const [q, p] of polys) {
       const c = colorOf(q.id, now)
-      ctx.fillStyle = q.playable ? rgb(hover === q.id && !LOUD.has(states[q.id]) ? mix(c, [255, 255, 255], 0.28) : c) : 'rgb(66,86,98)'
+      ctx.fillStyle = q.playable || extra.has(q.id) ? rgb(hover === q.id && !LOUD.has(states[q.id]) ? mix(c, [255, 255, 255], 0.28) : c) : 'rgb(66,86,98)'
       ctx.fill(p)
     }
     ctx.lineWidth = Math.min(1.3, 0.45 + s * 0.09) * px; ctx.strokeStyle = 'rgba(9,25,36,.85)'
@@ -101,13 +101,12 @@ export function createPainter(canvas, model, continentOf, { calm }) {
     }
 
     screen()
-    const small = model.shapes.filter(q => !q.playable && LOUD.has(states[q.id]) && q.span * s < PIN_FADE)     // a territory being asked about
-    for (const q of [...model.pinned, ...small]) {
+    for (const q of [...model.pinned, ...model.outposts.filter(q => extra.has(q.id) || LOUD.has(states[q.id]))]) {
       const st = states[q.id], loud = LOUD.has(st), fade = loud ? 1 : Math.max(0, 1 - q.span * s / PIN_FADE)
       if (fade <= 0) continue
       const c = colorOf(q.id, now), hot = loud || hover === q.id
-      const pins = q.pins || [q.at], main = pins[0]
-      for (const p of pins) {
+      const main = q.pins[0]
+      for (const p of q.pins) {
         const X = sx(p[0]), Y = sy(p[1]); if (X < -20 || Y < -20 || X > w + 20 || Y > h + 20) continue
         const big = p === main, r = loud ? (big ? 5 : 3.2) : hot ? 4 : Math.min(3.1, 1.5 + s * 0.35)
         if (loud && widest(q) * s > 22) continue     // its land is plain to see
@@ -153,6 +152,8 @@ export function createPainter(canvas, model, continentOf, { calm }) {
       }
       states = next; if (news) since = now; ask()
     },
+    /** Territories to draw like countries, in color and with their pins. */
+    setExtra(ids) { extra = ids; ask() },
     setLabels(l) { labels = l; ask() },
     resize(nw, nh) { w = nw; h = nh; dpr = Math.min(window.devicePixelRatio || 1, 2.5); canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); if (raf) cancelAnimationFrame(raf); frame(performance.now()) },
     destroy() { dead = true; cancelAnimationFrame(raf); cache.clear() },

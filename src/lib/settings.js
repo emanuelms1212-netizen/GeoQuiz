@@ -9,7 +9,7 @@ export const FORMATS = [
   { id: 'rush', name: '60 seconds', short: 'Rush' },
   { id: 'endless', name: 'Endless', short: 'Endless' },
 ]
-const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true, reviewSize: 10, reviewTopics: [] }
+const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true, reviewSize: 10, reviewTopics: [], reviewStyle: 'classic', recall: false, places: 'countries', terr: 'all', mapTerr: false }
 
 const load = () => {
   const s = { ...DEFAULTS, ...(isObject(read(KEY, null)) ? read(KEY, null) : {}) }
@@ -17,6 +17,9 @@ const load = () => {
   if (!FORMATS.some(f => f.id === s.format)) s.format = DEFAULTS.format
   if (![10, 20, 50, 'all'].includes(s.reviewSize)) s.reviewSize = 10
   if (!Array.isArray(s.reviewTopics)) s.reviewTopics = []
+  if (s.reviewStyle !== 'spaced') s.reviewStyle = 'classic'
+  if (!['countries', 'both', 'only'].includes(s.places)) s.places = 'countries'
+  if (s.terr !== 'un') s.terr = 'all'
   return s
 }
 let now = null

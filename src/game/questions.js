@@ -7,13 +7,14 @@
 import { formatPop, sample, shuffle, shuffleOptions } from '../utils/quiz.js'
 import { smartPick } from '../utils/questionSelector.js'
 import { fuzzyMatch, normalize } from '../utils/fuzzy.js'
-import { POWERS, TERRITORIES, territoryById, TERRITORY_QUESTIONS } from './territories.js'
+import { fitsMode, PLACE_MODES, POWERS, TERRITORIES, territoriesIn, territoryById, TERRITORY_QUESTIONS } from './territories.js'
 
 export function makeData(countries, landmarks, trivia) {
   const byId = new Map(countries.map(c => [c.id, c])), byName = new Map(countries.map(c => [c.name, c]))
   // one entry per side of a border; a country's neighbors share its weight, so Russia is not asked more than Portugal
   const borders = countries.flatMap(c => (c.near || []).map(n => ({ id: `${c.id}|${n}`, continent: c.continent, tier: SURPRISE.has(`${c.id}|${n}`) ? 2 : Math.max(c.tier, byId.get(n).tier), share: 1 / c.near.length })))
-  return { countries, landmarks, trivia, borders, byId, byName, landmarkById: new Map(landmarks.map(l => [l.id, l])), triviaById: new Map(trivia.map(t => [t.id, t])) }
+  const places = [...countries, ...TERRITORIES]
+  return { countries, landmarks, trivia, borders, byId, byName, placeById: new Map(places.map(p => [p.id, p])), placeByName: new Map(places.map(p => [p.name, p])), landmarkById: new Map(landmarks.map(l => [l.id, l])), triviaById: new Map(trivia.map(t => [t.id, t])) }
 }
 
 // Flags no one could tell apart at this size: never offered side by side, and both accepted when typed.
@@ -41,13 +42,21 @@ function wrongs(country, pool, field, { close, random, not = [], nearby = c => c
   return out
 }
 
-export function poolFor(mode, data, difficulty) {
+/**
+ * places: 'countries', 'both' or 'only' (territories only), for the games in PLACE_MODES
+ * terr:   'un' or 'all', which territories those and the Territories game use
+ */
+export function poolFor(mode, data, difficulty, { places = 'countries', terr = 'all' } = {}) {
   if (mode === 'landmark') return difficulty === 'easy' ? data.landmarks.filter(l => l.difficulty === 1) : data.landmarks
   if (mode === 'trivia') return data.trivia.filter(q => LEVEL[q.difficulty] <= LEVEL[difficulty])
-  if (mode === 'borders' || mode === 'territory') { const all = mode === 'borders' ? data.borders : TERRITORY_QUESTIONS; return difficulty === 'easy' ? all.filter(x => x.tier === 1) : all }
+  if (mode === 'borders' || mode === 'territory') { const all = mode === 'borders' ? data.borders : TERRITORY_QUESTIONS.filter(x => terr !== 'un' || x.un); return difficulty === 'easy' ? all.filter(x => x.tier === 1) : all }
   const all = difficulty === 'easy' ? data.countries.filter(c => c.tier === 1) : data.countries
   // "Which country's capital is Singapore?" is not a question
-  return mode === 'identify' ? all.filter(c => c.capital !== c.name) : all
+  const list = mode === 'identify' ? all.filter(c => c.capital !== c.name) : all
+  if (places === 'countries' || !PLACE_MODES.includes(mode)) return list
+  const some = territoriesIn(terr).filter(t => fitsMode(t, mode)), easy = some.filter(t => t.tier === 1), use = difficulty === 'easy' && easy.length >= 12 ? easy : some
+  // few among many countries, so they count double
+  return places === 'only' ? use : [...list, ...use.map(t => ({ ...t, share: 2 }))]
 }
 
 /** Later questions, and long streaks, lean toward the lesser-known. heat: 0 (start) to 1. */
@@ -62,14 +71,14 @@ const weightFor = (difficulty, heat) => item => {
 const closeness = (difficulty, heat) => ({ easy: 0.15, medium: 0.5, hard: 1, extreme: 1 }[difficulty] + 0.2 * heat)
 
 const about = id => id.split('|')[0]
-export function pick(mode, data, { difficulty = 'easy', heat = 0, exclude = new Set(), random = Math.random } = {}) {
-  let pool = poolFor(mode, data, difficulty)
+export function pick(mode, data, { difficulty = 'easy', heat = 0, exclude = new Set(), random = Math.random, places, terr } = {}) {
+  let pool = poolFor(mode, data, difficulty, { places, terr })
   if (mode === 'borders' || mode === 'territory') {      // a new place each time, while there are any left
     const been = new Set([...exclude].map(about)), left = pool.filter(x => !been.has(about(x.id))), w = weightFor(difficulty, heat)
     if (left.length) pool = left
     return make(mode, smartPick(pool, mode, { exclude, weight: x => w(x) * (x.share || 1), random }).id, data, { difficulty, heat, random })
   }
-  if (mode !== 'population') return make(mode, smartPick(pool, mode, { exclude, weight: weightFor(difficulty, heat), random }).id, data, { difficulty, heat, random })
+  if (mode !== 'population') return make(mode, smartPick(pool, mode, { exclude, weight: x => weightFor(difficulty, heat)(x) * (x.share || 1), random }).id, data, { difficulty, heat, random })
   // two countries far enough apart to be fair, close enough to be interesting
   const [lo, hi] = GAP[difficulty], cap = hi - (hi - lo) * 0.5 * heat
   const used = new Set([...exclude].flatMap(k => k.split('|')))
@@ -85,13 +94,19 @@ const TYPEABLE = /^what is the (capital|largest|longest|tallest|highest|deepest|
 
 const typeable = t => TYPEABLE.test(t.prompt) && !/\d|of the above/i.test(t.answer) && t.answer.split(' ').length <= 3
 
-/** The question for one id. Returns null if that id no longer exists. */
-export function make(mode, id, data, { difficulty = 'easy', heat = 0, random = Math.random, choices = false } = {}) {
-  const type = difficulty === 'extreme' && !choices, close = Math.min(1, closeness(difficulty, heat))
+// Can it be answered without seeing the choices?
+const standsAlone = t => !/\bof (these|the following)\b|\bwhich (one|statement)\b|true or false|\bNOT\b/i.test(t.prompt) && !/of the above|^none\b|^(true|false|yes|no)$/i.test(t.answer)
+
+/**
+ * The question for one id. Returns null if that id no longer exists.
+ * recall: answer from memory. What can fairly be typed is typed; other trivia hides its choices (`reveal`) and you judge yourself.
+ */
+export function make(mode, id, data, { difficulty = 'easy', heat = 0, random = Math.random, choices = false, recall = false } = {}) {
+  const type = (difficulty === 'extreme' || recall) && !choices, close = Math.min(1, closeness(difficulty, heat))
   if (mode === 'trivia') {
     const t = data.triviaById.get(id); if (!t) return null
     const typed = type && typeable(t)
-    return { mode, id, category: t.category, prompt: t.prompt, answer: t.answer, options: shuffleOptions(t.options, random), accept: capitalNames(t, data), typed, fact: t.explanation || '', q: t.prompt, c: t.answer }
+    return { mode, id, category: t.category, prompt: t.prompt, answer: t.answer, options: shuffleOptions(t.options, random), accept: capitalNames(t, data), typed, ...(recall && !typed && standsAlone(t) ? { reveal: true } : {}), fact: t.explanation || '', q: t.prompt, c: t.answer }
   }
   if (mode === 'landmark') {
     const l = data.landmarkById.get(id), c = l && data.byName.get(l.country); if (!c) return null
@@ -121,10 +136,18 @@ export function make(mode, id, data, { difficulty = 'easy', heat = 0, random = M
   if (mode === 'territory') {
     const [tid, kind] = String(id).split('|'), t = TERRITORY_QUESTIONS.some(x => x.id === id) && territoryById.get(tid); if (!t) return null
     const power = data.byId.get(t.by), nearby = x => x.region === t.region
-    const shared = { mode, id, kind, place: t.id, shape: t.shape, name: t.name, typed: type, fact: kind === 'who' || !power ? t.fact : `${t.fact} Administered by ${/^United/.test(power.name) ? 'the ' : ''}${power.name}.` }
-    if (kind === 'who') return { ...shared, answer: power.name, options: shuffle(POWERS.map(p => data.byId.get(p).name), random), accept: power.aliases, q: `Who administers ${t.name}?`, c: power.name }
+    const shared = { mode, id, kind, un: t.un, place: t.id, shape: t.id, name: t.name, typed: type, fact: kind === 'who' ? t.fact : factOf(t, data) }
+    if (kind === 'who') return { ...shared, answer: power.name, options: shuffle([power.name, ...sample(POWERS.filter(p => p !== t.by), 3, random).map(p => data.byId.get(p).name)], random), accept: power.aliases, q: t.un ? `Who administers ${t.name}?` : `Which country does ${t.name} belong to?`, c: power.name }
     if (kind === 'capital') return { ...shared, answer: t.capital, options: shuffle([t.capital, ...wrongs(t, TERRITORIES.filter(x => x.capital), 'capital', { close, random, nearby })], random), accept: t.capitalAliases, q: `Capital of ${t.name}`, c: t.capital }
     return { ...shared, answer: t.name, options: shuffle([t.name, ...wrongs(t, TERRITORIES, 'name', { close, random, nearby })], random), accept: t.aliases, q: kind === 'flag' ? 'Whose flag is this?' : 'The highlighted territory', c: t.name }
+  }
+  const t = territoryById.get(id)
+  if (t && fitsMode(t, mode)) {      // a territory in one of the games about countries
+    const shared = { mode, id, country: t.id, territory: true, continent: t.continent, fact: factOf(t, data) }, nearby = x => x.region === t.region
+    if (mode === 'find') return { ...shared, answer: t.id, name: t.name, options: null, accept: [], typed: false, q: `Find ${t.name}`, c: t.name }
+    if (mode === 'capital') return { ...shared, name: t.name, answer: t.capital, options: shuffle([t.capital, ...wrongs(t, TERRITORIES.filter(x => x.capital), 'capital', { close, random, nearby })], random), accept: t.capitalAliases, typed: type, q: `Capital of ${t.name}`, c: t.capital }
+    const named = { ...shared, answer: t.name, options: shuffle([t.name, ...wrongs(t, TERRITORIES, 'name', { close, random, nearby })], random), accept: t.aliases, typed: type, c: t.name }
+    return mode === 'identify' ? { ...named, capital: t.capital, q: `Whose capital is ${t.capital}?` } : { ...named, q: mode === 'flag' ? 'Whose flag is this?' : 'The highlighted territory' }
   }
   const c = data.byId.get(id); if (!c) return null
   const pool = data.countries.filter(x => x.tier === 1 || difficulty !== 'easy')
@@ -139,6 +162,7 @@ export function make(mode, id, data, { difficulty = 'easy', heat = 0, random = M
     default: return null
   }
 }
+function factOf(t, data) { const p = t.un && data.byId.get(t.by); return p ? `${t.fact} Administered by ${/^United/.test(p.name) ? 'the ' : ''}${p.name}.` : t.fact }
 function capitalNames(t, data) {
   const m = /^What is the capital of (?:the )?(.+)\?$/.exec(t.prompt), c = m && data.byName.get(m[1])
   return c ? [c.capital, ...(c.capitalAliases || [])] : []
@@ -148,7 +172,7 @@ function capitalNames(t, data) {
 export function isRight(q, given, data) {
   if (!q.typed) return given === q.answer
   const isCapital = q.mode === 'capital' || q.kind === 'capital' || (q.mode === 'trivia' && /capital/i.test(q.q))
-  const from = q.mode === 'territory' ? [...data.countries, ...TERRITORIES.filter(t => t.id !== q.place)] : data.countries, word = c => (isCapital ? c.capital : c.name)
+  const from = q.mode === 'territory' || q.territory ? [...data.countries, ...TERRITORIES.filter(t => t.id !== (q.place || q.country))] : data.countries, word = c => (isCapital ? c.capital : c.name)
   const others = from.filter(c => word(c) && word(c) !== q.answer && !q.accept.includes(word(c))).map(word)
   return fuzzyMatch(given, q.answer, q.accept, q.mode === 'trivia' ? [...others, ...q.options.filter(o => o !== q.answer)] : others)
 }

@@ -6,7 +6,7 @@
  * A match is a round whose questions were all drawn at the start (round.queue).
  */
 import { MODES, modeById } from './modes.js'
-import { make, pick } from './questions.js'
+import { make, pick, poolFor } from './questions.js'
 import { levelAt, start } from './round.js'
 import { DIFFICULTIES } from '../lib/settings.js'
 import { isObject, read, write } from '../lib/store.js'
@@ -27,12 +27,14 @@ export function getSetup() {
 export const saveSetup = s => write(KEY, s)
 
 /** `turns` questions; with `each` = 2 they come in pairs of the same game and level. */
-export function drawQueue({ mode, difficulty, count, each = 1 }, data, random = Math.random) {
+export function drawQueue({ mode, difficulty, count, each = 1, places = 'countries', terr = 'all' }, data, random = Math.random) {
   const asked = {}, queue = [], bag = []
   for (let i = 0; i < count; i++) {
     if (mode === 'mixed' && !bag.length) bag.push(...shuffle(MODES.map(m => m.id), random))
     const m = mode === 'mixed' ? bag.pop() : mode, level = levelAt(difficulty, i, count), seen = (asked[m] ||= new Set())
-    for (let k = 0; k < each; k++) { const { id } = pick(m, data, { difficulty: level, heat: 0.5, exclude: seen, random }); seen.add(id); queue.push({ mode: m, id, level }) }
+    // too few territories for a long match: bring the countries in rather than ask twice
+    const mix = places === 'only' && mode !== 'mixed' && poolFor(m, data, level, { places, terr }).length < count * each ? 'both' : places
+    for (let k = 0; k < each; k++) { const { id } = pick(m, data, { difficulty: level, heat: 0.5, exclude: seen, random, places: mix, terr }); seen.add(id); queue.push({ mode: m, id, level }) }
   }
   return queue
 }

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import * as R from './round.js'
 import * as Review from '../lib/review.js'
-import { recordAnswer } from '../lib/progress.js'
+import { getHistory, recordAnswer } from '../lib/progress.js'
 import { recordResult } from '../utils/questionSelector.js'
 import { play } from '../lib/sound.js'
 import { remove, write } from '../lib/store.js'
@@ -18,10 +18,13 @@ const warm = q => {
   for (const u of urls) if (u) new Image().src = u
 }
 
+/** How sure an answer was, from the time it took. Typing and searching the map take longer than tapping a choice. */
+const paceOf = (q, ms) => { const base = q.typed || q.mode === 'find' ? 8000 : 4000; return ms < base ? 'quick' : ms > base * 3 ? 'slow' : 'normal' }
+
 /** Runs one round: keeps score, saves everything, and never lets one question count twice. */
 export function useRound(data, first) {
   const [round, setRound] = useState(first)
-  const ref = useRef(round), after = useRef(null), shown = useRef(performance.now()), notes = useRef({})
+  const ref = useRef(round), after = useRef(null), shown = useRef(performance.now()), notes = useRef({}), began = useRef(first.ms)
   const commit = useCallback(r => { ref.current = r; setRound(r); keep(r) }, [])
 
   const submit = useCallback(given => {
@@ -30,13 +33,14 @@ export function useRound(data, first) {
     const n = R.answer(r, given, data), q = r.q, right = n.right
     // two people sharing one device: neither one's answers belong in the owner's progress
     const shared = r.match?.kind === 'pass'
-    const { first: isNew } = shared ? { first: false } : recordAnswer({ mode: q.mode, right, country: q.country, run: n.streak })
+    const place = q.country || q.place, how = r.review ? { pace: paceOf(q, r.ms - began.current), ease: Review.startEase(getHistory()[q.mode]) } : null
+    const { first: isNew } = shared ? { first: false } : recordAnswer({ mode: q.mode, right, country: place, run: n.streak })
     if (!shared) recordResult(q.id, right, q.mode)
-    if (shared) { /* nothing to review */ } else if (r.review) notes.current.review = Review.answer(Review.keyOf(q.mode, q.id), right)
+    if (shared) { /* nothing to review */ } else if (r.review) notes.current.review = Review.answer(Review.keyOf(q.mode, q.id), right, Date.now(), how)
     else if (!right) Review.add({ mode: q.mode, id: q.id, q: q.q, c: q.c })
     play(right ? 'right' : 'wrong', { run: shared ? 1 : n.streak })
     try { navigator.vibrate?.(right ? 12 : [22, 40, 22]) } catch { /* not allowed here */ }
-    commit(isNew ? { ...n, found: [...n.found, q.country] } : n)
+    commit(isNew ? { ...n, found: [...n.found, place] } : n)
     after.current = R.next(ref.current, data); warm(after.current.q)
     return true
   }, [data, commit])
@@ -44,7 +48,7 @@ export function useRound(data, first) {
   const advance = useCallback(() => {
     if (ref.current.phase !== 'told') return
     const n = after.current || R.next(ref.current, data); after.current = null
-    shown.current = performance.now(); commit(n)
+    shown.current = performance.now(); began.current = n.ms; commit(n)
   }, [data, commit])
 
   const finish = useCallback(() => commit(R.finish(ref.current)), [commit])

@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { MODES, modeById } from '../game/modes.js'
 import { dayKey, getAtlas, getBestRun, getDays, getHistory, getStamps, getStreak, knowledge, resetProgress, STAMPS_LIST } from '../lib/progress.js'
 import { setSettings, useSettings } from '../lib/settings.js'
+import { TERRITORIES } from '../game/territories.js'
 import { Stamp } from '../parts/bits.jsx'
 import { KnownMap } from '../screens/Home.jsx'
 
@@ -16,7 +17,7 @@ export function trend(days) {
 
 export default function HistoryMode({ data, model, onAtlas, onReset }) {
   const [asking, setAsking] = useState(false)
-  const { sound, autoNext } = useSettings()
+  const { sound, autoNext, mapTerr } = useSettings()
   const history = getHistory(), days = getDays(), streak = getStreak(), stamps = getStamps(), atlas = getAtlas()
   const played = Object.entries(history).filter(([k]) => modeById[k])
   const total = played.reduce((s, [, v]) => s + v.total, 0), right = played.reduce((s, [, v]) => s + v.correct, 0), change = trend(days)
@@ -31,7 +32,7 @@ export default function HistoryMode({ data, model, onAtlas, onReset }) {
         <div><b>{streak.current || '–'}</b><span>Days in a row now</span></div><div><b>{streak.best || '–'}</b><span>Most days in a row</span></div>
       </div>
       <section className="you-map"><button type="button" onClick={onAtlas} aria-label="Open your map"><KnownMap data={data} model={model} /><span className="btn">Open your map</span></button>
-        <ul className="continents">{CONTINENTS.map(c => { const all = data.countries.filter(x => x.continent === c), n = all.filter(x => known(x.id)).length; return <li key={c}><span>{c}</span><i><u style={{ width: `${n / all.length * 100}%` }} /></i><b>{n}/{all.length}</b></li> })}</ul></section>
+        <ul className="continents">{[...CONTINENTS, ...(mapTerr ? ['Territories'] : [])].map(c => { const all = c === 'Territories' ? TERRITORIES : data.countries.filter(x => x.continent === c), n = all.filter(x => known(x.id)).length; return <li key={c}><span>{c}</span><i><u style={{ width: `${n / all.length * 100}%` }} /></i><b>{n}/{all.length}</b></li> })}</ul></section>
       <section><h2>Stamps</h2><div className="stamps">{STAMPS_LIST.map(s => <Stamp key={s.id} stamp={s} earned={!!stamps[s.id]} />)}</div></section>
       <section><h2>Last five weeks</h2><div className="days">{month.map(d => <i key={d.k} className={d.n ? `lv${d.n >= 40 ? 3 : d.n >= 15 ? 2 : 1}` : ''} title={`${d.d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}: ${d.n ? `${d.ok} of ${d.n} right` : 'no questions'}`} />)}</div></section>
       {played.length > 0 && <section><h2>By game</h2>
@@ -40,6 +41,7 @@ export default function HistoryMode({ data, model, onAtlas, onReset }) {
       <section className="settings"><h2>Settings</h2>
         <label><input type="checkbox" checked={sound} onChange={e => setSettings({ sound: e.target.checked })} /><span>Sound</span></label>
         <label><input type="checkbox" checked={autoNext} onChange={e => setSettings({ autoNext: e.target.checked })} /><span>Move on by itself after a right answer</span></label>
+        <label><input type="checkbox" checked={mapTerr} onChange={e => setSettings({ mapTerr: e.target.checked })} /><span>Show territories on your map</span></label>
         {total > 0 && (asking ? <div className="ask-reset" role="alertdialog" aria-label="Erase progress"><p>Erase all scores, stamps, your map and the review list? This cannot be undone.</p><button type="button" className="btn btn-danger" onClick={() => { resetProgress(); setAsking(false); onReset() }}>Erase everything</button><button type="button" className="btn" onClick={() => setAsking(false)}>Keep it</button></div>
           : <button type="button" className="btn btn-quiet" onClick={() => setAsking(true)}>Erase progress</button>)}
       </section>

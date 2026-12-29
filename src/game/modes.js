@@ -8,7 +8,7 @@ export const MODES = [
   { id: 'identify', name: 'Identify', ask: 'Which country has this capital?', blurb: 'From the capital back to the country.' },
   { id: 'landmark', name: 'Landmarks', ask: 'Which country is this in?', blurb: 'See the place, name the country.' },
   { id: 'borders', name: 'Borders', ask: 'Which country borders', blurb: 'One country lights up. Name a neighbor.' },
-  { id: 'territory', name: 'Territories', ask: '', blurb: 'The UN’s 17 non-self-governing territories.' },
+  { id: 'territory', name: 'Territories', ask: '', blurb: 'Greenland, Guam, Gibraltar and more.' },
   { id: 'trivia', name: 'Trivia', ask: '', blurb: '520 questions about the world.' },
 ]
 export const modeById = Object.fromEntries(MODES.map(m => [m.id, m]))

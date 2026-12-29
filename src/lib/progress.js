@@ -41,7 +41,8 @@ export function recordAnswer({ mode, right, country, run = 0 }, today = dayKey()
   return { first: false }
 }
 
-export const bestKey = (mode, difficulty, format) => `${mode}|${difficulty}|${format}`
+/** Rounds with territories in them are a different game, so they keep their own bests. */
+export const bestKey = (mode, difficulty, format, places = 'countries') => `${mode}|${difficulty}|${format}${places === 'countries' ? '' : `|${places}`}`
 export const getBest = key => { const b = obj(BESTS)[key]; return isObject(b) ? b : null }
 /** Once: Hard used to mean typing. Bests earned that way now belong to Extreme. */
 export function splitHard() {
@@ -78,7 +79,7 @@ export const STAMPS_LIST = [
 ]
 /** Awards anything newly earned and returns it. */
 export function checkStamps({ countries = [], learned = 0, modes = 10, round = null } = {}) {
-  const have = getStamps(), atlas = getAtlas(), known = new Set(Object.keys(atlas).filter(k => knowledge(atlas[k])))
+  const have = getStamps(), atlas = getAtlas(), real = new Set(countries.map(c => c.id)), known = new Set(Object.keys(atlas).filter(k => knowledge(atlas[k]) && real.has(k)))
   const run = getBestRun(), days = getStreak().best, h = getHistory()
   const full = c => { const all = countries.filter(x => !c || x.continent === c); return all.length > 0 && all.every(x => known.has(x.id)) }
   const earned = {

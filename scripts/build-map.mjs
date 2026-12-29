@@ -7,7 +7,8 @@
  * downloaded once into .cache/. Everything expensive happens here, not on the phone:
  *   1. Every shape gets an owner from countries.json, matched by ISO alpha-2 code.
  *      Fragments Natural Earth lists separately join the country the game counts them in (OWNER).
- *      Anything left is a territory: drawn, but never an answer.
+ *      Territories the game knows (src/game/territories.js) keep their own code and get pins like countries do.
+ *      Anything left is drawn, but never an answer.
  *   2. Shapes are projected (Natural Earth projection, cut at 169°W so Russia and Fiji stay whole)
  *      onto a plane WIDTH units wide.
  *   3. Coastlines are simplified along shared borders. Small countries keep every point.
@@ -17,6 +18,7 @@ import { geoArea, geoContains, geoGraticule, geoNaturalEarth1 } from 'd3-geo'
 import { topology } from 'topojson-server'
 import { presimplify, planarTriangleArea } from 'topojson-simplify'
 import { quantize, neighbors as topoNeighbors } from 'topojson-client'
+import { TERRITORIES } from '../src/game/territories.js'
 
 const SOURCE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson'
 const CACHE = '.cache/ne10.geojson'
@@ -38,8 +40,11 @@ const DROP = new Set(['Antarctica', 'Heard Island and McDonald Islands', 'Spratl
 const DISPUTED = new Set(['Siachen Glacier', 'Bir Tawil', 'Southern Patagonian Ice Field', 'Western Sahara'])
 // Polygons to move, found by a point inside them (UN General Assembly resolution 68/262).
 const MOVE = [{ from: 'RU', at: [34.1, 45.3], to: 'UA' }]
+// The source files Tokelau's atolls under New Zealand: everything of it inside this box (west, south, east, north).
+const SPLIT = [{ from: 'NZ', box: [-173, -10, -171, -8], to: 'TK' }]
 // Where a scattered island nation is "at": its capital's island, not its largest reef.
-const HOME = { KI: [173.03, 1.35], FM: [158.21, 6.88], MH: [171.2, 7.1], TV: [179.2, -8.52], MV: [73.5, 4.18], SC: [55.46, -4.68], PW: [134.56, 7.45] }
+const HOME = { KI: [173.03, 1.35], FM: [158.21, 6.88], MH: [171.2, 7.1], TV: [179.2, -8.52], MV: [73.5, 4.18], SC: [55.46, -4.68], PW: [134.56, 7.45],
+  PF: [-149.45, -17.65], SH: [-5.7, -15.96], CK: [-159.78, -21.23], MP: [145.75, 15.19] }
 const SEAS = [['Atlantic Ocean', -38, 26], ['Atlantic Ocean', -14, -30], ['Pacific Ocean', -132, 14], ['Pacific Ocean', -112, -34],
   ['Indian Ocean', 79, -26], ['Pacific Ocean', 163, 28], ['Southern Ocean', 60, -52]]
 
@@ -50,6 +55,7 @@ if (!fs.existsSync(CACHE)) {
 const source = JSON.parse(fs.readFileSync(CACHE)).features
 const countries = JSON.parse(fs.readFileSync('public/data/countries.json'))
 const known = new Set(countries.map(c => c.id))
+const terr = new Map(TERRITORIES.map(t => [t.source, t])), placed = new Set([...known, ...TERRITORIES.map(t => t.id)])
 
 const base = geoNaturalEarth1().rotate([-11, 0]).precision(0).scale(1).translate([0, 0])
 const half = -base([-168.999, 0])[0]
@@ -83,8 +89,13 @@ for (const f of source) {
     if (hit.length !== 1) throw new Error(`MOVE ${m.from}→${m.to}: expected one polygon, found ${hit.length}`)
     polys = polys.filter(c => c !== hit[0]); add(m.to, hit)
   }
+  for (const m of SPLIT) if (m.from === id) {
+    const inBox = c => { const [x, y] = c[0][0]; return x > m.box[0] && x < m.box[2] && y > m.box[1] && y < m.box[3] }, t = TERRITORIES.find(t => t.id === m.to)
+    if (!polys.some(inBox)) throw new Error(`SPLIT ${m.from}→${m.to}: nothing there`)
+    add(m.to, polys.filter(inBox), { name: t.name, of: countries.find(c => c.id === t.by).name }); polys = polys.filter(c => !inBox(c))
+  }
   if (id) add(id, polys)
-  else add('~' + name, polys, { name: name.replace(/ S\.A\.R\.?/, ''), of: DISPUTED.has(name) ? null : p.SOVEREIGNT.replace('United States of America', 'United States') })
+  else add(terr.get(name)?.id || '~' + name, polys, { name: terr.get(name)?.name || name.replace(/ S\.A\.R\.?/, ''), of: DISPUTED.has(name) ? null : p.SOVEREIGNT.replace('United States of America', 'United States') })
 }
 
 // ── 2. onto the plane ───────────────────────────────────────
@@ -112,11 +123,12 @@ const n4 = v => +v.toFixed(4), n2 = v => +v.toFixed(2)
 const lens = {}, features = []
 for (const [key, g] of groups) {
   const km2 = g.polys.reduce((s, c) => s + geoArea({ type: 'Polygon', coordinates: c }), 0) * 6371 ** 2
-  const tiny = known.has(key) && km2 < TINY_KM2
+  const tiny = placed.has(key) && km2 < TINY_KM2
   let polys = g.polys.map(c => c.map(r => oneSide(r).map(project))).map(p => ({ p, a: ringArea(p[0]), b: bbox([p]) })).sort((a, b) => b.a - a.a)
   if (!tiny) polys = polys.filter((q, i) => i === 0 || q.a > MIN_ISLET * Math.min(1, Math.max(0.1, km2 / 3e6)))
   const props = {}
-  if (known.has(key)) {
+  if (!known.has(key)) { props.name = g.name; if (g.of) props.of = g.of }
+  if (placed.has(key)) {
     const home = HOME[key] && project(HOME[key])
     const first = home ? polys.reduce((m, q) => { const d = gap(q.b, [...home, ...home]); return !m || d < m.d - 1e-9 ? { q, d } : m }, null).q : polys[0]
     // what to put in the frame: the main landmass and what lies close to it, not every far-off islet
@@ -137,7 +149,7 @@ for (const [key, g] of groups) {
       const near = polys.filter(q => used.has(q)), [x0, y0, x1, y1] = frame, s = 100 / Math.max(x1 - x0, y1 - y0)
       lens[key] = { w: n2((x1 - x0) * s), h: n2((y1 - y0) * s), rings: near.map(q => q.p[0].flatMap(([x, y]) => [n2((x - x0) * s), n2((y - y0) * s)])) }
     }
-  } else { props.name = g.name; if (g.of) props.of = g.of }
+  }
   features.push({ type: 'Feature', id: key, properties: props, geometry: { type: 'MultiPolygon', coordinates: polys.map(q => q.p) }, _care: tiny ? 0.004 : Math.min(1, Math.max(0.03, km2 / 3e6)) })
 }
 

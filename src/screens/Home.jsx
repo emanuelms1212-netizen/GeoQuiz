@@ -3,6 +3,7 @@ import WorldMap from '../map/WorldMap.jsx'
 import { LEVELS, levelName, MODES, modeById } from '../game/modes.js'
 import { totalOf } from '../game/round.js'
 import { bestKey, getAtlas, getBest, getStreak, knowledge } from '../lib/progress.js'
+import { PLACE_MODES, TERRITORIES, TERRITORY_IDS, territoriesIn } from '../game/territories.js'
 import { FORMATS, setSettings, useSettings } from '../lib/settings.js'
 import { Segmented } from '../parts/bits.jsx'
 import Vignette from '../parts/Vignette.jsx'
@@ -10,13 +11,19 @@ import Vignette from '../parts/Vignette.jsx'
 const LEVEL_NOTE = { easy: 'Well-known countries, four choices.', medium: 'All 197 countries, trickier choices.', hard: 'Lesser-known countries, choices from the same region.', extreme: 'You type the answer. Find It and Population get tougher picks.', rising: 'Starts easy and climbs to Extreme as you go.' }
 const FORMAT_NOTE = { ten: 'Ten questions.', lives: 'Three misses and it’s over.', rush: 'As many as you can in a minute.', endless: 'Keep going until you stop.' }
 
+const PLACES = [{ id: 'countries', name: 'Countries' }, { id: 'both', name: 'Both' }, { id: 'only', name: 'Territories' }]
+const TERR = [{ id: 'all', name: `All ${TERRITORIES.length}` }, { id: 'un', name: `UN list (${territoriesIn('un').length})` }]
+const PLACE_NOTE = { countries: 'The 197 countries.', both: 'Countries, with territories like Greenland mixed in.', only: 'Only territories, such as Greenland and Guam.' }
+const NONE = new Set()
+
 export function KnownMap({ data, model, children }) {
-  const states = useMemo(() => { const a = getAtlas(); return Object.fromEntries(data.countries.map(c => [c.id, ['unknown', 'known1', 'known2', 'known3'][knowledge(a[c.id])]])) }, [data])
-  return <div className="map-still">{model && <WorldMap model={model} continentOf={id => data.byId.get(id)?.continent} states={states} controls={false} describe="Your map: the countries you know are lit" />}{children}</div>
+  const { mapTerr } = useSettings()
+  const states = useMemo(() => { const a = getAtlas(); return Object.fromEntries([...data.countries, ...(mapTerr ? TERRITORIES : [])].map(c => [c.id, ['unknown', 'known1', 'known2', 'known3'][knowledge(a[c.id])]])) }, [data, mapTerr])
+  return <div className="map-still">{model && <WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} also={mapTerr ? TERRITORY_IDS : NONE} controls={false} describe="Your map: the countries you know are lit" />}{children}</div>
 }
 
 export default function Home({ data, model, saved, onPlay, onVersus, onResume, onDrop, onAtlas }) {
-  const { difficulty, format } = useSettings()
+  const { difficulty, format, places, terr } = useSettings()
   const atlas = getAtlas(), known = Object.keys(atlas).filter(k => data.byId.has(k) && knowledge(atlas[k])).length, streak = getStreak()
   return (
     <main className="home">
@@ -36,11 +43,13 @@ export default function Home({ data, model, saved, onPlay, onVersus, onResume, o
       <section className="setup">
         <div><Segmented label="Difficulty" options={LEVELS} value={difficulty} onChange={difficulty => setSettings({ difficulty })} /><p>{LEVEL_NOTE[difficulty]}</p></div>
         <div><Segmented label="Round" options={FORMATS.map(f => ({ id: f.id, name: f.name }))} value={format} onChange={format => setSettings({ format })} /><p>{FORMAT_NOTE[format]}</p></div>
+        <div><Segmented label="Places" options={PLACES} value={places} onChange={places => setSettings({ places })} /><p>{PLACE_NOTE[places]} For Map Quiz, Find It, Capitals, Flags and Identify.</p></div>
+        <div><Segmented label="Which territories" options={TERR} value={terr} onChange={terr => setSettings({ terr })} /><p>{terr === 'un' ? 'Territories means the UN’s non-self-governing list.' : 'Territories means that list plus Greenland, Puerto Rico and others.'}</p></div>
       </section>
       <button type="button" className="friend" onClick={onVersus}><i aria-hidden="true"><u /><u /></i><span><b>Play a friend</b><small>Take turns on one device, or send a challenge link.</small></span></button>
       <section className="games" aria-label="Games">
         {MODES.map(m => {
-          const best = getBest(bestKey(m.id, difficulty, format))
+          const best = getBest(bestKey(m.id, difficulty, format, PLACE_MODES.includes(m.id) ? places : undefined))
           return (
             <button type="button" className="game" key={m.id} onClick={() => onPlay(m.id)}>
               <span className={`game-pic pic-${m.id}`} aria-hidden="true"><Vignette mode={m.id} model={model} /></span>
