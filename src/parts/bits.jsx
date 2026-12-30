@@ -8,7 +8,7 @@ export function Pips({ marks, total, at }) {
 }
 export function Segmented({ label, options, value, onChange }) {
   return (
-    <div className="seg" role="radiogroup" aria-label={label}>
+    <div className={`seg${options.length > 5 ? ' is-many' : ''}`} role="radiogroup" aria-label={label}>
       {options.map(o => <button type="button" key={o.id} role="radio" aria-checked={value === o.id} className={value === o.id ? 'on' : ''} onClick={() => onChange(o.id)}>{o.name}</button>)}
     </div>
   )
@@ -16,9 +16,6 @@ export function Segmented({ label, options, value, onChange }) {
 /** Something most people can leave alone: one quiet line that says how it is set, and opens to explain itself. */
 export function More({ title, value, children }) {
   return <details className="more"><summary><span>{title}</span><b>{value}</b><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M5 7.500l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></summary><div>{children}</div></details>
-}
-export function Stamp({ stamp, earned, fresh }) {
-  return <div className={`stamp${earned ? '' : ' is-blank'}${fresh ? ' is-fresh' : ''}`}><span className="stamp-ink" aria-hidden="true"><b>{stamp.mark}</b></span><strong>{stamp.name}</strong><small>{stamp.text}</small></div>
 }
 /** Counts up to a number once, then stays put. */
 export function CountUp({ to, format = n => Math.round(n), ms = 700, calm }) {

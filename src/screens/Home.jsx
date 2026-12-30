@@ -5,11 +5,12 @@ import { totalOf } from '../game/round.js'
 import { bestKey, getAtlas, getBest, getStreak, knowledge } from '../lib/progress.js'
 import { PLACE_MODES, TERRITORIES, TERRITORY_IDS, territoriesIn } from '../game/territories.js'
 import { FORMATS, setSettings, useSettings } from '../lib/settings.js'
+import { clockTime } from '../utils/quiz.js'
 import { More, Segmented } from '../parts/bits.jsx'
 import Vignette from '../parts/Vignette.jsx'
 
 const LEVEL_NOTE = { easy: 'Well-known countries, four choices.', medium: 'All 197 countries, trickier choices.', hard: 'Lesser-known countries, choices from the same region.', extreme: 'You type the answer. Find It and Population get tougher picks.', rising: 'Starts easy and climbs to Extreme as you go.' }
-const FORMAT_NOTE = { ten: 'Ten questions.', lives: 'Three misses and it’s over.', rush: 'As many as you can in a minute.', endless: 'Keep going until you stop.' }
+const FORMAT_NOTE = { ten: 'Ten questions.', timed: 'Ten questions, as fast as you can. A miss adds 10 seconds.', lives: 'Three misses and it’s over.', one: 'One miss and it’s over.', rush: 'As many as you can in a minute.', endless: 'Keep going until you stop.' }
 
 const PLACES = [{ id: 'countries', name: 'Countries', now: 'Off' }, { id: 'both', name: 'Both', now: 'Mixed with countries' }, { id: 'only', name: 'Territories', now: 'On, no countries' }]
 const TERR = [{ id: 'all', name: `All ${TERRITORIES.length}` }, { id: 'un', name: `UN list (${territoriesIn('un').length})` }]
@@ -59,7 +60,7 @@ export default function Home({ data, model, saved, onPlay, onVersus, onResume, o
             <button type="button" className="game" key={m.id} onClick={() => onPlay(m.id)}>
               <span className={`game-pic pic-${m.id}`} aria-hidden="true"><Vignette mode={m.id} model={model} /></span>
               <b>{m.name}</b><small>{m.blurb}</small>
-              <span className="game-best">{best ? `Best ${best.score}${format === 'ten' ? '/10' : ''}` : 'Not played yet'}</span>
+              <span className="game-best">{best ? format === 'timed' ? `Best ${clockTime(best.time)}` : `Best ${best.score}${format === 'ten' ? '/10' : ''}` : 'Not played yet'}</span>
             </button>
           )
         })}

@@ -5,10 +5,13 @@ const KEY = 'geoQuizSettings'
 export const DIFFICULTIES = ['easy', 'medium', 'hard', 'extreme', 'rising']
 export const FORMATS = [
   { id: 'ten', name: '10 questions', short: '10' },
-  { id: 'lives', name: '3 lives', short: 'Lives' },
-  { id: 'rush', name: '60 seconds', short: 'Rush' },
+  { id: 'timed', name: 'Timed', short: 'Timed' },
+  { id: 'rush', name: '60 seconds', short: '60 s' },
+  { id: 'lives', name: '3 lives', short: '3 lives' },
+  { id: 'one', name: '1 life', short: '1 life' },
   { id: 'endless', name: 'Endless', short: 'Endless' },
 ]
+export const formatName = id => FORMATS.find(f => f.id === id)?.name || ''
 const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true, reviewSize: 10, reviewTopics: [], reviewStyle: 'classic', recall: false, places: 'countries', terr: 'all', mapTerr: false }
 
 const load = () => {

@@ -98,7 +98,7 @@ function Game() {
   if (page === 'match') return session && <Play key={session.id} first={session.first} data={data} model={model} onExit={() => { deep = 0; location.hash = '#/' }} onSetup={() => swap('versus')} onAgain={() => { play('tap'); begin(startMatch(matchSetup(), data)) }} />
   if (page === 'duel') return challenge ? <div className="shell"><Duel challenge={challenge} data={data} onStart={r => { play('tap'); begin(r); swap('match') }} onHome={() => swap('')} /></div>
     : <Trouble title="This challenge link does not work" text="Part of it may be missing. Ask your friend to send it again." onHome={() => swap('')} />
-  if (page === 'atlas') return <Atlas data={data} model={model} onExit={leave} />
+  if (page === 'atlas') return <Atlas data={data} model={model} at={arg} onExit={leave} />
 
   const waiting = Review.pool({ style: getSettings().reviewStyle }).length
   const tab = (to, name, Icon, n) => <button type="button" className={page === to ? 'on' : ''} aria-current={page === to ? 'page' : undefined} onClick={() => { if (to === 'review') reviewOnly.current = null; if (page === to) { redraw(x => x + 1); window.scrollTo(0, 0) } else if (to === '') { deep = 0; location.hash = '#/' } else page ? swap(to) : open(to) }}><Icon /><span>{name}</span>{n > 0 && <i>{n > 99 ? '99+' : n}</i>}</button>
@@ -110,7 +110,7 @@ function Game() {
         <button type="button" className="icon-btn" onClick={() => setSettings({ sound: !sound })} aria-label={sound ? 'Turn sound off' : 'Turn sound on'}>{sound ? <I.SoundOn /> : <I.SoundOff />}</button>
       </header>
       {page === 'review' ? <ReviewHome key={String(reviewOnly.current)} only={reviewOnly.current} onAll={() => { reviewOnly.current = null; redraw(x => x + 1) }} onHome={() => swap('')} onStart={f => { if (startReview(f)) open('practice') }} />
-        : page === 'you' ? <HistoryMode data={data} model={model} onAtlas={() => open('atlas')} onReset={() => redraw(x => x + 1)} />
+        : page === 'you' ? <HistoryMode data={data} model={model} view={arg} onView={v => swap(v ? `you/${v}` : 'you')} onAtlas={id => open(id ? `atlas/${id}` : 'atlas')} onReset={() => redraw(x => x + 1)} />
           : page === 'versus' ? <Versus saved={savedMatch(data)} onStart={s => { play('tap'); begin(startMatch(matchSetup(s), data)); open('match') }} onResume={() => { begin(savedMatch(data)); open('match') }} />
           : <Home data={data} model={model} saved={saved} onVersus={() => open('versus')} onAtlas={() => open('atlas')}
               onPlay={mode => { play('tap'); newRound(mode); open(`play/${mode}`) }} onResume={() => { begin(saved); open(`play/${saved.mode}`) }} onDrop={() => { remove(SAVED); redraw(x => x + 1); serial.current++ }} />}

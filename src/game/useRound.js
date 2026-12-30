@@ -24,17 +24,19 @@ const paceOf = (q, ms) => { const base = q.typed || q.mode === 'find' ? 8000 : 4
 /** Runs one round: keeps score, saves everything, and never lets one question count twice. */
 export function useRound(data, first) {
   const [round, setRound] = useState(first)
-  const ref = useRef(round), after = useRef(null), shown = useRef(performance.now()), notes = useRef({}), began = useRef(first.ms)
+  const ref = useRef(round), after = useRef(null), shown = useRef(performance.now()), notes = useRef({}), began = useRef(first.ms), last = useRef(0), runs = useRef(false)
   const commit = useCallback(r => { ref.current = r; setRound(r); keep(r) }, [])
 
   const submit = useCallback(given => {
-    const r = ref.current
+    let r = ref.current
     if (r.phase !== 'ask' || performance.now() - shown.current < GUARD_MS) return false
+    // the clock ticks ten times a second: add what has passed since the last tick, so a time is exact
+    if (runs.current && r.left === null) r = R.tick(r, sinceTick())
     const n = R.answer(r, given, data), q = r.q, right = n.right
     // two people sharing one device: neither one's answers belong in the owner's progress
     const shared = r.match?.kind === 'pass'
     const place = q.country || q.place, how = r.review ? { pace: paceOf(q, r.ms - began.current), ease: Review.startEase(getHistory()[q.mode]) } : null
-    const { first: isNew } = shared ? { first: false } : recordAnswer({ mode: q.mode, right, country: place, run: n.streak })
+    const { first: isNew } = shared ? { first: false } : recordAnswer({ mode: q.mode, right, country: place, run: n.streak, ms: n.times.at(-1), level: r.review || r.match ? null : q.level })
     if (!shared) recordResult(q.id, right, q.mode)
     if (shared) { /* nothing to review */ } else if (r.review) notes.current.review = Review.answer(Review.keyOf(q.mode, q.id), right, Date.now(), how)
     else if (!right) Review.add({ mode: q.mode, id: q.id, q: q.q, c: q.c })
@@ -44,6 +46,8 @@ export function useRound(data, first) {
     after.current = R.next(ref.current, data); warm(after.current.q)
     return true
   }, [data, commit])
+
+  const sinceTick = () => { const now = performance.now(), ms = Math.min(400, Math.max(0, now - Math.max(last.current, shown.current))); last.current = now; return ms }
 
   const advance = useCallback(() => {
     if (ref.current.phase !== 'told') return
@@ -55,14 +59,14 @@ export function useRound(data, first) {
 
   // The clock only runs while a question is on screen and the page is visible.
   const clock = useCallback(ready => {
-    let last = performance.now()
+    last.current = performance.now(); runs.current = ready
     const id = setInterval(() => {
-      const now = performance.now(), ms = Math.min(400, now - last); last = now
+      const ms = sinceTick()
       if (!ready || document.hidden || ref.current.phase !== 'ask') return
       const n = R.tick(ref.current, ms), low = n.left !== null && n.left < 5000 && Math.ceil(n.left / 1000) !== Math.ceil(ref.current.left / 1000)
       if (n.phase === 'over') commit(n); else { ref.current = n; if (low) play('tick') }
     }, 100)
-    return () => clearInterval(id)
+    return () => { clearInterval(id); runs.current = false }
   }, [commit])
   useEffect(() => {
     if (ref.current.phase !== 'over') keep(ref.current)     // so a refresh on question one keeps question one

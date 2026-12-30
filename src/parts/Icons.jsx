@@ -3,6 +3,7 @@ export const Close = () => <S><path d="M6 6l12 12M18 6L6 18" /></S>
 export const Back = () => <S><path d="M15 5l-7 7 7 7" /></S>
 export const SoundOn = () => <S><path d="M4 10v4h3l5 4V6L7 10H4zM16 9.2a4 4 0 010 5.6M18.6 6.6a7.6 7.6 0 010 10.8" /></S>
 export const SoundOff = () => <S><path d="M4 10v4h3l5 4V6L7 10H4zM16.5 9.5l5 5M21.5 9.5l-5 5" /></S>
+export const Out = () => <S size={16}><path d="M9 5H5v14h14v-4M13 4h7v7M20 4l-9 9" strokeWidth="2.2" /></S>
 export const Tick = () => <S size={18}><path d="M5 12.5l4.5 4.5L19 7.5" strokeWidth="2.6" /></S>
 export const Cross = () => <S size={18}><path d="M7 7l10 10M17 7L7 17" strokeWidth="2.6" /></S>
 export const Heart = ({ on }) => <svg viewBox="0 0 24 24" width="20" height="20" className={on ? 'heart' : 'heart is-lost'} aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0112 7.4a4.2 4.2 0 017.5 2.4C19.5 15.4 12 20 12 20z" /></svg>

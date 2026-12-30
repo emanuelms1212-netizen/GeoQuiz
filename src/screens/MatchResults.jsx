@@ -3,6 +3,7 @@ import { count, linkFor, sidesOf } from '../game/match.js'
 import { gameName, levelName } from '../game/modes.js'
 import { play } from '../lib/sound.js'
 import { Pips } from '../parts/bits.jsx'
+import ShareScore from '../parts/ShareScore.jsx'
 import { Missed } from './Results.jsx'
 import { Scoreboard } from './Versus.jsx'
 
@@ -18,6 +19,7 @@ export default function MatchResults({ round: r, onAgain, onSetup, onExit }) {
         <div className="res-actions">
           {!pass && done && <Share round={r} />}
           {!m.rival && <button type="button" className={pass ? 'btn btn-main' : 'btn'} onClick={onAgain}>{pass ? 'Rematch' : 'Play a new set'}</button>}
+          {pass && done && <ShareScore round={r} />}
           <button type="button" className="btn" onClick={onSetup}>{m.rival ? 'Challenge someone' : 'Change the game'}</button>
           <button type="button" className="btn btn-quiet" onClick={onExit}>All games</button>
         </div>

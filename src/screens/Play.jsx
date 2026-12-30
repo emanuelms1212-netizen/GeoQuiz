@@ -12,9 +12,10 @@ import TerritoryQuiz from '../modes/TerritoryQuiz.jsx'
 import { gameName, levelName } from '../game/modes.js'
 import { sidesOf, turnOf } from '../game/match.js'
 import { countryMeant } from '../game/questions.js'
-import { RUSH_MS, totalOf } from '../game/round.js'
+import { LIVES, RUSH_MS, timeOf, totalOf } from '../game/round.js'
 import { useRound } from '../game/useRound.js'
 import { GOAL } from '../lib/review.js'
+import { clockTime } from '../utils/quiz.js'
 import { calmMotion, setSettings, useSettings } from '../lib/settings.js'
 import { Pips } from '../parts/bits.jsx'
 import { Close, Cross, Heart, SoundOff, SoundOn, Tick } from '../parts/Icons.jsx'
@@ -49,10 +50,10 @@ export default function Play({ first, data, model, onExit, onAgain, onReview, on
     return () => { v.removeEventListener('resize', fit); v.removeEventListener('scroll', fit); document.removeEventListener('focusin', fit); document.removeEventListener('focusout', fit); root.classList.remove('kb'); root.style.removeProperty('--seen'); root.style.removeProperty('--slid') }
   }, [])
 
-  // Right answers move on by themselves; a wrong one waits until you have read it (not in a 60-second round).
+  // Right answers move on by themselves; a wrong one waits until you have read it (not in a round against the clock).
   const [held, setHeld] = useState(false)
   useEffect(() => setHeld(false), [r.n])
-  const rush = r.format === 'rush' && !r.review
+  const rush = (r.format === 'rush' || r.format === 'timed') && !r.review && !r.match
   const pass = r.match?.kind === 'pass'     // the device changes hands, so nothing moves on by itself
   const delay = !told || held || pass ? 0 : rush ? (r.right ? 650 : 1500) : r.right && autoNext && !r.review ? (q.mode === 'trivia' || q.fact.length > 90 ? 3600 : 2600) : 0
   useEffect(() => { if (!delay) return; const t = setTimeout(advance, delay); return () => clearTimeout(t) }, [delay, r.n, advance])
@@ -95,14 +96,21 @@ export default function Play({ first, data, model, onExit, onAgain, onReview, on
 }
 
 function Score({ r, live }) {
-  if (r.lives !== null && !r.review) return <div className="score" aria-label={`${r.lives} lives left, ${r.correct} right`}><span className="hearts">{[0, 1, 2].map(i => <Heart key={i} on={i < r.lives} />)}</span><b>{r.correct}</b></div>
+  if (r.lives !== null && !r.review) return <div className="score" aria-label={`${r.lives} ${r.lives === 1 ? 'life' : 'lives'} left, ${r.correct} right`}><span className="hearts">{Array.from({ length: LIVES[r.format] || 3 }, (_, i) => <Heart key={i} on={i < r.lives} />)}</span><b>{r.correct}</b></div>
   if (r.left !== null && !r.review) return <div className="score"><Clock live={live} /><b>{r.correct}</b></div>
+  if (r.format === 'timed' && !r.review) return <Stopwatch r={r} live={live} />
   return <div className="score" aria-label={`${r.correct} right out of ${r.marks.length}`}><b>{r.correct}</b><small>right</small></div>
 }
 /** Two players on one device: whose turn it is, and the score. */
 function Sides({ r, told }) {
   const on = told ? (r.marks.length - 1) % 2 : turnOf(r)
   return <div className="sides" role="status" aria-label={`${r.match.names[on]}’s turn`}>{sidesOf(r).map((s, i) => <span key={i} className={`p${i + 1}${i === on ? ' on' : ''}`}><em>{s.name}</em><b>{s.score}</b></span>)}</div>
+}
+/** A Timed round: the time so far, with what the misses added. It stands still while an answer is on screen. */
+function Stopwatch({ r, live }) {
+  const text = useRef(null), missed = r.phase === 'told' && !r.right
+  useEffect(() => { const show = () => { if (text.current) text.current.textContent = clockTime(timeOf(live.current), '') }; show(); const t = setInterval(show, 100); return () => clearInterval(t) }, [live, r])
+  return <div className={`score stopwatch${missed ? ' is-hit' : ''}`} role="timer" aria-label="Your time">{missed && <em key={r.n}>+10</em>}<b ref={text} /></div>
 }
 function Clock({ live }) {
   const text = useRef(null), ring = useRef(null)
@@ -159,7 +167,7 @@ function Foot({ r, data, told, delay, onNext, onHold, onFinish, review }) {
   const line = !told ? null
     : r.review && r.style === 'spaced' ? (r.right ? `Right. ${again(review?.days ?? 1)}` : `It was ${q.c}. It comes back soon.`)
     : r.review ? (r.right ? (review?.ok >= GOAL ? 'Learned. It leaves the list.' : 'Right. Once more another time and it is yours.') : `It was ${q.c}.`)
-      : r.right ? (r.streak >= 3 && !pass ? `${r.streak} in a row` : PRAISE[r.n % PRAISE.length]) : r.given === null ? `It is ${q.c}.` : q.mode === 'find' ? `That was ${data.placeById.get(r.given)?.name}.` : `It was ${q.c}.`
+      : (r.right ? (r.streak >= 3 && !pass ? `${r.streak} in a row` : PRAISE[r.n % PRAISE.length]) : r.given === null ? `It is ${q.c}.` : q.mode === 'find' ? `That was ${data.placeById.get(r.given)?.name}.` : `It was ${q.c}.`) + (r.format === 'timed' && !r.right && !r.review ? ' 10 seconds added.' : '')
   return (
     <div className={`foot${told ? (r.right ? ' is-correct' : ' is-wrong') : ''}`}>
       <div className="foot-text" role="status" aria-live="polite" onClick={told && delay ? onHold : undefined}>
