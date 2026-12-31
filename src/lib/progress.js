@@ -1,5 +1,7 @@
 /** Everything the player has achieved. Existing keys keep their shape so old saves still count. */
 import { isObject, read, remove, write } from './store.js'
+import { CONTINENTS } from '../game/areas.js'
+export { CONTINENTS }
 
 const HISTORY = 'geoQuizHistory'      // { mode: { correct, total } }, since the first version
 const STREAK = 'geoQuizStreak'        // { current, best, lastDate }, days in a row
@@ -43,8 +45,8 @@ export function recordAnswer({ mode, right, country, run = 0, ms = 0, level = nu
   return { first: false }
 }
 
-/** Rounds with territories in them are a different game, so they keep their own bests. */
-export const bestKey = (mode, difficulty, format, places = 'countries') => `${mode}|${difficulty}|${format}${places === 'countries' ? '' : `|${places}`}`
+/** Rounds with territories in them, on one continent, or where Find It asks for something else are different games, so they keep their own bests. */
+export const bestKey = (mode, difficulty, format, { places = 'countries', area = null, finds = 'countries' } = {}) => [mode, difficulty, format, ...(places === 'countries' ? [] : [places]), ...(finds === 'countries' ? [] : [`~${finds}`]), ...(area ? [`@${area}`] : [])].join('|')
 export const getBests = () => obj(BESTS)
 export const getBest = key => { const b = obj(BESTS)[key]; return isObject(b) ? b : null }
 /** Once: Hard used to mean typing. Bests earned that way now belong to Extreme. */
@@ -74,7 +76,6 @@ export function recordTime(key, time, score, streak) {
   return { old: old?.time ?? null, better: better && !!old, first: better && !old }
 }
 
-export const CONTINENTS = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania']
 /** set: the page of the album it is on. need: how many it takes, for the ones that can be counted. */
 export const STAMP_SETS = [{ id: 'rounds', name: 'Rounds' }, { id: 'voyages', name: 'Long voyages' }, { id: 'world', name: 'The world' }]
 export const STAMPS_LIST = [
@@ -129,7 +130,7 @@ const each = (o, f) => Object.fromEntries(Object.entries(isObject(o) ? o : {}).m
 export function getStats() { const s = obj(STATS); return { since: num(s.since), rounds: num(s.rounds), ...pace(s), levels: each(s.levels, pair), modes: each(s.modes, pace) } }
 /** { FR: { ok, no } }: how often each place was answered right and wrong. */
 export const getPlaces = () => each(obj(PLACES), v => ({ ok: num(v?.[0]), no: num(v?.[1]) }))
-/** The latest rounds, newest first: { mode, difficulty, format, right, n, time, best, at }. */
+/** The latest rounds, newest first: { mode, difficulty, format, area, finds, right, n, time, best, at }. */
 export const getLog = () => { const l = read(LOG, []); return Array.isArray(l) ? l.filter(x => isObject(x) && typeof x.mode === 'string' && num(x.n)) : [] }
 function countAnswer({ mode, right, country, ms, level }) {
   const s = getStats(), t = Math.min(60000, num(ms))      // a page left open is not thinking

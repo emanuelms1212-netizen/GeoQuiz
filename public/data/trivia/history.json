@@ -11,7 +11,10 @@
    "1500"
   ],
   "answer": "1492",
-  "explanation": "Christopher Columbus's first voyage reached the Caribbean islands in 1492, though he didn't reach mainland North America."
+  "explanation": "Christopher Columbus's first voyage reached the Caribbean islands in 1492, though he didn't reach mainland North America.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-002",
@@ -25,7 +28,10 @@
    "Mausoleum at Halicarnassus"
   ],
   "answer": "Great Pyramid of Giza",
-  "explanation": "The Great Pyramid of Giza is the only surviving ancient wonder of the world."
+  "explanation": "The Great Pyramid of Giza is the only surviving ancient wonder of the world.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-003",
@@ -39,7 +45,10 @@
    "500 AD"
   ],
   "answer": "476 AD",
-  "explanation": "The last western emperor was deposed in 476 AD. The eastern empire lasted until 1453."
+  "explanation": "The last western emperor was deposed in 476 AD. The eastern empire lasted until 1453.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-004",
@@ -67,7 +76,10 @@
    "Ireland"
   ],
   "answer": "United States",
-  "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia."
+  "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-006",
@@ -81,7 +93,10 @@
    "1990"
   ],
   "answer": "1989",
-  "explanation": "The Berlin Wall fell on November 9, 1989, symbolizing the end of the Cold War in Europe."
+  "explanation": "The Berlin Wall fell on November 9, 1989, symbolizing the end of the Cold War in Europe.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-007",
@@ -95,7 +110,10 @@
    "1790"
   ],
   "answer": "1789",
-  "explanation": "The French Revolution began in 1789 with the storming of the Bastille on July 14."
+  "explanation": "The French Revolution began in 1789 with the storming of the Bastille on July 14.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-008",
@@ -109,7 +127,10 @@
    "John Adams"
   ],
   "answer": "George Washington",
-  "explanation": "George Washington served as the first US President from 1789 to 1797."
+  "explanation": "George Washington served as the first US President from 1789 to 1797.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-009",
@@ -123,7 +144,10 @@
    "Persian Empire"
   ],
   "answer": "Roman Republic",
-  "explanation": "Rome only became an empire after his death, under Augustus."
+  "explanation": "Rome only became an empire after his death, under Augustus.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-010",
@@ -137,7 +161,10 @@
    "1920"
   ],
   "answer": "1918",
-  "explanation": "World War I ended on November 11, 1918, with the Armistice."
+  "explanation": "World War I ended on November 11, 1918, with the Armistice.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-011",
@@ -151,7 +178,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "Mount Vesuvius's eruption in 79 AD destroyed multiple Roman cities including Pompeii, Herculaneum, and Stabiae."
+  "explanation": "Mount Vesuvius's eruption in 79 AD destroyed multiple Roman cities including Pompeii, Herculaneum, and Stabiae.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-012",
@@ -165,7 +195,10 @@
    "1948"
   ],
   "answer": "1947",
-  "explanation": "India achieved independence on August 15, 1947, ending nearly 200 years of British colonial rule."
+  "explanation": "India achieved independence on August 15, 1947, ending nearly 200 years of British colonial rule.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-013",
@@ -207,7 +240,10 @@
    "Palace"
   ],
   "answer": "Statue",
-  "explanation": "The Colossus of Rhodes was a giant bronze statue of the Greek sun god Helios."
+  "explanation": "The Colossus of Rhodes was a giant bronze statue of the Greek sun god Helios.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-016",
@@ -221,7 +257,10 @@
    "1993"
   ],
   "answer": "1991",
-  "explanation": "The Soviet Union officially dissolved on December 26, 1991, after the failed hardline coup."
+  "explanation": "The Soviet Union officially dissolved on December 26, 1991, after the failed hardline coup.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-017",
@@ -235,7 +274,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "Multiple dynasties built sections of the Great Wall, with the Ming Dynasty constructing most of what stands today."
+  "explanation": "Multiple dynasties built sections of the Great Wall, with the Ming Dynasty constructing most of what stands today.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-018",
@@ -249,7 +291,10 @@
    "Ragnar Lothbrok"
   ],
   "answer": "Leif Erikson",
-  "explanation": "A Norse settlement was found at L'Anse aux Meadows in Newfoundland."
+  "explanation": "A Norse settlement was found at L'Anse aux Meadows in Newfoundland.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-019",
@@ -263,7 +308,10 @@
    "1225"
   ],
   "answer": "1215",
-  "explanation": "King John of England signed the Magna Carta on June 15, 1215, establishing the rule of law."
+  "explanation": "King John of England signed the Magna Carta on June 15, 1215, establishing the rule of law.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-020",
@@ -277,7 +325,10 @@
    "Ottoman Empire"
   ],
   "answer": "French Empire",
-  "explanation": "Napoleon founded the First French Empire and ruled as Emperor from 1804-1814."
+  "explanation": "Napoleon founded the First French Empire and ruled as Emperor from 1804-1814.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-021",
@@ -291,7 +342,10 @@
    "1922"
   ],
   "answer": "1922",
-  "explanation": "The Ottoman Empire officially ended in 1922 when the sultanate was abolished."
+  "explanation": "The Ottoman Empire officially ended in 1922 when the sultanate was abolished.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-022",
@@ -305,7 +359,10 @@
    "United Socialist State Republics"
   ],
   "answer": "Union of Soviet Socialist Republics",
-  "explanation": "The USSR was made up of 15 republics by the time it broke up in 1991."
+  "explanation": "The USSR was made up of 15 republics by the time it broke up in 1991.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-023",
@@ -319,7 +376,10 @@
    "1866"
   ],
   "answer": "1865",
-  "explanation": "The American Civil War ended in 1865 with the Union victory and abolition of slavery."
+  "explanation": "The American Civil War ended in 1865 with the Union victory and abolition of slavery.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-024",
@@ -333,7 +393,10 @@
    "Prague"
   ],
   "answer": "Berlin",
-  "explanation": "Berlin was divided into East and West sections from 1945 until the wall fell in 1989."
+  "explanation": "Berlin was divided into East and West sections from 1945 until the wall fell in 1989.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-025",
@@ -347,7 +410,10 @@
    "1950"
   ],
   "answer": "1949",
-  "explanation": "The People's Republic of China was established on October 1, 1949, under Mao Zedong."
+  "explanation": "The People's Republic of China was established on October 1, 1949, under Mao Zedong.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-026",
@@ -361,7 +427,10 @@
    "Hadrian"
   ],
   "answer": "Hadrian",
-  "explanation": "Emperor Hadrian commissioned the Pantheon in Rome, which was completed around 126 AD."
+  "explanation": "Emperor Hadrian commissioned the Pantheon in Rome, which was completed around 126 AD.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-027",
@@ -375,7 +444,10 @@
    "September 15, 1945"
   ],
   "answer": "September 2, 1945",
-  "explanation": "It was signed aboard the USS Missouri in Tokyo Bay."
+  "explanation": "It was signed aboard the USS Missouri in Tokyo Bay.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-028",
@@ -389,7 +461,10 @@
    "1778"
   ],
   "answer": "1776",
-  "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia."
+  "explanation": "The Declaration of Independence was signed on July 4, 1776, in Philadelphia.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-029",
@@ -403,7 +478,10 @@
    "1951"
   ],
   "answer": "1950",
-  "explanation": "The Korean War began on June 25, 1950, when North Korea invaded South Korea."
+  "explanation": "The Korean War began on June 25, 1950, when North Korea invaded South Korea.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-030",
@@ -417,7 +495,10 @@
    "Marcus Aurelius"
   ],
   "answer": "Augustus",
-  "explanation": "Augustus became the first Roman Emperor around 27 BC, ending the Republic."
+  "explanation": "Augustus became the first Roman Emperor around 27 BC, ending the Republic.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-031",
@@ -431,7 +512,10 @@
    "1826"
   ],
   "answer": "1822",
-  "explanation": "Brazil declared independence on September 7, 1822, under Emperor Pedro I."
+  "explanation": "Brazil declared independence on September 7, 1822, under Emperor Pedro I.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "his-032",
@@ -445,7 +529,10 @@
    "Treaty of Brest-Litovsk"
   ],
   "answer": "Assassination of Archduke Franz Ferdinand",
-  "explanation": "The assassination of Archduke Franz Ferdinand on June 28, 1914, triggered the chain of events leading to World War I."
+  "explanation": "The assassination of Archduke Franz Ferdinand on June 28, 1914, triggered the chain of events leading to World War I.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-033",
@@ -459,7 +546,10 @@
    "1900–1901"
   ],
   "answer": "1839–1842",
-  "explanation": "It ended with the Treaty of Nanking, which gave Hong Kong Island to Britain."
+  "explanation": "It ended with the Treaty of Nanking, which gave Hong Kong Island to Britain.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-034",
@@ -473,7 +563,10 @@
    "Isaac Newton"
   ],
   "answer": "Johannes Gutenberg",
-  "explanation": "Johannes Gutenberg invented the movable-type printing press around 1440, revolutionizing information distribution."
+  "explanation": "Johannes Gutenberg invented the movable-type printing press around 1440, revolutionizing information distribution.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-035",
@@ -487,7 +580,10 @@
    "1835"
   ],
   "answer": "1821",
-  "explanation": "Greece was recognized as independent in 1830."
+  "explanation": "Greece was recognized as independent in 1830.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-036",
@@ -501,7 +597,10 @@
    "Treaty of Trentino"
   ],
   "answer": "Treaty of Versailles",
-  "explanation": "The Treaty of Versailles, signed in 1919, officially ended World War I and imposed harsh terms on Germany."
+  "explanation": "The Treaty of Versailles, signed in 1919, officially ended World War I and imposed harsh terms on Germany.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-037",
@@ -515,7 +614,10 @@
    "Indira Gandhi"
   ],
   "answer": "Jawaharlal Nehru",
-  "explanation": "Jawaharlal Nehru was India's first Prime Minister after independence, serving from 1947-1964."
+  "explanation": "Jawaharlal Nehru was India's first Prime Minister after independence, serving from 1947-1964.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-038",
@@ -543,7 +645,10 @@
    "1975"
   ],
   "answer": "1973",
-  "explanation": "The US signed the Paris Peace Accords on January 27, 1973, ending American involvement in the Vietnam War."
+  "explanation": "The US signed the Paris Peace Accords on January 27, 1973, ending American involvement in the Vietnam War.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-040",
@@ -571,7 +676,10 @@
    "1963"
   ],
   "answer": "1962",
-  "explanation": "The Cuban Missile Crisis occurred in October 1962, bringing the US and Soviet Union to the brink of nuclear war."
+  "explanation": "The Cuban Missile Crisis occurred in October 1962, bringing the US and Soviet Union to the brink of nuclear war.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-042",
@@ -585,7 +693,10 @@
    "Macedonian Empire"
   ],
   "answer": "Macedonian Empire",
-  "explanation": "Alexander the Great was king of Macedonia and built one of the largest empires in history."
+  "explanation": "Alexander the Great was king of Macedonia and built one of the largest empires in history.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-043",
@@ -599,7 +710,10 @@
    "1525"
   ],
   "answer": "1517",
-  "explanation": "Martin Luther initiated the Protestant Reformation in 1517 by posting his 95 Theses in Wittenberg."
+  "explanation": "Martin Luther initiated the Protestant Reformation in 1517 by posting his 95 Theses in Wittenberg.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-044",
@@ -613,7 +727,10 @@
    "Bechuanaland"
   ],
   "answer": "Rhodesia",
-  "explanation": "The new name comes from the ruined stone city of Great Zimbabwe."
+  "explanation": "The new name comes from the ruined stone city of Great Zimbabwe.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-045",
@@ -627,7 +744,10 @@
    "Lord North"
   ],
   "answer": "Robert Walpole",
-  "explanation": "Robert Walpole served as Prime Minister from 1721-1742, making him the first to hold the title."
+  "explanation": "Robert Walpole served as Prime Minister from 1721-1742, making him the first to hold the title.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-046",
@@ -641,7 +761,10 @@
    "1600s"
   ],
   "answer": "1300s",
-  "explanation": "The Renaissance began in the 14th century in Italy and marked the transition from medieval to modern Europe."
+  "explanation": "The Renaissance began in the 14th century in Italy and marked the transition from medieval to modern Europe.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-047",
@@ -655,7 +778,10 @@
    "1998"
   ],
   "answer": "1997",
-  "explanation": "Hong Kong returned to Chinese sovereignty on July 1, 1997, after 156 years of British rule."
+  "explanation": "Hong Kong returned to Chinese sovereignty on July 1, 1997, after 156 years of British rule.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-048",
@@ -669,7 +795,10 @@
    "Decembrist Revolt"
   ],
   "answer": "February Revolution",
-  "explanation": "Tsar Nicholas II gave up the throne in March 1917. The October Revolution then brought the Bolsheviks to power."
+  "explanation": "Tsar Nicholas II gave up the throne in March 1917. The October Revolution then brought the Bolsheviks to power.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-049",
@@ -683,7 +812,10 @@
    "Byzantine Empire"
   ],
   "answer": "Ottoman Empire",
-  "explanation": "The republic was declared in 1923 under Mustafa Kemal Atatürk."
+  "explanation": "The republic was declared in 1923 under Mustafa Kemal Atatürk.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-050",
@@ -697,7 +829,10 @@
    "1588"
   ],
   "answer": "1588",
-  "explanation": "The Spanish Armada attempted to invade England in 1588 but was defeated by the English navy."
+  "explanation": "The Spanish Armada attempted to invade England in 1588 but was defeated by the English navy.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-051",
@@ -711,7 +846,10 @@
    "Spain"
   ],
   "answer": "Russia",
-  "explanation": "Napoleon's 1812 invasion of Russia was disastrous and began his military decline."
+  "explanation": "Napoleon's 1812 invasion of Russia was disastrous and began his military decline.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-052",
@@ -725,7 +863,10 @@
    "1948"
   ],
   "answer": "1947",
-  "explanation": "Pakistan gained independence on August 14, 1947, the same year as India."
+  "explanation": "Pakistan gained independence on August 14, 1947, the same year as India.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-053",
@@ -739,7 +880,10 @@
    "1850s"
   ],
   "answer": "1760s",
-  "explanation": "The Industrial Revolution began in the 1760s in Britain, transforming production and society."
+  "explanation": "The Industrial Revolution began in the 1760s in Britain, transforming production and society.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-054",
@@ -753,7 +897,10 @@
    "Belo Horizonte"
   ],
   "answer": "Rio de Janeiro",
-  "explanation": "Rio de Janeiro was Brazil's capital until 1960, when the purpose-built city of Brasília became the capital."
+  "explanation": "Rio de Janeiro was Brazil's capital until 1960, when the purpose-built city of Brasília became the capital.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "his-055",
@@ -767,7 +914,10 @@
    "Afghanistan"
   ],
   "answer": "Iran",
-  "explanation": "Iran was known as Persia in English until 1935 when the country requested it be called Iran officially."
+  "explanation": "Iran was known as Persia in English until 1935 when the country requested it be called Iran officially.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-056",
@@ -781,7 +931,10 @@
    "1961"
   ],
   "answer": "1948-1949",
-  "explanation": "The Soviet Union blockaded West Berlin from 1948-1949, which the US and UK countered with an airlift."
+  "explanation": "The Soviet Union blockaded West Berlin from 1948-1949, which the US and UK countered with an airlift.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-057",
@@ -795,7 +948,11 @@
    "Ephesus"
   ],
   "answer": "Constantinople",
-  "explanation": "Constantinople (modern Istanbul) was the capital of the Byzantine Empire until 1453 and was renamed in 1930."
+  "explanation": "Constantinople (modern Istanbul) was the capital of the Byzantine Empire until 1453 and was renamed in 1930.",
+  "in": [
+   "Asia",
+   "Europe"
+  ]
  },
  {
   "id": "his-058",
@@ -823,7 +980,10 @@
    "Cochinchina"
   ],
   "answer": "Burma",
-  "explanation": "Myanmar was called Burma until 1989 when the military government changed the name to Myanmar."
+  "explanation": "Myanmar was called Burma until 1989 when the military government changed the name to Myanmar.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-060",
@@ -837,7 +997,10 @@
    "1970"
   ],
   "answer": "1969",
-  "explanation": "Apollo 11 successfully landed humans on the moon on July 20, 1969."
+  "explanation": "Apollo 11 successfully landed humans on the moon on July 20, 1969.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-061",
@@ -851,7 +1014,10 @@
    "Renaissance"
   ],
   "answer": "Early Medieval Period",
-  "explanation": "The Early Medieval Period (5th-10th centuries) is sometimes called the Dark Ages due to limited recorded history."
+  "explanation": "The Early Medieval Period (5th-10th centuries) is sometimes called the Dark Ages due to limited recorded history.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-062",
@@ -865,7 +1031,10 @@
    "1919"
   ],
   "answer": "1918",
-  "explanation": "Poland regained independence on November 11, 1918, after 123 years of partition among empires."
+  "explanation": "Poland regained independence on November 11, 1918, after 123 years of partition among empires.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-063",
@@ -879,7 +1048,10 @@
    "Olmec"
   ],
   "answer": "Inca",
-  "explanation": "The Inca built Machu Picchu in the 15th century in what is now Peru."
+  "explanation": "The Inca built Machu Picchu in the 15th century in what is now Peru.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "his-064",
@@ -893,7 +1065,10 @@
    "1958"
   ],
   "answer": "1956",
-  "explanation": "The Suez Crisis erupted in 1956 when Egypt nationalized the Suez Canal, prompting British and French intervention."
+  "explanation": "The Suez Crisis erupted in 1956 when Egypt nationalized the Suez Canal, prompting British and French intervention.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-065",
@@ -907,7 +1082,10 @@
    "1926"
   ],
   "answer": "1922",
-  "explanation": "The Irish Free State was established in 1922, with most of Ireland gaining independence from Britain."
+  "explanation": "The Irish Free State was established in 1922, with most of Ireland gaining independence from Britain.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-066",
@@ -921,7 +1099,10 @@
    "1500"
   ],
   "answer": "1453",
-  "explanation": "The Hundred Years' War between England and France ended in 1453 with French victory."
+  "explanation": "The Hundred Years' War between England and France ended in 1453 with French victory.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-067",
@@ -935,7 +1116,10 @@
    "Liberia"
   ],
   "answer": "Haiti",
-  "explanation": "Haiti won its independence from France in 1804."
+  "explanation": "Haiti won its independence from France in 1804.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-068",
@@ -949,7 +1133,10 @@
    "Battle of Kursk"
   ],
   "answer": "Battle of Stalingrad",
-  "explanation": "The Battle of Stalingrad (1942-1943) marked the beginning of Soviet military ascendancy in World War II."
+  "explanation": "The Battle of Stalingrad (1942-1943) marked the beginning of Soviet military ascendancy in World War II.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-069",
@@ -963,7 +1150,11 @@
    "Qatar"
   ],
   "answer": "Sinai",
-  "explanation": "Israel captured the Sinai in 1967 and returned it under a 1979 peace treaty."
+  "explanation": "Israel captured the Sinai in 1967 and returned it under a 1979 peace treaty.",
+  "in": [
+   "Africa",
+   "Asia"
+  ]
  },
  {
   "id": "his-070",
@@ -977,7 +1168,10 @@
    "Ivory Coast"
   ],
   "answer": "Upper Volta",
-  "explanation": "Burkina Faso was known as Upper Volta until 1984 when the name was changed."
+  "explanation": "Burkina Faso was known as Upper Volta until 1984 when the name was changed.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-071",
@@ -991,7 +1185,10 @@
    "1958"
   ],
   "answer": "1956",
-  "explanation": "Morocco gained independence from France on March 2, 1956."
+  "explanation": "Morocco gained independence from France on March 2, 1956.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-072",
@@ -1005,7 +1202,10 @@
    "Hamburg"
   ],
   "answer": "Bonn",
-  "explanation": "Parliament moved from Bonn to Berlin in 1999."
+  "explanation": "Parliament moved from Bonn to Berlin in 1999.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "his-073",
@@ -1019,7 +1219,10 @@
    "1994"
   ],
   "answer": "1994",
-  "explanation": "Nelson Mandela was elected president in 1994, ending apartheid rule in South Africa."
+  "explanation": "Nelson Mandela was elected president in 1994, ending apartheid rule in South Africa.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-074",
@@ -1033,7 +1236,10 @@
    "Aba"
   ],
   "answer": "Lagos",
-  "explanation": "Lagos was Nigeria's capital until 1991 when the capital moved to Abuja in the interior."
+  "explanation": "Lagos was Nigeria's capital until 1991 when the capital moved to Abuja in the interior.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-075",
@@ -1047,7 +1253,10 @@
    "1950"
   ],
   "answer": "1949",
-  "explanation": "The Chinese Civil War ended in 1949 with communist victory and the establishment of the People's Republic."
+  "explanation": "The Chinese Civil War ended in 1949 with communist victory and the establishment of the People's Republic.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-076",
@@ -1061,7 +1270,10 @@
    "Transvaal"
   ],
   "answer": "Basutoland",
-  "explanation": "Lesotho was known as Basutoland during British colonial rule until 1966."
+  "explanation": "Lesotho was known as Basutoland during British colonial rule until 1966.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "his-077",
@@ -1075,7 +1287,10 @@
    "1949"
   ],
   "answer": "1949",
-  "explanation": "Indonesia had declared independence in August 1945 and fought four years for it."
+  "explanation": "Indonesia had declared independence in August 1945 and fought four years for it.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-078",
@@ -1089,7 +1304,10 @@
    "Pancho Villa"
   ],
   "answer": "Guadalupe Victoria",
-  "explanation": "Guadalupe Victoria served as Mexico's first president from 1824-1829."
+  "explanation": "Guadalupe Victoria served as Mexico's first president from 1824-1829.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "his-079",
@@ -1103,7 +1321,10 @@
    "1948"
   ],
   "answer": "1947",
-  "explanation": "India was partitioned into India and Pakistan on August 15-14, 1947."
+  "explanation": "India was partitioned into India and Pakistan on August 15-14, 1947.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "his-080",
@@ -1117,6 +1338,94 @@
    "Hittite"
   ],
   "answer": "Egypt",
-  "explanation": "Ancient Egypt is renowned for its pharaohs and monumental pyramid structures built as tombs."
+  "explanation": "Ancient Egypt is renowned for its pharaohs and monumental pyramid structures built as tombs.",
+  "in": [
+   "Africa"
+  ]
+ },
+ {
+  "id": "his-081",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which country was called the New Hebrides until 1980?",
+  "options": [
+   "Vanuatu",
+   "Kiribati",
+   "Tuvalu",
+   "Solomon Islands"
+  ],
+  "answer": "Vanuatu",
+  "explanation": "Britain and France ran the New Hebrides together until independence.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "his-082",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which country was once called the Gilbert Islands?",
+  "options": [
+   "Kiribati",
+   "Tuvalu",
+   "Nauru",
+   "Palau"
+  ],
+  "answer": "Kiribati",
+  "explanation": "Kiribati is how “Gilberts” is said in Gilbertese.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "his-083",
+  "category": "history",
+  "difficulty": "hard",
+  "prompt": "Which country was once called the Ellice Islands?",
+  "options": [
+   "Tuvalu",
+   "Kiribati",
+   "Vanuatu",
+   "Samoa"
+  ],
+  "answer": "Tuvalu",
+  "explanation": "The Ellice Islands separated from the Gilbert Islands and became Tuvalu in 1978.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "his-084",
+  "category": "history",
+  "difficulty": "medium",
+  "prompt": "Which country administered Samoa until its independence in 1962?",
+  "options": [
+   "New Zealand",
+   "Australia",
+   "France",
+   "Japan"
+  ],
+  "answer": "New Zealand",
+  "explanation": "New Zealand took over from Germany in 1914.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "his-085",
+  "category": "history",
+  "difficulty": "easy",
+  "prompt": "Which people were the first to settle New Zealand?",
+  "options": [
+   "Māori",
+   "Dutch",
+   "British",
+   "Spanish"
+  ],
+  "answer": "Māori",
+  "explanation": "The ancestors of the Māori arrived by canoe from Polynesia.",
+  "in": [
+   "Oceania"
+  ]
  }
 ]

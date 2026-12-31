@@ -25,7 +25,10 @@
    "Vietnam"
   ],
   "answer": "Japan",
-  "explanation": "Sushi is a traditional Japanese dish featuring rice and raw or cooked seafood."
+  "explanation": "Sushi is a traditional Japanese dish featuring rice and raw or cooked seafood.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-003",
@@ -39,7 +42,10 @@
    "Badminton"
   ],
   "answer": "Golf",
-  "explanation": "Golf was being played in Scotland by the 1400s, when a king tried to ban it."
+  "explanation": "Golf was being played in Scotland by the 1400s, when a king tried to ban it.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-004",
@@ -53,7 +59,10 @@
    "Feria de Abril"
   ],
   "answer": "San Fermín",
-  "explanation": "The San Fermín festival in Pamplona features the famous running of the bulls."
+  "explanation": "The San Fermín festival in Pamplona features the famous running of the bulls.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-005",
@@ -67,7 +76,10 @@
    "Fiddle"
   ],
   "answer": "Harp",
-  "explanation": "The harp is the national symbol of Ireland and featured on its coat of arms."
+  "explanation": "The harp is the national symbol of Ireland and featured on its coat of arms.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-006",
@@ -81,7 +93,10 @@
    "Greece"
   ],
   "answer": "Italy",
-  "explanation": "Italians eat around 23 kg of pasta each per year."
+  "explanation": "Italians eat around 23 kg of pasta each per year.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-007",
@@ -95,7 +110,10 @@
    "Sarong"
   ],
   "answer": "Kilt",
-  "explanation": "The kilt is a traditional skirt-like garment worn by men in Scotland."
+  "explanation": "The kilt is a traditional skirt-like garment worn by men in Scotland.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-008",
@@ -109,7 +127,10 @@
    "Pongal"
   ],
   "answer": "Diwali",
-  "explanation": "Diwali is celebrated with lights, fireworks, and candles to symbolize the victory of good over evil."
+  "explanation": "Diwali is celebrated with lights, fireworks, and candles to symbolize the victory of good over evil.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-009",
@@ -123,7 +144,10 @@
    "Mexico"
   ],
   "answer": "Spain",
-  "explanation": "Bullfighting is a traditional Spanish cultural spectacle with ancient roots."
+  "explanation": "Bullfighting is a traditional Spanish cultural spectacle with ancient roots.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-010",
@@ -137,7 +161,10 @@
    "Judo"
   ],
   "answer": "Kung Fu",
-  "explanation": "Kung Fu is a traditional Chinese martial art developed over centuries."
+  "explanation": "Kung Fu is a traditional Chinese martial art developed over centuries.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-011",
@@ -151,7 +178,10 @@
    "Peru"
   ],
   "answer": "Argentina",
-  "explanation": "Tango grew up in the port districts of Buenos Aires and Montevideo in the 1880s."
+  "explanation": "Tango grew up in the port districts of Buenos Aires and Montevideo in the 1880s.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cul-012",
@@ -165,7 +195,10 @@
    "Dhoti"
   ],
   "answer": "Kimono",
-  "explanation": "The kimono is a traditional Japanese garment with a distinctive T-shaped cut."
+  "explanation": "The kimono is a traditional Japanese garment with a distinctive T-shaped cut.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-013",
@@ -179,7 +212,10 @@
    "Greece"
   ],
   "answer": "Spain",
-  "explanation": "Flamenco is a passionate Spanish dance form originating from Andalusia."
+  "explanation": "Flamenco is a passionate Spanish dance form originating from Andalusia.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-014",
@@ -193,7 +229,10 @@
    "Taekwondo"
   ],
   "answer": "Capoeira",
-  "explanation": "Capoeira is an Afro-Brazilian martial art disguised as dance, created by enslaved Africans."
+  "explanation": "Capoeira is an Afro-Brazilian martial art disguised as dance, created by enslaved Africans.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cul-015",
@@ -207,7 +246,10 @@
    "Germany"
   ],
   "answer": "England",
-  "explanation": "Modern association football rules were standardized in England in the mid-1800s."
+  "explanation": "Modern association football rules were standardized in England in the mid-1800s.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-016",
@@ -221,7 +263,10 @@
    "Sampot"
   ],
   "answer": "Áo dài",
-  "explanation": "The áo dài is a traditional Vietnamese tunic-style dress worn by men and women."
+  "explanation": "The áo dài is a traditional Vietnamese tunic-style dress worn by men and women.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-017",
@@ -235,7 +280,10 @@
    "Thailand"
   ],
   "answer": "Japan",
-  "explanation": "Origami, the art of paper folding, developed in Japan."
+  "explanation": "Origami, the art of paper folding, developed in Japan.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-018",
@@ -249,7 +297,10 @@
    "Christmas"
   ],
   "answer": "Beer and Bavarian culture",
-  "explanation": "Oktoberfest is a famous German festival celebrating beer, food, and Bavarian culture."
+  "explanation": "Oktoberfest is a famous German festival celebrating beer, food, and Bavarian culture.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-019",
@@ -263,7 +314,10 @@
    "Senegal"
   ],
   "answer": "Mali",
-  "explanation": "The djembe drum originates from West Africa, particularly Mali and surrounding regions."
+  "explanation": "The djembe drum originates from West Africa, particularly Mali and surrounding regions.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cul-020",
@@ -277,7 +331,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "Hummus is a traditional Middle Eastern dish enjoyed across multiple cultures in the region."
+  "explanation": "Hummus is a traditional Middle Eastern dish enjoyed across multiple cultures in the region.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-021",
@@ -291,7 +348,10 @@
    "Germany"
   ],
   "answer": "Switzerland",
-  "explanation": "Cuckoo clocks, though often called Swiss, come from Germany's Black Forest."
+  "explanation": "Cuckoo clocks, though often called Swiss, come from Germany's Black Forest.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-022",
@@ -305,7 +365,10 @@
    "Taekwondo"
   ],
   "answer": "Muay Thai",
-  "explanation": "Muay Thai is known as the 'art of eight limbs' and is Thailand's national sport."
+  "explanation": "Muay Thai is known as the 'art of eight limbs' and is Thailand's national sport.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-023",
@@ -319,7 +382,10 @@
    "Germany"
   ],
   "answer": "England",
-  "explanation": "The modern circus was invented in 1768 by Philip Astley in London."
+  "explanation": "The modern circus was invented in 1768 by Philip Astley in London.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-024",
@@ -333,7 +399,10 @@
    "Kung Fu"
   ],
   "answer": "Taekwondo",
-  "explanation": "Taekwondo is a traditional Korean martial art meaning 'the way of the foot and hand.'"
+  "explanation": "Taekwondo is a traditional Korean martial art meaning 'the way of the foot and hand.'",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-025",
@@ -347,7 +416,10 @@
    "Volleyball"
   ],
   "answer": "Ice hockey",
-  "explanation": "Ice hockey was invented in Canada in the 19th century."
+  "explanation": "Ice hockey was invented in Canada in the 19th century.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cul-026",
@@ -361,7 +433,10 @@
    "Shayla"
   ],
   "answer": "Djellaba",
-  "explanation": "The djellaba is a loose-fitting robe-like garment traditional to Morocco and other North African countries."
+  "explanation": "The djellaba is a loose-fitting robe-like garment traditional to Morocco and other North African countries.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cul-027",
@@ -375,7 +450,10 @@
    "Berlin"
   ],
   "answer": "Venice",
-  "explanation": "Masquerade balls originated in Venice during the 18th century as carnival celebrations."
+  "explanation": "Masquerade balls originated in Venice during the 18th century as carnival celebrations.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-028",
@@ -389,7 +467,10 @@
    "Tango"
   ],
   "answer": "Syrtaki",
-  "explanation": "The syrtaki is a Greek dance popularized by the film 'Zorba the Greek.'"
+  "explanation": "The syrtaki is a Greek dance popularized by the film 'Zorba the Greek.'",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-029",
@@ -403,7 +484,10 @@
    "Munich"
   ],
   "answer": "Hamburg",
-  "explanation": "'Hamburg steak' crossed the Atlantic with German immigrants. The bun came later, in America."
+  "explanation": "'Hamburg steak' crossed the Atlantic with German immigrants. The bun came later, in America.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-030",
@@ -417,7 +501,10 @@
    "Bachata"
   ],
   "answer": "Reggae",
-  "explanation": "Reggae is a Jamaican music genre popularized by artists like Bob Marley."
+  "explanation": "Reggae is a Jamaican music genre popularized by artists like Bob Marley.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cul-031",
@@ -431,7 +518,10 @@
    "Brazil"
   ],
   "answer": "United States",
-  "explanation": "Blues grew out of African American work songs and spirituals in the Deep South."
+  "explanation": "Blues grew out of African American work songs and spirituals in the Deep South.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cul-032",
@@ -445,7 +535,10 @@
    "Merengue"
   ],
   "answer": "Samba",
-  "explanation": "Samba is a Brazilian dance and music style that is central to Carnival celebrations."
+  "explanation": "Samba is a Brazilian dance and music style that is central to Carnival celebrations.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cul-033",
@@ -459,7 +552,10 @@
    "Germany"
   ],
   "answer": "Italy",
-  "explanation": "Ballet originated in the Italian Renaissance courts and was later developed in France and Russia."
+  "explanation": "Ballet originated in the Italian Renaissance courts and was later developed in France and Russia.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-034",
@@ -487,7 +583,10 @@
    "Italy"
   ],
   "answer": "Italy",
-  "explanation": "Italy and France trade places in some years, but Italy leads in most."
+  "explanation": "Italy and France trade places in some years, but Italy leads in most.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-036",
@@ -501,7 +600,10 @@
    "Boules"
   ],
   "answer": "Pelota",
-  "explanation": "The ball has been clocked at more than 300 km/h."
+  "explanation": "The ball has been clocked at more than 300 km/h.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-037",
@@ -515,7 +617,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "Multiple Central European countries are famous for their traditional Christmas markets."
+  "explanation": "Multiple Central European countries are famous for their traditional Christmas markets.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-038",
@@ -529,7 +634,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "All three are traditional instruments in Egyptian and broader Middle Eastern music."
+  "explanation": "All three are traditional instruments in Egyptian and broader Middle Eastern music.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cul-039",
@@ -543,7 +651,10 @@
    "Ireland"
   ],
   "answer": "England",
-  "explanation": "Afternoon tea was established as a tradition in 19th century England."
+  "explanation": "Afternoon tea was established as a tradition in 19th century England.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-040",
@@ -557,7 +668,10 @@
    "Roti"
   ],
   "answer": "Flatbread",
-  "explanation": "Naan is a traditional Indian flatbread baked in a tandoor oven."
+  "explanation": "Naan is a traditional Indian flatbread baked in a tandoor oven.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-041",
@@ -571,7 +685,10 @@
    "Colombia"
   ],
   "answer": "Mexico",
-  "explanation": "Cinco de Mayo celebrates Mexico's victory at the Battle of Puebla in 1862."
+  "explanation": "Cinco de Mayo celebrates Mexico's victory at the Battle of Puebla in 1862.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cul-042",
@@ -585,7 +702,10 @@
    "Lute"
   ],
   "answer": "Bagpipes",
-  "explanation": "The Highland Fling is a solo dance performed on one spot."
+  "explanation": "The Highland Fling is a solo dance performed on one spot.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-043",
@@ -599,7 +719,10 @@
    "Vietnam"
   ],
   "answer": "Japan",
-  "explanation": "The Japanese tea ceremony (chanoyu) is a ritualized preparation and consumption of tea."
+  "explanation": "The Japanese tea ceremony (chanoyu) is a ritualized preparation and consumption of tea.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-044",
@@ -613,7 +736,10 @@
    "Atole"
   ],
   "answer": "Chocolate Caliente",
-  "explanation": "Chocolate Caliente is a traditional Spanish hot chocolate drink, often thick and rich."
+  "explanation": "Chocolate Caliente is a traditional Spanish hot chocolate drink, often thick and rich.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-045",
@@ -627,7 +753,10 @@
    "Vietnam"
   ],
   "answer": "Brazil",
-  "explanation": "Brazil is the world's largest coffee producer, accounting for about one-third of global production."
+  "explanation": "Brazil is the world's largest coffee producer, accounting for about one-third of global production.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cul-046",
@@ -641,7 +770,10 @@
    "Bread"
   ],
   "answer": "Rice pilaf",
-  "explanation": "Biryani is a rice dish cooked with meat or vegetables and spices in the South Asian region."
+  "explanation": "Biryani is a rice dish cooked with meat or vegetables and spices in the South Asian region.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-047",
@@ -655,7 +787,10 @@
    "Australia"
   ],
   "answer": "United States",
-  "explanation": "The cookie probably came from Japanese bakers in California. It is rarely seen in China."
+  "explanation": "The cookie probably came from Japanese bakers in California. It is rarely seen in China.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cul-048",
@@ -683,7 +818,10 @@
    "Italy"
   ],
   "answer": "France",
-  "explanation": "Bastille Day (July 14) celebrates the storming of the Bastille during the French Revolution."
+  "explanation": "Bastille Day (July 14) celebrates the storming of the Bastille during the French Revolution.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-050",
@@ -697,7 +835,10 @@
    "Manouri"
   ],
   "answer": "Feta",
-  "explanation": "Feta is a crumbly cheese from Greece, typically made from sheep's milk."
+  "explanation": "Feta is a crumbly cheese from Greece, typically made from sheep's milk.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-051",
@@ -711,7 +852,10 @@
    "Germany"
   ],
   "answer": "United States",
-  "explanation": "American Thanksgiving originated from colonial harvest celebrations in the early 17th century."
+  "explanation": "American Thanksgiving originated from colonial harvest celebrations in the early 17th century.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cul-052",
@@ -725,7 +869,10 @@
    "Lomo saltado"
   ],
   "answer": "Papa a la Huancaína",
-  "explanation": "Peru grows thousands of varieties of potato, which was first farmed in the Andes."
+  "explanation": "Peru grows thousands of varieties of potato, which was first farmed in the Andes.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cul-053",
@@ -739,7 +886,10 @@
    "Canada"
   ],
   "answer": "Scotland",
-  "explanation": "By law, Scotch must be aged in Scotland in oak casks for at least three years."
+  "explanation": "By law, Scotch must be aged in Scotland in oak casks for at least three years.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-054",
@@ -753,7 +903,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "Kimchi can be made from various vegetables, though cabbage is most traditional."
+  "explanation": "Kimchi can be made from various vegetables, though cabbage is most traditional.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-055",
@@ -767,7 +920,10 @@
    "Germany"
   ],
   "answer": "France",
-  "explanation": "Troubadours were medieval poets and musicians from southern France (Occitania)."
+  "explanation": "Troubadours were medieval poets and musicians from southern France (Occitania).",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-056",
@@ -781,7 +937,10 @@
    "Butter and milk"
   ],
   "answer": "Egg and cheese",
-  "explanation": "Romans make it with egg, pecorino, guanciale and black pepper, and no cream."
+  "explanation": "Romans make it with egg, pecorino, guanciale and black pepper, and no cream.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-057",
@@ -795,7 +954,10 @@
    "Wales"
   ],
   "answer": "Ireland",
-  "explanation": "St. Patrick's Day celebrates Ireland's patron saint and is celebrated on March 17."
+  "explanation": "St. Patrick's Day celebrates Ireland's patron saint and is celebrated on March 17.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-058",
@@ -809,7 +971,10 @@
    "Rice dish"
   ],
   "answer": "Stew",
-  "explanation": "Adobo is a Filipino stew with meat, vinegar, and spices."
+  "explanation": "Adobo is a Filipino stew with meat, vinegar, and spices.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-059",
@@ -823,7 +988,10 @@
    "Thailand"
   ],
   "answer": "Japan",
-  "explanation": "Kabuki is a traditional form of Japanese theater that developed in the early 17th century."
+  "explanation": "Kabuki is a traditional form of Japanese theater that developed in the early 17th century.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-060",
@@ -837,7 +1005,10 @@
    "Size"
   ],
   "answer": "Quality cocoa",
-  "explanation": "Belgian chocolate is known for high-quality cocoa and craftsmanship."
+  "explanation": "Belgian chocolate is known for high-quality cocoa and craftsmanship.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-061",
@@ -851,7 +1022,10 @@
    "Kenya"
   ],
   "answer": "China",
-  "explanation": "China is the world's largest tea producer."
+  "explanation": "China is the world's largest tea producer.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-062",
@@ -865,7 +1039,10 @@
    "Pasta"
   ],
   "answer": "Rice dish",
-  "explanation": "Paella is a Spanish rice dish with seafood or meat and vegetables."
+  "explanation": "Paella is a Spanish rice dish with seafood or meat and vegetables.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-063",
@@ -879,7 +1056,10 @@
    "Milan"
   ],
   "answer": "Vienna",
-  "explanation": "The Vienna New Year's Concert is broadcast to more than 90 countries."
+  "explanation": "The Vienna New Year's Concert is broadcast to more than 90 countries.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-064",
@@ -893,7 +1073,10 @@
    "Fish stock"
   ],
   "answer": "Coconut milk",
-  "explanation": "The red color comes from dried red chilies pounded into the paste."
+  "explanation": "The red color comes from dried red chilies pounded into the paste.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-065",
@@ -907,7 +1090,10 @@
    "Vietnam"
   ],
   "answer": "China",
-  "explanation": "China celebrates Lunar New Year as a major traditional festival."
+  "explanation": "China celebrates Lunar New Year as a major traditional festival.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-066",
@@ -921,7 +1107,10 @@
    "Crisps"
   ],
   "answer": "Flatbread",
-  "explanation": "Pita is a round flatbread common throughout the Middle East."
+  "explanation": "Pita is a round flatbread common throughout the Middle East.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-067",
@@ -935,7 +1124,10 @@
    "Austria"
   ],
   "answer": "Italy",
-  "explanation": "Opera originated in Florence, Italy during the Renaissance."
+  "explanation": "Opera originated in Florence, Italy during the Renaissance.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-068",
@@ -949,7 +1141,10 @@
    "Drink"
   ],
   "answer": "Cooking pot",
-  "explanation": "A tagine is a traditional Moroccan cooking pot used for slow-cooking stews."
+  "explanation": "A tagine is a traditional Moroccan cooking pot used for slow-cooking stews.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cul-069",
@@ -963,7 +1158,10 @@
    "Netherlands"
   ],
   "answer": "France",
-  "explanation": "France has hundreds of cheese varieties and is known as the cheese capital of the world."
+  "explanation": "France has hundreds of cheese varieties and is known as the cheese capital of the world.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-070",
@@ -977,7 +1175,10 @@
    "Shochu"
   ],
   "answer": "Sake",
-  "explanation": "Sake is a traditional Japanese rice wine with alcohol content similar to wine."
+  "explanation": "Sake is a traditional Japanese rice wine with alcohol content similar to wine.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-071",
@@ -991,7 +1192,10 @@
    "Vietnam"
   ],
   "answer": "Japan",
-  "explanation": "Shodō means 'the way of writing'. The art reached Japan from China."
+  "explanation": "Shodō means 'the way of writing'. The art reached Japan from China.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-072",
@@ -1005,7 +1209,10 @@
    "Oil"
   ],
   "answer": "Spice mixture",
-  "explanation": "Garam masala is a blend of warm spices commonly used in Indian cooking."
+  "explanation": "Garam masala is a blend of warm spices commonly used in Indian cooking.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-073",
@@ -1019,7 +1226,10 @@
    "Italy"
   ],
   "answer": "Brazil",
-  "explanation": "Brazil's Carnival is the world's largest and most famous carnival celebration."
+  "explanation": "Brazil's Carnival is the world's largest and most famous carnival celebration.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cul-074",
@@ -1033,7 +1243,10 @@
    "Eggplant and garlic"
   ],
   "answer": "Yogurt and cucumber",
-  "explanation": "The name goes back to a Persian word for a herb relish."
+  "explanation": "The name goes back to a Persian word for a herb relish.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-075",
@@ -1047,7 +1260,10 @@
    "Austria"
   ],
   "answer": "Russia",
-  "explanation": "The Bolshoi in Moscow was founded in 1776. Its name simply means 'big'."
+  "explanation": "The Bolshoi in Moscow was founded in 1776. Its name simply means 'big'.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-076",
@@ -1061,7 +1277,10 @@
    "Guanciale"
   ],
   "answer": "Jamón",
-  "explanation": "Jamón is Spanish cured ham, particularly renowned from the Iberian black pig."
+  "explanation": "Jamón is Spanish cured ham, particularly renowned from the Iberian black pig.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-077",
@@ -1075,7 +1294,10 @@
    "Iceland"
   ],
   "answer": "Finland",
-  "explanation": "Finland has a strong sauna culture with over 3 million saunas in the country."
+  "explanation": "Finland has a strong sauna culture with over 3 million saunas in the country.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-078",
@@ -1089,7 +1311,10 @@
    "Ice cream"
   ],
   "answer": "Pastry with honey",
-  "explanation": "Baklava is a sweet pastry made with phyllo, nuts, and honey, popular in Greece and the Middle East."
+  "explanation": "Baklava is a sweet pastry made with phyllo, nuts, and honey, popular in Greece and the Middle East.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cul-079",
@@ -1103,7 +1328,10 @@
    "Vietnam"
   ],
   "answer": "Japan",
-  "explanation": "Haiku is a traditional form of Japanese poetry with three lines in a 5-7-5 syllable pattern."
+  "explanation": "Haiku is a traditional form of Japanese poetry with three lines in a 5-7-5 syllable pattern.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cul-080",
@@ -1117,6 +1345,78 @@
    "Circle dance"
   ],
   "answer": "Couple dance",
-  "explanation": "Salsa is a vibrant Latin American couple dance originating from Cuba."
+  "explanation": "Salsa is a vibrant Latin American couple dance originating from Cuba.",
+  "in": [
+   "North America",
+   "South America"
+  ]
+ },
+ {
+  "id": "cul-081",
+  "category": "culture",
+  "difficulty": "easy",
+  "prompt": "What is the Māori dance performed by New Zealand’s rugby team before a match?",
+  "options": [
+   "Haka",
+   "Hula",
+   "Samba",
+   "Flamenco"
+  ],
+  "answer": "Haka",
+  "explanation": "The All Blacks perform a haka before their international matches.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "cul-082",
+  "category": "culture",
+  "difficulty": "easy",
+  "prompt": "In which country were the Lord of the Rings films shot?",
+  "options": [
+   "New Zealand",
+   "Ireland",
+   "Iceland",
+   "Scotland"
+  ],
+  "answer": "New Zealand",
+  "explanation": "The Hobbiton film set still stands near Matamata.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "cul-083",
+  "category": "culture",
+  "difficulty": "medium",
+  "prompt": "Which country has more languages than any other?",
+  "options": [
+   "Papua New Guinea",
+   "India",
+   "Indonesia",
+   "Nigeria"
+  ],
+  "answer": "Papua New Guinea",
+  "explanation": "More than 800 languages are spoken in Papua New Guinea.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "cul-084",
+  "category": "culture",
+  "difficulty": "easy",
+  "prompt": "What is a didgeridoo?",
+  "options": [
+   "Wind instrument",
+   "Drum",
+   "Boomerang",
+   "Canoe"
+  ],
+  "answer": "Wind instrument",
+  "explanation": "Aboriginal Australians have played it for at least a thousand years.",
+  "in": [
+   "Oceania"
+  ]
  }
 ]

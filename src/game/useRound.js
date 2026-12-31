@@ -14,7 +14,7 @@ const GUARD_MS = 220      // ignore a tap that was meant for the previous screen
 
 const warm = q => {
   if (!q) return
-  const urls = q.mode === 'landmark' ? [q.img] : q.mode === 'population' ? q.sides.map(s => flagUrl(s.id)) : ['flag', 'capital'].includes(q.mode) ? [flagUrl(q.country)] : ['flag', 'capital'].includes(q.kind) ? [flagUrl(q.place)] : []
+  const urls = q.mode === 'landmark' ? [q.img] : q.mode === 'population' ? q.sides.map(s => flagUrl(s.id)) : ['flag', 'capital'].includes(q.mode) ? [flagUrl(q.country)] : q.mode === 'territory' && ['flag', 'capital'].includes(q.kind) ? [flagUrl(q.place)] : []
   for (const u of urls) if (u) new Image().src = u
 }
 

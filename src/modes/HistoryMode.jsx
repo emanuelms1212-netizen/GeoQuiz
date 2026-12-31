@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
-import { gameName, LEVELS, levelName, MODES, modeById } from '../game/modes.js'
+import { FIND_KINDS, LEVELS, levelName, MODES, modeById, roundName } from '../game/modes.js'
+import { areaOf, AREAS, CONTINENTS } from '../game/areas.js'
 import * as P from '../lib/progress.js'
 import * as Review from '../lib/review.js'
 import { FORMATS, formatName, getSettings, setSettings, useSettings } from '../lib/settings.js'
@@ -57,7 +58,7 @@ function Statistics({ data, model, onAtlas, onReset, history, days, total, right
       </div>
       {older && <p className="dim since">Rounds and times are counted since {new Date(stats.since).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}.</p>}
       <section className="you-map"><button type="button" onClick={() => onAtlas()} aria-label="Open your map"><KnownMap data={data} model={model} /><span className="btn">Open your map</span></button>
-        <ul className="continents">{[...P.CONTINENTS, ...(mapTerr ? ['Territories'] : [])].map(c => { const all = c === 'Territories' ? TERRITORIES : data.countries.filter(x => x.continent === c), n = all.filter(x => known(x.id)).length; return <li key={c}><span>{c}</span><i><u style={{ width: `${n / all.length * 100}%` }} /></i><b>{n}/{all.length}</b></li> })}</ul></section>
+        <ul className="continents">{[...CONTINENTS, ...(mapTerr ? ['Territories'] : [])].map(c => { const all = c === 'Territories' ? TERRITORIES : data.countries.filter(x => x.continent === c), n = all.filter(x => known(x.id)).length; return <li key={c}><span>{c}</span><i><u style={{ width: `${n / all.length * 100}%` }} /></i><b>{n}/{all.length}</b></li> })}</ul></section>
       <div className="you-two">
         <Weeks days={days} />
         <section><h2>Last five weeks</h2><div className="days">{month.map(d => <i key={d.k} className={d.n ? `lv${d.n >= 40 ? 3 : d.n >= 15 ? 2 : 1}` : ''} title={`${d.d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}: ${d.n ? `${d.ok} of ${d.n} right` : 'no questions'}`} />)}</div>
@@ -74,7 +75,7 @@ function Statistics({ data, model, onAtlas, onReset, history, days, total, right
         <Places title="Hardest for you" list={places.hard} data={data} onAtlas={onAtlas} /><Places title="Never missed" list={places.sure} data={data} onAtlas={onAtlas} />
       </div>}
       <Settings total={total} onReset={onReset} />
-      <p className="credits">Map: Natural Earth. Population: World Bank and UN, 2025. Flags: flag-icons. Photos: Wikipedia.</p>
+      <p className="credits">Maps: Natural Earth, and the US Census Bureau for the states. Population: World Bank and UN, 2025. Flags: flag-icons. Photos: Wikipedia.</p>
     </>
   )
 }
@@ -115,15 +116,19 @@ function Stamps({ fresh, about, data, model }) {
 /** The best of every game in every kind of round, and the latest rounds. */
 function Scores() {
   const [level, setLevel] = useState(() => getSettings().difficulty), log = P.getLog().slice(0, 12)
-  const best = (m, f) => { const b = P.getBest(P.bestKey(m, level, f)); return !b ? null : f === 'timed' ? (b.time ? clockTime(b.time, '') : null) : b.score }
+  const [where, setWhere] = useState(() => getSettings().area), area = areaOf(where), bests = Object.keys(P.getBests())
+  const best = (m, f, finds) => { const b = P.getBest(P.bestKey(m, level, f, { area, finds })); return !b ? null : f === 'timed' ? (b.time ? clockTime(b.time, '') : null) : b.score }
+  // Find It has a row for each thing it can ask about, once you have played it
+  const rows = MODES.flatMap(m => [{ id: m.id, name: m.name }, ...(m.id === 'find' ? FIND_KINDS.slice(1).filter(k => bests.some(b => b.startsWith('find|') && b.split('|').includes(`~${k.id}`))).map(k => ({ id: 'find', finds: k.id, name: k.name, sub: true })) : [])])
   return (
     <>
       <section><h2>Best scores</h2>
+        <Segmented label="Where" options={AREAS} value={where} onChange={setWhere} />
         <Segmented label="Difficulty" options={LEVELS} value={level} onChange={setLevel} />
         <table className="bests"><thead><tr><th scope="col"><span className="sr">Game</span></th>{FORMATS.map(f => <th scope="col" key={f.id}>{f.id === 'ten' ? 'Of 10' : f.short}</th>)}</tr></thead>
-          <tbody>{MODES.map(m => <tr key={m.id}><th scope="row">{m.name}</th>{FORMATS.map(f => { const b = best(m.id, f.id); return <td key={f.id} className={b === null ? 'none' : ''}>{b ?? '–'}</td> })}</tr>)}</tbody></table>
-        <p className="dim">Timed shows your fastest time, in seconds or minutes. The rest show the most you got right.{Object.keys(P.getBests()).some(k => k.split('|')[3]) && ' Rounds with territories keep their own bests, on the Play page.'}</p></section>
-      {log.length > 0 && <section><h2>Latest rounds</h2><ul className="log">{log.map((r, i) => <li key={i}><span>{gameName(r.mode)}<small>{levelName(r.difficulty)}, {formatName(r.format)}</small></span><b>{r.time ? clockTime(r.time) : `${r.right} of ${r.n}`}{r.best && <small>New best</small>}</b><time>{new Date(r.at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</time></li>)}</ul></section>}
+          <tbody>{rows.map(m => <tr key={m.id + (m.finds || '')} className={m.sub ? 'is-sub' : ''}><th scope="row">{m.name}</th>{FORMATS.map(f => { const b = best(m.id, f.id, m.finds); return <td key={f.id} className={b === null ? 'none' : ''}>{b ?? '–'}</td> })}</tr>)}</tbody></table>
+        <p className="dim">Timed shows your fastest time, in seconds or minutes. The rest show the most you got right.{bests.some(k => ['both', 'only'].includes(k.split('|')[3])) && ' Rounds with territories keep their own bests, on the Play page.'}</p></section>
+      {log.length > 0 && <section><h2>Latest rounds</h2><ul className="log">{log.map((r, i) => <li key={i}><span>{roundName(r)}<small>{r.area && `${r.area}, `}{levelName(r.difficulty)}, {formatName(r.format)}</small></span><b>{r.time ? clockTime(r.time) : `${r.right} of ${r.n}`}{r.best && <small>New best</small>}</b><time>{new Date(r.at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</time></li>)}</ul></section>}
     </>
   )
 }

@@ -25,12 +25,12 @@ export default function TerritoryQuiz(props) {
     </div>
   )
 }
-function OnMap({ q, told, right, model, data, n }) {
+function OnMap({ q, told, right, model, data, n, area }) {
   const states = useMemo(() => ({ [q.shape]: told && right ? 'correct' : 'target' }), [q.shape, told, right])
   const labels = useMemo(() => (told ? [{ id: q.shape, text: q.name, tone: right ? 'correct' : 'target' }] : []), [told, q, right])
   const focus = useMemo(() => ({ key: n, country: q.shape, ms: 900 }), [n, q.shape])
   return (
-    <WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} labels={labels} focus={focus} describe="World map with one territory highlighted. Arrow keys move, plus and minus zoom.">
+    <WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} labels={labels} focus={focus} area={area} describe="World map with one territory highlighted. Arrow keys move, plus and minus zoom.">
       <div className="plate" key={n}><small>Which place is this?</small></div>
       {model.lens[q.shape] && <Lens key={q.shape} model={model} id={q.shape} tone={told && right ? 'correct' : 'target'} />}
     </WorldMap>

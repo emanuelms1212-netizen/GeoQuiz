@@ -68,9 +68,9 @@ test('trivia capitals and populations agree with the country data', () => {
   for (const t of trivia) { const m = /^What is the capital of (?:the )?(.+)\?$/.exec(t.prompt), c = m && data.byName.get(m[1]); if (c) assert.ok([c.capital, ...(c.capitalAliases || [])].map(normalize).includes(normalize(t.answer)), `${t.id} ${t.prompt} ${t.answer}`) }
   assert.ok(data.byId.get('IN').population > data.byId.get('CN').population)
 })
-test('no trivia question appears twice', () => { const s = new Set(); for (const t of trivia) { const k = normalize(t.prompt); assert.ok(!s.has(k), t.prompt); s.add(k) } assert.equal(trivia.length, 520) })
+test('no trivia question appears twice', () => { const s = new Set(); for (const t of trivia) { const k = normalize(t.prompt); assert.ok(!s.has(k), t.prompt); s.add(k) } assert.equal(trivia.length, 540) })
 test('every landmark names a real country and has a photo, not a logo or map', () => {
-  assert.equal(landmarks.length, 122); assert.equal(new Set(landmarks.map(l => l.name)).size, 122)
+  assert.equal(landmarks.length, 131); assert.equal(new Set(landmarks.map(l => l.name)).size, 131)
   for (const l of landmarks) { assert.ok(data.byName.has(l.country), l.name); for (const a of l.also || []) assert.ok(data.byName.has(a), a); assert.match(l.img, /^https:\/\/(thumb|upload)\.wikimedia\.org\//); assert.doesNotMatch(l.img, /logo|karta|location_map|\.svg/i, l.name) }
 })
 test('easy asks about well-known countries only, and later questions get harder on medium', () => {

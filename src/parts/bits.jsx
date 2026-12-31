@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { AREAS } from '../game/areas.js'
 /** How far through the round you are: the bar from Road to Ruin. */
 export function Pips({ marks, total, at }) {
   if (!total) return null
@@ -8,7 +9,7 @@ export function Pips({ marks, total, at }) {
 }
 export function Segmented({ label, options, value, onChange }) {
   return (
-    <div className={`seg${options.length > 5 ? ' is-many' : ''}`} role="radiogroup" aria-label={label}>
+    <div className={`seg${options === AREAS ? ' is-areas' : options.length > 5 ? ' is-many' : ''}`} role="radiogroup" aria-label={label}>
       {options.map(o => <button type="button" key={o.id} role="radio" aria-checked={value === o.id} className={value === o.id ? 'on' : ''} onClick={() => onChange(o.id)}>{o.name}</button>)}
     </div>
   )

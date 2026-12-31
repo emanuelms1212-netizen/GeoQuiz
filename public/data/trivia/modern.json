@@ -11,7 +11,10 @@
    "United States"
   ],
   "answer": "India",
-  "explanation": "India's population exceeded China's in 2023, making it the most populous country."
+  "explanation": "India's population exceeded China's in 2023, making it the most populous country.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-002",
@@ -25,7 +28,10 @@
    "United States"
   ],
   "answer": "United States",
-  "explanation": "The United States has the world's largest economy with a GDP exceeding $27 trillion."
+  "explanation": "The United States has the world's largest economy with a GDP exceeding $27 trillion.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-003",
@@ -39,7 +45,10 @@
    "China"
   ],
   "answer": "China",
-  "explanation": "China has more high-speed track than the rest of the world put together."
+  "explanation": "China has more high-speed track than the rest of the world put together.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-004",
@@ -53,7 +62,10 @@
    "Hindi"
   ],
   "answer": "Mandarin Chinese",
-  "explanation": "Close to a billion people speak Mandarin as their first language."
+  "explanation": "Close to a billion people speak Mandarin as their first language.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-005",
@@ -67,7 +79,10 @@
    "Japan"
   ],
   "answer": "China",
-  "explanation": "China builds more than half of the world's electric cars."
+  "explanation": "China builds more than half of the world's electric cars.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-006",
@@ -81,7 +96,10 @@
    "Brazil"
   ],
   "answer": "India",
-  "explanation": "India's economy has been growing at more than 6% a year."
+  "explanation": "India's economy has been growing at more than 6% a year.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-007",
@@ -95,7 +113,10 @@
    "Egypt"
   ],
   "answer": "Iceland",
-  "explanation": "Volcanic heat also warms most homes in Iceland."
+  "explanation": "Volcanic heat also warms most homes in Iceland.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-008",
@@ -109,7 +130,10 @@
    "Bogotá"
   ],
   "answer": "São Paulo",
-  "explanation": "More than 20 million people live in and around São Paulo."
+  "explanation": "More than 20 million people live in and around São Paulo.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "mod-009",
@@ -123,7 +147,10 @@
    "Brazil"
   ],
   "answer": "China",
-  "explanation": "China leads in renewable energy production with massive solar and wind capacity."
+  "explanation": "China leads in renewable energy production with massive solar and wind capacity.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-010",
@@ -137,7 +164,10 @@
    "Finland"
   ],
   "answer": "Japan",
-  "explanation": "Half of the people in Japan are over 49."
+  "explanation": "Half of the people in Japan are over 49.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-011",
@@ -151,7 +181,10 @@
    "China"
   ],
   "answer": "France",
-  "explanation": "France receives over 89 million international tourists annually."
+  "explanation": "France receives over 89 million international tourists annually.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-012",
@@ -165,7 +198,10 @@
    "Qatar"
   ],
   "answer": "Luxembourg",
-  "explanation": "Luxembourg has one of the world's highest GDP per capita figures."
+  "explanation": "Luxembourg has one of the world's highest GDP per capita figures.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-013",
@@ -179,7 +215,10 @@
    "United States"
   ],
   "answer": "Taiwan",
-  "explanation": "TSMC makes most of the world's most advanced chips."
+  "explanation": "TSMC makes most of the world's most advanced chips.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-014",
@@ -193,7 +232,10 @@
    "Russia"
   ],
   "answer": "China",
-  "explanation": "China is the world's largest wheat producer."
+  "explanation": "China is the world's largest wheat producer.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-015",
@@ -207,7 +249,10 @@
    "India"
   ],
   "answer": "China",
-  "explanation": "China has about two million active personnel, followed by India."
+  "explanation": "China has about two million active personnel, followed by India.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-016",
@@ -221,7 +266,10 @@
    "Shilling"
   ],
   "answer": "Naira",
-  "explanation": "The name comes from 'Nigeria'. One naira is divided into 100 kobo."
+  "explanation": "The name comes from 'Nigeria'. One naira is divided into 100 kobo.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "mod-017",
@@ -235,7 +283,10 @@
    "Indonesia"
   ],
   "answer": "India",
-  "explanation": "India is the world's largest rice producer and exporter."
+  "explanation": "India is the world's largest rice producer and exporter.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-018",
@@ -263,7 +314,10 @@
    "Thailand"
   ],
   "answer": "Singapore",
-  "explanation": "Singapore joined in 1963 and became independent two years later."
+  "explanation": "Singapore joined in 1963 and became independent two years later.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-020",
@@ -277,7 +331,10 @@
    "Cambodia"
   ],
   "answer": "Vietnam",
-  "explanation": "A bowl of noodles costs tens of thousands of dong."
+  "explanation": "A bowl of noodles costs tens of thousands of dong.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-021",
@@ -305,7 +362,10 @@
    "Indonesia"
   ],
   "answer": "Ivory Coast",
-  "explanation": "Ivory Coast and Ghana together grow more than half of the world's cocoa."
+  "explanation": "Ivory Coast and Ghana together grow more than half of the world's cocoa.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "mod-023",
@@ -319,7 +379,10 @@
    "United States"
   ],
   "answer": "United States",
-  "explanation": "The United States has more billionaires than any other country."
+  "explanation": "The United States has more billionaires than any other country.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-024",
@@ -333,7 +396,10 @@
    "Indonesia"
   ],
   "answer": "India",
-  "explanation": "India uses the most water globally, primarily for agricultural irrigation."
+  "explanation": "India uses the most water globally, primarily for agricultural irrigation.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-025",
@@ -347,7 +413,10 @@
    "New York"
   ],
   "answer": "California",
-  "explanation": "It is the southern end of the San Francisco Bay Area."
+  "explanation": "It is the southern end of the San Francisco Bay Area.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-026",
@@ -361,7 +430,10 @@
    "Singapore"
   ],
   "answer": "China",
-  "explanation": "More than a billion people use WeChat to message, pay and shop."
+  "explanation": "More than a billion people use WeChat to message, pay and shop.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-027",
@@ -375,7 +447,10 @@
    "Japan"
   ],
   "answer": "China",
-  "explanation": "China manufactures more solar panels than any other country."
+  "explanation": "China manufactures more solar panels than any other country.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-028",
@@ -389,7 +464,10 @@
    "Estonia"
   ],
   "answer": "Estonia",
-  "explanation": "E-residents can open and run an Estonian company online."
+  "explanation": "E-residents can open and run an Estonian company online.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-029",
@@ -403,7 +481,10 @@
    "Iceland"
   ],
   "answer": "China",
-  "explanation": "China is the world's largest fish producer through both wild catch and aquaculture."
+  "explanation": "China is the world's largest fish producer through both wild catch and aquaculture.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-030",
@@ -417,7 +498,10 @@
    "Estonia"
   ],
   "answer": "Montenegro",
-  "explanation": "Montenegro adopted it on its own. Kosovo did the same."
+  "explanation": "Montenegro adopted it on its own. Kosovo did the same.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-031",
@@ -431,7 +515,10 @@
    "United States"
   ],
   "answer": "United States",
-  "explanation": "Silicon Valley and the US host the world's largest startup ecosystem."
+  "explanation": "Silicon Valley and the US host the world's largest startup ecosystem.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-032",
@@ -445,7 +532,10 @@
    "Golden State Warriors"
   ],
   "answer": "Dallas Cowboys",
-  "explanation": "The Dallas Cowboys are valued at over $8 billion, making them the world's most valuable sports team."
+  "explanation": "The Dallas Cowboys are valued at over $8 billion, making them the world's most valuable sports team.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-033",
@@ -459,7 +549,10 @@
    "South Korea"
   ],
   "answer": "China",
-  "explanation": "China manufactures more vehicles than any other country."
+  "explanation": "China manufactures more vehicles than any other country.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-034",
@@ -473,7 +566,10 @@
    "Mexico"
   ],
   "answer": "Philippines",
-  "explanation": "It sits in the path of typhoons and on the Ring of Fire."
+  "explanation": "It sits in the path of typhoons and on the Ring of Fire.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-035",
@@ -487,7 +583,10 @@
    "Austria"
   ],
   "answer": "Switzerland",
-  "explanation": "CERN is near Geneva, and its giant collider crosses under the French border."
+  "explanation": "CERN is near Geneva, and its giant collider crosses under the French border.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-036",
@@ -501,7 +600,10 @@
    "Tokyo Haneda"
   ],
   "answer": "Atlanta Hartsfield-Jackson",
-  "explanation": "Atlanta's airport handles over 110 million passengers annually."
+  "explanation": "Atlanta's airport handles over 110 million passengers annually.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-037",
@@ -515,7 +617,10 @@
    "Australia"
   ],
   "answer": "United States",
-  "explanation": "The United States is the world's largest natural gas producer."
+  "explanation": "The United States is the world's largest natural gas producer.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-038",
@@ -529,7 +634,10 @@
    "China"
   ],
   "answer": "South Korea",
-  "explanation": "Samsung started in 1938 as a trading company that sold dried fish and noodles."
+  "explanation": "Samsung started in 1938 as a trading company that sold dried fish and noodles.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-039",
@@ -543,7 +651,10 @@
    "Niger"
   ],
   "answer": "Blue Nile",
-  "explanation": "It is the largest hydroelectric dam in Africa."
+  "explanation": "It is the largest hydroelectric dam in Africa.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "mod-040",
@@ -571,7 +682,10 @@
    "Japan"
   ],
   "answer": "New Zealand",
-  "explanation": "In 1982 there were more than twenty sheep per person."
+  "explanation": "In 1982 there were more than twenty sheep per person.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "mod-042",
@@ -585,7 +699,10 @@
    "United States"
   ],
   "answer": "China",
-  "explanation": "China is the world's largest exporter by value."
+  "explanation": "China is the world's largest exporter by value.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-043",
@@ -599,7 +716,10 @@
    "New York"
   ],
   "answer": "New York",
-  "explanation": "New York City remains the world's largest financial center."
+  "explanation": "New York City remains the world's largest financial center.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-044",
@@ -613,7 +733,10 @@
    "Venezuela"
   ],
   "answer": "Venezuela",
-  "explanation": "Venezuela has the world's largest proven oil reserves, though extraction is limited."
+  "explanation": "Venezuela has the world's largest proven oil reserves, though extraction is limited.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "mod-045",
@@ -627,7 +750,10 @@
    "Zinc"
   ],
   "answer": "Cobalt",
-  "explanation": "DR Congo mines about 70% of the world's cobalt."
+  "explanation": "DR Congo mines about 70% of the world's cobalt.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "mod-046",
@@ -641,7 +767,10 @@
    "Switzerland"
   ],
   "answer": "El Salvador",
-  "explanation": "It was the first country in the world to do so. It scaled the law back in 2025."
+  "explanation": "It was the first country in the world to do so. It scaled the law back in 2025.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "mod-047",
@@ -655,7 +784,10 @@
    "New York"
   ],
   "answer": "Dubai",
-  "explanation": "The Burj Khalifa is 828 m tall, with more than 160 floors."
+  "explanation": "The Burj Khalifa is 828 m tall, with more than 160 floors.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-048",
@@ -669,7 +801,10 @@
    "Japan"
   ],
   "answer": "China",
-  "explanation": "China manufactures the vast majority of the world's smartphones."
+  "explanation": "China manufactures the vast majority of the world's smartphones.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-049",
@@ -683,7 +818,10 @@
    "France"
   ],
   "answer": "Italy",
-  "explanation": "Italy has around 60, just ahead of China."
+  "explanation": "Italy has around 60, just ahead of China.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-050",
@@ -711,7 +849,10 @@
    "Israel"
   ],
   "answer": "India",
-  "explanation": "Chandrayaan-3 made India the fourth country to land on the Moon."
+  "explanation": "Chandrayaan-3 made India the fourth country to land on the Moon.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-052",
@@ -725,7 +866,10 @@
    "India"
   ],
   "answer": "China",
-  "explanation": "China produces and consumes more coal than any other country."
+  "explanation": "China produces and consumes more coal than any other country.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-053",
@@ -753,7 +897,10 @@
    "Indonesia"
   ],
   "answer": "China",
-  "explanation": "China produces and consumes the most plastic globally."
+  "explanation": "China produces and consumes the most plastic globally.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-055",
@@ -767,7 +914,10 @@
    "Japan"
   ],
   "answer": "China",
-  "explanation": "China files more green technology patents than any other country."
+  "explanation": "China files more green technology patents than any other country.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "mod-056",
@@ -781,7 +931,10 @@
    "United Arab Emirates"
   ],
   "answer": "Norway",
-  "explanation": "Norway's sovereign wealth fund is the world's largest at over $1 trillion."
+  "explanation": "Norway's sovereign wealth fund is the world's largest at over $1 trillion.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-057",
@@ -795,7 +948,10 @@
    "New Zealand"
   ],
   "answer": "Brazil",
-  "explanation": "Brazil has more cattle than people."
+  "explanation": "Brazil has more cattle than people.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "mod-058",
@@ -823,7 +979,10 @@
    "Switzerland"
   ],
   "answer": "Finland",
-  "explanation": "Finland has more than three million saunas for 5.6 million people."
+  "explanation": "Finland has more than three million saunas for 5.6 million people.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "mod-060",
@@ -837,6 +996,26 @@
    "Poland"
   ],
   "answer": "Norway",
-  "explanation": "Norway's mountains and rain make it Europe's largest hydropower producer."
+  "explanation": "Norway's mountains and rain make it Europe's largest hydropower producer.",
+  "in": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "mod-061",
+  "category": "modern",
+  "difficulty": "medium",
+  "prompt": "Which Pacific country is a kingdom?",
+  "options": [
+   "Tonga",
+   "Fiji",
+   "Vanuatu",
+   "Palau"
+  ],
+  "answer": "Tonga",
+  "explanation": "Tonga is the only country in the Pacific that was never formally colonized and still has its own king.",
+  "in": [
+   "Oceania"
+  ]
  }
 ]

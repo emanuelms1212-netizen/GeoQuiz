@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { isObject, read, write } from './store.js'
+import { areaOf } from '../game/areas.js'
 
 const KEY = 'geoQuizSettings'
 export const DIFFICULTIES = ['easy', 'medium', 'hard', 'extreme', 'rising']
@@ -12,7 +13,7 @@ export const FORMATS = [
   { id: 'endless', name: 'Endless', short: 'Endless' },
 ]
 export const formatName = id => FORMATS.find(f => f.id === id)?.name || ''
-const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true, reviewSize: 10, reviewTopics: [], reviewStyle: 'classic', recall: false, places: 'countries', terr: 'all', mapTerr: false }
+const DEFAULTS = { difficulty: 'easy', format: 'ten', sound: true, autoNext: true, reviewSize: 10, reviewTopics: [], reviewStyle: 'classic', recall: false, places: 'countries', terr: 'all', mapTerr: false, area: 'world', finds: 'countries' }
 
 const load = () => {
   const s = { ...DEFAULTS, ...(isObject(read(KEY, null)) ? read(KEY, null) : {}) }
@@ -23,6 +24,8 @@ const load = () => {
   if (s.reviewStyle !== 'spaced') s.reviewStyle = 'classic'
   if (!['countries', 'both', 'only'].includes(s.places)) s.places = 'countries'
   if (s.terr !== 'un') s.terr = 'all'
+  if (!areaOf(s.area)) s.area = 'world'
+  if (!['countries', 'capitals', 'states', 'statecaps'].includes(s.finds)) s.finds = 'countries'
   return s
 }
 let now = null

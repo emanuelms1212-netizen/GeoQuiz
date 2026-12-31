@@ -11,7 +11,10 @@
    "Mississippi"
   ],
   "answer": "Nile",
-  "explanation": "The Nile stretches 6,650 km through northeastern Africa, making it the world's longest river by most measurements."
+  "explanation": "The Nile stretches 6,650 km through northeastern Africa, making it the world's longest river by most measurements.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-002",
@@ -39,7 +42,10 @@
    "Garonne"
   ],
   "answer": "Seine",
-  "explanation": "The Seine runs 777 km from Burgundy to the English Channel, straight through the middle of Paris."
+  "explanation": "The Seine runs 777 km from Burgundy to the English Channel, straight through the middle of Paris.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-004",
@@ -95,7 +101,10 @@
    "San Marino"
   ],
   "answer": "Vatican City",
-  "explanation": "Vatican City covers only 0.44 square kilometers and is located within Rome, Italy."
+  "explanation": "Vatican City covers only 0.44 square kilometers and is located within Rome, Italy.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-008",
@@ -109,7 +118,10 @@
    "Sumatra"
   ],
   "answer": "Greenland",
-  "explanation": "Greenland covers 2.166 million square kilometers, though most is covered in ice."
+  "explanation": "Greenland covers 2.166 million square kilometers, though most is covered in ice.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-009",
@@ -123,7 +135,10 @@
    "Philippine Trench"
   ],
   "answer": "Mariana Trench",
-  "explanation": "The Mariana Trench reaches a depth of 11,034 meters at its deepest point, Challenger Deep."
+  "explanation": "The Mariana Trench reaches a depth of 11,034 meters at its deepest point, Challenger Deep.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "geo-010",
@@ -137,7 +152,10 @@
    "Sweden"
   ],
   "answer": "Sweden",
-  "explanation": "Sweden has approximately 50,000 islands, more than any other country in the world."
+  "explanation": "Sweden has approximately 50,000 islands, more than any other country in the world.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-011",
@@ -151,7 +169,10 @@
    "Suriname"
   ],
   "answer": "Bolivia",
-  "explanation": "Bolivia lost its Pacific coastline to Chile in the War of the Pacific (1879-1884) and remains landlocked."
+  "explanation": "Bolivia lost its Pacific coastline to Chile in the War of the Pacific (1879-1884) and remains landlocked.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-012",
@@ -165,7 +186,10 @@
    "Gulf of Thailand"
   ],
   "answer": "Bay of Bengal",
-  "explanation": "Together they build the largest river delta on Earth, shared by Bangladesh and India."
+  "explanation": "Together they build the largest river delta on Earth, shared by Bangladesh and India.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-013",
@@ -179,7 +203,10 @@
    "Yangtze"
   ],
   "answer": "Yellow River",
-  "explanation": "The Yellow River is 5,464 km long, making it Asia's second-longest after the Yangtze."
+  "explanation": "The Yellow River is 5,464 km long, making it Asia's second-longest after the Yangtze.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-014",
@@ -193,7 +220,10 @@
    "Atacama"
   ],
   "answer": "Sahara",
-  "explanation": "The Sahara Desert covers 9 million square kilometers across North Africa."
+  "explanation": "The Sahara Desert covers 9 million square kilometers across North Africa.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-015",
@@ -207,7 +237,10 @@
    "Mount Rainier"
   ],
   "answer": "Denali",
-  "explanation": "Denali in Alaska stands at 6,190 meters, making it North America's tallest mountain."
+  "explanation": "Denali in Alaska stands at 6,190 meters, making it North America's tallest mountain.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-016",
@@ -221,7 +254,11 @@
    "Bering Strait"
   ],
   "answer": "Strait of Gibraltar",
-  "explanation": "The Strait of Gibraltar is only 14 km wide at its narrowest point between Europe and Africa."
+  "explanation": "The Strait of Gibraltar is only 14 km wide at its narrowest point between Europe and Africa.",
+  "in": [
+   "Africa",
+   "Europe"
+  ]
  },
  {
   "id": "geo-017",
@@ -235,7 +272,11 @@
    "Lake Baikal"
   ],
   "answer": "Caspian Sea",
-  "explanation": "The Caspian Sea is 371,000 square kilometers, technically classified as a sea but often called the world's largest lake."
+  "explanation": "The Caspian Sea is 371,000 square kilometers, technically classified as a sea but often called the world's largest lake.",
+  "in": [
+   "Asia",
+   "Europe"
+  ]
  },
  {
   "id": "geo-018",
@@ -249,7 +290,10 @@
    "Argentina"
   ],
   "answer": "Brazil",
-  "explanation": "Brazil covers 8.5 million square kilometers, accounting for about half of South America's total area."
+  "explanation": "Brazil covers 8.5 million square kilometers, accounting for about half of South America's total area.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-019",
@@ -263,7 +307,10 @@
    "New South Wales"
   ],
   "answer": "Tasmania",
-  "explanation": "Tasmania lies about 240 km south of the mainland, across Bass Strait."
+  "explanation": "Tasmania lies about 240 km south of the mainland, across Bass Strait.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "geo-020",
@@ -277,7 +324,10 @@
    "Kenya"
   ],
   "answer": "Democratic Republic of Congo",
-  "explanation": "The Democratic Republic of Congo shares borders with 9 countries, more than any other African nation."
+  "explanation": "The Democratic Republic of Congo shares borders with 9 countries, more than any other African nation.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-021",
@@ -291,7 +341,10 @@
    "Cambodia"
   ],
   "answer": "Laos",
-  "explanation": "Laos is the only Southeast Asian country with no coastline, bordered by Thailand, China, Vietnam, and Cambodia."
+  "explanation": "Laos is the only Southeast Asian country with no coastline, bordered by Thailand, China, Vietnam, and Cambodia.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-022",
@@ -305,7 +358,10 @@
    "Greece"
   ],
   "answer": "Norway",
-  "explanation": "Norway's coastline, including islands and fjords, stretches over 25,000 km, longer than France's."
+  "explanation": "Norway's coastline, including islands and fjords, stretches over 25,000 km, longer than France's.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-023",
@@ -319,7 +375,10 @@
    "Mount Speke"
   ],
   "answer": "Mount Kilimanjaro",
-  "explanation": "Mount Kilimanjaro in Tanzania stands at 5,895 meters, making it Africa's highest peak."
+  "explanation": "Mount Kilimanjaro in Tanzania stands at 5,895 meters, making it Africa's highest peak.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-024",
@@ -333,7 +392,10 @@
    "Mongolia"
   ],
   "answer": "China",
-  "explanation": "China has roughly 22,000 km of land border with 14 neighbors, slightly more than Russia."
+  "explanation": "China has roughly 22,000 km of land border with 14 neighbors, slightly more than Russia.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-025",
@@ -347,7 +409,10 @@
    "Lake Assal"
   ],
   "answer": "Dead Sea shore",
-  "explanation": "The shore of the Dead Sea is more than 430 m below sea level."
+  "explanation": "The shore of the Dead Sea is more than 430 m below sea level.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-026",
@@ -361,7 +426,10 @@
    "Russia"
   ],
   "answer": "Russia",
-  "explanation": "Russia spans 17.1 million square kilometers across Eastern Europe and Asia."
+  "explanation": "Russia spans 17.1 million square kilometers across Eastern Europe and Asia.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-027",
@@ -375,7 +443,10 @@
    "Sand banks"
   ],
   "answer": "Coral polyps",
-  "explanation": "The Great Barrier Reef is the world's largest coral reef system, made up of millions of coral polyps."
+  "explanation": "The Great Barrier Reef is the world's largest coral reef system, made up of millions of coral polyps.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "geo-028",
@@ -389,7 +460,10 @@
    "Liechtenstein"
   ],
   "answer": "Lesotho",
-  "explanation": "Lesotho sits completely inside South Africa. Only San Marino and Vatican City share that distinction."
+  "explanation": "Lesotho sits completely inside South Africa. Only San Marino and Vatican City share that distinction.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-029",
@@ -403,7 +477,10 @@
    "Khone Falls"
   ],
   "answer": "Khone Falls",
-  "explanation": "Khone Falls in Laos is approximately 11 km wide, making it the world's widest waterfall."
+  "explanation": "Khone Falls in Laos is approximately 11 km wide, making it the world's widest waterfall.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-030",
@@ -417,7 +494,10 @@
    "Mont Blanc"
   ],
   "answer": "Mount Aconcagua",
-  "explanation": "Mount Aconcagua in Argentina stands at 6,961 meters, the highest mountain in the Americas."
+  "explanation": "Mount Aconcagua in Argentina stands at 6,961 meters, the highest mountain in the Americas.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-031",
@@ -431,7 +511,10 @@
    "Congo"
   ],
   "answer": "Nigeria",
-  "explanation": "Nigeria has over 220 million people, making it the most populous country on the African continent."
+  "explanation": "Nigeria has over 220 million people, making it the most populous country on the African continent.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-032",
@@ -445,7 +528,10 @@
    "Netherlands"
   ],
   "answer": "France",
-  "explanation": "France has 12 time zones due to its overseas territories spread across the Pacific, Atlantic, and Indian Oceans."
+  "explanation": "France has 12 time zones due to its overseas territories spread across the Pacific, Atlantic, and Indian Oceans.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-033",
@@ -459,7 +545,10 @@
    "Atacama Desert"
   ],
   "answer": "Namib Desert",
-  "explanation": "The Namib Desert in southern Africa has existed for at least 80 million years, making it the world's oldest."
+  "explanation": "The Namib Desert in southern Africa has existed for at least 80 million years, making it the world's oldest.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-034",
@@ -473,7 +562,10 @@
    "Baltic Sea"
   ],
   "answer": "Dead Sea",
-  "explanation": "The Dead Sea is nearly ten times saltier than the ocean, so people float without trying."
+  "explanation": "The Dead Sea is nearly ten times saltier than the ocean, so people float without trying.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-035",
@@ -487,7 +579,10 @@
    "Namib Desert"
   ],
   "answer": "Atacama Desert",
-  "explanation": "Some weather stations in Chile's Atacama have gone years without measurable rain."
+  "explanation": "Some weather stations in Chile's Atacama have gone years without measurable rain.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-036",
@@ -501,7 +596,10 @@
    "Japan"
   ],
   "answer": "Indonesia",
-  "explanation": "Indonesia has approximately 130 active volcanoes, the most of any country in the world."
+  "explanation": "Indonesia has approximately 130 active volcanoes, the most of any country in the world.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-037",
@@ -515,7 +613,10 @@
    "Seoul"
   ],
   "answer": "Tokyo",
-  "explanation": "Edo was renamed Tokyo, 'eastern capital', when the emperor moved there."
+  "explanation": "Edo was renamed Tokyo, 'eastern capital', when the emperor moved there.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-038",
@@ -529,7 +630,10 @@
    "Indonesia"
   ],
   "answer": "Indonesia",
-  "explanation": "Indonesia is the world's largest archipelago, stretching over 5,000 km with 17,508 named islands."
+  "explanation": "Indonesia is the world's largest archipelago, stretching over 5,000 km with 17,508 named islands.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-039",
@@ -543,7 +647,10 @@
    "Caspian Sea"
   ],
   "answer": "Aral Sea",
-  "explanation": "Its rivers were diverted to water cotton. It was once the fourth-largest lake in the world."
+  "explanation": "Its rivers were diverted to water cotton. It was once the fourth-largest lake in the world.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-040",
@@ -557,7 +664,10 @@
    "Lake Chad"
   ],
   "answer": "Lake Tanganyika",
-  "explanation": "Lake Tanganyika reaches depths of 1,470 meters, making it Africa's deepest lake and the world's second-deepest freshwater lake."
+  "explanation": "Lake Tanganyika reaches depths of 1,470 meters, making it Africa's deepest lake and the world's second-deepest freshwater lake.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-041",
@@ -571,7 +681,11 @@
    "30"
   ],
   "answer": "21",
-  "explanation": "21 countries have coastlines on the Mediterranean Sea, spanning Europe, Asia, and Africa."
+  "explanation": "21 countries have coastlines on the Mediterranean Sea, spanning Europe, Asia, and Africa.",
+  "in": [
+   "Africa",
+   "Europe"
+  ]
  },
  {
   "id": "geo-042",
@@ -585,7 +699,10 @@
    "Italian Peninsula"
   ],
   "answer": "Scandinavian Peninsula",
-  "explanation": "The Scandinavian Peninsula covers approximately 1.5 million square kilometers, including Norway and Sweden."
+  "explanation": "The Scandinavian Peninsula covers approximately 1.5 million square kilometers, including Norway and Sweden.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-043",
@@ -599,7 +716,10 @@
    "Foveaux Strait"
   ],
   "answer": "Cook Strait",
-  "explanation": "Cook Strait is only about 22 km wide at its narrowest point."
+  "explanation": "Cook Strait is only about 22 km wide at its narrowest point.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "geo-044",
@@ -613,7 +733,10 @@
    "Sweden"
   ],
   "answer": "Canada",
-  "explanation": "Canada has over 31,000 lakes, more than any other country, covering about 9% of its total area."
+  "explanation": "Canada has over 31,000 lakes, more than any other country, covering about 9% of its total area.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-045",
@@ -627,7 +750,10 @@
    "K2"
   ],
   "answer": "K2",
-  "explanation": "K2, standing at 8,611 meters, is the second-highest mountain in the world after Mount Everest."
+  "explanation": "K2, standing at 8,611 meters, is the second-highest mountain in the world after Mount Everest.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-046",
@@ -641,7 +767,10 @@
    "South America"
   ],
   "answer": "Australia",
-  "explanation": "Australia has no active volcanoes, though it has numerous extinct volcanic formations."
+  "explanation": "Australia has no active volcanoes, though it has numerous extinct volcanic formations.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "geo-047",
@@ -655,7 +784,10 @@
    "New Guinea Rainforest"
   ],
   "answer": "Amazon Rainforest",
-  "explanation": "The Amazon Rainforest covers approximately 5.5 million square kilometers across South America."
+  "explanation": "The Amazon Rainforest covers approximately 5.5 million square kilometers across South America.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-048",
@@ -669,7 +801,11 @@
    "Ankara"
   ],
   "answer": "Istanbul",
-  "explanation": "The Bosphorus divides Istanbul between Europe and Asia."
+  "explanation": "The Bosphorus divides Istanbul between Europe and Asia.",
+  "in": [
+   "Asia",
+   "Europe"
+  ]
  },
  {
   "id": "geo-049",
@@ -683,7 +819,10 @@
    "Lena"
   ],
   "answer": "Yangtze",
-  "explanation": "The Yangtze River in China is approximately 6,300 km long, making it the world's third-longest."
+  "explanation": "The Yangtze River in China is approximately 6,300 km long, making it the world's third-longest.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-050",
@@ -711,7 +850,10 @@
    "Mississippi"
   ],
   "answer": "Amazon",
-  "explanation": "The Amazon pours out about a fifth of all the river water that reaches the sea."
+  "explanation": "The Amazon pours out about a fifth of all the river water that reaches the sea.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-052",
@@ -725,7 +867,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "Kenya, Congo (both), and Gabon all straddle the equator in Africa."
+  "explanation": "Kenya, Congo (both), and Gabon all straddle the equator in Africa.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-053",
@@ -739,7 +884,10 @@
    "Tromsø, Norway"
   ],
   "answer": "Oymyakon, Russia",
-  "explanation": "Oymyakon has recorded temperatures below -67 °C."
+  "explanation": "Oymyakon has recorded temperatures below -67 °C.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-054",
@@ -753,7 +901,10 @@
    "Sweden"
   ],
   "answer": "Finland",
-  "explanation": "Finland has approximately 188,000 lakes, earning its nickname as the 'Land of a Thousand Lakes.'"
+  "explanation": "Finland has approximately 188,000 lakes, earning its nickname as the 'Land of a Thousand Lakes.'",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-055",
@@ -781,7 +932,10 @@
    "Peru"
   ],
   "answer": "Bhutan",
-  "explanation": "Bhutan averages about 3,280 m above sea level."
+  "explanation": "Bhutan averages about 3,280 m above sea level.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-057",
@@ -795,7 +949,10 @@
    "California"
   ],
   "answer": "Alaska",
-  "explanation": "Alaska covers 1.73 million square kilometers, making it the largest US state by far."
+  "explanation": "Alaska covers 1.73 million square kilometers, making it the largest US state by far.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-058",
@@ -809,7 +966,10 @@
    "Cape Verde"
   ],
   "answer": "Cape Agulhas",
-  "explanation": "The Atlantic and Indian Oceans officially meet at Cape Agulhas, not the Cape of Good Hope."
+  "explanation": "The Atlantic and Indian Oceans officially meet at Cape Agulhas, not the Cape of Good Hope.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-059",
@@ -823,7 +983,11 @@
    "Pamir Mountains"
   ],
   "answer": "Ural Mountains",
-  "explanation": "The Urals run about 2,500 km from the Arctic to Kazakhstan."
+  "explanation": "The Urals run about 2,500 km from the Arctic to Kazakhstan.",
+  "in": [
+   "Asia",
+   "Europe"
+  ]
  },
  {
   "id": "geo-060",
@@ -837,7 +1001,10 @@
    "Loire"
   ],
   "answer": "Volga",
-  "explanation": "The Volga River in Russia is approximately 3,530 km long, making it Europe's longest river."
+  "explanation": "The Volga River in Russia is approximately 3,530 km long, making it Europe's longest river.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-061",
@@ -851,7 +1018,10 @@
    "Chad"
   ],
   "answer": "Sudan",
-  "explanation": "Sudan has around 200 Nubian pyramids, many of them at Meroë."
+  "explanation": "Sudan has around 200 Nubian pyramids, many of them at Meroë.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-062",
@@ -865,7 +1035,10 @@
    "Lake Garda"
   ],
   "answer": "Lake Geneva",
-  "explanation": "Lake Geneva is one of the largest lakes in Western Europe. In French it is Lac Léman."
+  "explanation": "Lake Geneva is one of the largest lakes in Western Europe. In French it is Lac Léman.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-063",
@@ -879,7 +1052,10 @@
    "Germany"
   ],
   "answer": "China",
-  "explanation": "China has 57 UNESCO World Heritage Sites, more than any other country."
+  "explanation": "China has 57 UNESCO World Heritage Sites, more than any other country.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-064",
@@ -893,7 +1069,10 @@
    "Niger"
   ],
   "answer": "Kazakhstan",
-  "explanation": "Kazakhstan covers 2.72 million square kilometers and is the largest landlocked country."
+  "explanation": "Kazakhstan covers 2.72 million square kilometers and is the largest landlocked country.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-065",
@@ -907,7 +1086,10 @@
    "Antarctica"
   ],
   "answer": "Iceland",
-  "explanation": "Iceland earned this nickname due to its glaciers (ice) and active volcanoes (fire)."
+  "explanation": "Iceland earned this nickname due to its glaciers (ice) and active volcanoes (fire).",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-066",
@@ -921,7 +1103,10 @@
    "South Africa"
   ],
   "answer": "Democratic Republic of Congo",
-  "explanation": "The DRC covers 2.34 million square kilometers, making it Africa's second-largest country after Algeria."
+  "explanation": "The DRC covers 2.34 million square kilometers, making it Africa's second-largest country after Algeria.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-067",
@@ -935,7 +1120,10 @@
    "Comoros"
   ],
   "answer": "Cabo Verde",
-  "explanation": "Its ten volcanic islands are dry even though the ocean is on every side."
+  "explanation": "Its ten volcanic islands are dry even though the ocean is on every side.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-068",
@@ -949,7 +1137,11 @@
    "Strait of Messina"
   ],
   "answer": "Bosphorus",
-  "explanation": "The Bosphorus links the Black Sea to the Sea of Marmara."
+  "explanation": "The Bosphorus links the Black Sea to the Sea of Marmara.",
+  "in": [
+   "Asia",
+   "Europe"
+  ]
  },
  {
   "id": "geo-069",
@@ -963,7 +1155,10 @@
    "Afghanistan"
   ],
   "answer": "Uzbekistan",
-  "explanation": "Uzbekistan and Liechtenstein are the only two doubly landlocked countries."
+  "explanation": "Uzbekistan and Liechtenstein are the only two doubly landlocked countries.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-070",
@@ -991,7 +1186,10 @@
    "Chile"
   ],
   "answer": "Chile",
-  "explanation": "Chile stretches from the Atacama Desert to the sub-Antarctic."
+  "explanation": "Chile stretches from the Atacama Desert to the sub-Antarctic.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-072",
@@ -1005,7 +1203,10 @@
    "Zagros"
   ],
   "answer": "Tian Shan",
-  "explanation": "Tian Shan means 'Mountains of Heaven' in Chinese."
+  "explanation": "Tian Shan means 'Mountains of Heaven' in Chinese.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-073",
@@ -1019,7 +1220,10 @@
    "Bolivia"
   ],
   "answer": "Brazil",
-  "explanation": "About 60% of the Amazon rainforest is in Brazil."
+  "explanation": "About 60% of the Amazon rainforest is in Brazil.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-074",
@@ -1033,7 +1237,10 @@
    "Nicoya"
   ],
   "answer": "Yucatán",
-  "explanation": "The Yucatán separates the Gulf of Mexico from the Caribbean Sea."
+  "explanation": "The Yucatán separates the Gulf of Mexico from the Caribbean Sea.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-075",
@@ -1047,7 +1254,10 @@
    "Cyprus"
   ],
   "answer": "Vatican City",
-  "explanation": "Vatican City has only about 800 residents, making it Europe's least populated country."
+  "explanation": "Vatican City has only about 800 residents, making it Europe's least populated country.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-076",
@@ -1061,7 +1271,10 @@
    "Borneo"
   ],
   "answer": "Java",
-  "explanation": "Java is the most populous island in the world, with more than 150 million people."
+  "explanation": "Java is the most populous island in the world, with more than 150 million people.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-077",
@@ -1075,7 +1288,10 @@
    "Celtic Sea"
   ],
   "answer": "English Channel",
-  "explanation": "The English Channel is only 33 km wide at its narrowest point between Dover and Calais."
+  "explanation": "The English Channel is only 33 km wide at its narrowest point between Dover and Calais.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "geo-078",
@@ -1089,7 +1305,10 @@
    "Cebu"
   ],
   "answer": "Luzon",
-  "explanation": "Luzon is home to Manila and about half of all Filipinos."
+  "explanation": "Luzon is home to Manila and about half of all Filipinos.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-079",
@@ -1103,7 +1322,10 @@
    "Japan"
   ],
   "answer": "Bhutan",
-  "explanation": "Bhutan's forests absorb more carbon dioxide than the country emits."
+  "explanation": "Bhutan's forests absorb more carbon dioxide than the country emits.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-080",
@@ -1117,7 +1339,10 @@
    "Chao Phraya"
   ],
   "answer": "Mekong",
-  "explanation": "The Mekong passes through six countries before it reaches its delta."
+  "explanation": "The Mekong passes through six countries before it reaches its delta.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-081",
@@ -1131,7 +1356,10 @@
    "Nicaragua"
   ],
   "answer": "Panama",
-  "explanation": "The Panama Canal connects the Atlantic and Pacific Oceans through Central America."
+  "explanation": "The Panama Canal connects the Atlantic and Pacific Oceans through Central America.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-082",
@@ -1145,7 +1373,10 @@
    "Arabian Sea"
   ],
   "answer": "Andaman Sea",
-  "explanation": "The Andaman Sea is on Thailand's west coast. The Gulf of Thailand is on the east."
+  "explanation": "The Andaman Sea is on Thailand's west coast. The Gulf of Thailand is on the east.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-083",
@@ -1159,7 +1390,10 @@
    "China and Mongolia"
   ],
   "answer": "Canada and the United States",
-  "explanation": "It runs 8,891 km, including the border with Alaska."
+  "explanation": "It runs 8,891 km, including the border with Alaska.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-084",
@@ -1173,7 +1407,10 @@
    "Salween"
   ],
   "answer": "Irrawaddy",
-  "explanation": "The Irrawaddy is Myanmar's main waterway and passes the temples of Bagan."
+  "explanation": "The Irrawaddy is Myanmar's main waterway and passes the temples of Bagan.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-085",
@@ -1187,7 +1424,10 @@
    "Great Dividing Range"
   ],
   "answer": "Andes",
-  "explanation": "The Andes run about 7,000 km through seven countries."
+  "explanation": "The Andes run about 7,000 km through seven countries.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-086",
@@ -1201,7 +1441,10 @@
    "Sunda Strait"
   ],
   "answer": "Palk Strait",
-  "explanation": "A chain of shoals called Adam's Bridge nearly joins the two."
+  "explanation": "A chain of shoals called Adam's Bridge nearly joins the two.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-087",
@@ -1215,7 +1458,10 @@
    "Rwanda"
   ],
   "answer": "Uganda",
-  "explanation": "Uganda is called the 'Pearl of Africa' due to its natural beauty and scenic landscapes."
+  "explanation": "Uganda is called the 'Pearl of Africa' due to its natural beauty and scenic landscapes.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-088",
@@ -1229,7 +1475,10 @@
    "Kabul"
   ],
   "answer": "Indus",
-  "explanation": "India takes its name from the Indus, though most of the river is in Pakistan."
+  "explanation": "India takes its name from the Indus, though most of the river is in Pakistan.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-089",
@@ -1243,7 +1492,10 @@
    "Hawaii"
   ],
   "answer": "Alaska",
-  "explanation": "Alaska extends further west than Hawaii when including its Aleutian Islands."
+  "explanation": "Alaska extends further west than Hawaii when including its Aleutian Islands.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-090",
@@ -1257,7 +1509,10 @@
    "Sri Lanka"
   ],
   "answer": "Bangladesh",
-  "explanation": "Most of Bangladesh is less than 12 m above sea level."
+  "explanation": "Most of Bangladesh is less than 12 m above sea level.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-091",
@@ -1271,7 +1526,10 @@
    "Indonesia"
   ],
   "answer": "Madagascar",
-  "explanation": "Most of the world's vanilla comes from Madagascar, and every flower is pollinated by hand."
+  "explanation": "Most of the world's vanilla comes from Madagascar, and every flower is pollinated by hand.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-092",
@@ -1285,7 +1543,10 @@
    "Bhutan and China"
   ],
   "answer": "Nepal and China",
-  "explanation": "The border runs across the summit, 8,849 m up."
+  "explanation": "The border runs across the summit, 8,849 m up.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-093",
@@ -1299,7 +1560,10 @@
    "Iraq"
   ],
   "answer": "United States",
-  "explanation": "The United States has become the world's largest oil producer in recent years."
+  "explanation": "The United States has become the world's largest oil producer in recent years.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "geo-094",
@@ -1313,7 +1577,10 @@
    "Peru"
   ],
   "answer": "Colombia",
-  "explanation": "Colombia is the only South American country that touches both."
+  "explanation": "Colombia is the only South American country that touches both.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-095",
@@ -1327,7 +1594,10 @@
    "Colorado Plateau"
   ],
   "answer": "Tibetan Plateau",
-  "explanation": "It averages about 4,500 m above sea level and feeds most of Asia's great rivers."
+  "explanation": "It averages about 4,500 m above sea level and feeds most of Asia's great rivers.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-096",
@@ -1341,7 +1611,10 @@
    "Iguazu Falls"
   ],
   "answer": "Angel Falls",
-  "explanation": "Angel Falls in Venezuela drops 979 m from a flat-topped mountain."
+  "explanation": "Angel Falls in Venezuela drops 979 m from a flat-topped mountain.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-097",
@@ -1355,7 +1628,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "The Sahara Desert spans multiple North African countries including Egypt, Algeria, and Morocco."
+  "explanation": "The Sahara Desert spans multiple North African countries including Egypt, Algeria, and Morocco.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "geo-098",
@@ -1369,7 +1645,10 @@
    "Aconcagua"
   ],
   "answer": "Chimborazo",
-  "explanation": "The Earth bulges at the equator, which lifts this Ecuadorian volcano past Everest."
+  "explanation": "The Earth bulges at the equator, which lifts this Ecuadorian volcano past Everest.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "geo-099",
@@ -1383,7 +1662,10 @@
    "Peru"
   ],
   "answer": "China",
-  "explanation": "China is the world's leading tin producer, accounting for about 40% of global production."
+  "explanation": "China is the world's leading tin producer, accounting for about 40% of global production.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "geo-100",
@@ -1397,6 +1679,162 @@
    "Villarrica"
   ],
   "answer": "Asunción",
-  "explanation": "Asunción is the capital and largest city of Paraguay, located on the Paraguay River."
+  "explanation": "Asunción is the capital and largest city of Paraguay, located on the Paraguay River.",
+  "in": [
+   "South America"
+  ]
+ },
+ {
+  "id": "geo-101",
+  "category": "geography",
+  "difficulty": "medium",
+  "prompt": "What is the capital of Papua New Guinea?",
+  "options": [
+   "Port Moresby",
+   "Suva",
+   "Honiara",
+   "Port Vila"
+  ],
+  "answer": "Port Moresby",
+  "explanation": "Port Moresby lies on the south coast. No road connects it with the country’s other big cities.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-102",
+  "category": "geography",
+  "difficulty": "easy",
+  "prompt": "What is the capital of Fiji?",
+  "options": [
+   "Suva",
+   "Apia",
+   "Nadi",
+   "Port Vila"
+  ],
+  "answer": "Suva",
+  "explanation": "Suva is on Viti Levu, the largest island of Fiji.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-103",
+  "category": "geography",
+  "difficulty": "hard",
+  "prompt": "What is the capital of Samoa?",
+  "options": [
+   "Apia",
+   "Suva",
+   "Pago Pago",
+   "Honiara"
+  ],
+  "answer": "Apia",
+  "explanation": "Apia is on Upolu. Pago Pago is in American Samoa, a separate place.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-104",
+  "category": "geography",
+  "difficulty": "medium",
+  "prompt": "What is the highest mountain in New Zealand?",
+  "options": [
+   "Aoraki / Mount Cook",
+   "Mount Ruapehu",
+   "Mount Taranaki",
+   "Mount Tongariro"
+  ],
+  "answer": "Aoraki / Mount Cook",
+  "explanation": "It stands 3,724 meters tall in the Southern Alps.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-105",
+  "category": "geography",
+  "difficulty": "hard",
+  "prompt": "Which sea lies between Australia and New Zealand?",
+  "options": [
+   "Tasman Sea",
+   "Coral Sea",
+   "Timor Sea",
+   "Arafura Sea"
+  ],
+  "answer": "Tasman Sea",
+  "explanation": "It is named after the Dutch explorer Abel Tasman, who reached New Zealand in 1642.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-106",
+  "category": "geography",
+  "difficulty": "medium",
+  "prompt": "What is the longest river in Australia?",
+  "options": [
+   "Murray",
+   "Darling",
+   "Yarra",
+   "Swan"
+  ],
+  "answer": "Murray",
+  "explanation": "The Murray runs about 2,500 km from the Australian Alps to the sea.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-107",
+  "category": "geography",
+  "difficulty": "easy",
+  "prompt": "What is the largest city in New Zealand?",
+  "options": [
+   "Auckland",
+   "Wellington",
+   "Christchurch",
+   "Hamilton"
+  ],
+  "answer": "Auckland",
+  "explanation": "Auckland has far more people than Wellington, the capital.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-108",
+  "category": "geography",
+  "difficulty": "medium",
+  "prompt": "Which country in Oceania has the most people after Australia?",
+  "options": [
+   "Papua New Guinea",
+   "New Zealand",
+   "Fiji",
+   "Solomon Islands"
+  ],
+  "answer": "Papua New Guinea",
+  "explanation": "Papua New Guinea has about twice as many people as New Zealand.",
+  "in": [
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geo-109",
+  "category": "geography",
+  "difficulty": "hard",
+  "prompt": "What is the smallest country in Oceania by area?",
+  "options": [
+   "Nauru",
+   "Tuvalu",
+   "Palau",
+   "Tonga"
+  ],
+  "answer": "Nauru",
+  "explanation": "Nauru is a single island of about 21 square kilometers.",
+  "in": [
+   "Oceania"
+  ]
  }
 ]

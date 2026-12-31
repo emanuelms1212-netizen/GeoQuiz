@@ -1147,5 +1147,86 @@
     "wikiTitle": "Kruger_National_Park",
     "difficulty": 2,
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Kruger_Zebra.JPG/960px-Kruger_Zebra.JPG"
+  },
+  {
+    "id": "sydney-harbour-bridge",
+    "name": "Sydney Harbour Bridge",
+    "country": "Australia",
+    "continent": "Oceania",
+    "wikiTitle": "Sydney_Harbour_Bridge",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/960px-Sydney_Harbour_Bridge-16_October_2025.jpg"
+  },
+  {
+    "id": "twelve-apostles",
+    "name": "The Twelve Apostles",
+    "country": "Australia",
+    "continent": "Oceania",
+    "wikiTitle": "The_Twelve_Apostles_(Victoria)",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/12_apostles_2019.10.05.jpg/960px-12_apostles_2019.10.05.jpg"
+  },
+  {
+    "id": "sky-tower",
+    "name": "Sky Tower",
+    "country": "New Zealand",
+    "continent": "Oceania",
+    "wikiTitle": "Sky_Tower_(Auckland)",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sky_Tower%2C_Auckland_-_0206_%28cropped%29.jpg/960px-Sky_Tower%2C_Auckland_-_0206_%28cropped%29.jpg"
+  },
+  {
+    "id": "aoraki-mount-cook",
+    "name": "Aoraki / Mount Cook",
+    "country": "New Zealand",
+    "continent": "Oceania",
+    "wikiTitle": "Aoraki_/_Mount_Cook",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aoraki_Mount_Cook.JPG/960px-Aoraki_Mount_Cook.JPG"
+  },
+  {
+    "id": "hobbiton",
+    "name": "Hobbiton Movie Set",
+    "country": "New Zealand",
+    "continent": "Oceania",
+    "wikiTitle": "Hobbiton_Movie_Set",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Waterhouse_Lake_Front.jpg/960px-Waterhouse_Lake_Front.jpg"
+  },
+  {
+    "id": "nan-madol",
+    "name": "Nan Madol",
+    "country": "Micronesia",
+    "continent": "Oceania",
+    "wikiTitle": "Nan_Madol",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg"
+  },
+  {
+    "id": "rock-islands",
+    "name": "Rock Islands",
+    "country": "Palau",
+    "continent": "Oceania",
+    "wikiTitle": "Rock_Islands",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ngerukewid-2016-aerial-view-Luka-Peternel.jpg/960px-Ngerukewid-2016-aerial-view-Luka-Peternel.jpg"
+  },
+  {
+    "id": "mount-yasur",
+    "name": "Mount Yasur",
+    "country": "Vanuatu",
+    "continent": "Oceania",
+    "wikiTitle": "Mount_Yasur",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mount_Yasur_eruption_2006%2C_Tanna_Island%2C_Vanuatu%2C_VAN_0516.jpg/960px-Mount_Yasur_eruption_2006%2C_Tanna_Island%2C_Vanuatu%2C_VAN_0516.jpg"
+  },
+  {
+    "id": "haamonga-a-maui",
+    "name": "Haʻamonga ʻa Maui",
+    "country": "Tonga",
+    "continent": "Oceania",
+    "wikiTitle": "Haʻamonga_ʻa_Maui",
+    "difficulty": 2,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ha%CA%BBamonga.jpg/960px-Ha%CA%BBamonga.jpg"
   }
 ]

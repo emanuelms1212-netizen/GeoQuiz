@@ -9,7 +9,9 @@ import LandmarkQuiz from '../modes/LandmarkQuiz.jsx'
 import TriviaQuiz from '../modes/TriviaQuiz.jsx'
 import BordersQuiz from '../modes/BordersQuiz.jsx'
 import TerritoryQuiz from '../modes/TerritoryQuiz.jsx'
-import { gameName, levelName } from '../game/modes.js'
+import { gameName, levelName, roundName } from '../game/modes.js'
+import { shortArea } from '../game/areas.js'
+import { isState } from '../game/states.js'
 import { sidesOf, turnOf } from '../game/match.js'
 import { countryMeant } from '../game/questions.js'
 import { LIVES, RUSH_MS, timeOf, totalOf } from '../game/round.js'
@@ -24,17 +26,17 @@ import MatchResults from './MatchResults.jsx'
 
 const STAGES = { map: MapQuiz, find: FindQuiz, capital: CapitalQuiz, flag: FlagQuiz, population: PopulationQuiz, identify: IdentifyCountry, landmark: LandmarkQuiz, trivia: TriviaQuiz, borders: BordersQuiz, territory: TerritoryQuiz }
 /** Map questions keep one map on screen, so the camera can travel from place to place. */
-const stageKey = (q, n) => (['map', 'find', 'borders'].includes(q.mode) || q.kind === 'map' ? q.mode : n)
+const stageKey = (q, n) => (isState(q.id) ? 'usa' : ['map', 'find', 'borders'].includes(q.mode) || q.kind === 'map' ? q.mode : n)
 
-export default function Play({ first, data, model, onExit, onAgain, onReview, onSetup }) {
+export default function Play({ first, data, model, usa, onExit, onAgain, onReview, onSetup }) {
   const { round: r, submit, advance, finish, clock, notes, live } = useRound(data, first)
   const { sound, autoNext } = useSettings()
   const [ready, setReady] = useState(-1)
   const onReady = useCallback(() => setReady(live.current.n), [live])
   const history = useMemo(() => {     // countries already answered in this round, for the map
     if (r.review || r.match || r.mode !== 'find') return []
-    const missed = new Set(r.missed.map(m => m.country)), upTo = r.phase === 'ask' ? r.marks.length : r.marks.length - 1
-    return r.asked.slice(0, Math.max(0, upTo)).map(id => ({ id, right: !missed.has(id) }))
+    const at = id => id.split('|')[0], missed = new Set(r.missed.map(m => at(m.id))), upTo = r.phase === 'ask' ? r.marks.length : r.marks.length - 1
+    return r.asked.slice(0, Math.max(0, upTo)).map(id => ({ id: at(id), right: !missed.has(at(id)) }))
   }, [r.marks.length, r.phase, r.mode]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const told = r.phase === 'told', over = r.phase === 'over', q = r.q
@@ -78,14 +80,14 @@ export default function Play({ first, data, model, onExit, onAgain, onReview, on
       <header className="play-top">
         <button type="button" className="icon-btn" onClick={onExit} aria-label={r.review ? 'Stop reviewing' : 'Leave the game'}><Close /></button>
         <div className="play-mid">
-          <h1>{r.review ? 'Review' : gameName(r.match ? q.mode : r.mode)}{(r.difficulty === 'rising' && q.level) && <span className={`level lv-${q.level}`} key={q.level}>{levelName(q.level)}</span>}</h1>
+          <h1><span>{r.review ? 'Review' : r.match ? gameName(q.mode) : roundName(r)}</span>{r.area && !r.review && <small>{shortArea(r.area)}</small>}{(r.difficulty === 'rising' && q.level) && <span className={`level lv-${q.level}`} key={q.level}>{levelName(q.level)}</span>}</h1>
           <Pips marks={r.marks} total={total} at={r.n} />
         </div>
         {pass ? <Sides r={r} told={told} /> : <Score r={r} live={live} />}
         <button type="button" className="icon-btn" onClick={() => setSettings({ sound: !sound })} aria-label={sound ? 'Turn sound off' : 'Turn sound on'} aria-pressed={sound}>{sound ? <SoundOn /> : <SoundOff />}</button>
       </header>
       <main className="play-stage" key={stageKey(q, r.n)}>
-        <Stage q={q} n={r.n} told={told} given={r.given} right={r.right} data={data} model={model} difficulty={r.review ? (r.recall ? 'medium' : 'easy') : q.level || r.difficulty} places={r.places} terr={r.terr} history={history} onAnswer={submit} onReady={onReady} />
+        <Stage q={q} n={r.n} told={told} given={r.given} right={r.right} data={data} model={isState(q.id) ? usa : model} area={r.review ? null : r.area} difficulty={r.review ? (r.recall ? 'medium' : 'easy') : q.level || r.difficulty} places={r.places} terr={r.terr} history={history} onAnswer={submit} onReady={onReady} />
       </main>
       <section className="play-side">
         {q.reveal ? <Reveal key={r.n} q={q} told={told} right={r.right} onAnswer={submit} /> : q.typed ? <TypeBox key={r.n} q={q} data={data} told={told} right={r.right} given={r.given} onAnswer={submit} /> : q.options && q.mode !== 'population' ? <Options q={q} told={told} given={r.given} onAnswer={submit} n={r.n} /> : null}

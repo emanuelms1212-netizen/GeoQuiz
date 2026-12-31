@@ -1,8 +1,8 @@
 /** Draws the map model on a canvas. Only draws when asked, and only what is on screen. */
 import { PIN_FADE } from './model.js'
 
-const LAND = { Africa: [139, 118, 74], Europe: [96, 116, 156], Asia: [116, 135, 86], 'North America': [156, 107, 88], 'South America': [80, 137, 114], Oceania: [139, 104, 146] }
-const PLAIN = [84, 104, 116]
+const LAND = { Africa: [139, 118, 74], Europe: [96, 116, 156], Asia: [116, 135, 86], 'North America': [156, 107, 88], 'South America': [80, 137, 114], Oceania: [139, 104, 146], West: [139, 118, 74], Midwest: [116, 135, 86], South: [156, 107, 88], Northeast: [96, 116, 156] }
+const PLAIN = [84, 104, 116], AWAY = [33, 54, 67]      // AWAY: the rest of the world, when one continent is being played
 const STATE = {
   target: [255, 191, 63], selected: [120, 214, 232], correct: [52, 211, 145], wrong: [255, 104, 92],
   done: [58, 148, 116], missed: [168, 84, 80],
@@ -22,7 +22,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
     const c = LAND[continentOf(s.id)]
     return [s.id, c ? mix(c, hash(s.id) > 0.5 ? [255, 255, 255] : [12, 30, 42], 0.03 + 0.11 * Math.abs(hash(s.id) - 0.5) * 2) : PLAIN]
   }))
-  let states = {}, extra = new Set(), labels = [], hover = null, since = 0, w = 1, h = 1, dpr = 1, view = null, raf = 0, dead = false
+  let area = null, states = {}, extra = new Set(), labels = [], hover = null, since = 0, w = 1, h = 1, dpr = 1, view = null, raf = 0, dead = false
 
   // Points closer together than about half a pixel are skipped, so zoomed-out drawing stays cheap.
   function paths(s) {
@@ -42,7 +42,8 @@ export function createPainter(canvas, model, continentOf, { calm }) {
   }
   const pathOf = (store, poly, level, close) => { let p = store.get(poly); if (!p) store.set(poly, p = trace(poly, 0.6 / 2 ** level, close)); return p }
 
-  const goal = id => (states[id] ? STATE[states[id]] : base.get(id))
+  const away = id => !!area && continentOf(id) !== area, rest = id => (away(id) ? AWAY : base.get(id))
+  const goal = id => (states[id] ? STATE[states[id]] : rest(id))
   function colorOf(id, now) {
     const a = paint.get(id); if (!a) return goal(id)
     const t = Math.min(1, (now - a.t0) / a.ms); if (t >= 1) { paint.delete(id); return a.to }
@@ -83,7 +84,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
     for (const [wide, tone] of [[Math.min(9, 1.5 + s * 2), 'rgba(94,170,196,.10)'], [Math.min(4, 0.8 + s * 0.9), 'rgba(120,196,216,.14)']]) { ctx.lineWidth = wide * px; ctx.strokeStyle = tone; for (const [, p] of polys) ctx.stroke(p) }
     for (const [q, p] of polys) {
       const c = colorOf(q.id, now)
-      ctx.fillStyle = q.playable || extra.has(q.id) ? rgb(hover === q.id && !LOUD.has(states[q.id]) ? mix(c, [255, 255, 255], 0.28) : c) : 'rgb(66,86,98)'
+      ctx.fillStyle = q.playable || extra.has(q.id) ? rgb(hover === q.id && !LOUD.has(states[q.id]) ? mix(c, [255, 255, 255], 0.28) : c) : rgb(away(q.id) ? AWAY : [66, 86, 98])
       ctx.fill(p)
     }
     ctx.lineWidth = Math.min(1.3, 0.45 + s * 0.09) * px; ctx.strokeStyle = 'rgba(9,25,36,.85)'
@@ -104,7 +105,7 @@ export function createPainter(canvas, model, continentOf, { calm }) {
 
     screen()
     for (const q of [...model.pinned, ...model.outposts.filter(q => extra.has(q.id) || LOUD.has(states[q.id]))]) {
-      const st = states[q.id], loud = LOUD.has(st), fade = loud ? 1 : Math.max(0, 1 - q.span * s / PIN_FADE)
+      const st = states[q.id], loud = LOUD.has(st), fade = loud ? 1 : away(q.id) && !st ? 0 : Math.max(0, 1 - q.span * s / PIN_FADE)
       if (fade <= 0) continue
       const c = colorOf(q.id, now), hot = loud || hover === q.id
       const main = q.pins[0]
@@ -150,10 +151,12 @@ export function createPainter(canvas, model, continentOf, { calm }) {
       let news = false
       for (const id of ids) if (states[id] !== next[id] && base.has(id)) {
         const from = colorOf(id, now); news = news || LOUD.has(next[id])
-        paint.set(id, { from, to: next[id] ? STATE[next[id]] : base.get(id), t0: now, ms: calm() ? 1 : LOUD.has(next[id]) ? 180 : 320 })
+        paint.set(id, { from, to: next[id] ? STATE[next[id]] : rest(id), t0: now, ms: calm() ? 1 : LOUD.has(next[id]) ? 180 : 320 })
       }
       states = next; if (news) since = now; ask()
     },
+    /** One continent in color and the rest of the world dark, or null for all of it. */
+    setArea(a) { if (a !== area) { area = a; paint.clear(); ask() } },
     /** Territories to draw like countries, in color and with their pins. */
     setExtra(ids) { extra = ids; ask() },
     setLabels(l) { labels = l; ask() },

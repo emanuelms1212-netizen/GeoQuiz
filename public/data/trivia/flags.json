@@ -11,7 +11,10 @@
    "Costa Rica"
   ],
   "answer": "Canada",
-  "explanation": "Canada's flag features a red maple leaf, Canada's national tree."
+  "explanation": "Canada's flag features a red maple leaf, Canada's national tree.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "fla-002",
@@ -25,7 +28,10 @@
    "Kookaburra"
   ],
   "answer": "Bird of paradise",
-  "explanation": "The flag was designed by a 15-year-old student, Susan Karike, in 1971."
+  "explanation": "The flag was designed by a 15-year-old student, Susan Karike, in 1971.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "fla-003",
@@ -39,7 +45,10 @@
    "Yemen"
   ],
   "answer": "Lebanon",
-  "explanation": "Lebanon's flag features a green cedar tree in the center."
+  "explanation": "Lebanon's flag features a green cedar tree in the center.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-004",
@@ -53,7 +62,10 @@
    "China"
   ],
   "answer": "Wales",
-  "explanation": "The Welsh flag features a red dragon (Y Ddraig Goch) which symbolizes Wales."
+  "explanation": "The Welsh flag features a red dragon (Y Ddraig Goch) which symbolizes Wales.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-005",
@@ -67,7 +79,10 @@
    "5"
   ],
   "answer": "3",
-  "explanation": "The French flag is tricolor with blue, white, and red stripes."
+  "explanation": "The French flag is tricolor with blue, white, and red stripes.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-006",
@@ -81,7 +96,10 @@
    "Bangladesh"
   ],
   "answer": "Japan",
-  "explanation": "The flag is called the Hinomaru, 'circle of the sun'."
+  "explanation": "The flag is called the Hinomaru, 'circle of the sun'.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-007",
@@ -95,7 +113,10 @@
    "Algeria"
   ],
   "answer": "Libya",
-  "explanation": "It was the only national flag in the world with a single color and no design."
+  "explanation": "It was the only national flag in the world with a single color and no design.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-008",
@@ -123,7 +144,10 @@
    "Norway"
   ],
   "answer": "Switzerland",
-  "explanation": "Only Switzerland and Vatican City have square national flags."
+  "explanation": "Only Switzerland and Vatican City have square national flags.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-010",
@@ -137,7 +161,10 @@
    "6"
   ],
   "answer": "6",
-  "explanation": "South Africa's flag has six colors: black, gold, red, green, white, and blue."
+  "explanation": "South Africa's flag has six colors: black, gold, red, green, white, and blue.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-011",
@@ -151,7 +178,10 @@
    "Fiji"
   ],
   "answer": "New Zealand",
-  "explanation": "About 57% voted to keep the flag with the Union Jack and Southern Cross."
+  "explanation": "About 57% voted to keep the flag with the Union Jack and Southern Cross.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "fla-012",
@@ -165,7 +195,10 @@
    "Zimbabwe"
   ],
   "answer": "Sri Lanka",
-  "explanation": "Sri Lanka's flag features a golden lion holding a sword."
+  "explanation": "Sri Lanka's flag features a golden lion holding a sword.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-013",
@@ -179,7 +212,10 @@
    "Bosnia and Herzegovina"
   ],
   "answer": "Ukraine",
-  "explanation": "The colors are often read as blue sky over fields of wheat."
+  "explanation": "The colors are often read as blue sky over fields of wheat.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-014",
@@ -193,7 +229,10 @@
    "Malawi"
   ],
   "answer": "Kenya",
-  "explanation": "Kenya's flag features a Masai shield and crossed spears in the center."
+  "explanation": "Kenya's flag features a Masai shield and crossed spears in the center.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-015",
@@ -207,7 +246,10 @@
    "Sri Lanka"
   ],
   "answer": "India",
-  "explanation": "India's flag features the Ashoka Chakra, a 24-spoke wheel representing the Buddhist dharma."
+  "explanation": "India's flag features the Ashoka Chakra, a 24-spoke wheel representing the Buddhist dharma.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-016",
@@ -221,7 +263,10 @@
    "Kazakhstan"
   ],
   "answer": "Uruguay",
-  "explanation": "It is the Sun of May, which also shines from the center of Argentina's flag."
+  "explanation": "It is the Sun of May, which also shines from the center of Argentina's flag.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "fla-017",
@@ -235,7 +280,10 @@
    "India"
   ],
   "answer": "Ireland",
-  "explanation": "Ivory Coast has the same colors in the opposite order."
+  "explanation": "Ivory Coast has the same colors in the opposite order.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-018",
@@ -249,7 +297,10 @@
    "Costa Rica"
   ],
   "answer": "Haiti",
-  "explanation": "The royal palm is topped by a cap of liberty."
+  "explanation": "The royal palm is topped by a cap of liberty.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "fla-019",
@@ -263,7 +314,10 @@
    "Norway"
   ],
   "answer": "Sweden",
-  "explanation": "All five Nordic countries use the same off-center cross in different colors."
+  "explanation": "All five Nordic countries use the same off-center cross in different colors.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-020",
@@ -277,7 +331,10 @@
    "A dragon"
   ],
   "answer": "A double-headed eagle",
-  "explanation": "Albanians call their country Shqipëria, often read as 'land of the eagles'."
+  "explanation": "Albanians call their country Shqipëria, often read as 'land of the eagles'.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-021",
@@ -291,7 +348,10 @@
    "Northern Ireland"
   ],
   "answer": "Scotland",
-  "explanation": "Scotland's flag (Saltire) features a white X-shaped cross on a blue background."
+  "explanation": "Scotland's flag (Saltire) features a white X-shaped cross on a blue background.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-022",
@@ -305,7 +365,10 @@
    "All of the above"
   ],
   "answer": "Pakistan",
-  "explanation": "Pakistan's flag has a white crescent and star on a green background."
+  "explanation": "Pakistan's flag has a white crescent and star on a green background.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-023",
@@ -319,7 +382,10 @@
    "Morocco"
   ],
   "answer": "Vietnam",
-  "explanation": "The five points stand for workers, farmers, soldiers, intellectuals and youth."
+  "explanation": "The five points stand for workers, farmers, soldiers, intellectuals and youth.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-024",
@@ -333,7 +399,10 @@
    "52"
   ],
   "answer": "50",
-  "explanation": "There is one star per state. The 13 stripes stand for the original colonies."
+  "explanation": "There is one star per state. The 13 stripes stand for the original colonies.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "fla-025",
@@ -347,7 +416,10 @@
    "Vietnam"
   ],
   "answer": "Turkey",
-  "explanation": "Tunisia's flag is similar but puts them in red on a white disc."
+  "explanation": "Tunisia's flag is similar but puts them in red on a white disc.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-026",
@@ -361,7 +433,10 @@
    "Peru"
   ],
   "answer": "Indonesia",
-  "explanation": "Monaco's flag looks almost identical. Poland's is the same two stripes upside down."
+  "explanation": "Monaco's flag looks almost identical. Poland's is the same two stripes upside down.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-027",
@@ -375,7 +450,10 @@
    "Austria"
   ],
   "answer": "Serbia",
-  "explanation": "The shield sits slightly toward the pole on red, blue and white stripes."
+  "explanation": "The shield sits slightly toward the pole on red, blue and white stripes.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-028",
@@ -389,7 +467,10 @@
    "Bolivia"
   ],
   "answer": "Ghana",
-  "explanation": "The Black Star stands for African freedom and gave Ghana's soccer team its nickname."
+  "explanation": "The Black Star stands for African freedom and gave Ghana's soccer team its nickname.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-029",
@@ -403,7 +484,10 @@
    "Algeria"
   ],
   "answer": "Tunisia",
-  "explanation": "Tunisia's flag dates from the 1830s, when the country was part of the Ottoman world."
+  "explanation": "Tunisia's flag dates from the 1830s, when the country was part of the Ottoman world.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-030",
@@ -417,7 +501,10 @@
    "Bahamas"
   ],
   "answer": "Seychelles",
-  "explanation": "The rays are blue, yellow, red, white and green."
+  "explanation": "The rays are blue, yellow, red, white and green.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-031",
@@ -431,7 +518,10 @@
    "Kuwait"
   ],
   "answer": "Sudan",
-  "explanation": "The stripes beside it are red, white and black."
+  "explanation": "The stripes beside it are red, white and black.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-032",
@@ -445,7 +535,10 @@
    "Rwanda"
   ],
   "answer": "Gabon",
-  "explanation": "Green is for the forest, yellow for the equator, and blue for the sea."
+  "explanation": "Green is for the forest, yellow for the equator, and blue for the sea.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-033",
@@ -459,7 +552,10 @@
    "Greece"
   ],
   "answer": "Georgia",
-  "explanation": "The five-cross flag is medieval but was only adopted again in 2004."
+  "explanation": "The five-cross flag is medieval but was only adopted again in 2004.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-034",
@@ -473,7 +569,10 @@
    "Mauritania"
   ],
   "answer": "Algeria",
-  "explanation": "Algeria adopted the flag at independence from France in 1962."
+  "explanation": "Algeria adopted the flag at independence from France in 1962.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-035",
@@ -487,7 +586,10 @@
    "Puma"
   ],
   "answer": "Vicuña",
-  "explanation": "The vicuña is a wild relative of the llama with some of the finest wool in the world."
+  "explanation": "The vicuña is a wild relative of the llama with some of the finest wool in the world.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "fla-036",
@@ -501,7 +603,10 @@
    "An elephant"
   ],
   "answer": "A white star",
-  "explanation": "The current flag, with yellow, green and red stripes, was adopted in 2010."
+  "explanation": "The current flag, with yellow, green and red stripes, was adopted in 2010.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-037",
@@ -515,7 +620,10 @@
    "Finland"
   ],
   "answer": "England",
-  "explanation": "It is St. George's Cross, and it forms part of the Union Jack."
+  "explanation": "It is St. George's Cross, and it forms part of the Union Jack.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-038",
@@ -529,7 +637,10 @@
    "India"
   ],
   "answer": "Ivory Coast",
-  "explanation": "Ireland's flag is the mirror image."
+  "explanation": "Ireland's flag is the mirror image.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-039",
@@ -543,7 +654,10 @@
    "Jordan"
   ],
   "answer": "Saudi Arabia",
-  "explanation": "The writing is the Islamic declaration of faith, so the flag is never flown at half-mast."
+  "explanation": "The writing is the Islamic declaration of faith, so the flag is never flown at half-mast.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-040",
@@ -557,7 +671,10 @@
    "Laos"
   ],
   "answer": "Bangladesh",
-  "explanation": "The disc sits slightly toward the pole so that it looks centered when the flag flies."
+  "explanation": "The disc sits slightly toward the pole so that it looks centered when the flag flies.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-041",
@@ -571,7 +688,10 @@
    "Monaco"
   ],
   "answer": "Croatia",
-  "explanation": "Croatia's flag features a checkered shield (sahovnica) above the coat of arms."
+  "explanation": "Croatia's flag features a checkered shield (sahovnica) above the coat of arms.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-042",
@@ -585,7 +705,10 @@
    "Malaysia"
   ],
   "answer": "Malaysia",
-  "explanation": "The 14 stripes and the star's 14 points stand for the states and the federal government."
+  "explanation": "The 14 stripes and the star's 14 points stand for the states and the federal government.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-043",
@@ -599,7 +722,10 @@
    "7"
   ],
   "answer": "6",
-  "explanation": "Five form the Southern Cross and the large seven-pointed one is the Commonwealth Star."
+  "explanation": "Five form the Southern Cross and the large seven-pointed one is the Commonwealth Star.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "fla-044",
@@ -613,7 +739,10 @@
    "Denmark"
   ],
   "answer": "Austria",
-  "explanation": "It is one of the oldest national flag designs still in use."
+  "explanation": "It is one of the oldest national flag designs still in use.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-045",
@@ -627,7 +756,10 @@
    "Kenya"
   ],
   "answer": "Mozambique",
-  "explanation": "They stand for defense, farming and education."
+  "explanation": "They stand for defense, farming and education.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-046",
@@ -641,7 +773,10 @@
    "Puerto Rico"
   ],
   "answer": "Somalia",
-  "explanation": "Somalia's flag features a single white five-pointed star on a blue background."
+  "explanation": "Somalia's flag features a single white five-pointed star on a blue background.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-047",
@@ -655,7 +790,10 @@
    "Singapore"
   ],
   "answer": "Bahrain",
-  "explanation": "Qatar's similar flag is maroon and has nine points."
+  "explanation": "Qatar's similar flag is maroon and has nine points.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-048",
@@ -669,7 +807,10 @@
    "Slovenia"
   ],
   "answer": "Estonia",
-  "explanation": "The flag was banned under Soviet rule and raised again in 1989."
+  "explanation": "The flag was banned under Soviet rule and raised again in 1989.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-049",
@@ -683,7 +824,10 @@
    "Chile"
   ],
   "answer": "Brazil",
-  "explanation": "The motto reads Ordem e Progresso. The 27 stars stand for the states and the capital."
+  "explanation": "The motto reads Ordem e Progresso. The 27 stars stand for the states and the capital.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "fla-050",
@@ -697,7 +841,10 @@
    "Honduras"
   ],
   "answer": "Mexico",
-  "explanation": "In the Aztec legend, that sight marked the place to build Tenochtitlan, now Mexico City."
+  "explanation": "In the Aztec legend, that sight marked the place to build Tenochtitlan, now Mexico City.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "fla-051",
@@ -711,7 +858,10 @@
    "Kuwait"
   ],
   "answer": "Israel",
-  "explanation": "Israel's flag features a blue Star of David (interlocking triangles) with two blue stripes."
+  "explanation": "Israel's flag features a blue Star of David (interlocking triangles) with two blue stripes.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "fla-052",
@@ -725,7 +875,10 @@
    "Zimbabwe"
   ],
   "answer": "Zambia",
-  "explanation": "The African fish eagle flies above stripes of red, black and orange."
+  "explanation": "The African fish eagle flies above stripes of red, black and orange.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-053",
@@ -739,7 +892,10 @@
    "Belgium"
   ],
   "answer": "Germany",
-  "explanation": "Belgium uses the same colors in vertical stripes."
+  "explanation": "Belgium uses the same colors in vertical stripes.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "fla-054",
@@ -753,7 +909,10 @@
    "Namibia"
   ],
   "answer": "Tanzania",
-  "explanation": "It blends the flags of Tanganyika and Zanzibar, which united in 1964."
+  "explanation": "It blends the flags of Tanganyika and Zanzibar, which united in 1964.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-055",
@@ -767,7 +926,10 @@
    "Flamingo"
   ],
   "answer": "Gray crowned crane",
-  "explanation": "The crane stands on one raised leg, a sign of the country moving forward."
+  "explanation": "The crane stands on one raised leg, a sign of the country moving forward.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-056",
@@ -781,7 +943,10 @@
    "Barbados"
   ],
   "answer": "Dominica",
-  "explanation": "The sisserou parrot lives only on Dominica. Purple is very rare on national flags."
+  "explanation": "The sisserou parrot lives only on Dominica. Purple is very rare on national flags.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "fla-057",
@@ -795,7 +960,10 @@
    "South Africa"
   ],
   "answer": "Fiji",
-  "explanation": "Australia, New Zealand and Tuvalu have one too."
+  "explanation": "Australia, New Zealand and Tuvalu have one too.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "fla-058",
@@ -809,7 +977,10 @@
    "Iraq"
   ],
   "answer": "Egypt",
-  "explanation": "The bird is the Eagle of Saladin."
+  "explanation": "The bird is the Eagle of Saladin.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "fla-059",
@@ -823,7 +994,10 @@
    "South Africa"
   ],
   "answer": "Jamaica",
-  "explanation": "It is the only national flag without any red, white or blue."
+  "explanation": "It is the only national flag without any red, white or blue.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "fla-060",
@@ -837,6 +1011,9 @@
    "Switzerland"
   ],
   "answer": "Nepal",
-  "explanation": "It is two stacked pennants, which stand for the Himalayas and for Hinduism and Buddhism."
+  "explanation": "It is two stacked pennants, which stand for the Himalayas and for Hinduism and Buddhism.",
+  "in": [
+   "Asia"
+  ]
  }
 ]

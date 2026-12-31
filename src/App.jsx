@@ -1,7 +1,9 @@
 import { Component, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { loadGame, loadMap } from './utils/questionLoader.js'
+import { loadGame, loadMap, loadStates } from './utils/questionLoader.js'
 import { readMisses } from './utils/questionSelector.js'
-import { describe } from './game/questions.js'
+import { describe, inUSA, playable } from './game/questions.js'
+import { areaOf } from './game/areas.js'
+import { isState } from './game/states.js'
 import { modeById, ON_MAP } from './game/modes.js'
 import { decode, startMatch, getSetup } from './game/match.js'
 import { revive, start } from './game/round.js'
@@ -52,10 +54,10 @@ export default function App() {
 
 function Game() {
   const { route, open, swap, leave } = useRoute(), { page, arg } = route
-  const [data, setData] = useState(null), [model, setModel] = useState(null), [fault, setFault] = useState(null), [mapFault, setMapFault] = useState(false)
+  const [data, setData] = useState(null), [model, setModel] = useState(null), [usa, setUsa] = useState(null), [fault, setFault] = useState(null), [mapFault, setMapFault] = useState(false)
   const [session, setSession] = useState(null), [, redraw] = useState(0)
   const reviewOnly = useRef(null), lastReview = useRef(null), serial = useRef(0)
-  const { sound } = useSettings()
+  const { sound, finds } = useSettings()
 
   const load = useCallback(() => {
     setFault(null); setMapFault(false); splitHard()
@@ -66,8 +68,12 @@ function Game() {
   useEffect(() => { const wake = () => wakeSound(); window.addEventListener('pointerdown', wake, { passive: true }); window.addEventListener('keydown', wake); return () => { window.removeEventListener('pointerdown', wake); window.removeEventListener('keydown', wake) } }, [])
 
   const begin = useCallback(first => setSession({ id: ++serial.current, first }), [])
-  const newRound = useCallback(mode => { const { difficulty, format, places, terr } = getSettings(); begin(start({ mode, difficulty, format, places, terr }, data)) }, [begin, data])
+  const newRound = useCallback(mode => { const { difficulty, format, places, terr, area, finds } = getSettings(); begin(start({ mode, difficulty, format, places, terr, area: areaOf(area), finds }, data)) }, [begin, data])
   const startReview = useCallback(filter => { lastReview.current = filter; const queue = Review.session(filter).map(m => ({ mode: m.mode, id: m.id })).filter(m => describe(data)(m.mode, m.id)); if (queue.length) { begin(start({ mode: 'review', difficulty: 'medium', format: 'ten', review: true, queue, recall: !!filter.recall, style: filter.style }, data)); return true } return false }, [begin, data])
+
+  // The map of the USA is only fetched by those who play it: as soon as it is chosen, or when a round turns out to need it.
+  const needsUsa = !!session && (inUSA(session.first.finds) || session.first.queue.some(q => isState(q.id)))
+  useEffect(() => { if ((needsUsa || inUSA(finds)) && !usa && !mapFault) loadStates().then(setUsa).catch(() => setMapFault(true)) }, [needsUsa, finds, usa, mapFault])
 
   // Arriving at a game without a round (a refresh, or the forward button): pick up where it stopped.
   useEffect(() => {
@@ -91,11 +97,11 @@ function Game() {
   if (!data) return <Splash />
 
   const needsMap = page === 'atlas' || (session && inGame(page) && (ON_MAP.includes(session.first.mode) || session.first.queue.some(q => ON_MAP.includes(q.mode))))
-  if (needsMap && !model) return mapFault ? <Trouble title="The map did not load" text="Every other game still works. After one successful visit the map works offline too." onRetry={load} onHome={() => swap('')} /> : <Splash />
+  if ((needsMap && !model) || (needsUsa && inGame(page) && !usa)) return mapFault ? <Trouble title="The map did not load" text="Every other game still works. After one successful visit the map works offline too." onRetry={load} onHome={() => swap('')} /> : <Splash />
 
   const toReview = (only, again) => { reviewOnly.current = only; if (again) { const last = { ...lastReview.current, only, ahead: false }; if (startReview(last) || startReview({ ...last, topics: [] })) return } setSession(null); swap('review') }
-  if (page === 'play' || page === 'practice') return session && <Play key={session.id} first={session.first} data={data} model={model} onExit={leave} onAgain={() => { play('tap'); newRound(session.first.mode) }} onReview={toReview} />
-  if (page === 'match') return session && <Play key={session.id} first={session.first} data={data} model={model} onExit={() => { deep = 0; location.hash = '#/' }} onSetup={() => swap('versus')} onAgain={() => { play('tap'); begin(startMatch(matchSetup(), data)) }} />
+  if (page === 'play' || page === 'practice') return session && <Play key={session.id} first={session.first} data={data} model={model} usa={usa} onExit={leave} onAgain={() => { play('tap'); newRound(session.first.mode) }} onReview={toReview} />
+  if (page === 'match') return session && <Play key={session.id} first={session.first} data={data} model={model} usa={usa} onExit={() => { deep = 0; location.hash = '#/' }} onSetup={() => swap('versus')} onAgain={() => { play('tap'); begin(startMatch(matchSetup(getSetup(), data), data)) }} />
   if (page === 'duel') return challenge ? <div className="shell"><Duel challenge={challenge} data={data} onStart={r => { play('tap'); begin(r); swap('match') }} onHome={() => swap('')} /></div>
     : <Trouble title="This challenge link does not work" text="Part of it may be missing. Ask your friend to send it again." onHome={() => swap('')} />
   if (page === 'atlas') return <Atlas data={data} model={model} at={arg} onExit={leave} />
@@ -111,12 +117,13 @@ function Game() {
       </header>
       {page === 'review' ? <ReviewHome key={String(reviewOnly.current)} only={reviewOnly.current} onAll={() => { reviewOnly.current = null; redraw(x => x + 1) }} onHome={() => swap('')} onStart={f => { if (startReview(f)) open('practice') }} />
         : page === 'you' ? <HistoryMode data={data} model={model} view={arg} onView={v => swap(v ? `you/${v}` : 'you')} onAtlas={id => open(id ? `atlas/${id}` : 'atlas')} onReset={() => redraw(x => x + 1)} />
-          : page === 'versus' ? <Versus saved={savedMatch(data)} onStart={s => { play('tap'); begin(startMatch(matchSetup(s), data)); open('match') }} onResume={() => { begin(savedMatch(data)); open('match') }} />
+          : page === 'versus' ? <Versus data={data} saved={savedMatch(data)} onStart={s => { play('tap'); begin(startMatch(matchSetup(s, data), data)); open('match') }} onResume={() => { begin(savedMatch(data)); open('match') }} />
           : <Home data={data} model={model} saved={saved} onVersus={() => open('versus')} onAtlas={() => open('atlas')}
               onPlay={mode => { play('tap'); newRound(mode); open(`play/${mode}`) }} onResume={() => { begin(saved); open(`play/${saved.mode}`) }} onDrop={() => { remove(SAVED); redraw(x => x + 1); serial.current++ }} />}
     </div>
   )
 }
-const matchSetup = (s = getSetup()) => { const { places, terr } = getSettings(); return { ...s, places, terr } }
+/** A match uses the continent and the other choices from the Play page. A game its continent has too little of becomes Mixed. */
+const matchSetup = (s, data) => { const { places, terr, area: where, finds } = getSettings(), area = areaOf(where); return { ...s, places, terr, area, finds, mode: s.mode === 'mixed' || playable(s.mode, area, data, { terr }) ? s.mode : 'mixed' } }
 const savedMatch = data => { const r = revive(read(SAVED_MATCH, null), data); return r?.match && Array.isArray(r.queue) ? r : null }
 const Splash = () => <div className="splash" role="status"><span className="brand">Geo<b>Quiz</b></span><span className="loader" /><span className="sr">Loading</span></div>

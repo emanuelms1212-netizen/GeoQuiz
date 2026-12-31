@@ -39,7 +39,10 @@
    "Daintree Rainforest"
   ],
   "answer": "Amazon Rainforest",
-  "explanation": "The Amazon produces about 20% of the world's oxygen and is crucial for climate regulation."
+  "explanation": "The Amazon produces about 20% of the world's oxygen and is crucial for climate regulation.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "sci-004",
@@ -53,7 +56,10 @@
    "Flying fox"
   ],
   "answer": "Koala",
-  "explanation": "Koalas sleep up to 20 hours a day to save energy on their eucalyptus diet."
+  "explanation": "Koalas sleep up to 20 hours a day to save energy on their eucalyptus diet.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "sci-005",
@@ -67,7 +73,10 @@
    "African Elephant"
   ],
   "answer": "African Elephant",
-  "explanation": "African elephants can weigh up to 6,000 kg and stand 4 meters tall."
+  "explanation": "African elephants can weigh up to 6,000 kg and stand 4 meters tall.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "sci-006",
@@ -137,7 +146,10 @@
    "Andean Condor"
   ],
   "answer": "Rüppell's Vulture",
-  "explanation": "Rüppell's Vulture has been recorded at altitudes exceeding 11,000 meters."
+  "explanation": "Rüppell's Vulture has been recorded at altitudes exceeding 11,000 meters.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "sci-011",
@@ -151,7 +163,10 @@
    "Kuroshio Current"
   ],
   "answer": "Gulf Stream",
-  "explanation": "The Gulf Stream brings warm water northward, making Europe warmer than other regions at similar latitudes."
+  "explanation": "The Gulf Stream brings warm water northward, making Europe warmer than other regions at similar latitudes.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "sci-012",
@@ -221,7 +236,10 @@
    "Harvest Mouse"
   ],
   "answer": "Bumblebee Bat",
-  "explanation": "It lives in caves in Thailand and Myanmar and is about 3 cm long."
+  "explanation": "It lives in caves in Thailand and Myanmar and is about 3 cm long.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "sci-017",
@@ -235,7 +253,10 @@
    "Gobi"
   ],
   "answer": "Sahara",
-  "explanation": "The Sahara covers 9 million square kilometers across North Africa."
+  "explanation": "The Sahara covers 9 million square kilometers across North Africa.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "sci-018",
@@ -249,7 +270,10 @@
    "Lion"
   ],
   "answer": "Cheetah",
-  "explanation": "Cheetahs can reach speeds of 120 km/h in short bursts."
+  "explanation": "Cheetahs can reach speeds of 120 km/h in short bursts.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "sci-019",
@@ -263,7 +287,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "Multiple environmental factors trigger monarch butterfly migration."
+  "explanation": "Multiple environmental factors trigger monarch butterfly migration.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "sci-020",
@@ -277,7 +304,10 @@
    "70%"
   ],
   "answer": "60%",
-  "explanation": "Approximately 60% of the Amazon Rainforest is located in Brazil."
+  "explanation": "Approximately 60% of the Amazon Rainforest is located in Brazil.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "sci-021",
@@ -333,7 +363,10 @@
    "Tasmania"
   ],
   "answer": "Madagascar",
-  "explanation": "There are about 100 species of lemur, and nearly all are threatened."
+  "explanation": "There are about 100 species of lemur, and nearly all are threatened.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "sci-025",
@@ -347,7 +380,10 @@
    "Lhotse"
   ],
   "answer": "Mount Everest",
-  "explanation": "Mount Everest stands at 8,849 meters above sea level."
+  "explanation": "Mount Everest stands at 8,849 meters above sea level.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "sci-026",
@@ -389,7 +425,10 @@
    "Scorpion"
   ],
   "answer": "Kangaroo Rat",
-  "explanation": "Kangaroo rats can survive indefinitely without drinking water."
+  "explanation": "Kangaroo rats can survive indefinitely without drinking water.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "sci-029",
@@ -403,7 +442,10 @@
    "Great Barrier Reef"
   ],
   "answer": "Great Barrier Reef",
-  "explanation": "The Great Barrier Reef covers 2,300 square kilometers off Australia."
+  "explanation": "The Great Barrier Reef covers 2,300 square kilometers off Australia.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "sci-030",
@@ -557,7 +599,10 @@
    "Europe"
   ],
   "answer": "Africa",
-  "explanation": "Both the equator and the prime meridian cross Africa."
+  "explanation": "Both the equator and the prime meridian cross Africa.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "sci-041",
@@ -613,7 +658,10 @@
    "United States"
   ],
   "answer": "Greenland",
-  "explanation": "Northeast Greenland National Park is bigger than all but about 30 countries."
+  "explanation": "Northeast Greenland National Park is bigger than all but about 30 countries.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "sci-045",
@@ -627,7 +675,10 @@
    "Lake Victoria"
   ],
   "answer": "Lake Baikal",
-  "explanation": "Baikal is 1,642 m deep and holds about a fifth of the world's unfrozen fresh water."
+  "explanation": "Baikal is 1,642 m deep and holds about a fifth of the world's unfrozen fresh water.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "sci-046",
@@ -655,7 +706,10 @@
    "Maldives"
   ],
   "answer": "Galápagos Islands",
-  "explanation": "They are the only lizards that feed in the sea."
+  "explanation": "They are the only lizards that feed in the sea.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "sci-048",
@@ -781,7 +835,10 @@
    "New Guinea"
   ],
   "answer": "Amazon Rainforest",
-  "explanation": "The Amazon contains the highest diversity of amphibian species."
+  "explanation": "The Amazon contains the highest diversity of amphibian species.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "sci-057",
@@ -809,7 +866,10 @@
    "Turkey"
   ],
   "answer": "Chile",
-  "explanation": "The Valdivia earthquake measured 9.5 and sent a tsunami as far as Japan."
+  "explanation": "The Valdivia earthquake measured 9.5 and sent a tsunami as far as Japan.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "sci-059",
@@ -838,5 +898,22 @@
   ],
   "answer": "Photosynthesis",
   "explanation": "About half of the world's photosynthesis happens in the ocean, in tiny plankton."
+ },
+ {
+  "id": "sci-061",
+  "category": "science",
+  "difficulty": "medium",
+  "prompt": "Which bird stands beside the kangaroo on Australia’s coat of arms?",
+  "options": [
+   "Emu",
+   "Kookaburra",
+   "Cassowary",
+   "Black swan"
+  ],
+  "answer": "Emu",
+  "explanation": "The emu is the tallest bird in Australia. It cannot fly.",
+  "in": [
+   "Oceania"
+  ]
  }
 ]

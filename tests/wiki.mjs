@@ -1,7 +1,8 @@
 // Every place's Wikipedia link, checked against Wikipedia itself. Needs the internet, so it is not part of `npm test`: node tests/wiki.mjs
 import { data } from './helpers.mjs'
+import { isState } from '../src/game/states.js'
 import { wikiTitle } from '../src/game/wiki.js'
-const all = [...data.placeById.values()]; let bad = 0
+const all = [...data.placeById.values()].filter(c => !isState(c.id)); let bad = 0
 for (let i = 0; i < all.length; i += 50) {
   const part = all.slice(i, i + 50), url = 'https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=description|pageprops&ppprop=disambiguation&titles=' + encodeURIComponent(part.map(wikiTitle).join('|'))
   const { query } = await (await fetch(url)).json(), pages = new Map(query.pages.map(p => [p.title, p]))

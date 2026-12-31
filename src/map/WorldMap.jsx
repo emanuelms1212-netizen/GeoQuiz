@@ -10,24 +10,26 @@ const NOTHING = [], NONE = new Set()
  * The world map.
  *   states  { FR: 'target' | 'selected' | 'correct' | 'wrong' | 'done' | 'missed' | … }
  *   labels  [{ id, text, tone, below }]
- *   focus   { key, country | continent | null }: the camera moves when `key` changes
+ *   focus   { key, country | continent | box | null, wide }: the camera moves when `key` changes. wide: start from the whole world even on one continent
+ *   area    the continent being played: the camera starts there, the rest of the world is dark and cannot be chosen
  *   also    ids of territories that are colored and can be chosen like countries
  *   onPick  (id) a country was chosen, never called for a pan, a pinch or an unclear tap
  *   onOther ('closer' | 'land' | 'sea', shape)
  */
-const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, also = NONE, labels = NOTHING, focus, onPick, onOther, controls = true, describe, children }, ref) {
+const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, also = NONE, labels = NOTHING, focus, area = null, whole = 'the whole world', onPick, onOther, controls = true, describe, children }, ref) {
   const box = useRef(null), canvas = useRef(null), live = useRef({}), api = useRef(null)
   const [cross, setCross] = useState(false)
-  live.current = { onPick, onOther, also }
+  const only = area ? id => continentOf(id) === area : null, wide = !area || !!focus?.wide
+  live.current = { ...live.current, onPick, onOther, also, only, start: wide ? null : area }
 
   function aim(f, ms) {
     const { vp } = api.current, [w, h] = vp.size
-    vp.flyTo(f?.country ? viewForCountry(model, f.country, w, h) : f?.continent ? viewFor(model, CONTINENT_BOX[f.continent], w, h, { pad: 1 }) : homeView(model, w, h), ms)
+    vp.flyTo(f?.country ? viewForCountry(model, f.country, w, h) : f?.continent ? viewFor(model, CONTINENT_BOX[f.continent], w, h, { pad: 1 }) : f?.box ? viewFor(model, f.box, w, h, { pad: 0.9 }) : live.current.start ? viewFor(model, CONTINENT_BOX[live.current.start], w, h, { pad: 1 }) : homeView(model, w, h), ms)
   }
   function choose(x, y, touch) {
     const { vp } = api.current, { onPick, onOther } = live.current
     if (!onPick) return
-    const s = vp.view.s, r = resolveTap(model, x, y, s, { touch, canZoom: s < maxScale() * 0.98, also: live.current.also })
+    const s = vp.view.s, r = resolveTap(model, x, y, s, { touch, canZoom: s < maxScale() * 0.98, also: live.current.also, only: live.current.only })
     if (r.type === 'pick') return onPick(r.id)
     if (r.type === 'closer') vp.flyTo({ x, y, s: Math.max(s * 3, 1.6) }, 380)
     onOther?.(r.type, r.shape)
@@ -40,10 +42,11 @@ const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, also
       onTap: (x, y, touch) => choose(x, y, touch),
       onHover: (x, y) => {
         if (!live.current.onPick || x == null) { painter.setHover(null); el.style.cursor = ''; return }
-        const r = resolveTap(model, x, y, vp.view.s, { touch: false, canZoom: false, also: live.current.also })
+        const r = resolveTap(model, x, y, vp.view.s, { touch: false, canZoom: false, also: live.current.also, only: live.current.only })
         painter.setHover(r.type === 'pick' ? r.id : null); el.style.cursor = r.type === 'pick' ? 'pointer' : ''
       },
     })
+    painter.setArea(area)
     api.current = { painter, vp }; el.geo = { model, vp, resolveTap }
     let first = true
     const fit = () => {
@@ -59,6 +62,7 @@ const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, also
     return () => { watch.disconnect(); document.removeEventListener('visibilitychange', wake); vp.destroy(); painter.destroy() }
   }, [model]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  useEffect(() => { api.current.painter.setArea(area) }, [area, model])
   useEffect(() => { api.current.painter.setStates(states || {}) }, [states, model])
   useEffect(() => { api.current.painter.setExtra(also) }, [also, model])
   useEffect(() => { api.current.painter.setLabels(labels) }, [labels, model])
@@ -93,7 +97,7 @@ const WorldMap = forwardRef(function WorldMap({ model, continentOf, states, also
         <div className="map-tools">
           <button type="button" onClick={() => api.current.vp.zoomBy(2)} aria-label="Zoom in">+</button>
           <button type="button" onClick={() => api.current.vp.zoomBy(0.5)} aria-label="Zoom out">−</button>
-          <button type="button" onClick={() => aim(null, 600)} aria-label="Show the whole world"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg></button>
+          <button type="button" onClick={() => aim(null, 600)} aria-label={`Show ${wide ? whole : `all of ${area}`}`}><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg></button>
         </div>
       )}
       {children}

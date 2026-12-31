@@ -95,14 +95,15 @@ export function distanceTo(shape, x, y, max, also = NONE) {
  *   { type: 'land', shape }     a territory, when those are not being asked about
  *   { type: 'sea' }             nothing nearby
  */
-/** also: ids of the territories that count as answers this time. */
-export function resolveTap(model, x, y, s, { touch = true, canZoom = true, also = NONE } = {}) {
+/** also: ids of the territories that count as answers this time. only: (id) → is this place in play, when just one continent is. */
+export function resolveTap(model, x, y, s, { touch = true, canZoom = true, also = NONE, only = null } = {}) {
   const R = touch ? TOUCH : MOUSE, under = shapeAt(model, x, y, also)
   const pick = c => ({ type: 'pick', id: c.id }), unsure = c => (canZoom ? { type: 'closer' } : pick(c))
 
   // tiny countries, measured to their pins while those are showing
-  const near = [], counts = c => c.playable || also.has(c.id)
-  for (const c of also.size ? [...model.pinned, ...model.outposts.filter(counts)] : model.pinned) {
+  const near = [], counts = c => (c.playable || also.has(c.id)) && (!only || only(c.id))
+  for (const c of also.size ? [...model.pinned, ...model.outposts] : model.pinned) {
+    if (!counts(c)) continue
     if (c.span * s >= PIN_FADE * 2) continue
     const d = Math.min(...c.pins.map(p => Math.hypot(p[0] - x, p[1] - y))) * s
     if (d <= R.pin) near.push({ c, d })
@@ -115,7 +116,7 @@ export function resolveTap(model, x, y, s, { touch = true, canZoom = true, also 
     return under && under !== pin.c && counts(under) && under.span * s < CRAMPED ? unsure(under) : pick(pin.c)
   }
 
-  if (under && !counts(under)) return { type: 'land', shape: under }
+  if (under && !counts(under)) return { type: 'land', shape: model.parts.find(p => p.part === under.id && p.polys.some(q => inPoly(q, x, y))) || under }
   if (under && Math.min(under.frame[2] - under.frame[0], under.frame[3] - under.frame[1]) * s >= R.roomy) return pick(under)
   for (const c of also.size ? [...model.shapes, ...model.parts] : model.shapes) {
     if (!counts(c) || c === under) continue
@@ -162,7 +163,7 @@ export const homeView = (model, w, h) => limitView(model, { x: model.width / 2, 
 
 // Where to look when only the continent is given away.
 export const CONTINENT_BOX = {
-  'Africa': [420, 130, 610, 345], 'Europe': [425, 25, 600, 142], 'Asia': [545, 40, 870, 290],
+  'Africa': [398, 128, 634, 368], 'Europe': [425, 25, 600, 142], 'Asia': [545, 40, 870, 290],
   'North America': [60, 20, 370, 240], 'South America': [225, 205, 400, 425], 'Oceania': [745, 200, 1000, 405],
 }
 /** Where to start looking when the continent is given away: its part of the map, or the whole world for islands on the far side of the cut. */

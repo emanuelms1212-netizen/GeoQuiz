@@ -11,7 +11,10 @@
    "Nice"
   ],
   "answer": "Paris",
-  "explanation": "Paris is the capital and largest city of France."
+  "explanation": "Paris is the capital and largest city of France.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-002",
@@ -25,7 +28,10 @@
    "Yokohama"
   ],
   "answer": "Tokyo",
-  "explanation": "Tokyo has been the capital since 1868."
+  "explanation": "Tokyo has been the capital since 1868.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-003",
@@ -39,7 +45,10 @@
    "Brisbane"
   ],
   "answer": "Canberra",
-  "explanation": "Canberra was built as a compromise capital between Sydney and Melbourne."
+  "explanation": "Canberra was built as a compromise capital between Sydney and Melbourne.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "cap-004",
@@ -53,7 +62,10 @@
    "Salvador"
   ],
   "answer": "Brasília",
-  "explanation": "Brasília became the capital in 1960, replacing Rio de Janeiro."
+  "explanation": "Brasília became the capital in 1960, replacing Rio de Janeiro.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cap-005",
@@ -67,7 +79,10 @@
    "Ottawa"
   ],
   "answer": "Ottawa",
-  "explanation": "Ottawa has been Canada's capital since Confederation in 1867."
+  "explanation": "Ottawa has been Canada's capital since Confederation in 1867.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cap-006",
@@ -81,7 +96,10 @@
    "Kolkata"
   ],
   "answer": "New Delhi",
-  "explanation": "New Delhi replaced Kolkata as India's capital in 1947."
+  "explanation": "New Delhi replaced Kolkata as India's capital in 1947.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-007",
@@ -95,7 +113,10 @@
    "Luxor"
   ],
   "answer": "Cairo",
-  "explanation": "Cairo has been Egypt's capital for centuries and is Africa's largest city."
+  "explanation": "Cairo has been Egypt's capital for centuries and is Africa's largest city.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cap-008",
@@ -109,7 +130,10 @@
    "Monterrey"
   ],
   "answer": "Mexico City",
-  "explanation": "Mexico City is built on the site of the ancient Aztec capital Tenochtitlan."
+  "explanation": "Mexico City is built on the site of the ancient Aztec capital Tenochtitlan.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cap-009",
@@ -123,7 +147,10 @@
    "Frankfurt"
   ],
   "answer": "Berlin",
-  "explanation": "Berlin became capital again after German reunification in 1990."
+  "explanation": "Berlin became capital again after German reunification in 1990.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-010",
@@ -137,7 +164,10 @@
    "Florence"
   ],
   "answer": "Rome",
-  "explanation": "Rome has been Italy's capital since Italian unification in 1871."
+  "explanation": "Rome has been Italy's capital since Italian unification in 1871.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-011",
@@ -151,7 +181,10 @@
    "Shymkent"
   ],
   "answer": "Astana",
-  "explanation": "Astana became the capital in 1997, replacing Almaty, making it one of the world's newest capitals."
+  "explanation": "Astana became the capital in 1997, replacing Almaty, making it one of the world's newest capitals.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-012",
@@ -165,7 +198,10 @@
    "Pattaya"
   ],
   "answer": "Bangkok",
-  "explanation": "Bangkok has been Thailand's capital since 1782."
+  "explanation": "Bangkok has been Thailand's capital since 1782.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-013",
@@ -179,7 +215,10 @@
    "Yekaterinburg"
   ],
   "answer": "Moscow",
-  "explanation": "Moscow has been Russia's capital since 1918."
+  "explanation": "Moscow has been Russia's capital since 1918.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-014",
@@ -193,7 +232,10 @@
    "Seville"
   ],
   "answer": "Madrid",
-  "explanation": "Madrid has been Spain's capital since 1561."
+  "explanation": "Madrid has been Spain's capital since 1561.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-015",
@@ -207,7 +249,10 @@
    "Johor Bahru"
   ],
   "answer": "Kuala Lumpur",
-  "explanation": "Kuala Lumpur has been Malaysia's federal capital since independence in 1957."
+  "explanation": "Kuala Lumpur has been Malaysia's federal capital since independence in 1957.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-016",
@@ -221,7 +266,10 @@
    "Incheon"
   ],
   "answer": "Seoul",
-  "explanation": "Seoul is South Korea's capital and one of the world's largest metropolitan areas."
+  "explanation": "Seoul is South Korea's capital and one of the world's largest metropolitan areas.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-017",
@@ -235,7 +283,10 @@
    "Can Tho"
   ],
   "answer": "Hanoi",
-  "explanation": "Hanoi is the capital of Vietnam, located in the north."
+  "explanation": "Hanoi is the capital of Vietnam, located in the north.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-018",
@@ -249,7 +300,10 @@
    "Mawlamyine"
   ],
   "answer": "Naypyidaw",
-  "explanation": "Naypyidaw became the capital in 2006, replacing Yangon."
+  "explanation": "Naypyidaw became the capital in 2006, replacing Yangon.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-019",
@@ -263,7 +317,10 @@
    "Antalya"
   ],
   "answer": "Ankara",
-  "explanation": "Ankara became the capital in 1923, replacing Istanbul."
+  "explanation": "Ankara became the capital in 1923, replacing Istanbul.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-020",
@@ -277,7 +334,10 @@
    "Medan"
   ],
   "answer": "Jakarta",
-  "explanation": "Jakarta is the capital and largest city of Indonesia."
+  "explanation": "Jakarta is the capital and largest city of Indonesia.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-021",
@@ -291,7 +351,10 @@
    "All of the above"
   ],
   "answer": "All of the above",
-  "explanation": "The government sits in Pretoria, parliament in Cape Town, and the appeal court in Bloemfontein."
+  "explanation": "The government sits in Pretoria, parliament in Cape Town, and the appeal court in Bloemfontein.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cap-022",
@@ -305,7 +368,10 @@
    "Uppsala"
   ],
   "answer": "Stockholm",
-  "explanation": "Stockholm is Sweden's capital, built on 14 islands."
+  "explanation": "Stockholm is Sweden's capital, built on 14 islands.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-023",
@@ -319,7 +385,10 @@
    "Larissa"
   ],
   "answer": "Athens",
-  "explanation": "Athens is the capital and largest city of Greece."
+  "explanation": "Athens is the capital and largest city of Greece.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-024",
@@ -333,7 +402,10 @@
    "Jaffna"
   ],
   "answer": "Sri Jayawardenepura Kotte",
-  "explanation": "Parliament sits in Kotte, a suburb of Colombo, which is the largest city."
+  "explanation": "Parliament sits in Kotte, a suburb of Colombo, which is the largest city.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-025",
@@ -347,7 +419,10 @@
    "Basel"
   ],
   "answer": "Bern",
-  "explanation": "Bern is the capital of Switzerland, though Zurich is larger."
+  "explanation": "Bern is the capital of Switzerland, though Zurich is larger.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-026",
@@ -361,7 +436,10 @@
    "Utrecht"
   ],
   "answer": "Amsterdam",
-  "explanation": "Amsterdam is the capital and largest city of the Netherlands."
+  "explanation": "Amsterdam is the capital and largest city of the Netherlands.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-027",
@@ -375,7 +453,10 @@
    "Peshawar"
   ],
   "answer": "Islamabad",
-  "explanation": "Islamabad has been Pakistan's capital since 1967, built as a planned city."
+  "explanation": "Islamabad has been Pakistan's capital since 1967, built as a planned city.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-028",
@@ -389,7 +470,10 @@
    "Mendoza"
   ],
   "answer": "Buenos Aires",
-  "explanation": "Buenos Aires is Argentina's capital and largest city."
+  "explanation": "Buenos Aires is Argentina's capital and largest city.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cap-029",
@@ -403,7 +487,10 @@
    "Valdivia"
   ],
   "answer": "Santiago",
-  "explanation": "Santiago is the capital and largest city of Chile."
+  "explanation": "Santiago is the capital and largest city of Chile.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cap-030",
@@ -417,7 +504,10 @@
    "Trujillo"
   ],
   "answer": "Lima",
-  "explanation": "Lima is the capital and largest city of Peru."
+  "explanation": "Lima is the capital and largest city of Peru.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cap-031",
@@ -431,7 +521,10 @@
    "Barranquilla"
   ],
   "answer": "Bogotá",
-  "explanation": "Bogotá is the capital of Colombia, located in the Andes."
+  "explanation": "Bogotá is the capital of Colombia, located in the Andes.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cap-032",
@@ -445,7 +538,10 @@
    "Mérida"
   ],
   "answer": "Caracas",
-  "explanation": "Caracas is the capital and largest city of Venezuela."
+  "explanation": "Caracas is the capital and largest city of Venezuela.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cap-033",
@@ -459,7 +555,10 @@
    "Braga"
   ],
   "answer": "Lisbon",
-  "explanation": "Lisbon has been Portugal's capital since the 12th century."
+  "explanation": "Lisbon has been Portugal's capital since the 12th century.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-034",
@@ -473,7 +572,10 @@
    "Wrocław"
   ],
   "answer": "Warsaw",
-  "explanation": "Warsaw is Poland's capital and largest city."
+  "explanation": "Warsaw is Poland's capital and largest city.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-035",
@@ -487,7 +589,10 @@
    "Ostrava"
   ],
   "answer": "Prague",
-  "explanation": "Prague is the capital and largest city of the Czech Republic."
+  "explanation": "Prague is the capital and largest city of the Czech Republic.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-036",
@@ -501,7 +606,10 @@
    "Pécs"
   ],
   "answer": "Budapest",
-  "explanation": "Budapest is the capital of Hungary, formed by merging Buda and Pest."
+  "explanation": "Budapest is the capital of Hungary, formed by merging Buda and Pest.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-037",
@@ -515,7 +623,10 @@
    "Cluj-Napoca"
   ],
   "answer": "Bucharest",
-  "explanation": "Bucharest is the capital and largest city of Romania."
+  "explanation": "Bucharest is the capital and largest city of Romania.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-038",
@@ -529,7 +640,10 @@
    "Limerick"
   ],
   "answer": "Dublin",
-  "explanation": "Dublin is the capital and largest city of Ireland."
+  "explanation": "Dublin is the capital and largest city of Ireland.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-039",
@@ -543,7 +657,10 @@
    "Leskovac"
   ],
   "answer": "Belgrade",
-  "explanation": "Belgrade is the capital of Serbia, located on the Danube."
+  "explanation": "Belgrade is the capital of Serbia, located on the Danube.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-040",
@@ -557,7 +674,10 @@
    "Odesa"
   ],
   "answer": "Kyiv",
-  "explanation": "Kyiv is the capital and largest city of Ukraine."
+  "explanation": "Kyiv is the capital and largest city of Ukraine.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-041",
@@ -571,7 +691,10 @@
    "Cardiff"
   ],
   "answer": "London",
-  "explanation": "London is the capital of the United Kingdom."
+  "explanation": "London is the capital of the United Kingdom.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-042",
@@ -585,7 +708,10 @@
    "Sylhet"
   ],
   "answer": "Dhaka",
-  "explanation": "Dhaka is the capital and largest city of Bangladesh."
+  "explanation": "Dhaka is the capital and largest city of Bangladesh.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-043",
@@ -599,7 +725,10 @@
    "Lalitpur"
   ],
   "answer": "Kathmandu",
-  "explanation": "Kathmandu is the capital and largest city of Nepal."
+  "explanation": "Kathmandu is the capital and largest city of Nepal.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-044",
@@ -613,7 +742,10 @@
    "Ambato"
   ],
   "answer": "Quito",
-  "explanation": "Quito is the capital of Ecuador, located high in the Andes."
+  "explanation": "Quito is the capital of Ecuador, located high in the Andes.",
+  "in": [
+   "South America"
+  ]
  },
  {
   "id": "cap-045",
@@ -627,7 +759,10 @@
    "Trondheim"
   ],
   "answer": "Oslo",
-  "explanation": "Oslo is the capital and largest city of Norway."
+  "explanation": "Oslo is the capital and largest city of Norway.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-046",
@@ -641,7 +776,10 @@
    "Kampong Cham"
   ],
   "answer": "Phnom Penh",
-  "explanation": "Phnom Penh is the capital of Cambodia."
+  "explanation": "Phnom Penh is the capital of Cambodia.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-047",
@@ -655,7 +793,10 @@
    "Thakhek"
   ],
   "answer": "Vientiane",
-  "explanation": "Vientiane is the capital and largest city of Laos."
+  "explanation": "Vientiane is the capital and largest city of Laos.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-048",
@@ -669,7 +810,10 @@
    "A'ali"
   ],
   "answer": "Manama",
-  "explanation": "Manama is the capital of Bahrain."
+  "explanation": "Manama is the capital of Bahrain.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-049",
@@ -683,7 +827,10 @@
    "Dammam"
   ],
   "answer": "Riyadh",
-  "explanation": "Riyadh is the capital of Saudi Arabia."
+  "explanation": "Riyadh is the capital of Saudi Arabia.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-050",
@@ -697,7 +844,10 @@
    "Tabriz"
   ],
   "answer": "Tehran",
-  "explanation": "Tehran is the capital and largest city of Iran."
+  "explanation": "Tehran is the capital and largest city of Iran.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-051",
@@ -711,7 +861,10 @@
    "Aqaba"
   ],
   "answer": "Amman",
-  "explanation": "Amman is the capital of Jordan, built on seven hills."
+  "explanation": "Amman is the capital of Jordan, built on seven hills.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-052",
@@ -725,7 +878,10 @@
    "Haifa"
   ],
   "answer": "Jerusalem",
-  "explanation": "Jerusalem is declared as Israel's capital, though this is internationally disputed."
+  "explanation": "Jerusalem is declared as Israel's capital, though this is internationally disputed.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-053",
@@ -739,7 +895,10 @@
    "Tyre"
   ],
   "answer": "Beirut",
-  "explanation": "Beirut is the capital and largest city of Lebanon."
+  "explanation": "Beirut is the capital and largest city of Lebanon.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-054",
@@ -753,7 +912,10 @@
    "Al Wakrah"
   ],
   "answer": "Doha",
-  "explanation": "Doha is the capital of Qatar."
+  "explanation": "Doha is the capital of Qatar.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-055",
@@ -767,7 +929,10 @@
    "Ajman"
   ],
   "answer": "Abu Dhabi",
-  "explanation": "Abu Dhabi is the capital of the United Arab Emirates."
+  "explanation": "Abu Dhabi is the capital of the United Arab Emirates.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-056",
@@ -781,7 +946,10 @@
    "Nizwa"
   ],
   "answer": "Muscat",
-  "explanation": "Muscat is the capital of Oman."
+  "explanation": "Muscat is the capital of Oman.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-057",
@@ -795,7 +963,10 @@
    "Farwaniyah"
   ],
   "answer": "Kuwait City",
-  "explanation": "Kuwait City is the capital of Kuwait."
+  "explanation": "Kuwait City is the capital of Kuwait.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-058",
@@ -809,7 +980,10 @@
    "Liège"
   ],
   "answer": "Brussels",
-  "explanation": "Brussels is the capital of Belgium and a major European political center."
+  "explanation": "Brussels is the capital of Belgium and a major European political center.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-059",
@@ -823,7 +997,10 @@
    "Graz"
   ],
   "answer": "Vienna",
-  "explanation": "Vienna is the capital of Austria, located on the Danube."
+  "explanation": "Vienna is the capital of Austria, located on the Danube.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-060",
@@ -837,7 +1014,10 @@
    "Aalborg"
   ],
   "answer": "Copenhagen",
-  "explanation": "Copenhagen is the capital of Denmark."
+  "explanation": "Copenhagen is the capital of Denmark.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-061",
@@ -851,7 +1031,10 @@
    "Espoo"
   ],
   "answer": "Helsinki",
-  "explanation": "Helsinki is the capital of Finland."
+  "explanation": "Helsinki is the capital of Finland.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-062",
@@ -865,7 +1048,10 @@
    "Dunedin"
   ],
   "answer": "Wellington",
-  "explanation": "Wellington is the capital of New Zealand, located at the southern tip of the North Island."
+  "explanation": "Wellington is the capital of New Zealand, located at the southern tip of the North Island.",
+  "in": [
+   "Oceania"
+  ]
  },
  {
   "id": "cap-063",
@@ -879,7 +1065,10 @@
    "Quezon City"
   ],
   "answer": "Manila",
-  "explanation": "Manila is the capital of the Philippines, located on Luzon."
+  "explanation": "Manila is the capital of the Philippines, located on Luzon.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-064",
@@ -893,7 +1082,10 @@
    "Nakuru"
   ],
   "answer": "Nairobi",
-  "explanation": "Nairobi is the capital and largest city of Kenya."
+  "explanation": "Nairobi is the capital and largest city of Kenya.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cap-065",
@@ -907,7 +1099,10 @@
    "Ibadan"
   ],
   "answer": "Abuja",
-  "explanation": "Abuja became Nigeria's capital in 1991, replacing Lagos."
+  "explanation": "Abuja became Nigeria's capital in 1991, replacing Lagos.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cap-066",
@@ -921,7 +1116,10 @@
    "Mbarara"
   ],
   "answer": "Kampala",
-  "explanation": "Kampala is the capital and largest city of Uganda."
+  "explanation": "Kampala is the capital and largest city of Uganda.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cap-067",
@@ -935,7 +1133,10 @@
    "Arusha"
   ],
   "answer": "Dodoma",
-  "explanation": "Dodoma is the political capital of Tanzania, though Dar es Salaam is the largest city."
+  "explanation": "Dodoma is the political capital of Tanzania, though Dar es Salaam is the largest city.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cap-068",
@@ -949,7 +1150,10 @@
    "Cape Coast"
   ],
   "answer": "Accra",
-  "explanation": "Accra is the capital and largest city of Ghana."
+  "explanation": "Accra is the capital and largest city of Ghana.",
+  "in": [
+   "Africa"
+  ]
  },
  {
   "id": "cap-069",
@@ -963,7 +1167,10 @@
    "Holguín"
   ],
   "answer": "Havana",
-  "explanation": "Old Havana, founded in 1519, is a World Heritage Site."
+  "explanation": "Old Havana, founded in 1519, is a World Heritage Site.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cap-070",
@@ -977,7 +1184,10 @@
    "Chicago"
   ],
   "answer": "Washington D.C.",
-  "explanation": "Washington D.C. is the capital of the United States."
+  "explanation": "Washington D.C. is the capital of the United States.",
+  "in": [
+   "North America"
+  ]
  },
  {
   "id": "cap-071",
@@ -991,7 +1201,10 @@
    "Kara-Balta"
   ],
   "answer": "Bishkek",
-  "explanation": "Bishkek is the capital and largest city of Kyrgyzstan."
+  "explanation": "Bishkek is the capital and largest city of Kyrgyzstan.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-072",
@@ -1005,7 +1218,10 @@
    "Khorog"
   ],
   "answer": "Dushanbe",
-  "explanation": "Dushanbe is the capital and largest city of Tajikistan."
+  "explanation": "Dushanbe is the capital and largest city of Tajikistan.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-073",
@@ -1019,7 +1235,10 @@
    "Bukhara"
   ],
   "answer": "Ashgabat",
-  "explanation": "Ashgabat is the capital of Turkmenistan."
+  "explanation": "Ashgabat is the capital of Turkmenistan.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-074",
@@ -1033,7 +1252,10 @@
    "Nukus"
   ],
   "answer": "Tashkent",
-  "explanation": "Tashkent is the capital and largest city of Uzbekistan."
+  "explanation": "Tashkent is the capital and largest city of Uzbekistan.",
+  "in": [
+   "Asia"
+  ]
  },
  {
   "id": "cap-075",
@@ -1047,7 +1269,10 @@
    "Gomel"
   ],
   "answer": "Minsk",
-  "explanation": "Minsk is the capital of Belarus."
+  "explanation": "Minsk is the capital of Belarus.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-076",
@@ -1061,7 +1286,10 @@
    "Osijek"
   ],
   "answer": "Zagreb",
-  "explanation": "Zagreb is the capital and largest city of Croatia."
+  "explanation": "Zagreb is the capital and largest city of Croatia.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-077",
@@ -1075,7 +1303,10 @@
    "Mitrovica"
   ],
   "answer": "Pristina",
-  "explanation": "Pristina is the capital of Kosovo."
+  "explanation": "Pristina is the capital of Kosovo.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-078",
@@ -1089,7 +1320,10 @@
    "Shkodër"
   ],
   "answer": "Tirana",
-  "explanation": "Tirana is the capital and largest city of Albania."
+  "explanation": "Tirana is the capital and largest city of Albania.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-079",
@@ -1103,7 +1337,10 @@
    "Burgas"
   ],
   "answer": "Sofia",
-  "explanation": "Sofia is the capital and largest city of Bulgaria."
+  "explanation": "Sofia is the capital and largest city of Bulgaria.",
+  "in": [
+   "Europe"
+  ]
  },
  {
   "id": "cap-080",
@@ -1117,6 +1354,9 @@
    "Bar"
   ],
   "answer": "Podgorica",
-  "explanation": "Podgorica is the capital of Montenegro."
+  "explanation": "Podgorica is the capital of Montenegro.",
+  "in": [
+   "Europe"
+  ]
  }
 ]

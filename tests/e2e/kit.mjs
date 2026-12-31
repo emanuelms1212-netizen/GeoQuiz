@@ -10,6 +10,10 @@ export const ok = (v, text) => { if (!v) throw new Error(text) }
 export const same = (a, b, text) => ok(JSON.stringify(a) === JSON.stringify(b), `${text}: got ${JSON.stringify(a)}, expected ${JSON.stringify(b)}`)
 const PIX = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkaPhfDwAEAQF/0Y4kXQAAAABJRU5ErkJggg==', 'base64')
 
+/** The button that shows the whole map, continent or country again. */
+const HOME = /^Show (the whole|all of)/
+/** A wrong answer on the map that is easy to tap. */
+const other = (id, area) => { const [a, b] = id.startsWith('US-') ? ['US-TX', 'US-MT'] : { Africa: ['DZ', 'CD'], Asia: ['CN', 'SA'], Europe: ['FR', 'UA'], 'North America': ['US', 'MX'], 'South America': ['BR', 'AR'], Oceania: ['AU', 'PG'] }[area] || ['BR', 'CN']; return id === a ? b : a }
 /** A page with the given saves. Any console error or exception fails the test that opened it. */
 export async function game(kind, ctx, { store = {}, settings = {}, sw = false, photos = true, calm = true, expect = [] } = {}) {
   const c = await (await browser(kind)).newContext({ ...ctx, serviceWorkers: sw ? 'allow' : 'block', reducedMotion: calm ? 'reduce' : 'no-preference' }), p = await c.newPage(), errors = []
@@ -32,7 +36,7 @@ export async function game(kind, ctx, { store = {}, settings = {}, sw = false, p
     async answer(right = true, m) {
       await p.waitForFunction(() => document.querySelector('.play-stage') && !document.querySelector('.btn-next') && localStorage.getItem('geoQuizRound') !== null)
       const q = (await g.round()).q; await g.settle()
-      if (q.mode === 'find') { const id = right ? q.country : q.country === 'BR' ? 'CN' : 'BR'; if (!right) { await g.hit(p.getByLabel('Show the whole world')); await p.waitForTimeout(60) } await g.pickOnMap(id) }
+      if (q.mode === 'find') { const id = right ? q.answer : other(q.answer, (await g.round()).area); if (!right) { await g.hit(p.getByLabel(HOME)); await p.waitForTimeout(60) } await g.pickOnMap(id) }
       else if (q.typed) { if (right) { await p.fill('#answer', q.answer.toLowerCase()); await g.hit(p.locator('.type .btn-main')) } else await g.hit(p.getByText('I don’t know')) }
       else { const want = right ? q.answer : q.options.find(o => o !== q.answer); await g.hit(p.locator(q.mode === 'population' ? '.pop' : '.option').filter({ has: p.getByText(want, { exact: true }).and(p.locator(':not(kbd)')) })) }
       await p.waitForSelector(right ? '.foot.is-correct' : '.foot.is-wrong')
@@ -42,7 +46,7 @@ export async function game(kind, ctx, { store = {}, settings = {}, sw = false, p
     async pickOnMap(id, limit = 7) {
       for (let i = 1; i <= limit; i++) {
         const s = await p.evaluate(id => { const el = document.querySelector('.map canvas'), { model, vp } = el.geo, c = model.byId.get(id), r = el.getBoundingClientRect(), [w, h] = vp.size, q = c.pins ? c.pins[0] : c.at, v = vp.view; return { x: r.left + (q[0] - v.x) * v.s + w / 2, y: r.top + (q[1] - v.y) * v.s + h / 2, z: v.s, l: r.left, t: r.top, w, h } }, id)
-        if (s.x < s.l + 3 || s.y < s.t + 3 || s.x > s.l + s.w - 3 || s.y > s.t + s.h - 3) { if (i > 1) throw new Error(`${id} is off screen`); await g.hit(p.getByLabel('Show the whole world')); await p.waitForTimeout(60); continue }
+        if (s.x < s.l + 3 || s.y < s.t + 3 || s.x > s.l + s.w - 3 || s.y > s.t + s.h - 3) { if (i > 1) throw new Error(`${id} is off screen`); await g.hit(p.getByLabel(HOME)); await p.waitForTimeout(60); continue }
         if (await p.evaluate(([x, y]) => document.elementFromPoint(x, y)?.tagName, [s.x, s.y]) !== 'CANVAS') {   // under a button or the sign: drag the map aside
           await p.evaluate(([dx, dy]) => { const { vp } = document.querySelector('.map canvas').geo; vp.jump({ ...vp.view, x: vp.view.x + dx / vp.view.s, y: vp.view.y + dy / vp.view.s }) }, [s.x > s.l + s.w / 2 ? 90 : 0, s.y < s.t + s.h / 2 ? -80 : 0]); continue
         }

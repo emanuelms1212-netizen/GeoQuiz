@@ -1,9 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import WorldMap from '../map/WorldMap.jsx'
-import { levelName, MODES, modeById } from '../game/modes.js'
+import { levelName, MODES, modeById, roundName } from '../game/modes.js'
 import { flagIn } from '../game/questions.js'
-import { PLACE_MODES } from '../game/territories.js'
-import { describe } from '../game/questions.js'
+import { describe, settle } from '../game/questions.js'
 import { timeOf, totalOf } from '../game/round.js'
 import * as Review from '../lib/review.js'
 import { bestKey, checkStamps, getAtlas, getStreak, knowledge, logRound, recordRound, recordTime } from '../lib/progress.js'
@@ -16,16 +15,16 @@ import ShareScore from '../parts/ShareScore.jsx'
 import Stamp from '../parts/Stamp.jsx'
 
 /** What a question was about, in a word or two. */
-const labelOf = (mode, id, data) => (['trivia', 'landmark', 'population'].includes(mode) ? describe(data)(mode, id)?.c : data.placeById.get(id.split('|')[0])?.name) || ''
+const labelOf = (mode, id, data) => (['trivia', 'landmark', 'population'].includes(mode) ? describe(data)(mode, id)?.c : mode === 'find' && id.endsWith('|capital') ? data.placeById.get(id.split('|')[0])?.capital : data.placeById.get(id.split('|')[0])?.name) || ''
 
 export default function Results({ round: r, data, model, notes, onAgain, onExit, onReview }) {
   const timed = r.format === 'timed' && !r.review
   // Saved once per round, even if React renders this twice.
   const [sum] = useState(() => {
     if (notes.sum) return notes.sum
-    const key = bestKey(r.mode, r.difficulty, r.format, PLACE_MODES.includes(r.mode) ? r.places : undefined), counts = !r.review && r.marks.length > 0
+    const key = bestKey(r.mode, r.difficulty, r.format, settle(r.mode, data, r)), counts = !r.review && r.marks.length > 0
     const best = !counts ? null : timed ? recordTime(key, timeOf(r), r.correct, r.bestStreak) : recordRound(key, r.correct, r.bestStreak)
-    if (counts) logRound({ mode: r.mode, difficulty: r.difficulty, format: r.format, right: r.correct, n: r.marks.length, time: timed ? timeOf(r) : null, best: best.better })
+    if (counts) logRound({ mode: r.mode, difficulty: r.difficulty, format: r.format, ...(r.area ? { area: r.area } : {}), ...(r.finds && r.finds !== 'countries' ? { finds: r.finds } : {}), right: r.correct, n: r.marks.length, time: timed ? timeOf(r) : null, best: best.better })
     const stamps = checkStamps({ countries: data.countries, learned: Review.learned(), modes: MODES.length, round: !counts ? null : { format: r.format, right: r.correct } })
     return (notes.sum = { best, stamps })
   })
@@ -54,7 +53,7 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
   else if (r.left === 0) { title = 'Time’s up'; line = `${r.correct} right in 60 seconds.` }
   else if (share === 1 && n >= 10) { title = 'Flawless'; line = `All ${n} right.` }
   else { title = share >= 0.9 ? 'Superb' : share >= 0.7 ? 'Well traveled' : share >= 0.4 ? 'Getting there' : 'New territory'; line = `${r.correct} of ${n} right.` }
-  const name = r.review ? 'Review' : modeById[r.mode].name
+  const name = r.review ? 'Review' : [roundName(r), r.area].filter(Boolean).join(', ')
 
   return (
     <main className="results">
@@ -86,7 +85,7 @@ export default function Results({ round: r, data, model, notes, onAgain, onExit,
         {timed && times && r.asked.length >= n && <Pace round={r} times={times} data={data} />}
         {found.length > 0 && model && (
           <div className="res-map"><h2>{found.length === 1 ? `1 new ${lit.size ? 'territory' : 'country'} on your map` : `${found.length} new ${!lit.size ? 'countries' : lit.size === found.length ? 'territories' : 'places'} on your map`}</h2>
-            <div className="map-still"><WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} also={lit} controls={false} describe="Your map, with the newest countries lit" /></div>
+            <div className="map-still"><WorldMap model={model} continentOf={id => data.placeById.get(id)?.continent} states={states} also={lit} area={r.area} controls={false} describe="Your map, with the newest countries lit" /></div>
             <p className="dim">{found.map(id => data.placeById.get(id).name).join(', ')}.{lit.size < found.length && ` That makes ${known} of 197.`}</p></div>
         )}
         <Missed round={r} title={r.review ? 'Still to learn' : 'Worth another look'} />

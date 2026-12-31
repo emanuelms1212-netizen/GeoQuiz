@@ -120,6 +120,16 @@ export function loadMap() {
   return mapJob
 }
 
+/** The map of the USA, for the rounds of Find It about states. Built by scripts/build-states.mjs. */
+let statesJob = null
+export function loadStates() {
+  statesJob ||= get('states')
+    .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json() })
+    .then(buildModel)
+    .catch(err => { statesJob = null; console.error('[Loader] states.json failed:', err); throw err })
+  return statesJob
+}
+
 // ─── Everything a game needs, in one object ───────────────────────────────────
 
 let dataJob = null
