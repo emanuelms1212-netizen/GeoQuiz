@@ -44,8 +44,10 @@ export async function game(kind, ctx, { store = {}, settings = {}, sw = false, p
     },
     /** Finds a country the way a player does: tap its spot; if the map comes closer, tap again. */
     async pickOnMap(id, limit = 7) {
+      // on the picture of Europe only the west of Russia shows, so tap Moscow instead of the middle of the country
+      const spot = id === 'RU' && (await g.round())?.area === 'Europe' ? [562.45, 74.01] : null
       for (let i = 1; i <= limit; i++) {
-        const s = await p.evaluate(id => { const el = document.querySelector('.map canvas'), { model, vp } = el.geo, c = model.byId.get(id), r = el.getBoundingClientRect(), [w, h] = vp.size, q = c.pins ? c.pins[0] : c.at, v = vp.view; return { x: r.left + (q[0] - v.x) * v.s + w / 2, y: r.top + (q[1] - v.y) * v.s + h / 2, z: v.s, l: r.left, t: r.top, w, h } }, id)
+        const s = await p.evaluate(([id, spot]) => { const el = document.querySelector('.map canvas'), { model, vp } = el.geo, c = model.byId.get(id), r = el.getBoundingClientRect(), [w, h] = vp.size, q = spot || (c.pins ? c.pins[0] : c.at), v = vp.view; return { x: r.left + (q[0] - v.x) * v.s + w / 2, y: r.top + (q[1] - v.y) * v.s + h / 2, z: v.s, l: r.left, t: r.top, w, h } }, [id, spot])
         if (s.x < s.l + 3 || s.y < s.t + 3 || s.x > s.l + s.w - 3 || s.y > s.t + s.h - 3) { if (i > 1) throw new Error(`${id} is off screen`); await g.hit(p.getByLabel(HOME)); await p.waitForTimeout(60); continue }
         if (await p.evaluate(([x, y]) => document.elementFromPoint(x, y)?.tagName, [s.x, s.y]) !== 'CANVAS') {   // under a button or the sign: drag the map aside
           await p.evaluate(([dx, dy]) => { const { vp } = document.querySelector('.map canvas').geo; vp.jump({ ...vp.view, x: vp.view.x + dx / vp.view.s, y: vp.view.y + dy / vp.view.s }) }, [s.x > s.l + s.w / 2 ? 90 : 0, s.y < s.t + s.h / 2 ? -80 : 0]); continue
