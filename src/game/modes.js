@@ -17,14 +17,16 @@ export const ON_MAP = ['map', 'find', 'borders', 'territory']
 export const LEVELS = [{ id: 'easy', name: 'Easy' }, { id: 'medium', name: 'Medium' }, { id: 'hard', name: 'Hard' }, { id: 'extreme', name: 'Extreme' }, { id: 'rising', name: 'Rising' }]
 export const levelName = id => LEVELS.find(l => l.id === id)?.name || ''
 export const gameName = id => (id === 'mixed' ? 'Mixed' : modeById[id]?.name || '')
-/** What Find It can ask for. The keys are FINDS in questions.js. */
+/** What Map Quiz and Find It can ask about, and what each of the two says about it. The keys are FINDS in questions.js. */
 export const FIND_KINDS = [
-  { id: 'countries', name: 'Countries', blurb: 'You get a name. Tap it on the map.', note: 'You get a country. Tap it on the map.' },
-  { id: 'capitals', name: 'Capitals', blurb: 'You get a capital. Tap its country.', note: 'You get a capital, such as Nairobi. Tap the country it is the capital of.' },
-  { id: 'states', name: 'States', blurb: 'You get a US state. Tap it on the map.', note: 'You get one of the 50 US states. Tap it on a map of the United States.' },
-  { id: 'statecaps', name: 'State capitals', blurb: 'You get a state capital. Tap its state.', note: 'You get the capital of a US state, such as Denver. Tap the state it is in.' },
+  { id: 'countries', name: 'Countries', map: 'A country lights up. Name it.', find: 'You get a name. Tap it on the map.', note: 'Map Quiz lights up a country and you name it. Find It gives you the name and you tap it.' },
+  { id: 'capitals', name: 'Capitals', map: 'A country lights up. Name its capital.', find: 'You get a capital. Tap its country.', note: 'Map Quiz lights up a country and you name its capital. Find It gives you the capital and you tap its country.' },
+  { id: 'states', name: 'States', map: 'A US state lights up. Name it.', find: 'You get a US state. Tap it on the map.', note: 'The 50 US states, on a map of the United States.' },
+  { id: 'statecaps', name: 'State capitals', map: 'A US state lights up. Name its capital.', find: 'You get a state capital. Tap its state.', note: 'The capitals of the 50 US states, on a map of the United States.' },
 ]
 export const findKind = id => FIND_KINDS.find(k => k.id === id) || FIND_KINDS[0]
-/** A round's game, and what Find It asked for if that was not countries: "Find It: state capitals". */
-export const roundName = r => gameName(r.mode) + (r.mode === 'find' && r.finds && r.finds !== 'countries' ? `: ${findKind(r.finds).name.toLowerCase()}` : '')
+/** The games that choice is for. */
+export const hasKinds = mode => mode === 'map' || mode === 'find'
+/** A round's game, and what it asked about if that was not countries: "Find It: state capitals". */
+export const roundName = r => gameName(r.mode) + (hasKinds(r.mode) && r.finds && r.finds !== 'countries' ? `: ${findKind(r.finds).name.toLowerCase()}` : '')
 export const CATEGORY = { geography: 'Geography', history: 'History', culture: 'Culture', flags: 'Flags', science: 'Science', modern: 'Modern world', capitals: 'Capitals' }

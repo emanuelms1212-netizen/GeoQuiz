@@ -71,7 +71,7 @@ const bits = marks => marks.map(m => (m === 'ok' ? 1 : 0)).join('')
 export function encode({ mode, difficulty, seed, queue, players, area = null }) {
   return b64(JSON.stringify([1, mode, difficulty, seed, queue.map(q => [q.mode, q.id, DIFFICULTIES.indexOf(q.level)]), players.map(p => [p.name, bits(p.marks)]), ...(area ? [CONTINENTS.indexOf(area)] : [])]))
 }
-/** What Find It asked for, told by a question's id. */
+/** What Map Quiz or Find It asked about, told by a question's id. */
 const findsOf = id => (isState(id) ? (id.endsWith('|capital') ? 'statecaps' : 'states') : id.endsWith('|capital') ? 'capitals' : 'countries')
 /** Reads a link. Anything that is not a complete, playable challenge gives null. */
 export function decode(code, data) {
@@ -83,7 +83,7 @@ export function decode(code, data) {
     if (queue.some(q => !modeById[q.mode] || !q.level || q.level === 'rising' || !make(q.mode, q.id, data, { difficulty: q.level, area }))) return null
     const players = people.map(([name, b]) => ({ name: tidy(name, 'A friend'), marks: [...b].map(x => (x === '1' ? 'ok' : 'no')) }))
     if (players.some(p => p.marks.length !== queue.length)) return null
-    return { mode, difficulty, seed, queue, players, area, finds: mode === 'find' ? findsOf(queue[0].id) : 'countries' }
+    return { mode, difficulty, seed, queue, players, area, finds: ['map', 'find'].includes(mode) ? findsOf(queue[0].id) : 'countries' }
   } catch { return null }
 }
 /** The link to send once a link round is over: your result, or both results if you were answering a challenge. */

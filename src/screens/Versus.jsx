@@ -28,7 +28,7 @@ export default function Versus({ data, saved, onStart, onResume }) {
         <div><h2>Difficulty</h2><Segmented label="Difficulty" options={LEVELS} value={s.difficulty} onChange={difficulty => set({ difficulty })} /></div>
         <div><h2>{pass ? 'Questions each' : 'Questions'}</h2><Segmented label="Questions" options={COUNTS.map(n => ({ id: n, name: String(n) }))} value={s.count} onChange={n => set({ count: n })} /></div>
         {places !== 'countries' && <p className="dim">Territories are included, as you chose on the Play page.</p>}
-        {finds !== 'countries' && ['find', 'mixed'].includes(mode) && <p className="dim">Find It asks for {findKind(finds).name.toLowerCase()}, as you chose on the Play page.</p>}
+        {finds !== 'countries' && ['map', 'find', 'mixed'].includes(mode) && <p className="dim">{mode === 'mixed' ? 'Map Quiz and Find It ask about' : `${roundName({ mode })} asks about`} {findKind(finds).name.toLowerCase()}, as you chose on the Play page.</p>}
         <button type="button" className="btn btn-main btn-start" onClick={() => onStart(s)}>Start</button>
       </div>
     </main>

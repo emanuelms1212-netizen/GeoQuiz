@@ -15,7 +15,7 @@ import ShareScore from '../parts/ShareScore.jsx'
 import Stamp from '../parts/Stamp.jsx'
 
 /** What a question was about, in a word or two. */
-const labelOf = (mode, id, data) => (['trivia', 'landmark', 'population'].includes(mode) ? describe(data)(mode, id)?.c : mode === 'find' && id.endsWith('|capital') ? data.placeById.get(id.split('|')[0])?.capital : data.placeById.get(id.split('|')[0])?.name) || ''
+const labelOf = (mode, id, data) => (['trivia', 'landmark', 'population'].includes(mode) ? describe(data)(mode, id)?.c : id.endsWith('|capital') && ['map', 'find'].includes(mode) ? data.placeById.get(id.split('|')[0])?.capital : data.placeById.get(id.split('|')[0])?.name) || ''
 
 export default function Results({ round: r, data, model, notes, onAgain, onExit, onReview }) {
   const timed = r.format === 'timed' && !r.review
@@ -107,5 +107,5 @@ function Pace({ round: r, times, data }) {
 /** The questions that went wrong in this round, with their answers. */
 export function Missed({ round: r, title }) {
   const missed = [...new Map(r.missed.map(m => [m.k, m])).values()]; if (!missed.length) return null
-  return <div><h2>{title}</h2><ul className="missed">{missed.map(m => { const flag = flagIn({ mode: m.mode, id: m.id || m.country || '' }); return <li key={m.k}>{flag && <Flag id={flag} size="xs" />}<span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' || m.q === 'The highlighted territory' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li> })}</ul></div>
+  return <div><h2>{title}</h2><ul className="missed">{missed.map(m => { const flag = flagIn({ mode: m.mode, id: m.id || m.country || '' }); return <li key={m.k}>{flag && <Flag id={flag} size="xs" />}<span>{m.q === 'Whose flag is this?' || m.q === 'The highlighted country' || m.q === 'The highlighted territory' || m.q === 'The highlighted state' ? modeById[m.mode].name : m.q}</span><b>{m.c}</b></li> })}</ul></div>
 }

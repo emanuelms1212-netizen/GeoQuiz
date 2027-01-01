@@ -50,15 +50,16 @@ function wellKnown(list, area) {
   const easy = list.filter(x => levelOf(x) === 1)
   return !area || easy.length >= FEW ? easy : [...list].sort((a, b) => levelOf(a) - levelOf(b) || (b.population || 0) - (a.population || 0)).slice(0, FEW)
 }
-/** What Find It can ask for. The last two are about the USA and have a map of their own. */
+/** What Map Quiz and Find It can ask about. The last two are about the USA and have a map of their own. */
 export const FINDS = ['countries', 'capitals', 'states', 'statecaps']
+const ASKED = ['map', 'find']
 export const inUSA = finds => finds === 'states' || finds === 'statecaps'
 
 /**
  * places: 'countries', 'both' or 'only' (territories only), for the games in PLACE_MODES
  * terr:   'un' or 'all', which territories those and the Territories game use
  * area:   one continent, or null for the world
- * finds:  what Find It asks for, see FINDS
+ * finds:  what Map Quiz and Find It ask about, see FINDS
  */
 export function poolFor(mode, data, difficulty, { places = 'countries', terr = 'all', area = null, finds = 'countries' } = {}) {
   const easily = difficulty === 'easy' ? list => wellKnown(list, area) : list => list, here = id => !area || data.placeById.get(id).continent === area
@@ -69,8 +70,8 @@ export function poolFor(mode, data, difficulty, { places = 'countries', terr = '
     const all = data.borders.filter(x => x.id.split('|').every(here)), easy = all.filter(x => x.tier === 1)
     return difficulty === 'easy' && (!area || easy.length >= FEW) ? easy : all
   }
-  if (mode === 'find' && inUSA(finds)) return finds === 'states' ? easily(STATES) : easily(STATES.map(s => ({ id: `${s.id}|capital`, tier: s.capTier })))
-  const capitals = mode === 'find' && finds === 'capitals', ask = list => (capitals ? list.map(c => ({ ...c, id: `${c.id}|capital` })) : list)
+  if (ASKED.includes(mode) && inUSA(finds)) return finds === 'states' ? easily(STATES) : easily(STATES.map(s => ({ id: `${s.id}|capital`, tier: s.capTier })))
+  const capitals = ASKED.includes(mode) && finds === 'capitals', ask = list => (capitals ? list.map(c => ({ ...c, id: `${c.id}|capital` })) : list)
   // "Which country's capital is Singapore?" is not a question
   const list = ask(easily(data.countries.filter(c => here(c.id) && ((mode !== 'identify' && !capitals) || c.capital !== c.name))))
   if (places === 'countries' || !PLACE_MODES.includes(mode)) return list
@@ -83,7 +84,7 @@ export function poolFor(mode, data, difficulty, { places = 'countries', terr = '
 export const playable = (mode, area, data, { terr = 'all' } = {}) => !area || poolFor(mode, data, 'medium', { area, terr }).length >= ROUND
 /** What a round of one game really uses out of what was asked for: settings that do not apply to it, or leave too little to ask, fall away. */
 export function settle(mode, data, { places = 'countries', terr = 'all', area = null, finds = 'countries' } = {}) {
-  finds = mode === 'find' && FINDS.includes(finds) ? finds : 'countries'
+  finds = ASKED.includes(mode) && FINDS.includes(finds) ? finds : 'countries'
   const usa = inUSA(finds)
   area = !usa && playable(mode, area, data, { terr }) ? area : null
   places = usa || !PLACE_MODES.includes(mode) ? 'countries' : places
@@ -180,6 +181,13 @@ export function make(mode, id, data, { difficulty = 'easy', heat = 0, random = M
     const at = about(id), p = data.placeById.get(at); if (!p?.capital) return null
     return { mode, id, kind: 'capital', ...(isState(at) ? { region: p.region } : { country: at, continent: p.continent }), ...(territoryById.has(at) ? { territory: true } : {}), answer: at, name: p.capital, options: null, accept: [], typed: false, fact: `${p.capital} is in ${p.name}.`, q: `Find ${p.capital}`, c: p.name }
   }
+  if (mode === 'map' && (isState(id) || id?.endsWith?.('|capital'))) {      // a place lights up: name its capital, or the state
+    const at = about(id), p = data.placeById.get(at), usa = isState(at), capital = id !== at; if (!p || (capital && !p.capital)) return null
+    const field = capital ? 'capital' : 'name', terr = territoryById.has(at), pool = usa ? STATES : terr ? TERRITORIES.filter(x => x.capital) : others
+    return { mode, id, ...(capital ? { kind: 'capital' } : {}), place: at, ...(usa ? {} : { country: at, continent: p.continent }), ...(terr ? { territory: true } : {}), answer: p[field],
+      options: shuffle([p[field], ...wrongs(p, pool, field, { close, random, ...(usa ? { nearby: x => x.region === p.region } : terr ? { nearby: alike(p) } : {}) })], random), accept: (capital && p.capitalAliases) || [], typed: type,
+      fact: capital ? `${p.capital} is in ${p.name}.` : p.fact, q: capital ? `Capital of ${p.name}` : 'The highlighted state', c: p[field] }
+  }
   if (isState(id)) { const s = mode === 'find' && stateById.get(id); return s ? { mode, id, region: s.region, answer: id, name: s.name, options: null, accept: [], typed: false, fact: s.fact, q: `Find ${s.name}`, c: s.name } : null }
   const t = territoryById.get(id)
   if (t && fitsMode(t, mode)) {      // a territory in one of the games about countries
@@ -212,7 +220,7 @@ export function isRight(q, given, data) {
   // French Guiana is France, so tapping it finds France even while it can also be asked about by itself
   if (!q.typed) return given === q.answer || (q.mode === 'find' && !!given && territoryById.get(given)?.part === q.answer)
   const isCapital = q.mode === 'capital' || q.kind === 'capital' || (q.mode === 'trivia' && /capital/i.test(q.q))
-  const from = q.mode === 'territory' || q.territory ? [...data.countries, ...TERRITORIES.filter(t => t.id !== (q.place || q.country))] : data.countries, word = c => (isCapital ? c.capital : c.name)
+  const from = isState(q.id) ? STATES : q.mode === 'territory' || q.territory ? [...data.countries, ...TERRITORIES.filter(t => t.id !== (q.place || q.country))] : data.countries, word = c => (isCapital ? c.capital : c.name)
   const others = from.filter(c => word(c) && word(c) !== q.answer && !q.accept.includes(word(c))).map(word)
   return fuzzyMatch(given, q.answer, q.accept, q.mode === 'trivia' ? [...others, ...q.options.filter(o => o !== q.answer)] : others)
 }

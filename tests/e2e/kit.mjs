@@ -38,7 +38,7 @@ export async function game(kind, ctx, { store = {}, settings = {}, sw = false, p
       const q = (await g.round()).q; await g.settle()
       if (q.mode === 'find') { const id = right ? q.answer : other(q.answer, (await g.round()).area); if (!right) { await g.hit(p.getByLabel(HOME)); await p.waitForTimeout(60) } await g.pickOnMap(id) }
       else if (q.typed) { if (right) { await p.fill('#answer', q.answer.toLowerCase()); await g.hit(p.locator('.type .btn-main')) } else await g.hit(p.getByText('I don’t know')) }
-      else { const want = right ? q.answer : q.options.find(o => o !== q.answer); await g.hit(p.locator(q.mode === 'population' ? '.pop' : '.option').filter({ has: p.getByText(want, { exact: true }).and(p.locator(':not(kbd)')) })) }
+      else { const want = right ? q.answer : q.options.find(o => o !== q.answer); await g.hit(p.locator(q.mode === 'population' ? '.pop' : '.option').filter({ has: p.getByText(want, { exact: true }).and(p.locator(':not(kbd)')) })).catch(async e => { throw new Error(`${want} is not on screen for ${q.id}. Saved: ${(await g.round())?.q.id}, on screen: ${await p.locator('body').innerText().then(t => t.replace(/\s+/g, ' ').slice(0, 260))}\n${e.message}`) }) }
       await p.waitForSelector(right ? '.foot.is-correct' : '.foot.is-wrong')
       return q
     },

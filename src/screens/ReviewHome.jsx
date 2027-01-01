@@ -4,6 +4,7 @@ import { flagIn } from '../game/questions.js'
 import { setSettings, useSettings } from '../lib/settings.js'
 import { More, Segmented } from '../parts/bits.jsx'
 import Flag from '../parts/Flag.jsx'
+import { isState } from '../game/states.js'
 import { TERRITORY_IDS } from '../game/territories.js'
 
 const when = m => { const d = Review.daysUntil(m.s.due); return d <= 1 ? 'tomorrow' : `in ${d} days` }
@@ -41,7 +42,7 @@ export default function ReviewHome({ only, onAll, onStart, onHome }) {
       <div className="rv-list">
         {shown.slice(0, 60).map(m => (
           <details key={m.k}>
-            <summary>{flagIn(m) && <Flag id={flagIn(m)} size="xs" />}<span>{m.mode === 'map' ? TERRITORY_IDS.has(m.id) ? 'A territory on the map' : 'A country on the map' : m.mode === 'landmark' ? `Where is ${m.q}?` : m.q}{m.mode !== 'flag' && m.mode !== 'trivia' && <small>{modeById[m.mode].name}</small>}</span><i className={(spaced ? Review.isDue(m) : m.ok) ? 'half' : ''}>{spaced ? (Review.isDue(m) ? 'due' : when(m)) : m.ok ? '1 of 2' : m.n > 1 ? `missed ${m.n}×` : ''}</i></summary>
+            <summary>{flagIn(m) && <Flag id={flagIn(m)} size="xs" />}<span>{m.mode === 'map' && !m.id.endsWith('|capital') ? isState(m.id) ? 'A state on the map' : TERRITORY_IDS.has(m.id) ? 'A territory on the map' : 'A country on the map' : m.mode === 'landmark' ? `Where is ${m.q}?` : m.q}{m.mode !== 'flag' && m.mode !== 'trivia' && <small>{modeById[m.mode].name}</small>}</span><i className={(spaced ? Review.isDue(m) : m.ok) ? 'half' : ''}>{spaced ? (Review.isDue(m) ? 'due' : when(m)) : m.ok ? '1 of 2' : m.n > 1 ? `missed ${m.n}×` : ''}</i></summary>
             <p>{m.c}</p>
           </details>
         ))}

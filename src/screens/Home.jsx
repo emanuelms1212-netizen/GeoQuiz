@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import WorldMap from '../map/WorldMap.jsx'
-import { FIND_KINDS, findKind, LEVELS, levelName, MODES, roundName } from '../game/modes.js'
+import { FIND_KINDS, findKind, hasKinds, LEVELS, levelName, MODES, roundName } from '../game/modes.js'
 import { areaOf, AREAS } from '../game/areas.js'
 import { inUSA, playable, settle } from '../game/questions.js'
 import { totalOf } from '../game/round.js'
@@ -52,9 +52,9 @@ export default function Home({ data, model, saved, onPlay, onVersus, onResume, o
         <div><Segmented label="Difficulty" options={LEVELS} value={difficulty} onChange={difficulty => setSettings({ difficulty })} /><p>{(area ? areaNote(here.length, area) : LEVEL_NOTE)[difficulty]}</p></div>
         <div><Segmented label="Round" options={FORMATS.map(f => ({ id: f.id, name: f.name }))} value={format} onChange={format => setSettings({ format })} /><p>{FORMAT_NOTE[format]}</p></div>
       </section>
-      <More title="Find It asks for" value={findKind(finds).name}>
-        <Segmented label="Find It asks for" options={FIND_KINDS} value={finds} onChange={finds => setSettings({ finds })} />
-        <p>{findKind(finds).note}{inUSA(finds) && area && ' This one is always about the United States, whichever continent you picked.'}</p>
+      <More title="Map Quiz and Find It ask about" value={findKind(finds).name}>
+        <Segmented label="Map Quiz and Find It ask about" options={FIND_KINDS} value={finds} onChange={finds => setSettings({ finds })} />
+        <p>{findKind(finds).note}{inUSA(finds) && area && ' These two games then leave the continent you picked.'}</p>
       </More>
       <More title="Territories" value={PLACES.find(p => p.id === places).now}>
         <p>Greenland, Guam and French Guiana are not countries, so most games leave them out. You can add them to Map Quiz, Find It, Capitals, Flags and Identify.</p>
@@ -71,7 +71,7 @@ export default function Home({ data, model, saved, onPlay, onVersus, onResume, o
           return (
             <button type="button" className="game" key={m.id} disabled={!open} onClick={() => onPlay(m.id)}>
               <span className={`game-pic pic-${m.id}`} aria-hidden="true"><Vignette mode={m.id} model={model} /></span>
-              <b>{m.name}</b><small>{!open ? SHUT[m.id] : m.id === 'find' ? findKind(finds).blurb : m.id === 'trivia' && area ? `Questions about ${area}.` : m.blurb}</small>
+              <b>{m.name}</b><small>{!open ? SHUT[m.id] : hasKinds(m.id) ? findKind(finds)[m.id] : m.id === 'trivia' && area ? `Questions about ${area}.` : m.blurb}</small>
               <span className="game-best">{!open ? 'Not on this continent' : best ? format === 'timed' ? `Best ${clockTime(best.time)}` : `Best ${best.score}${format === 'ten' ? '/10' : ''}` : 'Not played yet'}</span>
             </button>
           )

@@ -45,7 +45,7 @@ export function recordAnswer({ mode, right, country, run = 0, ms = 0, level = nu
   return { first: false }
 }
 
-/** Rounds with territories in them, on one continent, or where Find It asks for something else are different games, so they keep their own bests. */
+/** Rounds with territories in them, on one continent, or where Map Quiz or Find It ask about something else are different games, so they keep their own bests. */
 export const bestKey = (mode, difficulty, format, { places = 'countries', area = null, finds = 'countries' } = {}) => [mode, difficulty, format, ...(places === 'countries' ? [] : [places]), ...(finds === 'countries' ? [] : [`~${finds}`]), ...(area ? [`@${area}`] : [])].join('|')
 export const getBests = () => obj(BESTS)
 export const getBest = key => { const b = obj(BESTS)[key]; return isObject(b) ? b : null }

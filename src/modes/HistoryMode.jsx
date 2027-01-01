@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { FIND_KINDS, LEVELS, levelName, MODES, modeById, roundName } from '../game/modes.js'
+import { FIND_KINDS, hasKinds, LEVELS, levelName, MODES, modeById, roundName } from '../game/modes.js'
 import { areaOf, AREAS, CONTINENTS } from '../game/areas.js'
 import * as P from '../lib/progress.js'
 import * as Review from '../lib/review.js'
@@ -118,8 +118,8 @@ function Scores() {
   const [level, setLevel] = useState(() => getSettings().difficulty), log = P.getLog().slice(0, 12)
   const [where, setWhere] = useState(() => getSettings().area), area = areaOf(where), bests = Object.keys(P.getBests())
   const best = (m, f, finds) => { const b = P.getBest(P.bestKey(m, level, f, { area, finds })); return !b ? null : f === 'timed' ? (b.time ? clockTime(b.time, '') : null) : b.score }
-  // Find It has a row for each thing it can ask about, once you have played it
-  const rows = MODES.flatMap(m => [{ id: m.id, name: m.name }, ...(m.id === 'find' ? FIND_KINDS.slice(1).filter(k => bests.some(b => b.startsWith('find|') && b.split('|').includes(`~${k.id}`))).map(k => ({ id: 'find', finds: k.id, name: k.name, sub: true })) : [])])
+  // Map Quiz and Find It have a row for each thing they can ask about, once you have played it
+  const rows = MODES.flatMap(m => [{ id: m.id, name: m.name }, ...(hasKinds(m.id) ? FIND_KINDS.slice(1).filter(k => bests.some(b => b.startsWith(`${m.id}|`) && b.split('|').includes(`~${k.id}`))).map(k => ({ id: m.id, finds: k.id, name: k.name, sub: true })) : [])])
   return (
     <>
       <section><h2>Best scores</h2>

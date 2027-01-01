@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import * as R from './round.js'
+import { isState } from './states.js'
 import * as Review from '../lib/review.js'
 import { getHistory, recordAnswer } from '../lib/progress.js'
 import { recordResult } from '../utils/questionSelector.js'
@@ -35,7 +36,7 @@ export function useRound(data, first) {
     const n = R.answer(r, given, data), q = r.q, right = n.right
     // two people sharing one device: neither one's answers belong in the owner's progress
     const shared = r.match?.kind === 'pass'
-    const place = q.country || q.place, how = r.review ? { pace: paceOf(q, r.ms - began.current), ease: Review.startEase(getHistory()[q.mode]) } : null
+    const place = q.country || (isState(q.id) ? undefined : q.place), how = r.review ? { pace: paceOf(q, r.ms - began.current), ease: Review.startEase(getHistory()[q.mode]) } : null
     const { first: isNew } = shared ? { first: false } : recordAnswer({ mode: q.mode, right, country: place, run: n.streak, ms: n.times.at(-1), level: r.review || r.match ? null : q.level })
     if (!shared) recordResult(q.id, right, q.mode)
     if (shared) { /* nothing to review */ } else if (r.review) notes.current.review = Review.answer(Review.keyOf(q.mode, q.id), right, Date.now(), how)
